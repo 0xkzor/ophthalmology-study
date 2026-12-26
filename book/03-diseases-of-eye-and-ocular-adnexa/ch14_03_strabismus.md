@@ -8,7 +8,7 @@
 
 Normally, visual axis of the two eyes are parallel to each other in the 'primary position of gaze' and this alignment is maintained in all positions of gaze.
 
-A misalignment of the visual axes of the two eyes is called squint or strabismus.
+squint or strabismus.
 
 ### Pseudostrabismus
 
@@ -30,13 +30,9 @@ In pseudostrabismus (apparent squint), the visual axes are in fact parallel, but
 
 Broadly, strabismus can be classified as below:
 
-ii. Manifest squint (Heterotropia)
-
 i. Latent squint (Heterophoria)
 
-1. Concomitant squint
-
-2. Incomitant squint.
+ii. Manifest squint (Heterotropia)
 
 ## HETEROPHORIA
 
@@ -64,7 +60,17 @@ iii. Non-specific type (exophoria which does not vary significantly in degree fo
 
 3. Hyperphoria is a tendency of the eyeball to deviate upwards, while hypophoria is a tendency to deviate downwards. However, in practice it is customary to use the term right or left hyperphoria depending on the eye which remains up as compared to the other.
 
-4. Cyclophoria or latent torsional deviation is a tendency of the eyeball to rotate around the anteroposterior axis. When the 12 o'clock meridian of cornea rotates nasally, it is called [p. 339] incyclophoria and when it rotates temporally it is called excyclophoria.
+4. Cyclophoria or latent torsional deviation is a tendency of the eyeball to rotate around the anteroposterior axis. When the 12 o'clock meridian of cornea rotates nasally, it is called
+
+Labels in a figure: A misalignment of the visual axes of the two eyes is called
+
+Labels in a figure: 1. Concomitant squint
+
+Labels in a figure: 2. Incomitant squint.
+
+[p. 339]
+
+incyclophoria and when it rotates temporally it is called excyclophoria.
 
 Etiology
 
@@ -98,6 +104,8 @@ Factors predisposing to decompensation
 
 - Inadequacy of fusional reserve,
 
+General debility and lowered vitality,
+
 - Psychosis, neurosis, and mental stress,
 
 - Precision of job, and
@@ -105,12 +113,6 @@ Factors predisposing to decompensation
 - Advancing age.
 
 ### Symptoms
-
-General debility and lowered vitality,
-
-Commonly used objective test is: prism bar and cover test
-
-## (PBCT).
 
 Depending upon the symptoms heterophoria can be divided into compensated and decompensated.
 
@@ -142,19 +144,21 @@ Examination of a case of heterophoria
 
 3. Measurement of heterophoria. The heterophoria should be measured for distance as well as near. The patient should be asked to fixate a distant target such as a letter on Snellen's chart and should not accommodate with full optical correction. For near it should be measured at a distance of 33 cm using accommodative targets.
 
+Commonly used objective test is: prism bar and cover test (PBCT).
+
 Subjective tests are: Maddox rod test, Maddox Wing test and double prism test.
 
 i. Prism bar cover test (PBCT). (See page 345).
 
 ii. Maddox rod test. Patient is asked to fix on a point light in the centre of Maddox tangent scale (Fig. 14.10A) at a distance of 6 metres. A Maddox rod (which consists of many glass rods of red colour set together in a metallic disc) (Fig. 14.10B) is placed in front of one eye with axis of the rod parallel to the axis of deviation (Fig. 14.11).
 
-The Maddox rod converts the point light image into a line. Thus, the patient will see a point light with one eye and a red line with the other. Due to dissimilar images of the two eyes, fusion is broken and heterophoria becomes manifest. The number on Maddox tangent scale where the red line falls will be the amount of heterophoria in degrees. In the absence of Maddox tangent scale, the dissociation between the point light and red line is measured by the superimposition of the two images by means of prisms placed in front of one eye with apex towards the phoria.
+Thus, the patient will see a point light with one eye and a red line with the other. Due to dissimilar images of the two eyes, fusion is broken and heterophoria becomes manifest. The number on Maddox tangent scale where the red line falls will be the amount of heterophoria in degrees. In the absence of Maddox tangent scale, the dissociation between the point light and red line is measured by the superimposition of the two images by means of prisms placed in front of one eye with apex towards the phoria.
 
 iii. Maddox Wing test. Maddox Wing is an instrument (Fig. 14.12) by which the amount of phoria for near (at a distance of 33 cm) can be measured. It is also based on the basic principle of dissociation of fusion by dissimilar objects.
 
-[p. 340]
+Labels in a figure: The Maddox rod converts the point light image into a line.
 
-10 9 8 7 6 5 4 3 2 1 0 1 2 3 4 5 6 7 8 9 10
+[p. 340]
 
 - 
 
@@ -166,47 +170,65 @@ iii. Maddox Wing test. Maddox Wing is an instrument (Fig. 14.12) by which the am
 
 2. 1 0. 1. 2. 3. 4. 5. 6. 7
 
+10 9 8 7 6 5 4 3 2 1 0 1 2 3 4 5 6 7 8 9 10
+
+![FIGURE 14.10](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p340_fig14-10.jpg)
+
 **Fig. 14.10A Maddox tangent scale**
-
-**Fig. 14.12 Maddox wing**
-
-The instrument is designed in such a way that, through its two slits, right eye sees a vertical white arrow and a horizontal red arrow and the left eye sees a vertical and a horizontal line of numbers. The patient is asked to tell the number on the horizontal line which the vertical white arrow is pointing (this will give amount of horizontal phoria) and the number on the vertical line at which the red arrow is pointing (this will measure the vertical phoria). The cyclophoria is measured by asking the patient to align the red arrow with the horizontal line of numbers (Fig. 14.13).
-
-4. Measurement of convergence and accommodation is important in planning the management of heterophorias.
 
 **Fig. 14.10B Maddox rod**
 
-- Near point of convergence (NPC) can be measured with the help of a RAF rule or the Livingstone binocular gauge. The normal NPC is considered to be around 6-10 cm.
+Labels in the figure: The instrument is designed in such a way that, through its.
 
 Right eye
+
+Left eye
 
 Orthophoria
 
 Esophoria
 
-Left eye
-
 Exophoria
+
+![FIGURE 14.12](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p340_fig14-12.jpg)
+
+**Fig. 14.12 Maddox wing**
+
+two slits, right eye sees a vertical white arrow and a horizontal red arrow and the left eye sees a vertical and a horizontal line of numbers. The patient is asked to tell the number on the horizontal line which the vertical white arrow is pointing (this will give amount of horizontal phoria) and the number on the vertical line at which the red arrow is pointing (this will measure the vertical phoria). The cyclophoria is measured by asking the patient to align the red arrow with the horizontal line of numbers (Fig. 14.13).
+
+4. Measurement of convergence and accommodation is important in planning the management of heterophorias.
+
+- Near point of convergence (NPC) can be measured with the help of a RAF rule or the Livingstone binocular gauge. The normal NPC is considered to be around 6-10 cm.
+
+![FIGURE 14.11](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p340_fig14-11.jpg)
 
 **Fig. 14.11 Maddox rod test for horizontal A, and vertical; B, heterophorias**
 
-Labels in the figure: Left eye; Right eye; Orthophoria; Hypophoria; Hyperphoria; A; B.
+Labels in the figure: A; Right eye; Left eye; Orthophoria; Hypophoria; Hyperphoria; B.
 
 [p. 341]
 
+![FIGURE 14.13](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p341_fig14-13.jpg)
+
 **Fig. 14.13 Maddox wing test**
 
-Labels in the figure: Exophoria; Left hyperphoria; Right hyperphoria; Esophoria; Incy; Excy; ,.
+Labels in the figure: Left hyperphoria; Exophoria; Esophoria; Incy; Excy; Right hyperphoria; ,.
 
 Near point of accommodation (NPA) should be measured after the NPC. NPA can be measured with the help of a RAF or Prince's rule. Normal NPA varies with the age of patient (See page 47).
 
-5. Measurement of fusional reserve. The fusional vergence available in excess of the amount necessary to overcome the phoria and to bring the eyes into orthoposition is called the fusional reserve or relative vergence. It can be measured with the help of a synoptophore or prism bar. The normal values of fusional reserve are as follows:
+5. Measurement of fusional reserve. The fusional vergence
+
+- available in excess of the amount necessary to overcome the phoria and to bring the eyes into orthoposition is called the fusional reserve or relative vergence. It can be measured with the help of a synoptophore or prism bar. The normal values of fusional reserve are as follows:
+
+- 
 
 - Vertical fusional reserve: 1.5°-2.5°
 
 - Horizontal negative fusional reserve (abduction range): 3°-5°
 
 - Horizontal positive fusional reserve (adduction range): 20°-40°.
+
+### Treatment
 
 Treatment described below, is indicated mainly in patients with decompensated heterophoria (i.e. symptomatic cases).
 
@@ -234,8 +256,6 @@ It is not clearly defined. The causative factors differ in individual cases. As 
 
 - Refractive errors,
 
-- 
-
 - Anisometropia,
 
 - Corneal opacities,
@@ -245,8 +265,6 @@ It is not clearly defined. The causative factors differ in individual cases. As 
 - Diseases of macula (e.g. central chorioretinitis),
 
 Optic atrophy, and
-
-- 
 
 - Obstruction in the pupillary area due to congenital ptosis.
 
@@ -273,8 +291,6 @@ Clinical features of concomitant strabismus (in general) The cardinal features o
 - Inward deviation (esotropia) or outward deviation (exotropia) or vertical deviation (hypertropia).
 
 - Primary deviation (of squinting eye) is equal to secondary deviation (deviation of normal eye under cover when patient fixes with squinting eye).
-
-Treatment
 
 - Ocular deviation is equal in all the directions of gaze.
 

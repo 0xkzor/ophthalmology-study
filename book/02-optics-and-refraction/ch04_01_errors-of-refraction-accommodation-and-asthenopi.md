@@ -1,8 +1,10 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 4: Errors of Refraction, Accommodation and Asthenopia. Part 1 of 7. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 4: Errors of Refraction, Accommodation and Asthenopia. Part 1 of 6. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 # Chapter 4 Errors of Refraction, Accommodation and Asthenopia
 
 [p. 34]
+
+## CHAPTER
 
 ## CHAPTER OUTLINE
 
@@ -74,6 +76,10 @@ PY10.17: Describe and discuss functional anatomy of eye, physiology of image for
 
 Emmetropia (optically normal eye) can be defined as a state of refraction, where in the parallel rays of light coming from infinity are focused at the sensitive layer of retina with the accommodation being at rest (Fig. 4.1).
 
+**Fig. 4.1 Refraction in an emmetropic eye**
+
+Labels in the figure: Errors of Refraction,; 4 Accommodation and; Asthenopia; errors, colour blindness, physiology of pupil and light reflex.; : Define, classify and describe the types and methods of correcting refractive errors. OP1.2; : Enumerate the indications and describe the principles of refractive surgery. OP1.4.
+
 Ametropia (a condition of refractive error), is defined as a state of refraction, when the parallel rays of light coming from infinity (with accommodation at rest), are focused either in front or behind the sensitive layer of retina, in one or both the meridians. The ametropia includes:
 
 Myopia,
@@ -88,13 +94,7 @@ Normal age-related changes in refractive status of eye
 
 At birth, the eyeball is relatively short (axial length 18 mm) and cornea is more curved (52 D), and thus having +2 to +3 hypermetropia, which is gradually reduced.
 
-**Fig. 4.1 Refraction in an emmetropic eye**
-
-Labels in the figure: Errors of Refraction,; 4 Accommodation and; Asthenopia; errors, colour blindness, physiology of pupil and light reflex.; : Define, classify and describe the types and methods of correcting refractive errors. OP1.2; : Enumerate the indications and describe the principles of refractive surgery. OP1.4.
-
 - By the age of 5-7 years, the eye is emmetropic and remains so till the age of about 50 years.
-
-## CHAPTER
 
 [p. 35]
 
@@ -119,6 +119,8 @@ Hypermetropia may be axial, curvatural, index, positional and due to absence of 
 4. Positional hypermetropia results from posteriorly placed crystalline lens.
 
 5. Absence of crystalline lens either congenital or acquired (following surgical removal or posterior dislocation) leads to aphakia-a condition of high hypermetropia.
+
+![FIGURE 4.2](../../images/02-optics-and-refraction/ch04_p035_fig4-2.jpg)
 
 **Fig. 4.2 Refraction in a hypermetropic eye**
 
@@ -220,7 +222,7 @@ In patients with hypermetropia, the symptoms vary depending upon the age of pati
 
 Signs
 
-1. Size of eyeball may appear small as a whole especially in
+1. Size of eyeball may appear small as a whole especially in high hypermetropia.
 
 2. Cornea may be slightly smaller than the normal.
 
@@ -228,11 +230,9 @@ Signs
 
 4. Retinoscopy and autorefractometry reveals hypermetropic refractive error.
 
-5. Fundus examination reveals a small optic disc which may look more vascular with ill-defined margins and even
+5. Fundus examination reveals a small optic disc which may look more vascular with ill-defined margins and even may simulate papillitis (though there is no swelling of the disc, and so it is called pseudopapillitis). The retina as a whole may shine due to greater brilliance of light reflections (shot silk appearance).
 
-6. A-scan ultrasonography (biometry) may reveal a short
-
-Grading of hypermetropia
+6. A-scan ultrasonography (biometry) may reveal a short anteroposterior length of the eyeball in axial hypermetropia. Grading of hypermetropia
 
 American Optometric Association (AOA) has defined three grades of hypermetropia as below:
 
@@ -252,49 +252,29 @@ If hypermetropia is not corrected for a long time the following complications ma
 
 3. Amblyopia may develop in some cases. It may be anisometropic (in unilateral hypermetropia), strabismic (in children developing accommodative squint) or ametropic (seen in children with uncorrected bilateral high hypermetropia).
 
-4. Predisposition to develop primary narrow angle glaucoma. The eye in hypermetropes is small with a comparatively shallow anterior chamber. Due to regular increase in the size of the lens with increasing age, these eyes become prone to an attack of narrow angle glaucoma. This point should be kept in mind while instilling mydriatics in elderly
+4. Predisposition to develop primary narrow angle glaucoma. The eye in hypermetropes is small with a comparatively shallow anterior chamber. Due to regular increase in the size of the lens with increasing age, these eyes become prone to an attack of narrow angle glaucoma. This point should be kept in mind while instilling mydriatics in elderly hypermetropes.
 
 Investigations and diagnosis
 
-1. Retinoscopy suspected cases of hypermetropia are
+1. Retinoscopy suspected cases of hypermetropia are confirmed with retinoscopy. Best method to know the exact amount of hypermetropia is by cycloplegic retinoscopy.
 
-2. Autorefractometry is a quick alternative for retinoscopy but
+2. Autorefractometry is a quick alternative for retinoscopy but is comparatively less accurate.
 
-3. A-scan ultrasonography may reveal a short antero-posterior
+3. A-scan ultrasonography may reveal a short antero-posterior length of the eyeball in cases of axial hypermetropia.
 
 ### Treatment
 
 A. Optical treatment. Basic principle of treatment is to prescribe convex (plus) lenses, so that the light rays are brought to focus on the retina (Fig. 4.3).
 
-Labels in a figure: high hypermetropia.
-
-Labels in a figure: may simulate papillitis (though there is no swelling of
-
-Labels in a figure: the disc, and so it is called pseudopapillitis). The retina
-
-Labels in a figure: as a whole may shine due to greater brilliance of light
-
-Labels in a figure: reflections (shot silk appearance).
-
-Labels in a figure: anteroposterior length of the eyeball in axial hypermetropia.
-
-Labels in a figure: hypermetropes.
-
-Labels in a figure: confirmed with retinoscopy. Best method to know the exact
-
-Labels in a figure: amount of hypermetropia is by cycloplegic retinoscopy.
-
-Labels in a figure: is comparatively less accurate.
-
-Labels in a figure: length of the eyeball in cases of axial hypermetropia.
-
 [p. 37]
+
+![FIGURE 4.3](../../images/02-optics-and-refraction/ch04_p037_fig4-3.jpg)
 
 **Fig. 4.3 Refraction in a hypermetropic eye corrected with convex lens**
 
 - Fundamental rules for prescribing glasses in hypermetropia include:
 
-1. Total amount of hypermetropia should always be
+1. Total amount of hypermetropia should always be discovered by performing refraction under complete cycloplegia.
 
 2. Spherical correction given should be comfortably acceptable to the patient. However, the astigmatism should be fully corrected.
 
@@ -306,17 +286,17 @@ Age
 
 2-3 Years >4.5D
 
-3. Gradually increase the spherical correction at 6 months
+3. Gradually increase the spherical correction at 6 months interval till the patient accepts manifest hypermetropia.
 
-4. In the presence of accommodative convergent squint, full
+4. In the presence of accommodative convergent squint, full cycloplegic correction should be given at the first sitting.
 
-5. If there is associated amblyopia, full correction with
+5. If there is associated amblyopia, full correction with occlusion therapy should be started.
 
 Modes of prescription of convex lenses
 
-1. Spectacles are most comfortable, safe and easy method of
+1. Spectacles are most comfortable, safe and easy method of correcting hypermetropia.
 
-2. Contact lenses are indicated in unilateral hypermetropia
+2. Contact lenses are indicated in unilateral hypermetropia (anisometropia). For cosmetic reasons, contact lenses should be prescribed once the prescription has stabilised, otherwise, they may have to be changed many a times.
 
 B.).
 
@@ -384,7 +364,7 @@ Modalities for correcting aphakia include: (1) spectacles, (2) contact lens, (3)
 
 **Fig. 4.12D).**
 
-Labels in the figure: discovered by performing refraction under complete; cycloplegia.; Hyperopia with no; manifest esotropia; >+6D; Hyperopia with esotropia; Cubana vast snitt; >+2.5D; >+2D; >1.5D; interval till the patient accepts manifest hypermetropia.; cycloplegic correction should be given at the first sitting.; occlusion therapy should be started.; correcting hypermetropia.; (anisometropia). For cosmetic reasons, contact lenses; should be prescribed once the prescription has stabilised,; otherwise, they may have to be changed many a times..
+Labels in the figure: Hyperopia with no; Hyperopia with esotropia; manifest esotropia; Cubana vast snitt; >+6D; >+2.5D; >+2D; >1.5D.
 
 - Problem of spherical and chromatic aberrations of thick lenses.
 

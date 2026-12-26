@@ -8,23 +8,27 @@ It can be thought of as an adult equivalent of vernal keratoconjunctivitis and i
 
 In AKC both IgE and cell-mediated immune mechanisms play role, i.e. type-I as well as type- IV hypersensitivity reactions are responsible for the inflammatory changes of conjunctiva, cornea, lid margin and skin of eyelids. Mast cells and eosinophils are found in the conjunctival epithelium of AKC patients. Furthermore, a complex immune cell profile implicates more than the mast cells alone, but the details of those cellular interaction remain speculative.
 
+Clinical features
+
+Symptoms include:
+
+- Itching, soreness, dry sensation.
+
 - Mucoid discharge.
 
 - Photophobia or blurred vision.
 
-Signs i. Eyelid and eyebrow signs
+Signs
+
+i. Eyelid and eyebrow signs
 
 - Lid margins are chronically inflamed with rounded posterior borders.
 
 - Extra lid folds (Dennie-Morgan fold) may occur due to chronic eyelid rubbing.
 
-Symptoms include:
-
 - Loss of lateral eyebrows (Hertoghe's sign) may be seen.
 
 - Blepharitis, meibomianitis, and tarsal margin keratinization are also reported.
-
-Clinical features
 
 - Trichiasis, madarosis, punctal ectropion, ectropion and entropion may occur as sequelae of inflammation.
 
@@ -62,10 +66,6 @@ Clinical course. Like the atopic dermatitis eczema with which it is associated, 
 
 Differential diagnosis of AKC need to be made from VKC in many patients (Table 5.3).
 
-- Itching, soreness, dry sensation.
-
-## VKC.
-
 **Table 5.3: Comparison of VKC and AKC**
 
 ![picture of TABLE 5.3](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p080_table5-3.jpg)
@@ -82,11 +82,7 @@ Differential diagnosis of AKC need to be made from VKC in many patients (Table 5
 | Conjunctival vascularisation | Rare | Common |
 | Eyelid involvement | Absent | Always present |
 
-Labels in a figure: soothing effect.
-
-Labels in a figure: properties and is useful in the treatment of early plaque
-
-Labels in a figure: formation.
+Labels in a figure: VKC.
 
 [p. 81]
 
@@ -110,11 +106,15 @@ Symptoms include mild irritation and itching, stringy discharge and reduced wear
 
 Treatment
 
-1. Offending cause should be removed. After discontinuation the papillae resolve over a period of one month.
+1. Offending cause should be removed. After discontinuation of contact lens or artificial eye or removal of nylon sutures, the papillae resolve over a period of one month.
 
 2. Mast cell stabilizer such as sodium cromoglycate and nedocromil are known to relieve the symptoms and enhance the rate of resolution.
 
-3. Combined antihistamines and mast cell stabilizers like
+![FIGURE 5.27](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p081_fig5-27.jpg)
+
+**Fig. 5.27 Giant papillary conjunctivitis (GPC)**
+
+3. Combined antihistamines and mast cell stabilizers like azelastine and olopatadine are very effective.
 
 4. Steroids may be required in resistant cases.
 
@@ -128,11 +128,11 @@ It is believed to be a delayed hypersensitivity (Type IV-cell mediated) response
 
 1. Causative allergens
 
-1. Tuberculous proteins were considered, previously, a
+1. Tuberculous proteins were considered, previously, a common cause.
 
 2. Staphylococcus proteins are now thought to account for most of the cases.
 
-3. Other allergens may be proteins of Moraxella Axenfeld
+3. Other allergens may be proteins of Moraxella Axenfeld bacillus and certain parasites (worm infestation).
 
 II. Predisposing factors
 
@@ -140,11 +140,11 @@ II. Predisposing factors
 
 2. Sex. Incidence is higher in girls than boys.
 
-3. Undernourishment. Disease is more common in under-
+3. Undernourishment. Disease is more common in under-nourished children.
 
 4. Living conditions. Overcrowded and unhygienic.
 
-5. Season. It occurs in all climates but incidence is high in
+5. Season. It occurs in all climates but incidence is high in spring and summer seasons.
 
 Pathology
 
@@ -164,17 +164,13 @@ Symptoms, in simple phlyctenular conjunctivitis are few, like mild discomfort in
 
 Signs. The phlyctenular conjunctivitis can present in three forms: simple, necrotizing and miliary.
 
-**Fig. 5.27 Giant papillary conjunctivitis (GPC)**
-
-Labels in the figure: of contact lens or artificial eye or removal of nylon sutures,; azelastine and olopatadine are very effective.; common cause.; bacillus and certain parasites (worm infestation).; nourished children.; spring and summer seasons..
-
 1. Simple phlyctenular conjunctivitis. It is the most commonly seen variety. It is characterised by the presence of a typical
 
 [p. 82]
 
-**Fig. 5.28 Phlyctenular conjunctivitis**
+![FIGURE 5.28](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p082_fig5-28.jpg)
 
-Labels in the figure: SECTION III+Diseases of Eye and Ocular Adnexa.
+**Fig. 5.28 Phlyctenular conjunctivitis**
 
 pinkish white nodule surrounded by hyperaemia on the bulbar conjunctiva, usually near the limbus. Most of the times, there is solitary nodule but at times, there may be two nodules (Fig. 5.28). In a few days, the nodule ulcerates at apex which later on gets epithelialised. Rest of the conjunctiva is normal.
 
@@ -188,9 +184,9 @@ A. Ulcerative phlyctenular keratitis may occur in the following three forms:
 
 1. Scrofulous ulcer is a shallow marginal ulcer formed due to breakdown of small limbal phlycten. It differs from the catarrhal ulcer in that there is no clear space between the ulcer and the limbus and its long axis is frequently perpendicular to limbus. Such an ulcer usually clears up without leaving any opacity.
 
-2. Fascicular ulcer has a prominent parallel leash of blood vessels
+2. Fascicular ulcer has a prominent parallel leash of blood vessels (Fig. 5.29). This ulcer usually remains superficial but leaves behind a band-shaped superficial opacity after healing.
 
-3. Miliary ulcer. In this form multiple small ulcers are
+3. Miliary ulcer. In this form multiple small ulcers are scattered over a portion of or whole of the cornea.
 
 B. Diffuse infiltrative phlyctenular keratitis may appear in the form of central infiltration of cornea with characteristic rich vascularization from the periphery, all around the limbus. It may be superficial or deep.
 
@@ -202,13 +198,19 @@ Phlyctenular conjunctivitis needs to be differentiated from the episcleritis, sc
 
 i. Tuberculous infection should be excluded by X-rays chest, Mantoux test, TLC, DLC and ESR.
 
+ii. Parasitic infestation should be ruled out by repeated stool examination for cyst or ova.
+
+![FIGURE 5.29](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p082_fig5-29.jpg)
+
 **Fig. 5.29 Fascicular corneal ulcer: A, Diagrammatic; B, Clinical photograph**
 
-Labels in the figure: (Fig. 5.29). This ulcer usually remains superficial but leaves; behind a band-shaped superficial opacity after healing.; scattered over a portion of or whole of the cornea.; A; B; the infection in case, a tubercular focus is discovered; teeth, when present should be adequately treated by; systemic antibiotics and necessary surgical measures.; treated for complete eradication..
+Labels in the figure: A; B.
 
 Treatment
 
-1. Local therapy i. Topical steroids, in the form of eye drops or ointment such as fluorometholone or loteprednol, produce dramatic effect in phlyctenular keratoconjunctivitis.
+1. Local therapy
+
+i. Topical steroids, in the form of eye drops or ointment such as fluorometholone or loteprednol, produce dramatic effect in phlyctenular keratoconjunctivitis.
 
 ii. Antibiotic drops and ointment should be added to take care of the associated secondary infection (mucopurulent conjunctivitis).
 
@@ -218,13 +220,15 @@ iii. Atropine (1%) eye ointment should be applied once daily when cornea is invo
 
 Attempts must be made to search and eradicate the following causative conditions:
 
-i. Antitubercular treatment (ATT) should be started to combat ii. Septic focus, in the form of tonsillitis, adenoiditis, or caries iii. Parasitic infestation, when discovered should be adequately
+i. Antitubercular treatment (ATT) should be started to combat the infection in case, a tubercular focus is discovered
+
+ii. Septic focus, in the form of tonsillitis, adenoiditis, or caries teeth, when present should be adequately treated by systemic antibiotics and necessary surgical measures.
+
+iii. Parasitic infestation, when discovered should be adequately treated for complete eradication.
 
 3. General measures
 
 General measures aimed to improve the health of child are equally important. Attempts should be made to provide high protein diet supplemented with vitamins A, C and D.
-
-ii. Parasitic infestation should be ruled out by repeated stool examination for cyst or ova.
 
 ## CONTACT DERMATOCONJUNCTIVITIS
 
@@ -262,7 +266,9 @@ Treatment
 
 ## II. CICATRICIAL IMMUNE MEDIATED CONJUNCTIVITIS
 
-## OCULAR MUCOUS MEMBRANE PEMPHIGOID (OMMP)
+## OCULAR MUCOUS MEMBRANE PEMPHIGOID
+
+(OMMP)
 
 Etiology
 
@@ -286,19 +292,23 @@ Symptoms include insidious onset of bilateral redness, foreign body sensation, w
 
 Cicatrization signs as per Foster's staging system:
 
-- Stage 1: Subconjunctival scarring and fibrosis leading to
+- Stage 1: Subconjunctival scarring and fibrosis leading to loss of plica semilunaris
 
 -Stage 4: Ankyloblepharon formation
 
 Cicatrization ultimately ends in severe dry eye syndrome.
 
+![FIGURE 5.30](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p083_fig5-30.jpg)
+
 **Fig. 5.30 Ocular mucous membrane pemphigoid with inferior symblepharon formation**
 
-Labels in the figure: sembly; loss of plica semilunaris; Stage 2: Forniceal foreshortening; Stage 3: Symblepharon formation (usually inferior), and.
+Labels in the figure: Stage 2: Forniceal foreshortening; Stage 3: Symblepharon formation (usually inferior), and; sembly.
 
 - Corneal involvement occurs as superficial punctate keratitis, secondary microbial keratitis, corneal neovascularization and even perforation.
 
-- Lid sequelae include trichiasis and entropion formation. II. Systemic features
+- Lid sequelae include trichiasis and entropion formation.
+
+II. Systemic features
 
 - Mucosa of oral cavity, anus, vagina and urethra may be involved.
 

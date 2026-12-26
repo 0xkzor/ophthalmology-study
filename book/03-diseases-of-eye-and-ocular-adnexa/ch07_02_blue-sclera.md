@@ -26,11 +26,13 @@ Anatomically, it can be divided into anterior, intercalary, ciliary, equatorial 
 
 [p. 142]
 
+![FIGURE 7.9](../../images/03-diseases-of-eye-and-ocular-adnexa/ch07_p142_fig7-9.jpg)
+
 **Fig. 7.9 Staphylomas (diagrammatic depiction): A, Intercalary; B, Ciliary; C, Equatorial; D, Posterior**
 
-Labels in the figure: B; A; C; D.
+Labels in the figure: A; B; C; D.
 
-**Fig. 7.11 Ciliary staphyloma**
+![FIGURE 7.10](../../images/03-diseases-of-eye-and-ocular-adnexa/ch07_p142_fig7-10.jpg)
 
 **Fig. 7.10 Intercalary staphyloma**
 
@@ -42,14 +44,12 @@ Labels in the figure: A.
 
 Short Answer Questions
 
-1. Write short note on episcleritis.
+![FIGURE 7.11](../../images/03-diseases-of-eye-and-ocular-adnexa/ch07_p142_fig7-11.jpg)
 
-2. Write short note on scleritis.
-
-3. What is staphyloma? Describe its types.
+**Fig. 7.11 Ciliary staphyloma**
 
 **Fig. 7.12 Fundus photograph: A, and diagrammatic depiction; B, of**
 
-Labels in the figure: Review Questions; B.
+Labels in the figure: Review Questions; 1. Write short note on episcleritis.; 2. Write short note on scleritis.; 3. What is staphyloma? Describe its types.; B.
 
 excavation of retinal tissue and blood vessels in posterior staphyloma

@@ -32,6 +32,8 @@ Type of surgery. Recession of both medial recti is preferred over unilateral rec
 
 - Time of surgery. Surgery should be done between 6 months to 2 years (preferably before 1 year of age), for proper development of binocular vision.
 
+![FIGURE 14.14](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p342_fig14-14.jpg)
+
 **Fig. 14.14 Concomitant convergent squint (infantile esotropia): A, Before; B, After surgical correction**
 
 Labels in the figure: A; B.
@@ -44,11 +46,13 @@ Pathogenesis. Normally to focus at a near target, there occurs near reflex, i.e.
 
 Types. Based on the underlying cause for excessive use of accommodation, it is of three types:
 
-- Refractive accommodative esotropia, i. Refractive accommodative esotropia
+- Refractive accommodative esotropia,
 
 - Non-refractive accommodative esotropia,
 
 - Mixed (partial) accommodative esotropia
+
+i. Refractive accommodative esotropia
 
 Pathogenesis. It is associated with high hypermetropia (+4 to +7D). Child uses excessive accommodation to focus at a distance as well as at near target and so esotropia develops due to associated excessive convergence.
 
@@ -60,33 +64,21 @@ Age of onset: 2-3 years
 
 [p. 343]
 
-Treatment includes early surgery after correction of the associated refractive error and amblyopia.
-
-- Full hypermetropic correction usually corrects the esotropia partially (accommodative part) both for near and distance.
-
-- Surgical treatment is required for the residual esotropia (non-accommodative part).
-
-- Convergence excess type. In it, the deviation is large for near and small or no deviation for distance.
-
 Fig;
 
 Esotropia is both for near as well as distance, may be slightly more for near than distance; and is fully correctable by the use of spectacles (Fig. 14.15).
-
-- Divergence insufficiency type. It is characterised by a greater deviation for distance than near.
 
 Treatment. Full correction of hypermetropia, after cycloplegic refraction is the treatment of choice (Fig. 14.15).
 
 ii. Non-refractive accommodative esotropia
 
-Clinical features include:
-
 Pathogenesis. In this condition AC/A ratio is abnormally high. So when child accommodates for a near target there occurs excessive convergence per dioptre of accommodation. So non-refractive accommodative esotropia is also called high AC/A ratio accommodative esotropia.
+
+Clinical features include:
 
 - Age of onset is 2-3 years
 
 - AC/A ratio is abnormally high
-
-Esotropia is both for near and distance.
 
 - Refractive error, may or may not be present. No high hypermetropia
 
@@ -98,23 +90,27 @@ Treatment consists of decreasing the demand for accommodation by:
 
 - Miotics may be useful in young children not suitable for glasses. Miotics facilitate accommodation by contracting ciliary muscles and this reduce the associated accommodative convergence
 
+iii. Mixed (partially) accommodative esotropia
+
+Pathogenesis. It occurs partially due to hypermetropia and partially there in non-accommodative element.
+
+Esotropia is both for near and distance.
+
+- Full hypermetropic correction usually corrects the esotropia partially (accommodative part) both for near and distance.
+
+- Surgical treatment is required for the residual esotropia (non-accommodative part).
+
 Basic type. In it, the deviation is usually equal at distance and near.
+
+- Convergence excess type. In it, the deviation is large for near and small or no deviation for distance.
+
+- Divergence insufficiency type. It is characterised by a greater deviation for distance than near.
+
+Treatment includes early surgery after correction of the associated refractive error and amblyopia.
 
 4. Other acquired non-accommodative esotropias
 
 This group includes all those acquired primary esodeviations in which amount of deviation is not affected by the state of accommodation. It includes:
-
-6. Consecutive esotropia
-
-It results from surgical overcorrection of exotropia.
-
-Comitant exotropia or divergent squint is characterised by outward deviation of one eye while the other eye fixates. It can be classified into following clinico-etiological types:
-
-- Age of onset. It is rare usually present at birth and almost always presents before six months of age.
-
-iii. Mixed (partially) accommodative esotropia
-
-Pathogenesis. It occurs partially due to hypermetropia and partially there in non-accommodative element.
 
 - Acute acquired concomitant esotropia,
 
@@ -128,9 +124,17 @@ Pathogenesis. It occurs partially due to hypermetropia and partially there in no
 
 It results from monocular lesions (in childhood) which either prevent the development of normal binocular vision or interfere with its maintenance. Examples of such lesions are: cataract, severe congenital ptosis, aphakia, anisometropia, optic atrophy, retinoblastoma, central chorioretinits, and so on.
 
+6. Consecutive esotropia
+
+It results from surgical overcorrection of exotropia.
+
 ## EXOTROPIA
 
+Comitant exotropia or divergent squint is characterised by outward deviation of one eye while the other eye fixates. It can be classified into following clinico-etiological types:
+
 1. Congenital exotropia
+
+- Age of onset. It is rare usually present at birth and almost always presents before six months of age.
 
 - Occular deviation. It is characterised by a fairly large and constant angle of squint, usually alternate with homonymous fixation in lateral gaze.
 
@@ -144,17 +148,19 @@ It may be unilateral or alternating and may present as intermittent or constant 
 
 Labels in a figure: 00
 
-Labels in a figure: Clinical features include:
-
-Labels in a figure: ⚫AC/A ratio is usually normal
-
-Labels in a figure: Treatment consists of:
+Labels in a figure: B
 
 Labels in a figure: . 14.15 A, Accommodative esotropia B, Fully corrected with glasses
+
+Labels in a figure: Clinical features include:
 
 Labels in a figure: ⚫ Age of onset: 2-3 years
 
 Labels in a figure: ⚫ Hypermetropia is present
+
+Labels in a figure: ⚫AC/A ratio is usually normal
+
+Labels in a figure: Treatment consists of:
 
 Labels in a figure: 3. Essential acquired or late onset esotropia
 
@@ -164,9 +170,9 @@ Labels in a figure: typically occurs during first few years of life any time aft
 
 Labels in a figure: months of age. It is of three types:
 
-Labels in a figure: B
-
 [p. 344]
+
+![FIGURE 14.16](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p344_fig14-16.jpg)
 
 **Fig. 14.16 A patient with primary exotropia**
 
@@ -218,13 +224,19 @@ II. Examination
 
 6. Cover tests. There are of three types:
 
-i. Direct cover test (Fig. 14.17). It confirms the presence of manifest squint. To perform it, the patient is asked to fixate on an accommodative target. Then, the normal looking eye is covered while observing the movement of the uncovered eye. In the presence of squint, the uncovered eye will move in opposite direction to take fixation, while in apparent squint there will be no movement. This test should be performed for near fixation (i.e. at 33 cm) as well as distance fixation (i.e. at 6 metres). ii. Cover-uncover Test: One eye is covered with an occluder and the other is made to fixate on an object. In the presence of phoria the eye under cover will deviate (as the fusion is interrupted by covering one eye thus unmasking latent squint). The direction of movement of the eye on removing the cover tells about the type of heterophoria (the eye moves inwards in cases of exophoria and outwards in cases of esophoria).
+i. Direct cover test (Fig. 14.17). It confirms the presence of manifest squint. To perform it, the patient is asked to fixate on an accommodative target. Then, the normal looking eye is covered while observing the movement of the uncovered eye. In the presence of squint, the uncovered eye will move in opposite direction to take fixation, while in apparent squint there will be no movement. This test should be performed for near fixation (i.e. at 33 cm) as well as distance fixation (i.e. at 6 metres).
+
+ii. Cover-uncover Test: One eye is covered with an occluder and the other is made to fixate on an object. In the presence of phoria the eye under cover will deviate (as the fusion is interrupted by covering one eye thus unmasking latent squint). The direction of movement of the eye on removing the cover tells about the type of heterophoria (the eye moves inwards in cases of exophoria and outwards in cases of esophoria).
 
 iii. Alternate cover test. It reveals whether the squint is unilateral or alternate and also differentiates concomitant squint from
+
+![FIGURE 14.17](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p344_fig14-17.jpg)
 
 **Fig. 14.17 Direct cover test depicting left exotropia**
 
 [p. 345]
+
+![FIGURE 14.18](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p345_fig14-18.jpg)
 
 **Fig. 14.18 Hirschberg corneal reflex test**
 
@@ -242,9 +254,13 @@ ii. Bruckner test. It is used to screen for strabismus and amblyopia in infants.
 
 - In presence of strabismus, a brighter or lighter reflex may be seen in one eye. This occurs because the retinal pigment epithelium is less pigmented in the peripheral fundus, which may come into focus in the deviated eye.
 
-iii. Prism bar cover test (PBCT). Prisms of increasing strength with apex towards the deviation are placed in front of one eye and the patient is asked to fixate an object with the other. The cover-uncover test is performed till there is no recovery movement of the eye under cover. This will tell the amount of deviation in prism dioptres. Both heterophoria as well as heterotropia can be measured by this test. Prism bar cover test is the best test for the measurement of degree of deviation. iv. Modified Krimsky corneal reflex test. In this test, the patient is asked to fixate on a point light and prisms of increasing power (with apex towards the direction of manifest squint) are placed in front of the normal fixating eye till the corneal light reflex is centred in the squinting eye. The power of prism required to centre the light reflex in the squinting eye equals the amount of squint in prism dioptres.
+iii. Prism bar cover test (PBCT). Prisms of increasing strength with apex towards the deviation are placed in front of one eye and the patient is asked to fixate an object with the other. The cover-uncover test is performed till there is no recovery movement of the eye under cover. This will tell the amount of deviation in prism dioptres. Both heterophoria as well as heterotropia can be measured by this test. Prism bar cover test is the best test for the measurement of degree of deviation.
+
+iv. Modified Krimsky corneal reflex test. In this test, the patient is asked to fixate on a point light and prisms of increasing power (with apex towards the direction of manifest squint) are placed in front of the normal fixating eye till the corneal light reflex is centred in the squinting eye. The power of prism required to centre the light reflex in the squinting eye equals the amount of squint in prism dioptres.
 
 v. Measurement of deviation with synoptophore. Synoptophore is based on the haploscopic principle. All types of heterophorias and heterotropias (both objective and subjective angle of squint) can be measured accurately with it. In addition, many other tests can also be performed with this instrument (for details See page 346).
+
+![FIGURE 14.19](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p345_fig14-19.jpg)
 
 **Fig. 14.19 Worth's four-dot test**
 
@@ -272,6 +288,48 @@ iii. After-image test. In this test, the right fovea is stimulated with a vertic
 
 [p. 346]
 
+![FIGURE 14.20](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p346_fig14-20.jpg)
+
 **Fig. 14.20 Types of fixation**
 
-Labels in the figure: Central fixation; Parafoveal; Macular E; c; c; e; n; t; r; i; c; f i x a t i o n; Paramacular; Peripheral.
+Labels in the figure: Central fixation; f i x a t i o n; Parafoveal; Macular E; c; Paramacular; c; e; n; t; r; Peripheral; i; c.
+
+![FIGURE 14.21](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p346_fig14-21.jpg)
+
+**Fig. 14.21 After-image test: A, Normal retinal correspondence; B, Esotropia with ARC; C, Exotropia with ARC**
+
+Labels in the figure: OD OD; OD; OS OS; A B; C.
+
+patient is asked to draw the position of after-images. Results are interpreted as below:
+
+- A patient with normal retinal correspondence will draw a cross (Fig. 14.21A).
+
+- An esotropic patient with abnormal retinal correspondence (ARC) will draw vertical image to the left of horizontal (Fig. 14.21B).
+
+- An exotropic patient with ARC will draw vertical image to the right of horizontal (Fig. 14.21C).
+
+iv. Sensory function tests with synoptophore. Synoptophore (major amblyoscope) consists of two tubes, having a right-angled bend, mounted on a base (Fig. 14.22). Each tube contains a light source for illumination of slides and a slide carrier at the outer end, a reflecting mirror at the right-angled bend and an eyepiece of +6.5 D at the inner end (Fig. 14.23). The two tubes can be moved separately or together by means of knobs around a semicircular scale. Synoptophore is used for many diagnostic and therapeutic indications in orthoptics.
+
+Synoptophore tests for sensory functions include:
+
+- Estimation of grades ofbinocular vision (See page 335).
+
+- Detection of normal/abnormal retinal correspondence (ARC). It is done by determining the subjective and objective angles of the squint. In normal retinal correspondence, these two angles are equal. In ARC, objective angle is greater than the subjective angle and the difference between these is called the angle of anomaly. When the angle of anomaly is equal to the objective angle, the ARC is harmonious. In unharmonious ARC angle of anomaly is smaller than the objective angle.
+
+![FIGURE 14.22](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p346_fig14-22.jpg)
+
+**Fig. 14.22 Synoptophore**
+
+![FIGURE 14.23](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p346_fig14-23.jpg)
+
+**Fig. 14.23 Optical principle of synoptophore**
+
+v. Neutral density filter test. In this test, visual acuity is measured without and with neutral density filter placed in front of the eye. In cases with functional amblyopia visual acuity slightly improves while in organic amblyopia it is markedly reduced when seen through the filter.
+
+9. Tests for stereopsis include:
+
+i. Two pencil test is a simple clinical test that can be used for detection of gross stereopsis (Fig. 14.24).
+
+ii. Titmus fly stereo test. This test uses 3D polaroid vectographic pictures for detection of stereopsis (Fig. 14.25).
+
+iii. Random Dot Stereogram test. This test is considered better than Titmus fly stereo test because it eliminates monocular clues of depth perception (Fig. 14.26).

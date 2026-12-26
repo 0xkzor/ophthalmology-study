@@ -10,15 +10,7 @@
 
 ## LASERS IN OPHTHALMOLOGY
 
-- Properties of laser light
-
-- Production of laser beam
-
-- Laser delivery system
-
-- Modes of laser operations
-
-- Mechanisms of laser effects and their therapeutic applications
+Subject Competencies: The student should be able to
 
 - Uses of lasers in ophthalmology
 
@@ -32,10 +24,6 @@
 
 Modes of action
 
-- Types of lasers
-
-Subject Competencies: The student should be able to
-
 OP8.2: Enumerate the indications for laser therapy in the treatment of retinal diseases (including retinal detachment, retinal degenerations,
 
 OP8.4: Enumerate and discuss treatment modalities in management of diseases of the retina
@@ -47,6 +35,8 @@ OP8.4: Enumerate and discuss treatment modalities in management of diseases of t
 The word LASER is an acronym for 'Light Amplification by Stimulated Emission of Radiation! Properties of laser light are:
 
 - Monochromatic, i.e. it consist of a narrow beam of a single wavelength and thus, is always colored and can never be white.
+
+(
 
 - Coherence, i.e. its each wave is in phase with the other near it. Collimation, i.e. all the rays are exactly parallel.
 
@@ -66,21 +56,17 @@ In the laser system (Fig. 20.1) atomic environments (gain medium) of various typ
 
 - Optical cavity (Laser tube). The gain medium is housed in a resonator cavity constructed with a fully reflective mirror at one end and a partially reflective mirror at the other.
 
-Mirror
+- Exciting methods (Pump source). Surrounding the rod or cavity is an optical or electrical source of energy that will raise the energy level of the atoms within the cavity or rod to a high and unstable level. This phenomenon is called population
 
 Reflection
 
-100%)
-
-(
-
 =
 
-- Exciting methods (Pump source). Surrounding the rod or cavity is an optical or electrical source of energy that will raise the energy level of the atoms within the cavity or rod to a high and unstable level. This phenomenon is called population
+![FIGURE 20.1](../../images/04-ocular-therapeutics/ch20_p456_fig20-1.jpg)
 
 **Fig. 20.1 Components of laser production system**
 
-Labels in the figure: 20; Lasers and Cryotherapy; in Ophthalmology; diabetic retinopathy and hypertensive retinopathy); Gain; medium; Pump; source; Laser beam; Mirror; (Reflection; <100%).
+Labels in the figure: Lasers and Cryotherapy; 20; in Ophthalmology; • Properties of laser light; • Production of laser beam; • Laser delivery system; • Modes of laser operations; • Types of lasers; • Mechanisms of laser effects and their therapeutic applications; diabetic retinopathy and hypertensive retinopathy); Gain; Laser beam; medium; Pump; Mirror; Mirror; source; (Reflection; 100%); <100%).
 
 inversion. From this level, the atoms spontaneously decay back to a lower energy level, releasing the excess energy in the form of light which is amplified to an appropriate wavelength. Thus, laser is created mainly by two means: population inversion in active medium and amplification of appropriate wavelength of light.
 
@@ -149,13 +135,13 @@ Depending on the intensity and duration of interaction the anion mechanism by wh
 
 - Photovaporisation
 
-1J/cm
-
 0.1 J/cm Vaporization allus
+
+![FIGURE 20.2](../../images/04-ocular-therapeutics/ch20_p457_fig20-2.jpg)
 
 **Fig. 20.2 Categories of laser tissue interaction**
 
-Labels in the figure: •Quality switched or Q-switched (very short pulses, 5-100; There are various types of lasers depending upon the type of; Photocoagulation; Intensity; (W/; c; m; ²; ); 1012; 10°; 10°; 10'; 10°; 10; Nonlinear absorption; Photodisruption; Linear absorption; Photoablation; 100 J/cm; 10 J/cm; Coagulation; Photoradiation (Photochemistry); T T; 10-12 10° 10; 10 10° 10'; Interaction time (s).
+Labels in the figure: Photodisruption; 1012; Nonlinear absorption; 10°; ); c; m; ²; 10°; (W/; Intensity; Linear absorption; 10'; 10°; 10; •Quality switched or Q-switched (very short pulses, 5-100; There are various types of lasers depending upon the type of; Photocoagulation; Photoablation; 100 J/cm; 10 J/cm; 1J/cm; Coagulation; Photoradiation (Photochemistry); T T; 10-12 10° 10; 10 10° 10'; Interaction time (s).
 
 [p. 458]
 
@@ -173,9 +159,9 @@ The principal lasers used in ophthalmic therapy are the thermal lasers, which de
 
 - Melanin, is present in the pigmentary epithelium, and choroid. It absorbs across the spectrum including infrared light.
 
-- Hemoglobin, present in the blood vessels, absorbs blue, green, yellow and weakly absorbs red and infrared light. Oxyhemoglobin absorbs blue, green and particularly yellow light.
+- Hemoglobin, present in the blood vessels, absorbs blue, green, yellow and weakly absorbs red and infrared light. Oxyhemoglobin absorbs blue, green and particularly yellow
 
-- 
+- light.
 
 - Macular pigments, xanthophyll, particularly absorbs blue light.
 
@@ -223,7 +209,9 @@ Therapeutic applications based on photocoagulation:
 
 i. Eyelid lesions such as haemangioma.
 
-ii. Corneal conditions, e.g. reduction of postoperative astigmatism from keratoplasty sutures-by Argon laser suturotomy and treatment of corneal neovascularisation. iii. Laser for glaucoma. Procedures employed include
+ii. Corneal conditions, e.g. reduction of postoperative astigmatism from keratoplasty sutures-by Argon laser suturotomy and treatment of corneal neovascularisation.
+
+iii. Laser for glaucoma. Procedures employed include
 
 - Laser iridotomy for narrow-angle glaucoma,
 
@@ -307,6 +295,26 @@ In this photosensitizing agent riboflavin is instilled topically on the cornea b
 
 Diagnostic uses of lasers in ophthalmology are many. A few are mentioned here:
 
+1. Laser scanning imaging techniques utilizing laser waves include:
+
+i. Scanning laser ophthalmology (SLO). In it only a single spot of laser light is scanned over the fundus, with each point being recorded as it is illuminated. Tests based on SLO are:
+
+- Scanning laser acuity potential test (SLAP)
+
+- Microperimetry
+
+- High speed fundus/ICG angiography
+
+ii. Confocal scanning laser ophthalmoscopy (CSLO), e.g:
+
+Heidelberg retinal tomography (HRT), uses helium- neon diode laser of wavelength 670 nm.
+
+iii. Spectralis HRA plus OCT,
+
+iv. Retinal thickness analyser (RTA), and
+
+v. Scanning laser polarimetry (SLP)
+
 **Table 20.2: International safety classification of lasers**
 
 ![picture of TABLE 20.2](../../images/04-ocular-therapeutics/ch20_p459_table20-2.jpg)
@@ -319,19 +327,3 @@ Diagnostic uses of lasers in ophthalmology are many. A few are mentioned here:
 | 3a | 1–5 visible wavelength | Eye safe brightness causes blink and aversion |
 | 3b | 5–500 | Significant eye damage, e.g., retinal photocoagulation |
 | 4 | >=500 | Serious irreversible damage |
-
-- Surgeons using hand-held lasers of all types laser treatment must wear safety goggles filtering the wavelength in use.
-
-1. Laser scanning imaging techniques utilizing laser waves include:
-
-i. Scanning laser ophthalmology (SLO). In it only a single spot of laser light is scanned over the fundus, with each point being recorded as it is illuminated. Tests based on SLO are:
-
-- Scanning laser acuity potential test (SLAP)
-
-- Microperimetry
-
-- High speed fundus/ICG angiography ii. Confocal scanning laser ophthalmoscopy (CSLO), e.g:
-
-Heidelberg retinal tomography (HRT), uses helium- neon diode laser of wavelength 670 nm.
-
-iii. Spectralis HRA plus OCT, iv. Retinal thickness analyser (RTA), and

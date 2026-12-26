@@ -18,7 +18,9 @@ I. Infectious
 
 - Fungi: Candida, Histoplasma, blastomycosis, Cryptococcus, Aspergillus
 
-- Parasite: Toxoplasma, toxocara, cysticercus, onchocerca. II. Non-infectious
+- Parasite: Toxoplasma, toxocara, cysticercus, onchocerca.
+
+II. Non-infectious
 
 - Immune related: Behcet's disease (HLA-B5), Vogt-Koyanagi- Harada syndrome, SLE, Wegener's granulomatosis, sympathetic ophthalmia
 
@@ -36,13 +38,13 @@ Choroiditis (non-suppurative inflammation) is a painless condition with no photo
 
 2. Photopsia. It is a subjective sensation of flashes of light resulting due to irritation of rods and cones.
 
-3. Black spots floating in front of the eyes. It is a very common complaint of such patients. They occur due to large
+3. Black spots floating in front of the eyes. It is a very common complaint of such patients. They occur due to large exudative clumps in the vitreous.
 
-6. Macropsia, i.e. perception of the objects larger than they are, may occur due to crowding together of rods and cones.
-
-4. Metamorphopsia. Herein, patients perceive distorted
+4. Metamorphopsia. Herein, patients perceive distorted images of the object. This results due to alteration in the retinal contour caused by a raised patch of choroiditis.
 
 5. Micropsia which results due to separation of visual cells is a common complaint. In this, the objects appear smaller than they are.
+
+6. Macropsia, i.e. perception of the objects larger than they are, may occur due to crowding together of rods and cones.
 
 7. Positive scotoma, i.e. perception of a fixed large spot in the field of vision, corresponding to the lesion may be noted by many patients.
 
@@ -66,21 +68,17 @@ Depending upon the number and location of lesions choroiditis can be classified 
 
 Focal choroiditis also known as localized or circumscribed choroiditis. It is characterised by a single patch or a few small patches of inflammation localised in a particular area. Such
 
-**Fig. 8.16 A healed patch of central chorioretinitis**
+![FIGURE 8.16](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p158_fig8-16.jpg)
 
-Labels in the figure: exudative clumps in the vitreous.; images of the object. This results due to alteration in the; retinal contour caused by a raised patch of choroiditis..
+**Fig. 8.16 A healed patch of central chorioretinitis**
 
 [p. 159]
 
-B. Non-infectious posterior uveitis
-
-2. Intraocular steroids. Intravitreal triamcinolone 4 mg in 0.1 mL may be required in patients with associated cystoid macular edema (CME) to produce fast resolution.
-
-3. Systemic steroids are indicated in patients with sight-threatening choroiditis and in those where periocular injection is not effective.
+![FIGURE 8.17](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p159_fig8-17.jpg)
 
 **Fig. 8.17 Healed lesions of multifocal choroiditis**
 
-Labels in the figure: 1. Tubercular uveitis; 2. Leprotic uveitis; 1. Syphilitic uveitis; 1. Herpes simplex uveitis; 2. Herpes zoster uveitis; 3. Acquired cytomegalovirus uveitis; 4. Uveitis in acquired immune deficiency syndrome.
+Labels in the figure: I. Uveitis in chronic systemic bacterial infections:; 1. Tubercular uveitis; 2. Leprotic uveitis; 1. Syphilitic uveitis; 1. Herpes simplex uveitis; 2. Herpes zoster uveitis; 3. Acquired cytomegalovirus uveitis; 4. Uveitis in acquired immune deficiency syndrome; (AIDS).
 
 patches of choroiditis are described by a name depending upon the location of the lesion which are as follows:
 
@@ -88,11 +86,11 @@ patches of choroiditis are described by a name depending upon the location of th
 
 2. Juxtacaecal or juxtapapillary choroiditis. It is the name given to a patch of choroiditis involving an area adjoining the optic disc. One example is Jensen's choroiditis which typically occurs in young persons.
 
-- Methylprednisolone is given as infusion in 9 doses of 1 gm/day for 3 days followed by oral prednisolone given in a weekly tapering dose for several weeks beginning with 1-2 mg/kg body weight.
+- 
 
-3. Anterior peripheral choroiditis. It implies occurrence of multiple small patches of choroiditis in the peripheral part of choroid (anterior to equator). Such lesions are often syphilitic in origin.
+3. Anterior peripheral choroiditis. It implies occurrence of
 
-4. Immunosuppressive agents may be required to check the inflammation in cases not responding to steroids.
+- multiple small patches of choroiditis in the peripheral part of choroid (anterior to equator). Such lesions are often syphilitic in origin.
 
 4. Equatorial choroiditis. It involves the choroid in the equatorial region only.
 
@@ -110,9 +108,23 @@ These include extension of the inflammation to anterior uvea, complicated catara
 
 ### Treatment
 
+### A. Infectious posterior uveitis
+
+Treat the causative disease such as toxoplasmosis, toxocariasis, tuberculosis, syphills, etc.
+
+B. Non-infectious posterior uveitis
+
 Steroids and immunosuppressants are main stay of treatment.
 
 1. Periocular and systemic corticosteroids constitute the mainstay of treatment. Posterior subtenon injections of depot corticosteroids are effective in checking the acute phase of posterior uveitis.
+
+2. Intraocular steroids. Intravitreal triamcinolone 4 mg in 0.1 mL may be required in patients with associated cystoid macular edema (CME) to produce fast resolution.
+
+3. Systemic steroids are indicated in patients with sight-threatening choroiditis and in those where periocular injection is not effective.
+
+- Methylprednisolone is given as infusion in 9 doses of 1 gm/day for 3 days followed by oral prednisolone given in a weekly tapering dose for several weeks beginning with 1-2 mg/kg body weight.
+
+4. Immunosuppressive agents may be required to check the inflammation in cases not responding to steroids.
 
 ## PANUVEITIS
 
@@ -148,43 +160,21 @@ Detailed description of each such clinical entity is beyond the scope of this ch
 
 Classification
 
-### A. Infectious uveitis
-
-### A. Infectious posterior uveitis
-
-Treat the causative disease such as toxoplasmosis, toxocariasis, tuberculosis, syphills, etc.
-
-I. Uveitis in chronic systemic bacterial infections:
+A. Infectious uveitis
 
 II. Spirochetal uveitis
 
 III. Viral uveitis
 
-## (AIDS)
-
-- 
-
-- 
-
 [p. 160]
 
 IV. Parasitic uveitis
 
-V. Fungal uveitis
-
-### B. Non-infectious uveitis
-
-I. Uveitis in non-infectious systemic diseases
-
-II. Uveitis associated with arthritis
+B. Non-infectious uveitis
 
 III. Lens-induced uveitis
 
 IV. Traumatic uveitis
-
-V. Idiopathic specific uveitis syndromes
-
-## (AMPPE)
 
 C. Masquerade Syndrome
 
@@ -264,13 +254,19 @@ Labels in a figure: 3. Onchocerciasis
 
 Labels in a figure: 4. Amoebiasis
 
+Labels in a figure: V. Fungal uveitis
+
 Labels in a figure: 1. Presumed ocular histoplasmosis syndrome
 
 Labels in a figure: 2. Candidiasis.
 
+Labels in a figure: I. Uveitis in non-infectious systemic diseases
+
 Labels in a figure: 1. Uveitis in sarcoidosis
 
 Labels in a figure: 2. Behcet's disease
+
+Labels in a figure: II. Uveitis associated with arthritis
 
 Labels in a figure: 1. Uveitis with ankylosing spondylitis
 
@@ -281,6 +277,8 @@ Labels in a figure: 3. Still's disease
 Labels in a figure: 1. Phacotoxic uveitis
 
 Labels in a figure: 2. Phacoanaphylactic endophthalmitis
+
+Labels in a figure: V. Idiopathic specific uveitis syndromes
 
 Labels in a figure: 1. Fuchs' uveitis syndrome
 
@@ -295,6 +293,8 @@ Labels in a figure: 5. Vogt-Koyanagi-Harada's syndrome
 Labels in a figure: 6. Bird shot retinochoroidopathy
 
 Labels in a figure: 7. Acute multifocal placoid pigment epitheliopathy
+
+Labels in a figure: (AMPPE)
 
 Labels in a figure: 8. Serpiginous choroidopathy
 

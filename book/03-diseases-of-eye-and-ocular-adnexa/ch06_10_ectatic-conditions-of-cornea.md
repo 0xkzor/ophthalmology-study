@@ -1,12 +1,12 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 10 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 10 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## ECTATIC CONDITIONS OF CORNEA
 
 ## KERATOCONUS
 
-Keratoconus (conical cornea) (Figs 6.29A to C) is a progressive non-inflammatory bilateral (85%) ectatic condition of cornea in its axial part. It usually starts at puberty and progresses slowly.
+Keratoconus (conical cornea) (Figs 6.29A to C) is a progressive non-inflammatory bilateral (85%) ectatic condition of cornea in its axial part. It usually starts at puberty and progresses
 
-### Etiopathogenesis
+Etiopathogenesis
 
 Exact etiology is not known. It is being implicated that some factors produce molecular changes in the corneal tissue which in turn derange corneal biomechanisms and act as precursor for the corneal thinning and development of keratoconus formation.
 
@@ -38,13 +38,15 @@ Histopathological changes in cornea, produced by molecular changes leading to th
 
 - Corneal stroma shows decreased collagen lamella and thinning without collagenolysis.
 
-- 
-
 [p. 128]
 
-**Fig. 6.29 Keratoconus showing: A, Diagrammatic depiction of configuration of cone-shaped cornea; B, Irregular circles on Placido disc examination; C, Clinical photograph (note Munson's sign)**
+![FIGURE 6.29](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p128_fig6-29.jpg)
 
-Labels in the figure: C; B; A.
+**Fig. 6.29 Keratoconus showing: A, Diagrammatic depiction of**
+
+Labels in the figure: A; B; C.
+
+configuration of cone-shaped cornea; B, Irregular circles on Placido disc examination; C, Clinical photograph (note Munson's sign)
 
 Essential pathological changes are progressive thinning and ectasia which occur as a result of defective synthesis of mucopolysaccharide and collagen tissue.
 
@@ -120,13 +122,9 @@ Treatment modalities include:
 
 1. Spectacle correction may improve vision in early cases.
 
-However, later in the course of disease the falling vision may not be corrected by glasses due to irregular astigmatism.
-
-2. Contact lenses (rigid gas permeable) usually improve the vision in early cases. In early to moderate cases, a specially
+2. Contact lenses (rigid gas permeable) usually improve the
 
 3. Corneal collagen cross linking with riboflavin (CXL or C3R)
-
-and UV-A rays may slow the progression of disease.
 
 - It increases biochemical strength and rigidity of the cornea by inducing new chemical bonds. It is reported to halt progression of the keratoconus in 60-70% of the cases.
 
@@ -136,17 +134,13 @@ and UV-A rays may slow the progression of disease.
 
 2 minutes for about 30 minutes. The riboflavin saturated cornea is then exposed to UVA radiations. A bandage soft contact lens is then applied till epithelium heals.
 
-4. Intracorneal ring segments (Intacs) are reported to be useful in early to moderate cases by the flattening affect.
+4. Intracorneal ring segments (Intacs) are reported to be
 
-5. Toric phakic IOL's are useful in correcting the stable high myopia and astigmatism.
+5. Toric phakic IOL's are useful in correcting the stable high
 
 6. Topography guided photorefractive keratectomy (PRK)
 
-combined with collagen cross-linking (C3R), may be useful in a few selected cases.
-
-7. Keratoplasty may be required in later stages. Deep anterior lamellar keratoplasty (DALK) or penetrating keratoplasty
-
-(PK) may be performed.
+7. Keratoplasty may be required in later stages. Deep anterior
 
 ## KERATOGLOBUS
 
@@ -155,6 +149,10 @@ It is a familial and hereditary bilateral congenital disorder characterised by t
 ## KERATOCONUS POSTERIOR
 
 In this extremely rare condition, there is slight cone-like bulging of the posterior surface of the cornea. It is non-progressive.
+
+**Fig. 6.30 Keratoglobus**
+
+Labels in the figure: However, later in the course of disease the falling vision may; not be corrected by glasses due to irregular astigmatism.; vision in early cases. In early to moderate cases, a specially; scleral contact lens (Rose-K) may be useful. designed; and UV-A rays may slow the progression of disease.; useful in early to moderate cases by the flattening affect.; myopia and astigmatism.; combined with collagen cross-linking (C3R), may be useful; in a few selected cases.; lamellar keratoplasty (DALK) or penetrating keratoplasty; (PK) may be performed.; Normal cornea is a transparent structure. Any condition; which upsets its anatomy or physiology causes loss of its; transparency to some degree.; Common causes of loss of corneal transparency are:; Corneal oedema; •Drying of cornea; ⚫Depositions on cornea; .Inflammations of cornea; ⚫ Corneal degenerations; Dystrophies of cornea; • Vascularization of cornea; ⚫ Scarring of cornea (corneal opacities).; Most of the conditions responsible for decreased transparency; of cornea have been described earlier.; the cornea such as corneal oedema, corneal opacity and; vascularization of cornea are described here.; The water content of normal cornea is 78%. It is kept constant; by a balance of factors which draw water in the cornea (e.g.; intraocular pressure and swelling pressure of the stromal; matrix = 60 mm of Hg) and the factors which draw water; out of cornea (viz. the active pumping action of corneal; endothelium, and the mechanical barrier action of epithelium; and endothelium).; oedema, wherein its hydration becomes above 78%, central; thickness increases and transparency reduces.; Causes of corneal oedema; 1. Raised intraocular pressure; 2. Endothelial damage; • Due to injuries, such as birth trauma (forceps delivery),; • Endothelial damage associated with corneal dystrophies; • Endothelial damage secondary to inflammations such as; 3. Epithelial damage due to:; • Mechanical injuries,; . Chemical burns,; .Radiational injuries,; •Thermal injuries,; Clinical features; .This is associated with marked loss of vision, pain, discomfort.
 
 ## ABNORMALITIES OF CORNEAL TRANSPARENCY
 
@@ -174,15 +172,11 @@ Initially, there occurs stromal haze with reduced vision. In long-standing cases
 
 and photophobia, due to periodic rupture of bullae.
 
-**Fig. 6.30 Keratoglobus**
-
-Labels in the figure: scleral contact lens (Rose-K) may be useful. designed; Normal cornea is a transparent structure. Any condition; which upsets its anatomy or physiology causes loss of its; transparency to some degree.; Common causes of loss of corneal transparency are:; Corneal oedema; •Drying of cornea; ⚫Depositions on cornea; .Inflammations of cornea; ⚫ Corneal degenerations; Dystrophies of cornea; • Vascularization of cornea; ⚫ Scarring of cornea (corneal opacities).; Most of the conditions responsible for decreased transparency; of cornea have been described earlier.; the cornea such as corneal oedema, corneal opacity and; vascularization of cornea are described here.; The water content of normal cornea is 78%. It is kept constant; by a balance of factors which draw water in the cornea (e.g.; intraocular pressure and swelling pressure of the stromal; matrix = 60 mm of Hg) and the factors which draw water; out of cornea (viz. the active pumping action of corneal; endothelium, and the mechanical barrier action of epithelium; and endothelium).; oedema, wherein its hydration becomes above 78%, central; thickness increases and transparency reduces.; Causes of corneal oedema; 1. Raised intraocular pressure; 2. Endothelial damage; • Due to injuries, such as birth trauma (forceps delivery),; • Endothelial damage associated with corneal dystrophies; • Endothelial damage secondary to inflammations such as; 3. Epithelial damage due to:; • Mechanical injuries,; . Chemical burns,; .Radiational injuries,; •Thermal injuries,; Clinical features; .This is associated with marked loss of vision, pain, discomfort.
-
 [p. 130]
 
 Treatment
 
-1. Treat the primary cause wherever possible, e.g. raised IOP
+1. Treat the primary cause wherever possible, e.g. raised IOP and ocular inflammations.
 
 2. Dehydration of cornea may be tried by use of:
 
@@ -190,11 +184,11 @@ Hypertonic agents, e.g. 5% sodium chloride drops or ointments or anhydrous glyce
 
 - Hot forced air from hair dryer may be useful.
 
-3. Therapeutic soft contact lenses may be used to get relief from
+3. Therapeutic soft contact lenses may be used to get relief from discomfort of bullous keratopathy.
 
-4. Endothelial keratoplasty (DESEK or DEMEK) may be
+4. Endothelial keratoplasty (DESEK or DEMEK) may be required to replace the damaged corneal endothelium.
 
-5. Penetrating keratoplasty is required for long-standing
+5. Penetrating keratoplasty is required for long-standing cases of corneal oedema, non-responsive to conservative therapy, i.e., with permanent stromal stage.
 
 ## CORNEAL OPACITY
 
@@ -206,15 +200,15 @@ Causes
 
 - S Sclerocornea
 
-- T Tear in Descemet's membrane, Congenital glaucoma,
+- T Tear in Descemet's membrane, Congenital glaucoma, birth trauma.
 
 - U Ulcer: HSV, bacterial, neurotropic.
 
 - M Mucopolysaccharidosis, Mucolipidosis, Tyrosinosis.
 
-- P Posterior corneal defect: Peter's anomaly, posterior
+- P Posterior corneal defect: Peter's anomaly, posterior keratoconus.
 
-- E Endothelial dystrophy: Congenital hereditary posterior
+- E Endothelial dystrophy: Congenital hereditary posterior polymorphous.
 
 - D Dermoid
 
@@ -232,9 +226,11 @@ Depending on the density, corneal opacity is graded as nebula, macula and leucom
 
 2. Macular corneal opacity. It is a semi-dense opacity produced when scarring involves about half the corneal stroma (Figs 6.31B and 6.32B).
 
+![FIGURE 6.31](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p130_fig6-31.jpg)
+
 **Fig. 6.31 Diagrammatic depiction of corneal opacity: A, Nebular; B, Macular; C, Leucomatous; D, Adherent leucoma**
 
-Labels in the figure: and ocular inflammations.; discomfort of bullous keratopathy.; required to replace the damaged corneal endothelium.; cases of corneal oedema, non-responsive to conservative; therapy, i.e., with permanent stromal stage.; birth trauma.; keratoconus.; polymorphous.; C; A; B; D.
+Labels in the figure: A; D; B; C.
 
 3. Leucomatous corneal opacity (leucoma simplex). It is a dense white opacity which results due to scarring of more than half of the stroma (Figs 6.31C and 6.32C).
 
@@ -262,6 +258,8 @@ Treatment
 
 [p. 131]
 
+![FIGURE 6.32](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p131_fig6-32.jpg)
+
 **Fig. 6.32 Clinical photographs of corneal opacity: A, Nebular; B, Macular; C, Leucomatous; D, Adherent leucoma**
 
-Labels in the figure: C; B; D.
+Labels in the figure: B; C; D.

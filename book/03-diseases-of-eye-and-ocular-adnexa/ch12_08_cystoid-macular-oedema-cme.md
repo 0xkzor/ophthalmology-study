@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 12: Diseases of Retina. Part 8 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 12: Diseases of Retina. Part 8 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## CYSTOID MACULAR OEDEMA (CME)
 
@@ -38,6 +38,8 @@ Clinical features
 
 1. Visual loss. Initially, there is minimal to moderate loss of vision, unassociated with other symptoms. If oedema persists, there may occur permanent decrease in vision.
 
+![FIGURE 12.23](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p283_fig12-23.jpg)
+
 **Fig. 12.23 Fundus photograph showing honey-comb appearance in cystoid macular oedema (CME)**
 
 2. Ophthalmoscopy reveals loss of foveal contour, retinal thickening, a yellow spot at the center of fovea and in clinically established cases a typical 'Honey-comb appearance' of macula (due to multiple cystoid oval spaces) (Fig. 12.23). CME is best examined with a fundus contact lens on slit-lamp or +90D lens. Associated features depend on the underlying cause, e.g. CRVO, etc.
@@ -66,9 +68,13 @@ Treatment
 
 [p. 284]
 
-**Fig. 12.24 Cystoid macular oedema: A, Fundus fluorescein angiogram showing flower petal appearance; B, OCT picture showing cystoid spaces**
+![FIGURE 12.24](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p284_fig12-24.jpg)
 
-Labels in the figure: B; intermediate stage of ARMD; A.
+**Fig. 12.24 Cystoid macular oedema: A, Fundus fluorescein**
+
+Labels in the figure: A; B; intermediate stage of ARMD.
+
+angiogram showing flower petal appearance; B, OCT picture showing cystoid spaces
 
 ## AGE-RELATED MACULAR DEGENERATION
 
@@ -110,9 +116,7 @@ Gradual/progressive diminution of vision occurs in geographic/atrophic or dry AR
 
 - Common visual complaints are distorted vision, seeing straight lines as-wavy, bent or fuzzy. These are shadowed areas in the central visual field (positive scotoma) causing difficulty in reading.
 
-- Sudden painless loss of vision may occur in neovascular AMD.
-
-Signs of ARMD
+- Sudden painless loss of vision may occur in neovascular AMD. Signs of ARMD
 
 Signs of early and
 
@@ -142,9 +146,7 @@ It is also called dry ARMD and is responsible for 90% cases. It is characterized
 
 [p. 285]
 
-Larger choroidal vessels underlying the areas of RPE atrophy may become visible and pre-existing drusen may disappear.
-
-Exudative ARMD
+Larger choroidal vessels underlying the areas of RPE atrophy may become visible and pre-existing drusen may disappear. Exudative ARMD
 
 Exudative ARMD is a type of late ARMD and is also called wet or neovascular ARMD. It accounts for 10% of cases of ARMD and is associated with rapidly progressing loss of vision.
 
@@ -152,23 +154,17 @@ Neovascular ARMD is characterized by following lesions (Fig. 12.25B):
 
 - Drusens with retinal pigment epithelial detachment (PED) seen as sharply circumscribed dome-shaped elevation.
 
-- Choroidal neovascularization (CNV) proliferating in sub- RPE space (type 1) is seen as greyish green or pinkish yellow raised lesion (Fig. 12.25B). The CNV proliferating in sub-retinal space (type 2) is seen as sub-retinal halo or pigment plaque.
+- Choroidal neovascularization (CNV) proliferating in sub- plaque.
+
+RPE space (type 1) is seen as greyish green or pinkish yellow raised lesion (Fig. 12.25B). The CNV proliferating in sub-retinal space (type 2) is seen as sub-retinal halo or pigment
 
 - Haemorrhagic pigment epithelial detachment (PED). May occur which appears as dark elevated mount.
 
 - Haemorrhagic detachment of neurosensory retina which assumes diffuse outline and a lighter red colour around and adjacent to the PED, may also occur.
 
-**Fig. 12.25 Age-related macular degeneration: A, Non-exudative; B,**
+- Disciform sub-retinal scarring in the macular region may
 
-Labels in the figure: D; C; B.
-
-Exudative; C, FFA showing leakage and lacy pattern in CNV; D, OCT picture of CNV
-
-- Focal areas of hyper and/or hypopigmentation of retinal pigment epithelium may be seen.
-
-- Disciform sub-retinal scarring in the macular region may result from gradual organization of blood with further fibrovascular ingrowth.
-
-### Diagnosis
+Diagnosis result from gradual organization of blood with further fibrovascular ingrowth.
 
 Clinical diagnosis is made from the typical signs described above, which are best elucidated on examination of the macula by slit-lamp biomicroscopy with a +90D/+78D non-contact lens or Mainster contact lens.
 
@@ -176,7 +172,7 @@ Fundus fluorescein angiography (FFA) in ARMD
 
 Drusen, during the early phase of FFA show punctuate hyperfluorescence, corresponding to window defects due to overlying RPE atrophy. In the late phase, the hyperfluorescence may decrease in smaller drusen and increase in larger drusen.
 
-Geographic atrophy, in early phase of FFA is seen as a well-demarcated window defect with a mild increase of hyper-fluorescence in late phase. On ICGA, there may be moderate loss of choriocapillaris with preservation of medium and large choroidal vessels.
+Geographic atrophy, in early phase of FFA is seen as a well-demarcated window defect with a mild increase of hyper- fluorescence in late phase. On ICGA, there may be moderate loss of choriocapillaris with preservation of medium and large choroidal vessels.
 
 Choroidal neovascularization (CNV) in relation to foveal avascular zone is best detected by fundus fluorescein angiography and on indocyanine green angiography (gold standard investigation) CNV may be classical or occult:
 
@@ -184,9 +180,17 @@ Classical CNV is seen as lacy hyperfluorescence with progressive leakage (Fig. 1
 
 - Occult CNV is seen as stippled hyperfluorescence (type
 
+**Fig. 12.25 Age-related macular degeneration: A, Non-exudative; B,**
+
+Labels in the figure: B; C; D.
+
+Exudative; C, FFA showing leakage and lacy pattern in CNV; D, OCT picture of CNV
+
 I) or as late leakage of undetermined source (type II). Investigation of choice is ICGA.
 
 On autofluorescence imaging, areas of geographic atrophy shows hyperfluorescence.
+
+- Focal areas of hyper and/or hypopigmentation of retinal pigment epithelium may be seen.
 
 - Geographic atrophy typically refers to the well-demarcated area >175 μm in diameter of progressive atrophy of RPE and photoreceptor cells.
 
@@ -202,9 +206,7 @@ Neovascular ARMD, on OCT reveals subretinal fluid, intraretinal thickening, chor
 
 A. Prophylactic therapy in intermediate stage to prevent progression to late ARMD
 
-I. Vitamin and antioxidant supplementation. Age-related eye disease study 1 and 2 (AREDS 1 & 2), both have reported role of antioxidant supplements in preventing progression to late
-
-## ARMD.
+I. Vitamin and antioxidant supplementation. Age-related eye disease study 1 and 2 (AREDS 1 & 2), both have reported role of antioxidant supplements in preventing progression to late ARMD.
 
 Indications include:
 

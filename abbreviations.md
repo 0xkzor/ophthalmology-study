@@ -13,6 +13,8 @@ Collected by program from the text ("long form (ABBR)"). Use them as extra searc
 | AD | autosomal dominant |
 | ADDE | Aqueous deficiency dry eye |
 | ADED | Advanced diabetic eye disease |
+| AGV | Ahmed glaucoma valve |
+| AIBSES | Acute idiopathic blind-spot-enlargement syndrome |
 | AIDS | acquired immune deficiency syndrome |
 | AION | Anterior ischaemic optic neuropathy |
 | AK | Astigmatic keratotomy |
@@ -85,7 +87,7 @@ Collected by program from the text ("long form (ABBR)"). Use them as extra searc
 | CST | Cavernous sinus thrombosis |
 | CT | corneal thickness |
 | CTR | capsular tension ring |
-| CTRS | Capsular tension rings |
+| CTRS | Capsular Tension Rings |
 | CVI | Cerebral visual impairment |
 | CVS | computer vision syndrome |
 | DALK | Deep anterior lamellar keratoplasty |
@@ -241,6 +243,7 @@ Collected by program from the text ("long form (ABBR)"). Use them as extra searc
 | PAS | peripheral anterior synechiae |
 | PBCT | Prism bar cover test |
 | PBK | Pseudophakic bullous keratopathy |
+| PCCC | posterior continuous curvilinear capsulorhexis |
 | PCG | Primary congenital glaucoma |
 | PCI | partial coherence interferometry |
 | PCNSL | primary central nervous system lymphoma |

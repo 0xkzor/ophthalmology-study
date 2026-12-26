@@ -30,13 +30,23 @@ Signs
 
 - Grade I: In it only punctum is everted.
 
-iv. Lateral tarsal strip technique is very useful for generalized
-
 - Grade II: Lid margin is everted and palpebral conjunctiva is visible.
 
-(exposure keratitis) may occur due to prolonged exposure.
+- Grade III: The fornix is also visible.
+
+2. Signs of the etiological condition such as:
+
+- Skin scars in cicatricial ectropion and
+
+- Seventh nerve palsy in paralytic ectropion may also be seen.
+
+3. Signs of associated complications, such as:
+
+- Dryness and thickening of conjunctiva and corneal ulceration (exposure keratitis) may occur due to prolonged exposure.
 
 - Eczema and dermatitis of the lower lid skin may occur due to prolonged epiphora.
+
+1. Congenital ectropion
 
 This is rare entity and is usually associated with other eyelid malformations such as ankyloblepharon, ptosis, epicanthus inversus, Down syndrome and blepharophimosis syndrome. It may occur in both the upper and lower lids and is due to a congenital shortage of the skin.
 
@@ -56,49 +66,37 @@ It is the commonest variety and involves only the lower lids (Fig. 15.29).
 
 - Lateral canthal tendon laxity is evidenced by rounded appearance of the lateral canthus and its more than 2 mm movement on pulling the lid medially.
 
-2. Signs of the etiological condition such as:
-
-- Skin scars in cicatricial ectropion and
-
-- Seventh nerve palsy in paralytic ectropion may also be seen.
-
-3. Signs of associated complications, such as:
-
-- Dryness and thickening of conjunctiva and corneal ulceration
-
 - Dehiscence or disinsertion of lower lid retractors.
 
 Treatment. Involutional ectropion depending upon the severity, following operations are commonly performed:
 
-i. Medial conjunctivoplasty. It is useful in mild cases of ii. Horizontal lid shortening. It is performed by a full thickness iii. Byron Smith's modified Kuhnt-Szymanowski operation.
+i. Medial conjunctivoplasty. It is useful in mild cases of ectropion involving punctal area. It consists of excising a spindle-shaped piece of conjunctiva and subconjunctival tissue from below the punctal area (Fig. 15.30).
 
-- Grade III: The fornix is also visible.
+ii. Horizontal lid shortening. It is performed by a full thickness pentagonal excision in patients with moderate degree of ectropion (Fig. 15.31).
 
-1. Congenital ectropion
+iii. Byron Smith's modified Kuhnt-Szymanowski operation. It is performed for severe degree of ectropion which is more marked over the lateral half of the lid. In it, a base up pentagonal full thickness excision from the lateral third of the eyelid is combined with triangular excision of the skin from the area just lateral to lateral canthus to elevate the lid (Fig. 15.32).
+
+iv. Lateral tarsal strip technique is very useful for generalized ectropion associated with horizontal lid laxity.
+
+![FIGURE 15.29](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p370_fig15-29.jpg)
 
 **Fig. 15.29 Involutional ectropion**
 
-Labels in the figure: ectropion associated with horizontal lid laxity.; ectropion involving punctal area. It consists of excising a; spindle-shaped piece of conjunctiva and subconjunctival; tissue from below the punctal area (Fig. 15.30).; pentagonal excision in patients with moderate degree of; ectropion (Fig. 15.31).; It is performed for severe degree of ectropion which is; more marked over the lateral half of the lid. In it, a base up; pentagonal full thickness excision from the lateral third of; the eyelid is combined with triangular excision of the skin; from the area just lateral to lateral canthus to elevate the; lid (Fig. 15.32)..
-
 [p. 371]
 
-Topical lubricants,
+![FIGURE 15.30](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p371_fig15-30.jpg)
 
 **Fig. 15.30 Medial conjunctivoplasty**
 
 Labels in the figure: Temporary measures include:; • Suture tarsorrhaphy.; Permanent measures include:; ⚫Horizontal lid tightening with or without middle lamellar; •Palpebral sling operation, in which a fascia lata sling; 4. Cicatricial ectropion; It occurs due to scarring of the skin and can involve both the; lids (Fig. 15.33).; Common causes of skin scarring are: thermal burns, chemical; burns, lacerating injuries skin ulcers, scarring skin tumours; and medication allergies..
 
-Taping temporal side of eyelid, and buttress such as ear cartilage or is passed in the subcutaneous layer all around the lid margins.
-
-it, a V-shaped incision is given, skin is undermined and sutured in a Y-shaped pattern (Fig. 15.34).
-
-moderate degree of ectropion.
-
-performed in severe cases. Skin graft may be taken from the upper lid, behind the ear, or inner side of upper arm.
+![FIGURE 15.31](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p371_fig15-31.jpg)
 
 **Fig. 15.31 Horizontal lid shortening**
 
 Labels in the figure: Treatment. Depending upon the degree it can be corrected by; any of the following plastic operations:; i. V-Y operation. It is indicated in mild degree ectropion. In; ii. Z-plasty (Elschnig's operation). It is useful in mild to; iii. Excision of scar tissue and full thickness skin grafting. It is; 5. Mechanical ectropion; It occurs in conditions where either the lower lid is pulled; down (as in tumours) or pushed out and down (as in proptosis; and marked chemosis of the conjunctiva)..
+
+![FIGURE 15.32](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p371_fig15-32.jpg)
 
 **Fig. 15.32 Modified Kuhnt-Szymanowski operation**
 
@@ -110,7 +108,21 @@ Common causes of facial nerve palsy are: Bell's palsy, head injury, infections o
 
 Treatment. Paralytic ectropion often resolves spontaneously within 6 months especially when due to Bell's palsy. Therefore, temporary measures are taken initially. Permanent surgical treatment is required only in non-resolving cases.
 
+Topical lubricants,
+
+Taping temporal side of eyelid, and buttress such as ear cartilage or is passed in the subcutaneous layer all around the lid margins.
+
+it, a V-shaped incision is given, skin is undermined and sutured in a Y-shaped pattern (Fig. 15.34).
+
+moderate degree of ectropion.
+
+performed in severe cases. Skin graft may be taken from the upper lid, behind the ear, or inner side of upper arm.
+
+![FIGURE 15.33](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p371_fig15-33.jpg)
+
 **Fig. 15.33 Cicatricial ectropion lower eyelid**
+
+![FIGURE 15.34](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p371_fig15-34.jpg)
 
 **Fig. 15.34 V-Y operation**
 
@@ -190,9 +202,11 @@ Treatment
 
 - Conjunctival or buccal mucosal graft is required in severe cases.
 
+![FIGURE 15.35](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p372_fig15-35.jpg)
+
 **Fig. 15.35 Symblepharon: Diagrammatic depiction of anterior: A, Posterior; B, Total; C, Symblepharon; clinical photographs of anterior; D, Posterior; E, Symblepharon**
 
-Labels in the figure: D; A; B; C.
+Labels in the figure: A; B; D; C.
 
 [p. 373]
 
@@ -216,7 +230,7 @@ Treatment. Lids should be separated by excision of adhesions between the lid mar
 
 ## BLEPHAROPHIMOSIS
 
-decreased. It appears contracted at the outer canthus.
+In this condition, the extent of the palpebral fissure is decreased. It appears contracted at the outer canthus.
 
 Etiology. It may be congenital (See page 374) or acquired, due to formation of a vertical skin fold at the lateral canthus
 
@@ -230,35 +244,43 @@ Treatment. Usually no treatment is required for acquired blepharophimosis. In ma
 
 Lagophthalmos refers to inability to close the eyelids voluntarily. So, in this condition palpebral aperture remains partially or completely open after an effort to close the lids.
 
+Causes
+
+.•
+
 Paralysis of orbicularis oculi (facial nerve palsy)
 
 - Marked proptosis (thyroid eye disease, orbital tumour, orbital cellulitis)
 
 - Cicatricial ectropion
 
-### Exposure keratitis
-
-In this condition, the extent of the palpebral fissure is
-
 - Surgical overcorrection of ptosis
 
-- Comatose patient
-
 Symblepharon
+
+- Comatose patient
 
 Clinical features
 
 - Inability to close the lids
 
-. Corneal ulcer perforation
-
 - Dryness of conjunctiva and cornea due to lack of tear film resurfacing owing to absence of blinking
 
 - Clinical signs of causative disease
 
+Complications
+
 - Dessication of conjunctiva and cornea
 
-Complications
+![FIGURE 15.36](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p373_fig15-36.jpg)
+
+**Fig. 15.36 Lagophthalmos**
+
+Labels in the figure: Treatment; 2. Measures to treat the cause of lagophthalmos, wherever; possible should be taken.; In this operation, adhesions are created between a part of the; lid margins with the aim to narrow down or almost close the; palpebral aperture. It is of two types: temporary and permanent.; is expected to recover. (ii) To assist healing of an indolent; corneal ulcer. (iii) To assist in healing of skin-grafts of the lids; in the correct position.; Surgical technique. This can be carried out as median or; paramedian tarsorrhaphy (Fig. 15.37).; i. Incision. For paramedian tarsorrhaphy, about 5 mm long; incision site is marked on the corresponding parts of the upper; and lower lid margins, 3 mm on either side of the midline. An; incision 2 mm deep is made in the grey line on the marked; site and the marginal epithelium is then excised taking care; not to damage the ciliary line anteriorly and the sharp lid; border posteriorly.; ii. Suturing. The raw surfaces thus created on the opposing; parts of the lid margins are then sutured with double-armed; 6-0 silk sutures passed through a rubber bolster.; 2. Permanent tarsorrhaphy; Indications. (i) Established cases of VII nerve palsy where; there is no chance of recovery; and (ii) established cases of; neuroparalytic keratitis with severe loss of corneal sensations.; Technique. It is performed at the lateral canthus to create; permanent adhesions. The eyelids are overlapped after; H.
+
+Exposure keratitis
+
+. Corneal ulcer perforation
 
 1. Measures to prevent exposure keratopathy
 
@@ -274,15 +296,13 @@ Tarsorrhaphy
 
 Indications. (i) To protect the cornea when seventh nerve palsy
 
-**Fig. 15.36 Lagophthalmos**
-
-Labels in the figure: Treatment; ii. Suturing. The raw surfaces thus created on the opposing; parts of the lid margins are then sutured with double-armed; 6-0 silk sutures passed through a rubber bolster.; Surgical technique. This can be carried out as median or; paramedian tarsorrhaphy (Fig. 15.37).; i. Incision. For paramedian tarsorrhaphy, about 5 mm long; incision site is marked on the corresponding parts of the upper; and lower lid margins, 3 mm on either side of the midline. An; incision 2 mm deep is made in the grey line on the marked; site and the marginal epithelium is then excised taking care; not to damage the ciliary line anteriorly and the sharp lid; border posteriorly.; 2. Permanent tarsorrhaphy; 2. Measures to treat the cause of lagophthalmos, wherever; possible should be taken.; In this operation, adhesions are created between a part of the; lid margins with the aim to narrow down or almost close the; palpebral aperture. It is of two types: temporary and permanent.; is expected to recover. (ii) To assist healing of an indolent; corneal ulcer. (iii) To assist in healing of skin-grafts of the lids; in the correct position.; Indications. (i) Established cases of VII nerve palsy where; there is no chance of recovery; and (ii) established cases of; neuroparalytic keratitis with severe loss of corneal sensations.; Technique. It is performed at the lateral canthus to create; permanent adhesions. The eyelids are overlapped after; H.
+![FIGURE 15.37](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p373_fig15-37.jpg)
 
 **Fig. 15.37 Surgical technique of paramedian tarsorrhaphy**
 
-Causes
+[p. 374]
 
-.• [p. 374] excising a triangular flap of skin and orbicularis from the lower lid and corresponding triangular tarsoconjunctival flap from the upper lid.
+excising a triangular flap of skin and orbicularis from the lower lid and corresponding triangular tarsoconjunctival flap from the upper lid.
 
 ## BLEPHAROSPASM
 
@@ -306,7 +326,7 @@ Clinical features
 
 - Blepharophimosis may result due to contraction of the skin folds following eczema.
 
-Treatment
+### Treatment
 
 Treatment of essential blepharospasm:
 
@@ -319,8 +339,6 @@ Treatment of reflex blepharospasm:
 - Causative disease should be treated to prevent recurrences.
 
 - Associated complications should also be treated.
-
-## PTOSIS
 
 Abnormal drooping of the upper eyelid is called ptosis. Normally, upper lid covers about upper one-sixth of the cornea, i.e. about 2 mm. Therefore, in ptosis it covers more than 2 mm.
 
@@ -338,9 +356,11 @@ Characteristic features of congenital ptosis are:
 
 - Lid lag on downgaze (i.e. ptotic lid is higher than the normal) due to tethering effect of abnormal LPS muscle. This is in contrast to acquired ptosis in which ptotic lid is lower than the normal in downgaze also.
 
+![FIGURE 15.38](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p374_fig15-38.jpg)
+
 **Fig. 15.38 Congenital ptosis: A, Simple; B, Blepharophimosis syndrome**
 
-Labels in the figure: A; B.
+Labels in the figure: PTOSIS; A; B.
 
 - LPS function may be poor, fair or good depending upon the degree of weakness.
 
@@ -354,7 +374,9 @@ Associated features. Based on the absence or presence of other associated featur
 
 3. Blepharophimosis syndrome, which comprises congenital ptosis, blepharophimosis, telecanthus, epicanthus inversus and lateral ectropion of lower lid.
 
-4. Congenital synkinetic ptosis (Marcus Gunn jaw-winking ptosis). In this condition, there occurs retraction of the ptotic lid with jaw movements, i.e. with stimulation of ipsilateral pterygoid muscle. The levator palpebrae is also stimulated. It occurs due to trigemino-oculomotor synkinesis (Vth and IIIrd cranial nerve), i.e. two or more muscles innervated independently by these two cranial nerves have simultaneous or co-ordinated movement. II. Acquired ptosis
+4. Congenital synkinetic ptosis (Marcus Gunn jaw-winking ptosis). In this condition, there occurs retraction of the ptotic lid with jaw movements, i.e. with stimulation of ipsilateral pterygoid muscle. The levator palpebrae is also stimulated. It occurs due to trigemino-oculomotor synkinesis (Vth and IIIrd cranial nerve), i.e. two or more muscles innervated independently by these two cranial nerves have simultaneous or co-ordinated movement.
+
+II. Acquired ptosis
 
 Depending upon the cause it can be neurogenic. myogenic, aponeurotic or mechanical.
 
@@ -396,9 +418,9 @@ Dystrophia myotonica,
 
 3. Aponeurotic ptosis. It develops due to stretching, weakness, dehiscence or disinsection of the levator aponeurosis in the presence of a normal functioning muscle. It is the most common form of acquired ptosis.
 
-- Involutional (senile) ptosis,
-
 Causes include:
+
+- Involutional (senile) ptosis,
 
 - Postoperative ptosis (which is some times observed after cataract and retinal detachment surgery),
 
@@ -424,7 +446,11 @@ LPS function is often good
 
 Following scheme may be adopted for work up of a ptosis patient:
 
+1. History
+
 It should include age of onset, family history, history of trauma, eye surgery and variability in degree of the ptosis.
+
+II. Examination
 
 1. Exclude pseudoptosis (simulated ptosis) on inspection. Its common causes are:
 
@@ -433,8 +459,6 @@ It should include age of onset, family history, history of trauma, eye surgery a
 - Contralateral conditions include: eyelid retraction, high myopia, and proptosis.
 
 2. Observe the following points in each case:
-
-II. Examination
 
 - Whether ptosis is unilateral or bilateral. Causes of bilateral ptosis include congenital ptosis, myasthenia gravis, myotonic dystrophy, Kearns-Sayre syndrome, Lambert-Eaton myasthenic syndrome, and chronic progressive external ophthalmoplegia.
 
@@ -478,11 +502,21 @@ MRD-2 (Margin Reflex Distance-2) is the distance between corneal light reflex an
 
 5. Assessment of levator function. It is determined by the lid excursion caused by LPS muscle (Burke's method). Patient is asked to look down, and thumb of one hand is placed firmly
 
+![FIGURE 15.39](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p375_fig15-39.jpg)
+
 **Fig. 15.39 Measurement of vertical palpebral fissure height in unilateral ptosis and also of margin reflex distance-1 (MRD-1)**
 
-Labels in the figure: as:; ptosis; :; : 3 mm; 4 mm; : 2 mm; 1 mm; :; 0 or less (in minus); :.
+Labels in the figure: as:; ptosis; :; : 3 mm; 4 mm; :; : 2 mm; 1 mm; 0 or less (in minus); :.
 
-1. History [p. 376] against the eyebrow of the patient (to block the action of frontalis muscle) by the examiner. Then the patient is asked to look up and the amount of upper lid excursion is measured with a ruler (Fig. 15.41) held in the other hand by the examiner. Levator function is graded as follows:
+[p. 376]
+
+![FIGURE 15.40](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p376_fig15-40.jpg)
+
+**Fig. 15.40 Measurement of degree of ptosis in millimeters**
+
+Labels in the figure: 2 mm; 2 mm.
+
+against the eyebrow of the patient (to block the action of frontalis muscle) by the examiner. Then the patient is asked to look up and the amount of upper lid excursion is measured with a ruler (Fig. 15.41) held in the other hand by the examiner. Levator function is graded as follows:
 
 - Normal: 15 mm
 
@@ -494,15 +528,25 @@ Labels in the figure: as:; ptosis; :; : 3 mm; 4 mm; : 2 mm; 1 mm; :; 0 or less (
 
 6. Special investigations. Those required in patients with acquired ptosis are as follows:
 
+![FIGURE 15.41](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p376_fig15-41.jpg)
+
+**Fig. 15.41 Assessment of levator function: A, Looking down: B, Looking up**
+
+Labels in the figure: A; B; function. in patients having severe ptosis with poor levator; 16-17 mm (minimal); 18-22 mm (moderate).
+
+i. Tensilon test is performed when myasthenia is suspected. There occurs improvement of ptosis with intravenous injection of edrophonium (Tensilon) in myasthenia.
+
 ii. Phenylephrine test is carried out in patients suspected of Horner's syndrome.
 
 iii. Neurological investigations may be required to find out the cause in patient with neurogenic ptosis.
 
-**Fig. 15.40 Measurement of degree of ptosis in millimeters**
-
-Labels in the figure: 2 mm; 2 mm.
-
 7. Photographic record of the patient should be maintained for comparison. Photographs should be taken in primary position as well as in up and down gazes.
+
+Treatment
+
+1. Treatment of Congenital Ptosis
+
+It almost always needs surgical correction. In severe ptosis, surgery should be performed at the earliest to prevent stimulus deprivation amblyopia. However, in mild and moderate ptosis, surgery should be delayed until the age of 3-4 years, when accurate measurements are possible. Congenital ptosis can be treated by any of the following operations:
 
 1. Tarso-conjunctivo-Mullerectomy (Fasanella-Servat operation). It is performed in cases having mild ptosis (1.5-2 mm) and good levator function. In it, upper lid is everted and the upper tarsal border along with its attached Muller's muscle and conjunctiva are resected (Fig. 15.42).
 
@@ -522,33 +566,33 @@ Poor function 23-24 mm (maximum)
 
 Techniques. Levator muscle may be resected by either conjunctival or skin approach.
 
-i. Conjunctival approach (Blaskowics' operation): This technique is comparatively easy but not suitable for large i. Tensilon test is performed when myasthenia is suspected. There occurs improvement of ptosis with intravenous injection of edrophonium (Tensilon) in myasthenia.
+i. Conjunctival approach (Blaskowics' operation): This technique is comparatively easy but not suitable for large
 
-Treatment
-
-1. Treatment of Congenital Ptosis
-
-It almost always needs surgical correction. In severe ptosis, surgery should be performed at the earliest to prevent stimulus deprivation amblyopia. However, in mild and moderate ptosis, surgery should be delayed until the age of 3-4 years, when accurate measurements are possible. Congenital ptosis can be treated by any of the following operations:
-
-**Fig. 15.41 Assessment of levator function: A, Looking down: B, Looking up**
-
-Labels in the figure: function. in patients having severe ptosis with poor levator; 16-17 mm (minimal); 18-22 mm (moderate); A; B.
+![FIGURE 15.42](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p376_fig15-42.jpg)
 
 **Fig. 15.42 Fasanella-Servat operation**
 
 [p. 377]
 
+![FIGURE 15.43](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p377_fig15-43.jpg)
+
 **Fig. 15.43 Conjunctival approach for levator resection**
 
-**Fig. 15.44 Skin approach for levator resection**
+![FIGURE 15.44](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p377_fig15-44.jpg)
 
-Labels in the figure: association with Duane's retraction syndrome and Down's; syndrome..
+**Fig. 15.44 Skin approach for levator resection**
 
 amount of resection. In it LPS muscle is exposed by an incision made through the conjunctiva near the upper tarsal border, after the upper lid is doubly everted over a Desmarre's lid retractor (Fig. 15.43).
 
 ii. Skin approach (Everbusch's operation): It is a more frequently employed technique. It allows comparatively better exposure of the LPS muscle through a skin incision along the line of future lid crease (Fig. 15.44).
 
+- 
+
 3. Frontalis sling operation (Brow suspension). This is performed in patients having severe ptosis with no levator function. In this operation, lid is anchored to the frontalis muscle via a sling (Fig. 15.45). Fascia lata (best material) or some non-absorbable material (e.g. supramide suture, silicon rod) may be used as sling.
+
+- In Marcus Gun Jaw winking ptosis, LPS excision is combined with frontalis sling operation.
+
+![FIGURE 15.45](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p377_fig15-45.jpg)
 
 **Fig. 15.45 Frontalis sling operation**
 
@@ -565,11 +609,3 @@ II. Treatment of acquired ptosis
 - For Horner's syndrome: Fasanella Servat operation.
 
 - For neurogenic ptosis in 3rd nerve palsy: Frontalis sling operation.
-
-Normally, the upper eyelid covers 1/6th of the cornea (about 2 mm). Lid retraction is labelled when the lid margin is either at or above the level of superior limbus.
-
-Causes of lid retraction are as below:
-
-1. Congenital. The lid retraction may occur isolated or in
-
-- In Marcus Gun Jaw winking ptosis, LPS excision is combined with frontalis sling operation.

@@ -2,11 +2,7 @@
 
 ## ORBITAL CELLULITIS AND INTRAORBITAL ABSCESS
 
-2. Syphilis
-
-Orbital cellulitis refers to an acute infection of the soft tissues of the orbit behind the orbital septum. Orbital cellulitis may
-
-5. Tenonitis [p. 404] or may not progress to a subperiosteal abscess or orbital abscess.
+Orbital cellulitis refers to an acute infection of the soft tissues of the orbit behind the orbital septum. Orbital cellulitis may [p. 404] or may not progress to a subperiosteal abscess or orbital abscess.
 
 Etiology
 
@@ -61,6 +57,8 @@ RAPD may occur due to complications in the form of optic neuropathy or central r
 These are quite common if not treated promptly.
 
 1. Ocular complications usually cause vision loss and include exposure keratopathy, optic neuritis and central retinal artery occlusion.
+
+![FIGURE 17.7](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p404_fig17-7.jpg)
 
 **Fig. 17.7 Orbital cellulitis in a three-year-old female child**
 
@@ -134,7 +132,13 @@ To cover gram negative organisms effectively, intravenous amikacin 250 mg every 
 
 Orbital mucormycosis, forms a component of the fungal infection Rhino-orbito-cerebral mucormycosis (ROCM) complex.
 
-- Causative fungi. Mucormycosis, also known as phacomycosis, is an aggressive fungal infection of the orbit. The most common fungal genera causing infections are Mucor (mucormycosis) and Rhizopus. Infection usually begins in the para sinuses and erodes into the orbital cavity. The organisms have a tendency to invade blood vessels and cause ischemic necrosis. A necrotizing reaction destroys muscles, bone and soft tissues.
+Etiology
+
+- Causative fungi. Mucormycosis, also known as phacomycosis, is an aggressive fungal infection of the orbit. The most common fungal genera causing infections are Mucor (mucormycosis)
+
+and 3:
+
+and Rhizopus. Infection usually begins in the para sinuses and erodes into the orbital cavity. The organisms have a tendency to invade blood vessels and cause ischemic necrosis. A necrotizing reaction destroys muscles, bone and soft tissues.
 
 - Predisposing factors. Mucormycosis is a potiential lethal angio-invasive fungal infection predisposed by:
 
@@ -145,16 +149,6 @@ Diabetes mellitus
 - Primary or secondary immunodeficiency
 
 - Haematological malignancies
-
-- Nasal discharge, which is foul smelling, black tingled, sticky and mucoid
-
-- Ptosis
-
-4. Stage of CNS involvement is characterized by following additional features over and above the features of stage 1, 2, and 3:
-
-- Altered consciousness, focal seizures and hemiplegia due to brain tissue invasion and infraction.
-
-- Cavernous sinus thrombosis causing bilateral acute proptosis and bilateral 3rd, 4th, 6th cranial nerve palsy
 
 - Haematological stem cell transplantation
 
@@ -178,6 +172,8 @@ Characteristic features of this stage include:
 
 - Nasal stuffiness
 
+- Nasal discharge, which is foul smelling, black tingled, sticky and mucoid
+
 Epistaxis may be reported
 
 - Nasal mucosa is inflamed and may develop pale ulcers
@@ -198,6 +194,8 @@ Epistaxis may be reported
 
 - Conjunctival chemosis
 
+- Ptosis
+
 - Proptosis, which is progressive
 
 - Anesthesia in infra-orbital and surrounding facial area due to involvement of V1 and V2 nerves.
@@ -210,13 +208,17 @@ Epistaxis may be reported
 
 - Black area of ischaemic eschar on the skin of eyelids and face (Fig. 17.8).
 
+4. Stage of CNS involvement is characterized by following additional features over and above the features of stage 1, 2,
+
+- Altered consciousness, focal seizures and hemiplegia due to brain tissue invasion and infraction.
+
+- Cavernous sinus thrombosis causing bilateral acute proptosis and bilateral 3rd, 4th, 6th cranial nerve palsy
+
+![FIGURE 17.8](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p405_fig17-8.jpg)
+
 **Fig. 17.8 Areas of black-eschar and necrosis on the eyelids in a patient with rhino-orbital mucormycosis**
 
-Etiology
-
 [p. 406]
-
-406 SECTION III+Diseases of Eye and Ocular Adnexa
 
 Investigations and diagnosis
 
@@ -260,9 +262,11 @@ Communications of cavernous sinus and sources of infection (Fig. 17.9)
 
 1. Anteriorly, the superior and inferior ophthalmic veins drain in the sinus. These veins receive blood from face, nose, paranasal sinuses and orbits. Therefore, infection to cavernous sinus may spread from infected facial wounds,
 
+![FIGURE 17.9](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p406_fig17-9.jpg)
+
 **Fig. 17.9 Tributaries of the cavernous sinus: A, Lateral view; B, Superior view**
 
-Labels in the figure: -liposomal, intravenous, 5-10 mg/kg body; Inferior ophthalmic vein; Superior petrosal sinus; Lateral sinus; Middle; meningeal; veins; Mastoid emissary vein; Cavernous sinus; Labyrinthine veins; Inferior petrosal sinus-; Jugular vein; Pterygoid plexus; (; S; Supraorbital vein; Frontal sinus; Superior ophthalmic vein; Frontal vein; Angular vein; Maxillary sinus; Facial vein; Deep facial vein; A; Superior; ophthalmic vein; Cavernous; sinus; Inferior; petrosal sinus; Lateral sinus-; B; Intercavernous; sinus; Superior; petrosal sinus; Jugular sinus; Optic nerve.
+Labels in the figure: -liposomal, intravenous, 5-10 mg/kg body; Optic nerve; Superior petrosal sinus; Middle; Lateral sinus; meningeal; veins; Mastoid emissary vein; Cavernous sinus; Labyrinthine veins; Inferior petrosal sinus-; Jugular vein; Pterygoid plexus; A; Superior; ophthalmic vein; Cavernous; sinus; Inferior; petrosal sinus; Lateral sinus-; B; Inferior ophthalmic vein; Supraorbital vein; Frontal sinus; Superior ophthalmic vein; Frontal vein; (; Angular vein; S; Maxillary sinus; Facial vein; Deep facial vein; Intercavernous; sinus; Superior; petrosal sinus; Jugular sinus.
 
 [p. 407]
 

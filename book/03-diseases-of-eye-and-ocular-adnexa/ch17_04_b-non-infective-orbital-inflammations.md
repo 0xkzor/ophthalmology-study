@@ -26,7 +26,7 @@ Labels in a figure: The term 'pseudotumour' was coined for those conditions
 
 [p. 408]
 
-SECTION III+Diseases of Eye and Ocular Adnexa
+![FIGURE 17.10](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p408_fig17-10.jpg)
 
 **Fig. 17.10 Pseudotumour involving the left orbit**
 
@@ -138,6 +138,8 @@ The term thyroid eye disease (TED) denotes typical ocular changes which include 
 
 Thyroid eye disease may be associated with hyperthyroidism (in 90% cases), hypothyroidism (4%) or even euthyroidism (6%).
 
+Risk factors
+
 - Female sex (4-6 times more common than males).
 
 - Smoking (Risk is directly related to the number of cigarettes smoked per day).
@@ -147,12 +149,6 @@ Thyroid eye disease may be associated with hyperthyroidism (in 90% cases), hypot
 - Autoimmune thyroid disease.
 
 - HLA-DR3 and HLA-B8.
-
-**Fig. 17.11 A patient with Graves' ophthalmopathy having bilateral exophthalmos and lid retraction**
-
-Labels in the figure: .; lid retraction, with or without lid lag and mild; proptosis)..
-
-3. Pupillary signs. These are of less importance and may be evident as inequality of dilatation of pupils.
 
 ### Pathogenesis
 
@@ -186,6 +182,14 @@ Clinical features (Fig. 17.11)
 
 2. Conjunctival signs. These include 'deep injection' and 'chemosis'
 
+![FIGURE 17.11](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p409_fig17-11.jpg)
+
+**Fig. 17.11 A patient with Graves' ophthalmopathy having bilateral exophthalmos and lid retraction**
+
+Labels in the figure: .; lid retraction, with or without lid lag and mild; proptosis)..
+
+3. Pupillary signs. These are of less importance and may be evident as inequality of dilatation of pupils.
+
 4. Ocular motility defects. These range from convergence weakness (Mobius's sign) to partial or complete immobility of one or all of the extrinsic ocular muscles (40% of cases). The most common ocular motility defect is a unilateral elevator palsy caused by an involvement of the inferior rectus muscle followed by failure of abduction due to involvement of medial rectus muscle. It is important to note that due to restrictive ocular myopathy the eyeball may be deviated towards the action of involved muscle with restriction of ocular motility in opposite direction. For example in medial rectus involvement, the eyeball may deviate medially with restriction of abduction in spite of the lateral rectus being normal.
 
 5. Exophthalmos. It is second most common (60%) and classical sign of the disease, as a rule both eyes are symmetrically affected; but it is frequent to find one eye being more prominent than the other. Even unilateral proptosis is not uncommon. Thus, Grave's ophthalmopathy is the commonest cause of both unilateral as well as bilateral proptosis in adults. In majority of cases, it is self-limiting.
@@ -199,8 +203,6 @@ Clinical features (Fig. 17.11)
 I. American Thyroid Association (ATA) has classified Graves' ophthalmopathy, irrespective of the hormonal status into following classes, characterised by the acronym 'NOSPECS! Class 0: N: No signs and symptoms.
 
 Class 1:0: Only signs, no symptoms (signs are limited to
-
-Risk factors
 
 [p. 410]
 
@@ -328,6 +330,14 @@ It is essential to document the clinical course of the disease periodically to d
 
 Clinical activity score has been described to measure the activity of disease at a given time. Total score is noted by giving a score of 1 for each of the following 10 features:
 
+Pain:
+
+Redness:
+
+Swelling:
+
+Loss of
+
 Ocular motility work up. In addition to eye movements, the ocular motility workup should also include:
 
 - Field of binocular single vision.
@@ -338,23 +348,23 @@ Field of uniocular fixation, and
 
 B. Non-surgical management
 
-1. Smoking cessation should be insisted with the patients as it may markedly influence the course of disease.
+1. Smoking cessation should be insisted with the patients as
 
-2. Head elevation at night and cold compresses in the morning help in reducing periorbital oedema.
+2. Head elevation at night and cold compresses in the morning
 
-3. Lubricating artificial tear drops instilled frequently in the day time and ointment at bed time are useful for relief of foreign body sensation and other symptoms of dry ocular surface.
+3. Lubricating artificial tear drops instilled frequently in the
 
 4. Eyelid taping at night prevents complication of exposure.
 
-5. Guanethidine 5% eye drops may decrease the lid retraction caused by overaction of Muller's muscle.
+5. Guanethidine 5% eye drops may decrease the lid retraction
 
-6. Prisms may be prescribed to alleviate annoying diplopia till the quiescent phase is reached.
+6. Prisms may be prescribed to alleviate annoying diplopia
 
-7. Systemic steroids may be indicated in acutely inflamed orbit with rapidly progressive chemosis and proptosis with or without optic neuropathy.
+7. Systemic steroids may be indicated in acutely inflamed orbit
 
-8. Radiotherapy. 2000 rads given over 10 days period may help in reducing orbital oedema in patients where steroids are contraindicated. However, radiotherapy may transiently worsen the disease
+8. Radiotherapy. 2000 rads given over 10 days period may help
 
-9. Combined therapy with low dose steroids, azathioprine and irradiation is reported to be more effective than steroids or radiotherapy alone.
+9. Combined therapy with low dose steroids, azathioprine and
 
 ### C. Surgical management
 

@@ -50,6 +50,8 @@ Name the various extraocular muscles.
 
 - Superior oblique
 
+- Inferior oblique.
+
 What is the origin of rectus muscles?
 
 The rectus muscles originate from a common tendinous ring (annulus of Zinn), which is attached at the apex of the orbit. Where are the rectus muscles inserted?
@@ -64,15 +66,15 @@ Inferior rectus 6.5 mm
 
 What is the nerve supply of extraocular muscles?
 
-The extraocular muscles are supplied by third, fourth and sixth cranial nerves. The third cranial nerve (oculomotor) supplies the superior, medial and inferior recti and inferior oblique muscles. The fourth cranial nerve (trochlear) supplies the superior oblique muscle, and sixth cranial nerve supplies the lateral rectus muscle.
+The extraocular muscles are supplied by third, fourth and sixth cranial nerves. The third cranial nerve (oculomotor)
+
+supplies the superior, medial and inferior recti and inferior oblique muscles. The fourth cranial nerve (trochlear) supplies the superior oblique muscle, and sixth cranial nerve supplies the lateral rectus muscle.
 
 What are the actions of extraocular muscles?
 
 Action of each extraocular muscle is as below:
 
 Muscle
-
-Inferior oblique
 
 Medial rectus
 
@@ -84,6 +86,8 @@ Inferior rectus
 
 Superior oblique
 
+Inferior oblique
+
 Describe uniocular movements of the eyeball.
 
 Uniocular movements of the eyeball are called ductions. These are as follows:
@@ -92,13 +96,13 @@ Uniocular movements of the eyeball are called ductions. These are as follows:
 
 2. Abduction. It is lateral rotation along the vertical axis.
 
-3. Infraduction. It is downward movement (depression) alone the horizontal axis.
+3. Infraduction. It is downward movement (depression) alone
 
 4. Supraduction. It is upward movement (elevation) along the horizontal axis.
 
-5. Incycloduction (Intorsion). It is rotatory movement along the anteroposterior axis in which superior pole of cornea (12 O'clock point) moves medially.
+5. Incycloduction (Intorsion). It is rotatory movement along
 
-6. Excycloduction (Extorsion). It is rotatory movement along the anteroposterior axis in which superior pole of cornea (12 O'clock point) moves laterally.
+6. Excycloduction (Extorsion). It is rotatory movement along
 
 What are version movements of the eyeball?
 
@@ -110,85 +114,109 @@ Versions also known as conjugate movements, are synchronous (simultaneous) symme
 
 What are vergence movements of the eyeball?
 
-Vergences, also called as disjugate movements, are synchronous and symmetric movements of both eyes in opposite directions,
+Vergences, also called as disjugate movements, are synchronous and symmetric movements of both eyes in opposite directions, e.g.:
 
-- Inferior oblique.
+Labels in a figure: infiltrative ophthalmoplegia is associated with euthyroidism
 
-e.g.:
+Labels in a figure: or hypothyroidism.
 
-## FFFF
+Labels in a figure: De
+
+Labels in a figure: act
+
+Labels in a figure: obl
+
+Labels in a figure: 24
+
+Labels in a figure: in
 
 Labels in a figure: 7.7 mm ⚫Superior rectus
+
+Labels in a figure: ant
+
+Labels in a figure: 3.1
+
+Labels in a figure: or
+
+Labels in a figure: vet
+
+Labels in a figure: Dil
+
+Labels in a figure: .R
+
+Labels in a figure: .R
+
+Labels in a figure: FFFF
+
+Labels in a figure: .F
+
+Labels in a figure: Secondary
+
+Labels in a figure: Tertiary
 
 Labels in a figure: Primary
 
 Labels in a figure: action
 
-Labels in a figure: Secondary
+Labels in a figure: action
 
 Labels in a figure: action
 
-Labels in a figure: Tertiary
-
-Labels in a figure: action
+Labels in a figure: W
 
 Labels in a figure: Adduction
 
+Labels in a figure: AC
+
+Labels in a figure: flc
+
 Labels in a figure: Abduction
+
+Labels in a figure: sil
+
+Labels in a figure: Adduction
+
+Labels in a figure: Intorsion
 
 Labels in a figure: Elevation
 
-Labels in a figure: Depression
+Labels in a figure: m
 
-Labels in a figure: Intorsion
-
-Labels in a figure: Extorsion
-
-Labels in a figure: Intorsion
+Labels in a figure: Adduction
 
 Labels in a figure: Extorsion
 
 Labels in a figure: Depression
 
-Labels in a figure: Adduction
-
-Labels in a figure: Adduction
+Labels in a figure: m
 
 Labels in a figure: Abduction
 
+Labels in a figure: Intorsion
+
+Labels in a figure: Depression
+
+Labels in a figure: si
+
+Labels in a figure: Extorsion
+
 Labels in a figure: Elevation Abduction
-
-Labels in a figure: le
-
-Labels in a figure: ot
 
 Labels in a figure: W
 
 Labels in a figure: Ac
 
-Labels in a figure: W
-
-Labels in a figure: si
-
 Labels in a figure: of
-
-Labels in a figure: m
 
 Labels in a figure: a!
 
-Labels in a figure: m
-
 Labels in a figure: ar
-
-Labels in a figure: sil
 
 Labels in a figure: in
 
-Labels in a figure: flc
-
 Labels in a figure: re
 
-Labels in a figure: AC
+Labels in a figure: the horizontal axis.
 
 Labels in a figure: re
 
@@ -196,55 +224,41 @@ Labels in a figure: W
 
 Labels in a figure: It
 
-Labels in a figure: .F
+Labels in a figure: the anteroposterior axis in which superior pole of cornea
+
+Labels in a figure: ot
+
+Labels in a figure: (12 O'clock point) moves medially.
 
 Labels in a figure: W
 
-Labels in a figure: .R
-
 Labels in a figure: T
 
-Labels in a figure: .R
+Labels in a figure: the anteroposterior axis in which superior pole of cornea
 
 Labels in a figure: St
 
-Labels in a figure: Dil
+Labels in a figure: (12 O'clock point) moves laterally.
 
 Labels in a figure: W
 
-Labels in a figure: vet
-
 Labels in a figure: I
-
-Labels in a figure: or
 
 Labels in a figure: of
 
-Labels in a figure: 3.1
-
 Labels in a figure: T
 
-Labels in a figure: ant
+Labels in a figure: le
 
 Labels in a figure: a
 
-Labels in a figure: in
-
 Labels in a figure: V
-
-Labels in a figure: 24
 
 Labels in a figure: (
 
-Labels in a figure: obl
-
 Labels in a figure: $
 
-Labels in a figure: act
-
 Labels in a figure: I
-
-Labels in a figure: De
 
 [p. 557]
 
@@ -304,11 +318,7 @@ Grade I. Simultaneous macular perception (SMP):
 
 It is the power to see two dissimilar objects which can be superimposed to form a joint picture. For example, when the picture of a lion is projected onto the right eye and that of a
 
-A misalignment of the visual axes of the two eyes is called i. Concomitant squint ii. Incomitant squint.
-
-is broken by any means.
-
-hypophoria is a tendency to deviate downwards. However, in practice it is customary to use the term right or left hyperphoria, depending on the eye which remains up as compared to the other.
+A misalignment of the visual axes of the two eyes is called
 
 Name a few methods by which angle of squint can be
 
@@ -323,10 +333,6 @@ Name a few methods by which angle of squint can be
 5. Perimeter method.
 
 Labels in a figure: Sherrington's law of reciprocal innervation?
-
-Labels in a figure: Name a few tests by which heterophoria can be diagnosed.
-
-Labels in a figure: 1. Cover-uncover test
 
 Labels in a figure: cage to the left eye, an individual with presence of SMP will
 
@@ -356,6 +362,10 @@ Labels in a figure: 2. Latent squint (heterophoria)
 
 Labels in a figure: 3. Manifest squint (heterotropia), which includes:
 
+Labels in a figure: i. Concomitant squint
+
+Labels in a figure: ii. Incomitant squint.
+
 Labels in a figure: What is heterophoria? and what are its types?
 
 Labels in a figure: Also known as latent squint, it is a condition in which the
@@ -370,9 +380,23 @@ Labels in a figure: Common types of heterophoria are:
 
 Labels in a figure: 1. Esophoria: It is a tendency to converge when binocularity
 
+Labels in a figure: is broken by any means.
+
 Labels in a figure: 2. Exophoria: It is a tendency to diverge.
 
 Labels in a figure: 3. Hyperphoria: It is a tendency to deviate upwards, while
+
+Labels in a figure: hypophoria is a tendency to deviate downwards. However,
+
+Labels in a figure: in practice it is customary to use the term right or left
+
+Labels in a figure: hyperphoria, depending on the eye which remains up as
+
+Labels in a figure: compared to the other.
+
+Labels in a figure: Name a few tests by which heterophoria can be diagnosed.
+
+Labels in a figure: 1. Cover-uncover test
 
 Labels in a figure: 2. Maddox rod test
 
@@ -408,9 +432,9 @@ Labels in a figure: measured.
 
 [p. 558]
 
-Hirschberg's corneal reflex test is a rough but hand method to estimate the angle of manifest squint. In this, the patient is asked to fixate at a light point held at a distance of 33 cm and the deviation of the corneal light reflex from the centre of pupil is noted in the squinting eye. Roughly, the angle of squint is 15° and 45° when the corneal light reflex falls on the border of pupil and limbus, respectively.
+Describe Hirschberg's
 
-### Describe Hirschberg's
+Hirschberg's corneal reflex test is a rough but hand method to estimate the angle of manifest squint. In this, the patient is asked to fixate at a light point held at a distance of 33 cm and the deviation of the corneal light reflex from the centre of pupil is noted in the squinting eye. Roughly, the angle of squint is 15° and 45° when the corneal light reflex falls on the border of pupil and limbus, respectively.
 
 What is a concomitant squint?
 
@@ -430,7 +454,7 @@ How do you classify concomitant exotropia (divergent squint)?
 
 1. Congenital exotropia
 
-2. Primary exotropia a. Intermittent b. Constant
+2. Primary exotropia
 
 3. Secondary (sensory deprivation) exotropia
 
@@ -446,7 +470,7 @@ What are the features of paralytic squint?
 
 2. Secondary deviation is greater than primary deviation.
 
-3. Ocular movements are limited towards the action of
+3. Ocular movements are limited towards the action of paralyzed muscle.
 
 4. Head is turned towards the action of paralyzed muscle. What are the features of complete third cranial nerve palsy?
 
@@ -456,7 +480,7 @@ These include the following (See Fig. 14.29):
 
 2. Eyeball is deviated out and slightly down.
 
-3. Ocular movements are restricted in all the directions except
+3. Ocular movements are restricted in all the directions except outward.
 
 4. Pupil is fixed and dilated.
 
@@ -472,17 +496,17 @@ Feature Paralytic squint
 
 2. Diplopia
 
-3. Ocular movements
+3. Ocular
 
 4. False projection It is positive, i.e. patient
 
 5. Head posture A particular head posture
 
-6. Nausea and vertigo
+6. Nausea and
 
-7. Secondary deviation
+7. Secondary
 
-8. In old cases pathological sequelae in the muscles
+8. In old cases
 
 What is nystagmus?
 
@@ -501,283 +525,3 @@ What are clinical types of nystagmus?
 3. Acquired nystagmus, e.g.
 
 ## OCULAR INJURIES
-
-## A CASE OF BLUNT OCULAR TRAUMA
-
-### Case Description
-
-Age and sex. Trauma to the eyeball may occur at any age in either sex. However, in general, ocular trauma is more common in children than adults and in males than females. Presenting symptoms and history. Patient usually presents with a direct blow to the eyeball by a large blunt object (tennis ball, cricket ball, fist, etc.) or injuries in a road side accident. There may be associated:
-
-Labels in a figure: corneal reflex test.
-
-Labels in a figure: Unilateral
-
-Labels in a figure: Alternating
-
-Labels in a figure: diplopia and confusion.
-
-Labels in a figure: paralyzed muscle.
-
-Labels in a figure: outward.
-
-Labels in a figure: Usually sudden
-
-Labels in a figure: Usually present
-
-Labels in a figure: Limited in the direction of
-
-Labels in a figure: action of paralysed muscle
-
-Labels in a figure: cannot correctly locate the
-
-Labels in a figure: object in space when asked
-
-Labels in a figure: to see in the direction of
-
-Labels in a figure: paralyzed muscle in early
-
-Labels in a figure: stages
-
-Labels in a figure: depending upon the muscle
-
-Labels in a figure: paralyzed may be present
-
-Labels in a figure: Non-paralytic
-
-Labels in a figure: squint
-
-Labels in a figure: Usually slow
-
-Labels in a figure: Usually absent
-
-Labels in a figure: Full
-
-Labels in a figure: False projection
-
-Labels in a figure: in negative
-
-Labels in a figure: Normal
-
-Labels in a figure: Present
-
-Labels in a figure: Absent
-
-Labels in a figure: More than the primary
-
-Labels in a figure: deviation
-
-Labels in a figure: Equal to primary
-
-Labels in a figure: deviation
-
-Labels in a figure: Absent
-
-Labels in a figure: Present
-
-Labels in a figure: Congenital jerk nystagmus
-
-Labels in a figure: Latent nystagmus
-
-Labels in a figure: Spasmus nutans.
-
-Labels in a figure: Acquired ocular nystagmus
-
-Labels in a figure: Peripheral vestibular nystagmus
-
-Labels in a figure: Central vestibular nystagmus
-
-Labels in a figure: See-saw nystagmus.
-
-[p. 559]
-
-13. Optic nerve:
-
-Visual loss
-
-. Pain and swelling of varying degree.
-
-Ocular examination may reveal varying signs depending upon the extent of trauma. In general, the traumatic lesions produced by blunt trauma can be grouped as below:
-
-- Closed globe injury
-
-. Globe rupture
-
-- Extraocular lesions.
-
-### Related Questions
-
-What are the common sites for retention of an extraocular foreign body?
-
-- Sulcus subtarsalis
-
-- Fornices
-
-- Bulbar conjunctiva
-
-- Cornea.
-
-How do you remove a corneal foreign body?
-
-- Eye is anaesthetized with topical instillation of 2 to 4% Xylocaine.
-
-- Lids are separated with universal eye speculum.
-
-- An attempt should be made to remove the foreign body with the help of a cotton swab stick. If it fails then foreign body spud or hypodermic needle should be used.
-
-- After removal of the foreign body, pad and bandage with antibiotic eye ointment is applied for 24 to 48 hours.
-
-How do you classify mechanical ocular injuries?
-
-- Extraocular foreign bodies,
-
-- Closed globe injuries
-
-- Open globe injuries
-
-- Extraocular injuries, and
-
-- Sympathetic ophthalmitis.
-
-Enumerate the lesions which can result from a blunt trauma to the eye (contusional injury).
-
-1. Lids: Ecchymosis, Black eye, avulsion of the lid, traumatic ptosis.
-
-2. Orbit: Fracture of the orbital walls, orbital haemorrhage, orbital emphysemas.
-
-3. Lacrimal apparatus: Laceration of canaliculi, dislocation of lacrimal gland.
-
-4. Conjunctiva: Subconjunctival haemorrhage, chemosis lacerating tears of the conjunctiva
-
-5. Cornea: Abrasion, partial or complete corneal tear, deep corneal opacity.
-
-6. Sclera: Scleral tear.
-
-7. Anterior chamber: Traumatic hyphaema, Collapse of the anterior chamber following perforation.
-
-8. Iris, pupil and ciliary body: Traumatic miosis, traumatic mydriasis, radiating tears in iris stroma, iridodialysis, traumatic aniridia, traumatic cyclodialysis, traumatic uveitis.
-
-9. Lens: Vossius ring, Concussion cataract, Early rosette cataract, Late rosette cataract, Total cataract, Subluxation of the lens, Dislocation of the lens.
-
-10. Vitreous: Traumatic vitreous degeneration, Traumatic vitreous detachment, Vitreous haemorrhage.
-
-11. Choroid: Rupture of the choroid, choroidal haemorrhage, choroidal detachment, traumatic choroiditis.
-
-12. Retina: Commotio retinae (Berlin's oedema), retinal haemorrhages, retinal tears, retinal detachment, traumatic macular oedema, traumatic macular degeneration.
-
-What are the effects of a perforating ocular injury?
-
-1. Mechanical effects in the form of wounds of different parts of the eyeball.
-
-2. Introduction of infection may result in:
-
-3. Post-traumatic iridocyclitis
-
-4. Sympathetic ophthalmitis.
-
-What is siderosis bulbi?
-
-Siderosis bulbi refers to the degenerative changes produced by an iron foreign body retained inside the eyeball.
-
-The iron particles undergo electrolytic dissociation. The iron ions combine with the intracellular proteins and produce degenerative changes. Epithelial structures of the eye are most affected.
-
-What are the features of siderosis bulbi?
-
-- Orangish or rusty deposits arranged radially in a ring in the anterior capsule and anterior epithelium of the lens.
-
-- Greenish or reddish-brown staining of the iris.
-
-- Pigmentary degeneration of the retina.
-
-- Secondary open-angle glaucoma due to degenerative changes in the trabecular meshwork.
-
-What is chalcosis?
-
-Chalcosis refers to the specific changes produced by the alloy of copper in the eye.
-
-and deposited under the membranous structures of the eye. Unlike iron ions, these do not enter into chemical combination with intracellular proteins and thus produce no degenerative changes.
-
-1. Kayser-Fleischer ring in cornea.
-
-2. Sunflower cataract.
-
-3. Deposition of golden plaques in retina.
-
-What are the methods of localizing an intraocular foreign body (IOFB):
-
-1. Radiographic localization
-
-2. Ultrasonographic localization.
-
-3. CT Scan.
-
-What are the predisposing factors favouring devel- opment of sympathetic ophthalmitis?
-
-1. A perforating wound.
-
-Labels in a figure: .
-
-Labels in a figure: Laceration of the optic nerve
-
-Labels in a figure: Optic nerve sheath haemorrhage
-
-Labels in a figure: Avulsion of the optic nerve
-
-Labels in a figure: Traumatic optic neuropathy.
-
-Labels in a figure: Purulent iridocyclitis
-
-Labels in a figure: Endophthalmitis
-
-Labels in a figure: Panophthalmitis
-
-Labels in a figure: Copper ions from the alloy are dissociated electrolytically
-
-Labels in a figure: , What a
-
-Labels in a figure: r e clinical manifestations of chalcosis?
-
-Labels in a figure: Limbal ring method
-
-Labels in a figure: Specialized radiographic techniques, e.g. Sweet and
-
-Labels in a figure: Dixon's method.
-
-[p. 560]
-
-2. Wounds in the ciliary region (the so called dangerous zone)
-
-3. Wounds with incarceration of the uveal tissue are more vulnerable.
-
-4. It is more common in children than in adults.
-
-5. It is more common in the absence of suppuration.
-
-What are the early features of sympathetic ophthalmitis?
-
-- Photophobia
-
-- Transient blurring of near vision
-
-- Lacrimation
-
-- Mild ciliary tenderness
-
-- A few fine keratic precipitates.
-
-Name the measures to prevent occurrence of sympathetic ophthalmitis?
-
-1. Early excision of the injured eye with no vision.
-
-2. Meticulous repair of the wound under microscope followed by systemic and topical steroids should be undertaken in an eye with hope of saving useful vision.
-
-Why alkali burns are more serious than the acid burns? Alkalies penetrate deep into the tissues unlike acids (which cause instant coagulation of all the proteins which then acts as a barrier and prevents deep penetration) and thus produce more damage.
-
-What are the effects of ultraviolet radiations on the eye?
-
-1. May produce photophthalmia.
-
-2. May be responsible for senile cataract.
-
-What are the effects of infrared radiations on the eye?
-
-- Photoretinitis (solar macular burn or eclipse burn).

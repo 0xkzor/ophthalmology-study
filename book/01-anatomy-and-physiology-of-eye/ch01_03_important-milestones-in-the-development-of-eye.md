@@ -34,8 +34,6 @@ Stage of growth
 
 (265-300 mm)
 
-Review Questions
-
 Short Answer Questions
 
 Eye at birth
@@ -131,3 +129,5 @@ Labels in a figure: disappear
 Labels in a figure: Myelination of optic nerve reaches
 
 Labels in a figure: lamina cribrosa
+
+Labels in a figure: Review Questions

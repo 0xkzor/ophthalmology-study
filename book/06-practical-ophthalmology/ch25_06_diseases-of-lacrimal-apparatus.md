@@ -38,11 +38,15 @@ Labels in a figure: 1. Neurogenic ptosis
 
 Labels in a figure: 2. Myogenic ptosis
 
-Labels in a figure: :
+Labels in a figure: 3. Aponeurotic ptosis
+
+Labels in a figure: 4. Mechanical ptosis.
 
 Labels in a figure: 15 mm
 
 Labels in a figure: 8 mm or more
+
+Labels in a figure: :
 
 Labels in a figure: 5-7 mm
 
@@ -58,6 +62,18 @@ Labels in a figure: 4. Neurofibroma.
 
 Labels in a figure: 1. Solar keratosis
 
+Labels in a figure: 2. Carcinoma in-situ
+
+Labels in a figure: 3. Xeroderma pigmentosa.
+
+Labels in a figure: 1. Squamous-cell carcinoma
+
+Labels in a figure: 2. Basal-cell carcinoma
+
+Labels in a figure: 3. Malignant melanoma
+
+Labels in a figure: 4. Sebaceous gland carcinoma.
+
 [p. 553]
 
 Related Questions
@@ -68,7 +84,7 @@ Watering from the eyes may occur either due to excessive lacrimation or may resu
 
 Name the tests which you would like to carry out to evaluate a case of watering eye.
 
-1. Examination with diffuse illumination under magnification to rule out causes of hyperlacrimation and punctal causes of epiphora
+1. Examination with diffuse illumination under magnification
 
 2. Regurgitation test for chronic dacryocystitis
 
@@ -92,6 +108,8 @@ Causes of a negative regurgitation test are:
 
 - Normal sac (no dacryocystitis)
 
+- Wrong site of pressure
+
 - Patient might have emptied the sac just before coming to the examiner's chamber
 
 - Encysted mucocele
@@ -100,9 +118,7 @@ Causes of a negative regurgitation test are:
 
 Name the indications of lacrimal syringing.
 
-1. Diagnostic
-
-- Wrong site of pressure
+1. Diagnostic sac.
 
 2. Therapeutic indications:
 
@@ -110,27 +126,13 @@ Name the indications of lacrimal syringing.
 
 Describe the procedure and interpretations of the results of lacrimal syringing.
 
+1. Topical anaesthesia is obtained by instilling 4% Xylocaine
+
 2. Lower punctum is dilated with a punctum dilator.
 
-3. Normal saline is pushed into the lacrimal sac through the lower punctum with the help of a syringe and lacrimal cannula (See Fig. 16.6) and results are interpreted as follows:
+3. Normal saline is pushed into the lacrimal sac through the
 
-- A free passage of saline through lacrimal passages into the
-
-Under these circumstances, the procedure should be repeated through the upper punctum. A free passage of saline into the nose will confirm the blockage in the lower canaliculus while regurgitation back through the same punctum will indicate block at the level of common canaliculus.
-
-## NLD).
-
-Its treatment, depends upon the age at which child is a patient.
-
-sac.
-
-is always better than a badly done 'DCR
-
-After DCR operation.
-
-1. Topical anaesthesia is obtained by instilling 4% Xylocaine in the conjunctival sac.
-
-nose indicates either no obstruction or partial obstruction.
+- A free passage of saline through lacrimal passages into the nose indicates either no obstruction or partial obstruction.
 
 - In the presence of obstruction no fluid passes into the nose.
 
@@ -138,9 +140,21 @@ When obstruction is in the nasolacrimal duct, the sac fills with the normal sali
 
 - In case of lower canalicular obstruction, there will be immediate reflux of the saline through the lower punctum.
 
-film. It consists of mucin secreted by the conjunctival goblet cells. It converts the hydrophobic corneal surface into a hydrophilic one.
+Under these circumstances, the procedure should be repeated through the upper punctum. A free passage of saline into the nose will confirm the blockage in the lower canaliculus while regurgitation back through the same punctum will indicate block at the level of common canaliculus.
+
+Its treatment, depends upon the age at which child is a patient.
+
+is always better than a badly done 'DCR film. It consists of mucin secreted by the conjunctival goblet cells. It converts the hydrophobic corneal surface into a hydrophilic one.
 
 accessory lacrimal glands and forms the main bulk of the tear film.
+
+Labels in a figure: to rule out causes of hyperlacrimation and punctal causes
+
+Labels in a figure: of epiphora
+
+Labels in a figure: NLD).
+
+Labels in a figure: brought.
 
 Labels in a figure: indications:
 
@@ -151,6 +165,14 @@ Labels in a figure: For dacryocystography
 Labels in a figure: Congenital dacryocystitis
 
 Labels in a figure: Early cases of chronic catarrhal dacryocystitis
+
+Labels in a figure: After DCR operation.
+
+Labels in a figure: in the conjunctival sac.
+
+Labels in a figure: lower punctum with the help of a syringe and lacrimal
+
+Labels in a figure: cannula (See Fig. 16.6) and results are interpreted as follows:
 
 Labels in a figure: What is dacryocystitis, how will you classify it?
 
@@ -175,8 +197,6 @@ Labels in a figure: Congenital dacryocystitis follows stasis of secretions in th
 Labels in a figure: lacrimal sac due to congenital blockage in the nasolacrimal
 
 Labels in a figure: duct (usually a membranous occlusion at the lower end of
-
-Labels in a figure: brought.
 
 Labels in a figure: What is the treatment of choice in adulthood chronic
 
@@ -232,9 +252,7 @@ Labels in a figure: 2. Aqueous layer: It consists of tears secreted by the main 
 
 [p. 554]
 
-554 SECTION VI+Practical Ophthalmology
-
-3. Lipid or oily layer: It consists of secretions of the meibomian,
+3. Lipid or oily layer: It consists of secretions of the meibomian, Zeis and Moll's glands. It prevents the overflow of tears and retards their evaporation.
 
 What are the functions of tear film?
 
@@ -244,7 +262,7 @@ What are the functions of tear film?
 
 3. It washes away debris and noxious irritants.
 
-4. It prevents infection due to presence of antibacterial
+4. It prevents infection due to presence of antibacterial substances.
 
 5. It facilitates movement of the lids over the globe.
 
@@ -292,7 +310,7 @@ Sjogren's syndrome is an autoimmune disease usually occurring in women between 4
 
 What is the treatment of dry eye?
 
-1. Supplementation by artificial tear solution such as: 0.7% methylcellulose, 0.3% hypromellose or 1.4% polyvinyl alcohol.
+1. Supplementation by artificial tear solution such as: 0.7% methylcellulose, 0.3% hypromellose or 1.4% polyvinyl
 
 2. Preservation of existing tears by punctal occlusions with collagen implants or electrocauterization.
 
@@ -330,25 +348,13 @@ What are the causes of unilateral proptosis?
 
 2. Traumatic lesions
 
-Inflammatory lesions
-
 3.
 
 4. Circulatory disturbances and vascular lesions
 
-- Orbital varix
-
 5. Cysts of the orbit
 
--
-
-Labels in a figure: Zeis and Moll's glands. It prevents the overflow of tears and
-
-Labels in a figure: retards their evaporation.
-
 Labels in a figure: moist.
-
-Labels in a figure: substances.
 
 Labels in a figure: Congenital alacrimia
 
@@ -364,6 +370,8 @@ Labels in a figure: Stevens-Johnson syndrome
 
 Labels in a figure: Trachoma
 
+Labels in a figure: -
+
 Labels in a figure: - Chemical burns.
 
 Labels in a figure: Chronic blepharitis
@@ -375,6 +383,14 @@ Labels in a figure: Bell's palsy
 Labels in a figure: Exposure keratitis
 
 Labels in a figure: Ectropion.
+
+Labels in a figure: E
+
+Labels in a figure: alcohol.
+
+Labels in a figure: 1
+
+Labels in a figure: 3
 
 Labels in a figure: Dermoid cyst
 
@@ -388,6 +404,8 @@ Labels in a figure: Retained intraorbital foreign body
 
 Labels in a figure: Traumatic aneurysm.
 
+Labels in a figure: Inflammatory lesions
+
 Labels in a figure: Orbital cellulitis or abscess
 
 Labels in a figure: Panophthalmitis
@@ -396,15 +414,11 @@ Labels in a figure: Cavernous sinus thrombosis
 
 Labels in a figure: Pseudotumour.
 
+Labels in a figure: - Orbital varix
+
 Labels in a figure: Aneurysm.
 
 Labels in a figure: Implantation cyst
-
-Labels in a figure: E
-
-Labels in a figure: 1
-
-Labels in a figure: 3
 
 Labels in a figure: -
 
@@ -418,19 +432,11 @@ Enumerate the causes of bilateral proptosis.
 
 2. Inflammatory conditions:
 
-- Mikulicz's syndrome
-
 3. Endocrine exophthalmos (most common cause) (See Fig.
-
-17.11)
 
 4. Orbital tumours, e.g.:
 
-- Lymphoma or lymphosarcoma.
-
 5. Systemic diseases, e.g:
-
-- Xanthomatosis
 
 What are the causes of acute proptosis?
 
@@ -447,26 +453,6 @@ What are the causes of intermittent proptosis?
 2. Periodic orbital oedema
 
 3. Highly vascular tumour.
-
-What are the causes of pulsatile proptosis?
-
-1. Caroticocavernous fistula (most common cause)
-
-2. Saccular aneurysm of ophthalmic artery
-
-3. Congenital orbital encephalocele
-
-4. Hiatus in the orbital roof due to trauma, operation or that associated with neurofibromatosis.
-
-How will you investigate a case of proptosis?
-
-Evaluation of a case of proptosis includes the following:
-
-I. Clinical evaluation b. Local examination: (1) Inspection; (2) palpation;
-
-c. Systemic examination.
-
-II. Laboratory investigations
 
 1. Plain radiograph of orbit
 
@@ -490,9 +476,25 @@ fat, atrophy following irradiation of malignant tumours.
 
 ## 'NOSPECS':
 
-form, a mild exophthalmos is associated with lid signs and all signs of thyrotoxicosis which include: tachycardia, muscle tremors and raised basal metabolism.
+What are the causes of pulsatile proptosis?
 
-plegia): In this marked exophthalmos and an a. History
+1. Caroticocavernous fistula (most common cause)
+
+2. Saccular aneurysm of ophthalmic artery
+
+3. Congenital orbital encephalocele
+
+4. Hiatus in the orbital roof due to trauma, operation or that
+
+How will you investigate a case of proptosis?
+
+Evaluation of a case of proptosis includes the following:
+
+I. Clinical evaluation
+
+II. Laboratory investigations form, a mild exophthalmos is associated with lid signs and all signs of thyrotoxicosis which include: tachycardia, muscle tremors and raised basal metabolism.
+
+plegia): In this marked exophthalmos and an
 
 Labels in a figure: Hydatid cyst
 
@@ -510,13 +512,19 @@ Labels in a figure: Metastatic tumours from the distant primary tumours.
 
 Labels in a figure: Oxycephaly
 
+Labels in a figure: - Mikulicz's syndrome
+
 Labels in a figure: Late stage of cavernous sinus thrombosis
+
+Labels in a figure: 17.11)
+
+Labels in a figure: - Lymphoma or lymphosarcoma.
 
 Labels in a figure: Secondaries from:
 
-Labels in a figure: Nephroblastoma
-
 Labels in a figure: - Neuroblastoma
+
+Labels in a figure: Nephroblastoma
 
 Labels in a figure: Ewing's sarcoma
 
@@ -526,23 +534,9 @@ Labels in a figure: Histiocytosis-X
 
 Labels in a figure: Systemic amyloidosis
 
+Labels in a figure: - Xanthomatosis
+
 Labels in a figure: Wegener's granulomatosis.
-
-Labels in a figure: (3) auscultation; (4) transillumination; (5) visual acuity;
-
-Labels in a figure: (6) papillary reactions; (7) fundoscopy; (8) ocular
-
-Labels in a figure: motility; (9) exophthalmometry
-
-Labels in a figure: Class 0 No signs and symptoms.
-
-Labels in a figure: Class 1
-
-Labels in a figure: Class 3
-
-Labels in a figure: Class 5
-
-Labels in a figure: Thyroid function tests
 
 Labels in a figure: III. Roentgen examination
 
@@ -551,10 +545,6 @@ Labels in a figure: IV. Histopathological studies
 Labels in a figure: What is enophthalmos? Enumerate its causes.
 
 Labels in a figure: Enophthalmos is the inward displacement of the eyeball. Its
-
-Labels in a figure: Stool examination for cysts and ova
-
-Labels in a figure: Urine analysis.
 
 Labels in a figure: common causes are:
 
@@ -598,11 +588,45 @@ Labels in a figure: ophthalmopathy irrespective of the hormonal status
 
 Labels in a figure: into the following classes; characterized by the acronym
 
+Labels in a figure: Class 0 No signs and symptoms.
+
+Labels in a figure: Class 1
+
 Labels in a figure: . Signs are limited to lid
 
 Labels in a figure: retraction with or without lid lag and mild proptosis.
 
 Labels in a figure: Class 2 Soft tissue involvement with signs of class I and
+
+Labels in a figure: associated with neurofibromatosis.
+
+Labels in a figure: Class 3
+
+Labels in a figure: Class 4
+
+Labels in a figure: Class 5
+
+Labels in a figure: a. History
+
+Labels in a figure: b. Local examination: (1) Inspection; (2) palpation;
+
+Labels in a figure: (3) auscultation; (4) transillumination; (5) visual acuity;
+
+Labels in a figure: (6) papillary reactions; (7) fundoscopy; (8) ocular
+
+Labels in a figure: motility; (9) exophthalmometry
+
+Labels in a figure: mopathy?
+
+Labels in a figure: c. Systemic examination.
+
+Labels in a figure: Thyroid function tests
+
+Labels in a figure: Haematological tests
+
+Labels in a figure: Stool examination for cysts and ova
+
+Labels in a figure: Urine analysis.
 
 Labels in a figure: symptoms including lacrimation, photophobia, lid
 
@@ -614,8 +638,6 @@ Labels in a figure: Extraocular muscle involvement (limitation of
 
 Labels in a figure: movements and diplopia).
 
-Labels in a figure: Class 4
-
 Labels in a figure: Corneal involvement (exposure keratitis)
 
 Labels in a figure: Class 6: Sight loss due to optic nerve involvement with disc
@@ -624,13 +646,11 @@ Labels in a figure: pallor or papilloedema.
 
 Labels in a figure: What are the two clinical types of Graves' ophthal-
 
-Labels in a figure: mopathy?
-
 Labels in a figure: 1. Thyrotoxic exophthalmos (exophthalmic goitre): In this
 
-Labels in a figure: Haematological tests
+Labels in a figure: 2. Thyrotropic exophthalmos (exophthalmic ophthalmo-
 
-Labels in a figure: 2. Thyrotropic exophthalmos (exophthalmic ophthalmo- [p. 556] infiltrative ophthalmoplegia is associated with euthyroidism or hypothyroidism.
+[p. 556]
 
 What are the causes of pseudoproptosis?
 

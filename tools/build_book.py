@@ -26,6 +26,13 @@ def table_picture(tid,tb,outdir,prefix):
     if c.shape[1]>1800:c=cv2.resize(c,None,fx=1800/c.shape[1],fy=1800/c.shape[1],interpolation=cv2.INTER_AREA)
     pr=printed(tb['page']);name=f"{prefix}_p{pr:03d}_table{tid.replace('.','-')}.jpg" if pr else f"{prefix}_pdf{tb['page']:03d}_table{tid.replace('.','-')}.jpg"
     os.makedirs(outdir,exist_ok=True);cv2.imwrite(os.path.join(outdir,name),c,[cv2.IMWRITE_JPEG_QUALITY,86]);return name
+def fig_picture(page,box,num,outdir,prefix,seen):
+    im=cv2.imread(f"raw/jpg/{page:03d}.jpg");H,W=im.shape[:2];x0,y0,x1,y1=box
+    c=im[max(0,y0):min(H,y1),max(0,x0):min(W,x1)]
+    if c.shape[1]>1500:c=cv2.resize(c,None,fx=1500/c.shape[1],fy=1500/c.shape[1],interpolation=cv2.INTER_AREA)
+    pr=printed(page);base=f"{prefix}_p{pr:03d}_fig{num.replace('.','-')}" if pr else f"{prefix}_pdf{page:03d}_fig{num.replace('.','-')}"
+    k=seen.get(base,0);seen[base]=k+1;name=base+(chr(97+k) if k else '')+'.jpg'
+    os.makedirs(outdir,exist_ok=True);cv2.imwrite(os.path.join(outdir,name),c,[cv2.IMWRITE_JPEG_QUALITY,84]);return name
 def build():
     TT=json.load(open('tools/tables.json',encoding='utf8'))
     if os.path.exists('book'):shutil.move('book',f'_old/book.{int(os.path.getmtime("book"))}')
@@ -34,10 +41,14 @@ def build():
         lines=chapter_md(u['first'],u['last'])
         text='\n\n'.join(lines)
         sd=u['dir'];bdir=f'book/{sd}';idir=f'images/{sd}';os.makedirs(bdir,exist_ok=True)
-        prefix=f"ch{u['num']:02d}" if u['num']<=28 else u['key']
+        prefix=f"ch{u['num']:02d}" if 1<=u['num']<=28 else u['key']
         def img(m):
             tid=m[1];nm=table_picture(tid,TT[tid],idir,prefix);return f'../../images/{sd}/{nm}'
         text=re.sub(r'@@IMG:table:([\d.]+)@@',img,text)
+        seen={}
+        def fimg(m):
+            pg=int(m[1]);box=[int(v) for v in m[2].split(',')];nm=fig_picture(pg,box,m[3],idir,prefix,seen);return f'../../images/{sd}/{nm}'
+        text=re.sub(r'@@IMG:fig:(\d+):([\d,]+):([\d.]+)@@',fimg,text)
         paras=text.split('\n\n')
         # split into parts at '## ' headings once a part is big enough
         parts=[[]];size=0

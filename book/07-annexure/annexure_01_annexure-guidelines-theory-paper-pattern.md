@@ -14,17 +14,17 @@ Internal Assessment (IA): A Total of 100 marks for Theory and 100 marks for Prac
 
 ◆ Student must have taken at least 03 internal assessment examinations.
 
-a. 50% In theory and practical combined b. 40% Marks in theory internal assessment c. 40% Marks in practical internal assessment
+♦ Student must obtain minimum:
 
 ♦ Learners must have completed the required certifiable competencies for that phase of training and completed the logbook appropriate for that phase of training.
 
 Suggestions to Calculate Internal Assessment for Theory Examinations
 
-(100 marks)
-
 ◆ Theory written tests (minimum two):
 
 ◆ Tutorials (minimum two):
+
+(100 marks)
 
 Suggestions to Calculate Internal Assessment for Practical Examinations
 
@@ -40,8 +40,6 @@ Note:
 
 (100 marks)
 
-♦ Student must obtain minimum:
-
 ◆ Pattern of theory as well as practical send-up examinations should be same as of university examinations.
 
 ♦ Internal assessment marks are not to be added to the marks of university examination. IA marks will reflect as separate head of passing at the summative examination.
@@ -50,9 +48,9 @@ Note:
 
 As per NMC/MCI, CBME Curriculum, vide GMER 2019 guidelines, the theory question paper should be as follows: Duration: 3 Hours
 
-Maximum Marks: 100
-
 Type of questions: Following three type of questions:
+
+Maximum Marks: 100
 
 1. Long answer questions (LAQS), which should be structured type based on a clinical problem with sub-parts:
 
@@ -76,6 +74,12 @@ Labels in a figure: University Examinations and Pattern of Theory
 
 Labels in a figure: and Practical Examination in Ophthalmology
 
+Labels in a figure: a. 50% In theory and practical combined
+
+Labels in a figure: b. 40% Marks in theory internal assessment
+
+Labels in a figure: c. 40% Marks in practical internal assessment
+
 Labels in a figure: 30 marks
 
 Labels in a figure: 30 marks
@@ -92,11 +96,11 @@ Labels in a figure: 10 marks
 
 [p. 624]
 
+624 Annexure
+
 ## SAMPLE THEORY QUESTION PAPERS COMPRISING OF THREE PARTS: PATTERN, SYLLABUS AND DISTRIBUTION OF MARKS
 
 Duration: 3 Hours
-
-Maximum Marks: 100
 
 Instructions
 
@@ -107,6 +111,8 @@ Instructions
 3. Attempt part I, II and III in separate answer sheets.
 
 4. Draw well-labelled diagram wherever necessary.
+
+Maximum Marks: 100
 
 Syllabus: OP1: Refractive Errors, OP3: Conjunctiva, OP4: Cornea, OP5: Sclera, OP7: Lens
 
@@ -120,9 +126,9 @@ Q2. Short answer questions (SAQs): Total 4 questions (a, b, c, d)
 
 5x4 20 Marks
 
-Q3. Brief answer type questions of one mark each: Total 5 questions (a, b, c, d, e)
-
 1 x 5 5 Marks
+
+Q3. Brief answer type questions of one mark each: Total 5 questions (a, b, c, d, e)
 
 Syllabus: OP6: Uvea and Glaucoma, OP8: Retina, Vitreous and Optic Nerve, Neuro ophthalmology, AETCOM Q4. Long answer questions (LAQs) with sub-parts (a, b, c, d)
 
@@ -133,8 +139,6 @@ Syllabus: OP6: Uvea and Glaucoma, OP8: Retina, Vitreous and Optic Nerve, Neuro o
 Q5. Short answer questions (SAQs): Total 4 questions (a, b, c, d)
 
 5x4 20 Marks
-
-624 Annexure
 
 Labels in a figure: PART-I (Marks 35)
 
@@ -198,11 +202,17 @@ Labels in a figure: b. Diabetic retinopathy.
 
 [p. 625]
 
-Annexure 625 c. Optic atrophy.
+c. Optic atrophy.
 
-d. How will you counsel a patient who did not regain much vision after cataract surgery due to advanced glaucoma? Q6. Brief answer questions (BAQS) of one mark each: Total 5 questions (a, b, c, d, e)
+Annexure 625
 
-1x5 5 Marks a. What is normal range of intraocular pressure.
+d. How will you counsel a patient who did not regain much vision after cataract surgery due to advanced glaucoma?
+
+1x5 5 Marks
+
+Q6. Brief answer questions (BAQS) of one mark each: Total 5 questions (a, b, c, d, e)
+
+a. What is normal range of intraocular pressure.
 
 b. Define retinal detachment.
 
@@ -228,17 +238,29 @@ d. Anatomy of retina.
 
 5x4 20 Marks
 
+1 x 10 10 Marks
+
 Q8. Brief answer type questions of one mark each: Total 10 questions (a, b, c, d, e, f, g, h, i, j) Fill in the blanks:
 
-a. Outward rolling of lid margin is known as b. Lacrimal sac swelling due to obstruction of nasolacrimal duct and common canaliculi is known as c. Trochlear nerve supplies.
+a. Outward rolling of lid margin is known as
+
+b. Lacrimal sac swelling due to obstruction of nasolacrimal duct and common canaliculi is known as
+
+c. Trochlear nerve supplies.
 
 d.
 
-e. Muscles having the same primary action in the same eye are known as f. The total dioptric power of the human eye is about.
+e. Muscles having the same primary action in the same eye are known as
 
-g. Equilibrium between the photo-decomposition and regeneration of visual pigments is referred to as h. The mechanism of action of Brimonidine eye drops is i. Satellite lesions are seen in j. Nerve supply of Mullers muscle is
+f. The total dioptric power of the human eye is about.
 
-1 x 10 10 Marks
+g. Equilibrium between the photo-decomposition and regeneration of visual pigments is referred to as
+
+h. The mechanism of action of Brimonidine eye drops is
+
+i. Satellite lesions are seen in
+
+j. Nerve supply of Mullers muscle is
 
 Labels in a figure: PART-III (Marks 30)
 
@@ -250,11 +272,11 @@ Labels in a figure: type of infective corneal ulcer.
 
 [p. 626]
 
-### Duration: 3 Hours
+626 Annexure
 
 ## THEORY QUESTION PAPER WITH TWO PARTS: PATTERN, SYLLABUS AND DISTRIBUTION OF MARKS
 
-Maximum Marks: 100
+Duration: 3 Hours
 
 Instructions
 
@@ -266,6 +288,8 @@ Instructions
 
 4. Draw well-labelled diagram wherever necessary.
 
+Maximum Marks: 100
+
 Syllabus: OP1: Refractive Errors, OP3: Conjunctiva, OP4: Cornea, OP5: Sclera, OP7: Lens, OP2: Lids and Adnexa, Orbit, Lacrimal Apparatus
 
 Q1. Long answer questions (LAQs), structured type based on a clinical problem with sub-parts (a, b, c, d) 10 Marks Q2. Short answer questions (SAQs): Total 6 questions (a, b, c, d, e, f)
@@ -274,17 +298,17 @@ Q1. Long answer questions (LAQs), structured type based on a clinical problem wi
 
 Q3. Brief answer objective type questions of one mark each: Total 10 questions (a, b, c, d, e, f, g, h, i, j)
 
-◆ The practical exercises should be application oriented.
-
-Total marks and their distribution
-
 1 x 10 10 Marks
 
 Syllabus: OP6: Uvea and Glaucoma, OP8: Retina and Vitreous, Optic Nerve and Neuro ophthalmology and
 
 AETCOM, OP9: Squint, Systemic Ophthalmology, Community Ophthalmology, AN30,31,41: Ocular Anatomy, PY10: Ocular Physiology, PH1,24: Ocular Pharmacology, PA36.1: Ocular Pathology
 
+10 Marks
+
 Q4. Long answer questions (LAQs) structured type based on clinical problem with sub-parts (a, b, c, d)
+
+30 Marks
 
 Q5. Short answer questions (SAQS): Total 6 questions (a, b, c, d, e, f)
 
@@ -292,23 +316,23 @@ Q5. Short answer questions (SAQS): Total 6 questions (a, b, c, d, e, f)
 
 Q6. Brief answer objective type questions of one mark each: Total 10 questions (a, b, c, d, e, f, g, h, i, j)
 
-10 Marks
+1 x 10 10 Marks
 
 ## PATTERN FOR THE PRACTICAL EXAMINATION
 
-1 x 10 10 Marks
-
 Guidelines, as per NMC/MCI, CBME Curriculum, vide GMER 2019
-
-30 Marks
 
 ◆ Aim of practical examination should be to assess the candidate for level of competency as prescribed, i.e. Knows (K), Knows how (KH), Shows how (SH), Performs how (P).
 
 ◆ Students should be assessed for their Knowledge (K), Skills (S), Attitude, Ethics and Communications skills (AETCOM), and Professionalism.
 
+◆ The practical exercises should be application oriented.
+
 ◆ The practical exercises should be in the form of Demonstrate, Observe, Assess and Perform (DOAP) exercises which can be suitably modified as presentation of long and short cases, Objectively Structured Clinical Examination (OSCE) and skill demonstration
 
 ◆ Viva/oral examination should assess student's approach to patient management, attitudinal, ethical and professional values. ♦ Candidates should also be assessed for their skills in interpretation of common investigative data, X-rays, identification of specimens, instruments, dark room procedures and commonly used drugs used in ophthalmology.
+
+### Total marks and their distribution
 
 Practical examination including viva will consist of 100 marks. Suggestions for the distribution of marks in practical examination is as follows:
 
@@ -317,8 +341,6 @@ Practical examination including viva will consist of 100 marks. Suggestions for 
 ◆ Short cases (2):
 
 ◆ Clinical skill demonstration:
-
-Instruments*:
 
 ◆ Drugs*:
 
@@ -329,8 +351,6 @@ Instruments*:
 ◆ Logbook assessment:
 
 *In the form of spotters with oral viva questions and/or Objectively Structured Practical Examination (OSPE).
-
-626 Annexure
 
 Labels in a figure: PART I (Marks 50)
 
@@ -343,6 +363,8 @@ Labels in a figure: 20 marks
 Labels in a figure: 10 marks
 
 Labels in a figure: 10 marks
+
+Labels in a figure: Instruments*:
 
 Labels in a figure: 10 marks
 

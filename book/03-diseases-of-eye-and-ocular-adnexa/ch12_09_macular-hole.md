@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 12: Diseases of Retina. Part 9 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 12: Diseases of Retina. Part 9 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## MACULAR HOLE
 
@@ -36,9 +36,11 @@ Stage 1 or impending hole. It is characterized by absent foveal reflex and a yel
 
 [p. 287]
 
+![FIGURE 12.26](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p287_fig12-26.jpg)
+
 **Fig. 12.26 Macular hole stages 1, 2, 3, 4: Fundus appearance (A, C, E, G) and OCT pictures (B, D, F, H), respectively**
 
-Labels in the figure: A; E; B; C G; H; (Fig. 12.26G). OCT examination confirms a large full thickness; hole with posterior vitreous detached from the disc and; macula (Fig. 12.26H).; International Vitreomacular Traction Study (IVTS); classification system for vitreomacular adhesion, traction, and; macular hole-versus-commonly used Gass clinical macular; hole staging system is shown in Table 12.3.; Management; Differential diagnosis of fundus appearance include:; .Macular pucker (epiretinal membrane) with pseudohole,; •Solar retinopathy,; D; • Intraretinal cyst (e.g. chronic CME with prominent central; Vitreomacular traction syndrome..
+Labels in the figure: E; A; B; C G; D; H; (Fig. 12.26G). OCT examination confirms a large full thickness; hole with posterior vitreous detached from the disc and; macula (Fig. 12.26H).; International Vitreomacular Traction Study (IVTS); classification system for vitreomacular adhesion, traction, and; macular hole-versus-commonly used Gass clinical macular; hole staging system is shown in Table 12.3.; Management; Differential diagnosis of fundus appearance include:; .Macular pucker (epiretinal membrane) with pseudohole,; •Solar retinopathy,; • Intraretinal cyst (e.g. chronic CME with prominent central; Vitreomacular traction syndrome..
 
 (Stage 1B) in the foveal region. OCT examination reveals a pseudocyst with a vitreous detachment in stage 1 A (Fig. 12.26B), and progression of the pseudocyst with a break in the outer foveal layer in stage 1B.
 
@@ -56,8 +58,6 @@ cyst) and
 
 [p. 288]
 
-288 SECTION III+Diseases of Eye and Ocular Adnexa
-
 **Table 12.3: Hole macular stages in common use (Gass classification) versus IVTS classification system**
 
 ![picture of TABLE 12.3](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p288_table12-3.jpg)
@@ -74,9 +74,9 @@ FTMH: full-thickness macularhole; PVD: prosterior vitreous detachment; VMA: vitr
 
 Investigations
 
-1. Fundus fluorescein angiography reveals early foveal with stage 2 to 4 macular holes.
+1. Fundus fluorescein angiography reveals early foveal hyperfluorescence without leak in the late phase in patients with stage 2 to 4 macular holes.
 
-2. Optical coherence tomography (OCT) (Fig. 12.26) is the gold
+2. Optical coherence tomography (OCT) (Fig. 12.26) is the gold standard investigation and useful for:
 
 - Differentiating true holes from the lamellar holes and cysts,
 
@@ -104,6 +104,10 @@ Complications of surgery include:
 
 Retinal degenerations are acquired disorders of retina characterized by degenerative changes. These can be classified as below:
 
+- Peripheral retinal degenerations, and
+
+- Macular degenerations, e.g.
+
 - Age-related degeneration (See page 284), and
 
 - Myopic macular degeneration (See page 39).
@@ -130,13 +134,13 @@ Typical lesion is spindle-shaped, located between the ora serrata and the equato
 
 4. White-with-pressure and white-without pressure. These are not uncommonly associated with retinal detachment.
 
-- Peripheral retinal degenerations, and
+![FIGURE 12.27](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p288_fig12-27.jpg)
 
-- Macular degenerations, e.g.
+**Fig. 12.27 Peripheral retinal degenerations: A, Lattice degeneration:**
 
-**Fig. 12.27 Peripheral retinal degenerations: A, Lattice degeneration: B, Snail track degeneration; C, Acquired retinoschisis; D, White-with-pressure; E, Focal pigment clumps; F, Diffuse chorioretinal degeneration; G, Peripheral cystoid degeneration**
+Labels in the figure: B; G; C; E.
 
-Labels in the figure: hyperfluorescence without leak in the late phase in patients; standard investigation and useful for:; B; G; C; E.
+B, Snail track degeneration; C, Acquired retinoschisis; D, White-with-pressure; E, Focal pigment clumps; F, Diffuse chorioretinal degeneration; G, Peripheral cystoid degeneration
 
 [p. 289]
 
@@ -184,15 +188,15 @@ A. Predisposing factors include:
 
 1. Age. The condition is most common in 40-60 years.
 
-However, age is no bar.
-
 2. Sex. More common in males (M:F-3:2).
 
-3. Myopia. About 40% cases of rhegmatogenous retinal detachment are myopic.
+3. Myopia. About 40% cases of rhegmatogenous retinal
 
-4. Aphakia and pseudophakia. The condition is more common in aphakes and pseudophake than phakes.
+4. Aphakia and pseudophakia. The condition is more
 
-5. Retinal degenerations predisposed to retinal detachment are as follows:
+5. Retinal degenerations predisposed to retinal detachment
+
+- Lattice degeneration,
 
 Focal pigment clumps.
 
@@ -210,29 +214,27 @@ degeneration). Floaters may be perceived as cobwebs. Weiss ring (due to PVD at d
 
 of retina at the site of vitreoretinal adhesions by the vitreous movements).
 
-is noticed by the patient in early stage which progresses to a
+is noticed by the patient in early stage which progresses to a posterior vitreous
 
-Senile acute posterior vitreous
-
-The degenerated fluid vitreous seeps through the retinal break
-
-- Lattice degeneration,
+![FIGURE 12.28](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p289_fig12-28.jpg)
 
 **Fig. 12.28 Flowchart depicting pathogenesis of rhegmatogenous retinal detachment**
 
-Labels in the figure: ⚫ ,; ⚫White-with-pressure and white-without-or occult pressure,; Acquired or degenerative retinoschisis, and; •; 6. Trauma. It may also act as a predisposing factor.; 7. Senile posterior vitreous detachment (PVD). It is associated; B. Pathogenesis; Pathogenesis of rhegmatogenous retinal detachment (RRD); summarized in Fig. 12.28 involves following steps:; ⚫Dynamic vitreoretinal traction is induced by rapid eye; •Retinal breaks responsible for RRD are caused by the; •Subretinal fluid (SRF) accumulation. Once the retinal; • Final shape and position of RD is determined by location of; Clinical features; Symptoms; Prodromal (premonitary) symptoms include:; ⚫Dark spots (floaters) in front of the eye (due to rapid vitreous; •Photopsia, i.e. sensation of flashes of light (due to irritation; Symptoms of detached retina are as follows:; 1. Localised relative loss in the field of vision (of detached retina); detachment; (acute PVD); Predisposing; retinal; degenerations; Dynamic vitreoretinal traction; Retinal break; Aphakia; (Endodonesis); Trauma; and collects as subretinal fluid (SRF) between the sensory; retina and pigmentary epithelium.; Rhegmatogenous retinal detachment.
+Labels in the figure: •; However, age is no bar.; detachment are myopic.; common in aphakes and pseudophake than phakes.; are as follows:; ⚫ ,; ⚫White-with-pressure and white-without-or occult pressure,; Acquired or degenerative retinoschisis, and; 6. Trauma. It may also act as a predisposing factor.; 7. Senile posterior vitreous detachment (PVD). It is associated; B. Pathogenesis; Pathogenesis of rhegmatogenous retinal detachment (RRD); summarized in Fig. 12.28 involves following steps:; ⚫Dynamic vitreoretinal traction is induced by rapid eye; •Retinal breaks responsible for RRD are caused by the; •Subretinal fluid (SRF) accumulation. Once the retinal; • Final shape and position of RD is determined by location of; Clinical features; Symptoms; Prodromal (premonitary) symptoms include:; ⚫Dark spots (floaters) in front of the eye (due to rapid vitreous; •Photopsia, i.e. sensation of flashes of light (due to irritation; Symptoms of detached retina are as follows:; 1. Localised relative loss in the field of vision (of detached retina); Senile acute; Aphakia; detachment; (Endodonesis); (acute PVD); Dynamic vitreoretinal traction; Predisposing; Trauma; retinal; Retinal break; degenerations; The degenerated fluid vitreous seeps through the retinal break; and collects as subretinal fluid (SRF) between the sensory; retina and pigmentary epithelium.; Rhegmatogenous retinal detachment.
 
 [p. 290]
 
-**Fig. 12.29 Retinal detachment associated with: A, Horse-shoe tear; B, Round retinal hole; C, Anterior dialysis**
+![FIGURE 12.29](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p290_fig12-29.jpg)
+
+**Fig. 12.29 Retinal detachment associated with: A, Horse-shoe tear; B, Round retinal hole; C, Anterior dialysis total loss when peripheral detachment proceeds gradually towards the macular area.**
 
 Labels in the figure: A B; C.
-
-total loss when peripheral detachment proceeds gradually towards the macular area.
 
 2. Sudden appearance of a dark cloud or veil in front of the eye is complained by the patients when the detachment extends posterior to equator.
 
 3. Sudden painless loss of vision occurs when the detachment is large and central.
+
+### Signs
 
 Signs are elicited on following examinations:
 
@@ -246,7 +248,7 @@ Signs are elicited on following examinations:
 
 5. Ophthalmoscopy should be carried out both direct and indirect techniques. Retinal detachment, is best examined by indirect ophthalmoscopy using scleral indentation (to enhance visualization of the peripheral retina anterior to equator). Ophthalmoscopic features of retinal detachment (Fig. 12.29): Freshly-detached retina gives grey reflex instead of normal pink reflex and is raised anteriorly (convex configuration).
 
-It is thrown into folds, which oscillate with the movements of the eye.
+of the eye.
 
 - Folds of detached retina may be small or may assume the shape of balloons in large bullous retinal detachment.
 
@@ -268,8 +270,6 @@ Retinal tears may be of following types:
 
 Associated retinal degenerations, pigmentation and haemorrhages may be discovered.
 
-### Signs
-
 Vitreous pigments may be seen in the anterior vitreous (tobacco dusting or Shaffer sign), with posterior vitreous detachment. Old retinal detachment is characterized by retinal thinning (due to atrophy), formation of subretinal demarcation line (high water marks) due to proliferation of RPE cells at the junction of flat detachment and formation of secondary intraretinal cysts (in very old RD).
 
 6. Visual field charting reveals scotomas corresponding to the area of detached retina, which are relative to begin with but become absolute in long-standing cases.
@@ -290,13 +290,19 @@ Complicated cataract,
 
 - 
 
+![FIGURE 12.30](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p290_fig12-30.jpg)
+
 **Fig. 12.30 B-scan ultrasonography showing total retinal detachment**
 
-Labels in the figure: subnormal or absent..
+Labels in the figure: It is thrown into folds, which oscillate with the movements; subnormal or absent..
 
 [p. 291]
 
+![FIGURE 12.31](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p291_fig12-31.jpg)
+
 **Fig. 12.31 OCT scan showing retinal detachment**
+
+- Uveitis, and
 
 Phthisis bulbi.
 
@@ -307,8 +313,6 @@ Table 12.4 summarizes differentiating features of rhegmatogenous retinal detachm
 Basic principles and steps of RD surgery are:
 
 - Sealing of retinal breaks,
-
-- Uveitis, and
 
 - Reducing the vitreous traction on the retina, and
 
@@ -348,9 +352,9 @@ Surgical procedures, commonly used are:
 | Signs of long standing RD: Retinal thinning and subretinal demarcation lines | Present in old RD | Absent | Absent |
 | Proliferative vitreoretinopathy | Common complication of old RD | May be present | Absent |
 
-Cryo
-
 Tip temperature -70°C
+
+Cryo
 
 (freezing the tissue on contact)
 
@@ -362,6 +366,8 @@ vision with indirect ophthalmoscopy
 
 [p. 292]
 
+![FIGURE 12.33](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p292_fig12-33.jpg)
+
 **Fig. 12.33 Diagram depicting scleral buckling and subretinal fluid (SRF) drainage**
 
 3. Pars plana vitrectomy, endolaser photocoagulation and internal tamponade. This procedure is indicated in:
@@ -370,7 +376,7 @@ vision with indirect ophthalmoscopy
 
 - Bullous retinal detachment (RD)
 
-- Failed cases with pneumatic retinopexy and scleral
+- Failed cases with pneumatic retinopexy and scleral buckling
 
 . All tractional RDs.
 
@@ -388,11 +394,11 @@ Main steps of vitreo-retinal (VR) surgery
 
 - To tamponade the retina internally either silicone oil is left inside or is exchanged with some long- acting gas (gas-silicone oil exchange). Gases commonly used to tamponade the retina are sulphur hexafluoride (SF) or perfluoropropane (C, F) (See page 254). Silicon oil injection in vitreous cavity offers the advantages of faster visual rehabilitation, but needs to be removed after 8-12 weeks, otherwise it may cause secondary glaucoma, cataract, etc.
 
-Prognosis
-
-### Prophylaxis
+### Prognosis
 
 Anatomical results of surgery are very good, i.e. attachments of retina is achieved in most cases. However, visual results depend on the pre-operative status of the macula. If the macula has been detached, recovery of central vision is usually incomplete. Thus, surgery should be performed urgently if the macula is still not detached. Once the macula is detached, delay in surgery for up to 1 week does not adversely influence visual outcome.
+
+### Prophylaxis
 
 Occurrence of primary retinal detachment can be prevented by timely application of laser photocoagulation or cryotherapy in the areas of retinal breaks and/or predisposing lesions like lattice degeneration. Cryotherapy increases the risk of epiretinal membrane formation and better avoided. So, Argon lase photocoagulation is preferred with 200 micron spot size burs surrounding the lesion in two rows.
 

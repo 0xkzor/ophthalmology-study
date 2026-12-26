@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 2 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 2 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## INFLAMMATIONS OF CORNEA
 
@@ -58,7 +58,9 @@ B. Non-ulcerative keratitis
 
 - Superficial punctate keratitis (SPK)
 
-2. Deep keratitis a. Non-suppurative
+2. Deep keratitis
+
+a. Non-suppurative
 
 - Interstitial keratitis
 
@@ -66,7 +68,9 @@ B. Non-ulcerative keratitis
 
 - Keratitis profunda
 
-- Sclerosing keratitis b. Suppurative deep keratitis
+- Sclerosing keratitis
+
+b. Suppurative deep keratitis
 
 - Central corneal abscess
 
@@ -100,31 +104,25 @@ Phlyctenular keratitis
 
 2. Trophic keratitis
 
-### Exposure keratitis
+Exposure keratitis
+
+- 
 
 Neurotrophic keratopathy
+
+- 
 
 - Keratomalacia
 
 - Atheromatous ulcer
 
-- 
-
-- 
-
-Labels in a figure: broad limbus superiorly.
-
-Labels in a figure: been reported to occur congenitally in isolation and also
-
-Labels in a figure: in association with Lowe's syndrome, Axenfeld's anomaly,
-
 [p. 97]
 
-3. Keratitis associated with diseases of skin and mucous
+3. Keratitis associated with diseases of skin and mucous membrane.
 
-4. Keratitis associated with systemic collagen vascular
+4. Keratitis associated with systemic collagen vascular disorders.
 
-5. Traumatic keratitis which may be due to mechanical
+5. Traumatic keratitis which may be due to mechanical trauma, chemical trauma, thermal burns, radiations.
 
 6. Idiopathic keratitis, e.g.
 
@@ -252,12 +250,6 @@ Most common bacteria associated with corneal ulceration include:
 
 - In contact lens wearers-Pseudomonas.
 
-Labels in a figure: membrane.
-
-Labels in a figure: disorders.
-
-Labels in a figure: trauma, chemical trauma, thermal burns, radiations.
-
 Labels in a figure: .
 
 [p. 98]
@@ -288,7 +280,7 @@ Stage of active ulceration,
 
 - Spread fast to involve the whole cornea as sloughing corneal ulcer.
 
-The salient pathological features of these are described below:
+below:
 
 A. Pathology of localised corneal ulcer
 
@@ -302,9 +294,13 @@ During this stage of active progressive ulceration, there occurs:
 
 - Vascular congestion of the iris and ciliary body and some degree of iritis due to absorption of toxins from the ulcer. Exudation into the anterior chamber from the vessels of iris and ciliary body may lead to formation of hypopyon.
 
-**Fig. 6.2 Pathology of corneal ulcer: A, Stage of progressive infiltration; B, Stage of active ulceration; C, Stage of regression; D, Stage of cicatrization**
+![FIGURE 6.2](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p098_fig6-2.jpg)
 
-Labels in the figure: A; B; C.
+**Fig. 6.2 Pathology of corneal ulcer: A, Stage of progressive infiltration;**
+
+Labels in the figure: The salient pathological features of these are described; A; B; C; The degree of scarring from healing varies. If the ulcer is.
+
+B, Stage of active ulceration; C, Stage of regression; D, Stage of cicatrization
 
 - Ulceration may further progress by lateral extension resulting in diffuse superficial ulceration or it may progress by deeper penetration of the infection leading to Descemetocele formation and possible corneal perforation. When the offending organism is highly virulent and/or host defence mechanism is jeopardised there occurs deeper penetration during stage of active ulceration.
 
@@ -312,13 +308,15 @@ Labels in the figure: A; B; C.
 
 4. Stage of cicatrization (Fig. 6.2D). In this stage, healing continues by progressive epithelization which forms a permanent covering. Beneath the epithelium, fibrous tissue is laid down partly by the corneal fibroblasts and partly by the endothelial cells of the new vessels. The stroma thus thickens and fills in under the epithelium, pushing the epithelial surface anteriorly.
 
-The degree of scarring from healing varies. If the ulcer is very superficial and involves epithelium only, it heals without leaving any opacity behind. When ulcer involves Bowman's membrane and few superficial stromal lamellae, the resultant
+very superficial and involves epithelium only, it heals without leaving any opacity behind. When ulcer involves Bowman's membrane and few superficial stromal lamellae, the resultant
 
 [p. 99]
 
+![FIGURE 6.3](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p099_fig6-3.jpg)
+
 **Fig. 6.3 Descemetocele: A, Diagrammatic depiction; B, Clinical photograph**
 
-Labels in the figure: In general, following symptoms and signs may be present:; effects of lids and chemical effects of toxins on the exposed; nerve endings.; stimulation of nerve endings..
+Labels in the figure: In general, following symptoms and signs may be present:.
 
 scar is called a 'nebula. Macula and leucoma result after healing of ulcers involving up to one-third and more than that of corneal stroma, respectively.
 
@@ -330,8 +328,10 @@ C. Pathology of sloughing corneal ulcer and formation of anterior staphyloma
 
 When the infecting agent is highly virulent and/or body resistance is very low, the whole cornea sloughs with the exception of a narrow rim at the margin and total prolapse of iris occurs. The iris becomes inflamed and exudates block the pupil and cover the iris surface; thus a false cornea is formed. Ultimately, these exudates organize and form a thin fibrous layer over which the conjunctival or corneal epithelium
 
+![FIGURE 6.4](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p099_fig6-4.jpg)
+
 **Fig. 6.4 Perforated corneal ulcer with prolapse of iris: A, Diagrammatic depiction; B, Clinical photograph**
 
-Labels in the figure: O; A; A; B; B.
+Labels in the figure: A; B; O; A; B.
 
 rapidly grows and thus a pseudocornea is formed. Since, the pseudocornea is thin and cannot withstand the intraocular pressure, so it usually bulges forward along with the plastered iris tissue. This ectatic cicatrix is called anterior staphyloma which, depending upon its extent, may be either partial or total. The bands of scar tissue on the staphyloma vary in breadth and thickness, producing a lobulated surface often blackened with iris tissue which resembles a bunch of black grapes (hence the name staphyloma).

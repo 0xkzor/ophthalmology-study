@@ -6,11 +6,7 @@
 
 ### Pupillary light reflex
 
-When light is shone in one eye, both the pupils constrict. Constriction of the pupil to which light is shone is called direct light reflex and that of the other pupil is called consensual (indirect) light reflex. Light reflex is initiated by rods and cones.
-
-Ciliary ganglion
-
-Pathway of light reflex include (Fig. 13.7):
+When light is shone in one eye, both the pupils constrict. Constriction of the pupil to which light is shone is called direct light reflex and that of the other pupil is called consensual (indirect) light reflex. Light reflex is initiated by rods and cones. Pathway of light reflex include (Fig. 13.7):
 
 Optic nerve is afferent and oculomotor nerve is efferent for pupillary light reflex.
 
@@ -18,9 +14,11 @@ Central grey matter
 
 Lateral geniculate
 
+![FIGURE 13.7](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p307_fig13-7.jpg)
+
 **Fig. 13.7 Pathway of pupillary light reflex**
 
-Labels in the figure: characterized by denial of blindness by the patients; suffering from cortical blindness.; dissociation (SKD), i.e., the ability to perceive kinetic; targets within the defective visual field in which static; targets are not seen. In other words, it is typical that; patients with damaged occipital lobes can still appreciate; motion in the blind field.; Third nerve; Optic tract; Aqueduct; Edinger-; Westphal; nucleus; body; Pretectal; nucleus; Posterior; commissure; parasympathetic fibres from the Edinger-Westphal (E-W); nucleus project via the oculomotor nerve to the ciliary; ganglion and then through short ciliary nerves to the; sphincter papillae muscle to cause papillary constriction..
+Labels in the figure: Ciliary ganglion; Third nerve; Optic tract; Edinger-; Westphal; nucleus; Aqueduct; Pretectal; nucleus; body; Posterior; commissure.
 
 1. Afferent fibres extend from retina to the pretectal nucleus in the midbrain. These travel along the optic nerve to the optic chiasma where fibres from the nasal retina decussate and travel along the opposite optic tract to terminate in the contralateral pretectal nucleus. While the fibres from the temporal retina remain uncrossed and travel along the optic tract of the same side to terminate in the ipsilateral pretectal nucleus.
 
@@ -44,13 +42,19 @@ Pathway of near reflex (Fig. 13.8, also see Fig. 4.15)
 
 3. Efferent pathway of the three components of near reflex is as below:
 
-i. Efferent pathway for pupillary constriction. Efferent
+i. Efferent pathway for pupillary constriction. Efferent parasympathetic fibres from the Edinger-Westphal (E-W) nucleus project via the oculomotor nerve to the ciliary ganglion and then through short ciliary nerves to the sphincter papillae muscle to cause papillary constriction.
 
 [p. 308]
 
-**Fig. 13.8 Pathway ii. Efferent pathway for lens accommodation (changes in the lens). Efferent parasympathetic fibres from E-W nucleus project via the oculomotor nerves to the ciliary ganglion and then via short ciliary nerves to the ciliary muscles to cause their contraction. Contraction of circular fibers of the ciliary muscles leads to shortening of ciliary ring along with slackening of ciliary zonules leading to increase in curvature and central thickening of crystalline lens (See Fig. 4.14). iii. Efferent pathway for convergence begins from the medial rectus subnuclei of the oculomotor nuclear complex and projects via both the oculomotor nerves to the medial recti muscles through the supplying branch.**
+![FIGURE 13.8](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p308_fig13-8.jpg)
 
-Labels in the figure: Accessory; ganglion; Medial rectus; Third nerve; Ciliary ganglion; Optic nerve; Chiasma; Optic tract; Mesencephalic nucleus of V nerve:; Convergence centre-; Occipitomesencephalic tract; Edinger-Westphal nucleus; Nucleus for medial rectus; Aqueduct; Lateral geniculate body; Optic radiation; Pontine centre; Parastriate area (19); Striate cortex (17); Afferent pathway of near reflex; Efferent pathway of convergence; Efferent pathway of pupillary constriction; Efferent pathway of accommodation.
+**Fig. 13.8 Pathway**
+
+Labels in the figure: Accessory; ganglion; Medial rectus; Third nerve; Mesencephalic nucleus of V nerve:; Convergence centre-; Occipitomesencephalic tract; Afferent pathway of near reflex; Ciliary ganglion; Optic nerve; Chiasma; Optic tract; Edinger-Westphal nucleus; Nucleus for medial rectus; Aqueduct; Lateral geniculate body; Optic radiation; Pontine centre; Parastriate area (19); Striate cortex (17); Efferent pathway of convergence; Efferent pathway of pupillary constriction; Efferent pathway of accommodation.
+
+ii. Efferent pathway for lens accommodation (changes in the lens). Efferent parasympathetic fibres from E-W nucleus project via the oculomotor nerves to the ciliary ganglion and then via short ciliary nerves to the ciliary muscles to cause their contraction. Contraction of circular fibers of the ciliary muscles leads to shortening of ciliary ring along with slackening of ciliary zonules leading to increase in curvature and central thickening of crystalline lens (See Fig. 4.14).
+
+iii. Efferent pathway for convergence begins from the medial rectus subnuclei of the oculomotor nuclear complex and projects via both the oculomotor nerves to the medial recti muscles through the supplying branch.
 
 ### Psychosensory reflex
 
@@ -68,9 +72,7 @@ A. Afferent defects
 
 2. Wernicke's hemianopic pupil. It indicates lesion of the optic tract. In this condition, light reflex (ipsilateral direct and contralateral consensual) is absent when light is thrown on the temporal half of the retina of the affected side and nasal half of the opposite side; while it is present when the light is thrown on the nasal half of the affected side and temporal half of the opposite side.
 
-3. Marcus Gunn pupil. It is the paradoxical response of a pupil to light in the presence of a relative afferent pathway defect
-
-## (RAPD).
+3. Marcus Gunn pupil. It is the paradoxical response of a pupil to light in the presence of a relative afferent pathway defect (RAPD).
 
 Causes of Marcus Gunn pupil include incomplete optic nerve lesions, e.g. optic neuritis and severe retinal diseases, e.g. CRAO, CRVO and retinal detachment.
 
@@ -80,15 +82,17 @@ Note. Marcus Gunn pupil is the earliest indication of optic nerve disease even i
 
 [p. 309]
 
+![FIGURE 13.9](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p309_fig13-9.jpg)
+
 **Fig. 13.9 Total afferent pupillary defect (TAPD); A, At presentation,**
 
-Labels in the figure: A; B; C; R; Isocoria; L; (Equal pupil size in both eyes); R L; Light on normal eye (LE); Both pupils constrict; R L; Light on abnormal eye (RE); the normal side (i.e. left eye) indicates efferent pathway defect; (sphincter paralysis). Near reflex is also absent on the affected; side. Its causes include: effect of parasympatholytic drugs (e.g.; atropine, homatropine), internal ophthalmoplegia, and third; nerve paralysis.; 2. Argyll Robertson pupil (ARP) or Prostitute's pupil. Here the; both pupils are slightly irregular and small in size and reaction; to near reflex is present but light reflex (both direct and; consensual) is absent, i.e. there is light near dissociation (to; remember, the acronym ARP may stand for 'accommodation; reflex present'). Both pupils are involved and dilate poorly; with mydriatics. It is caused by a lesion (usually neurosyphilis,; tabes dorsalis) in the region of periaqueductal tectal region; tectum.; 3. Adie's tonic pupil. The affected pupil is tonically dilated; (anisocoria). In this condition, reaction to light is absent and; to near reflex is very slow and tonic.; Caused by post-ganglionic parasympathetic pupillomotor; damage as in HZV ganglionitis, orbital trauma, neuropathic,; diabetes, aneurysm. It is usually unilateral:; • Associated with absent knee jerk; • Occurs more often in young women; •Adie's pupil constricts with weak pilocarpine (0.125%).
+Labels in the figure: L; R; Isocoria; A; (Equal pupil size in both eyes); R L; Light on normal eye (LE); tectum.; B; Both pupils constrict; R L; Light on abnormal eye (RE); C; the normal side (i.e. left eye) indicates efferent pathway defect; (sphincter paralysis). Near reflex is also absent on the affected; side. Its causes include: effect of parasympatholytic drugs (e.g.; atropine, homatropine), internal ophthalmoplegia, and third; nerve paralysis.; 2. Argyll Robertson pupil (ARP) or Prostitute's pupil. Here the; both pupils are slightly irregular and small in size and reaction; to near reflex is present but light reflex (both direct and; consensual) is absent, i.e. there is light near dissociation (to; remember, the acronym ARP may stand for 'accommodation; reflex present'). Both pupils are involved and dilate poorly; with mydriatics. It is caused by a lesion (usually neurosyphilis,; tabes dorsalis) in the region of periaqueductal tectal region; 3. Adie's tonic pupil. The affected pupil is tonically dilated; (anisocoria). In this condition, reaction to light is absent and; to near reflex is very slow and tonic.; Caused by post-ganglionic parasympathetic pupillomotor; damage as in HZV ganglionitis, orbital trauma, neuropathic,; diabetes, aneurysm. It is usually unilateral:; • Associated with absent knee jerk; • Occurs more often in young women; •Adie's pupil constricts with weak pilocarpine (0.125%).
 
 equal pupil size in both eyes (isocoria); B, Both pupils constrict with light on normal eye (LE); and C, Both pupils do not constrict with light on abnormal eye (RE)
 
 **Fig. 13.10 Relative afferent pupillary defect (RAPD): A, At**
 
-Labels in the figure: A; B; C; R; Isocoria; (Equal pupil size in both eyes); R; Light on normal eye (LE); ↓; Both pupils constrict; Ro; Light on abnormal eye (RE); Normal size of pupil varies between 3 to 4 mm depending; upon the room illumination. Difference between the size of; two pupils is called anisocoria.; Causes; Anisocoria may be physiological or pathological.; Physiological anisocoria is usually minimal, both pupils react; well to light and there is no dilation lag..
+Labels in the figure: R; Causes; Isocoria; A; (Equal pupil size in both eyes); R; Light on normal eye (LE); ↓; B; Both pupils constrict; Ro; Light on abnormal eye (RE); C; Normal size of pupil varies between 3 to 4 mm depending; upon the room illumination. Difference between the size of; two pupils is called anisocoria.; Anisocoria may be physiological or pathological.; Physiological anisocoria is usually minimal, both pupils react; well to light and there is no dilation lag..
 
 presentation, equal pupil size in both eyes (Isocorea); B, Both pupils constrict with light on normal eye (LE); and C, Both pupils dilate
 
@@ -96,7 +100,9 @@ presentation, equal pupil size in both eyes (Isocorea); B, Both pupils constrict
 
 B. Efferent defects
 
-1. Efferent pathway defect. Absence of both direct and consensual light reflex on the affected side (say right eye)
+1. Efferent pathway defect. Absence of both direct and size.
+
+consensual light reflex on the affected side (say right eye)
 
 and presence of both direct and consensual light reflex on drops, while normal pupil does not, because the denervated iris sphincter is supersensitive to topical parasympathomimetics.
 
@@ -118,13 +124,11 @@ Evaluation of anisocoria
 
 Anisocoria greater in dim illumination is suggestive of sympathetic palsy (i.e. Horner's syndrome) and the larger pupil is normal. Physiological anisocoria also sometimes behaves in this manner.
 
-2. Pupillary light reflex should be tested after noting the pupil size.
+2. Pupillary light reflex should be tested after noting the pupil
 
 - Poor light reaction indicates defect in parasympathetic system (3rd nerve palsy, tonic pupil, anticholinergic drugs).
 
 [p. 310]
-
-310 SECTION III+Diseases of Eye and Ocular Adnexa
 
 - Normal light reaction (constriction) followed by dilation lag indicates Horner's syndrome (in physiological anisocoria there is no dilation lag).
 
@@ -182,8 +186,6 @@ Etiology
 
 4. Infectious optic neuritis may be sinus related (with acute ethmoiditis) or associated with cat scratch fever, syphilis (during primary or secondary stage), tuberculosis, Lyme disease and cryptococcal meningitis in patients with AIDS.
 
-B-hemolytic streptococcal infection, brucellosis, typhoid fever, meningococcal infection, Whipple's disease.
-
 5. Autoimmune disorders associated with optic neuritis include sarcoidosis, systemic lupus erythematosus, polyarteritis nodosa, Guillain-Barre syndrome and Wegener's granulomatosis.
 
 6. Miscellaneous. Birdshot retinochoroidopathy, intraocular nematode infection, toxoplasmosis, toxocariasis.
@@ -222,7 +224,15 @@ Visual loss. Monocular sudden, progressive and profound visual loss is the hallm
 
 - Depth perception, particularly for the moving object may be impaired (Pulfrich's phenomenon).
 
-- Pain. Patients may complain of mild dull eyeache. It is more marked in patients with retrobulbar neuritis than with papillitis. Pain is usually aggravated by ocular movements, [p. 311] especially in upward or downward directions due to attachment of some fibres of superior rectus to the dura mater.
+- Pain. Patients may complain of mild dull eyeache. It is more marked in patients with retrobulbar neuritis than with papillitis. Pain is usually aggravated by ocular movements,
+
+Labels in a figure: B-hemolytic streptococcal infection, brucellosis, typhoid
+
+Labels in a figure: fever, meningococcal infection, Whipple's disease.
+
+[p. 311]
+
+especially in upward or downward directions due to attachment of some fibres of superior rectus to the dura mater.
 
 Signs are as follows:
 
@@ -233,12 +243,6 @@ Signs are as follows:
 3. Pupil shows ill-sustained constriction to light. Marcus Gunn pupil which indicates relative afferent pupillary defect (RAPD) is an earliest diagnostic sign. It is detected by the swinging flash light test (See Chapter 24).
 
 4. Ophthalmoscopic features.
-
-Papillitis (Fig. 13.11A) is characterised by hyperaemia of the disc and blurring of the margins. Disc becomes oedematous and physiological cup is obliterated (in papillitis disc oedema rarely exceeds 2-3 D, while in papilloedema it become 3-6 D). Retinal veins are congested and tortuous. Splinter haemorrhages and fine exudates may be seen on the disc. Slit-lamp examination may reveal inflammatory cells in the vitreous.
-
-Neuroretinitis. It is characterized by concomitant inflammation of optic nerve head (papillitis) and inflammation of retinal nerve fibre layer involving macula. Exudates that form around the macula give the appearance of the macular star (Fig. 13.11B).
-
-Retrobulbar neuritis. In majority of the cases fundus appears normal and the condition is typically defined as a disease where neither the ophthalmologist nor the patient sees anything. Occasionally, temporal pallor of the disc may be seen.
 
 5. Visual field defects. The most common field defect in optic neuritis is a relative central or centrocaecal scotoma. Other field defects noted rarely include: paracentral nerve fibre bundle defect, a nerve fibre bundle defect extending up to periphery and a nerve fibre bundle defect involving fixation point and the periphery. The field defects are more marked to red colour than the white.
 
@@ -262,9 +266,11 @@ MRI scan of brain and orbit should preferably be performed in each case presenti
 
 - Optic nerve MRI scan may show gadolinium enhancement, increased signal, and sometimes swelling of the affected nerve.
 
+![FIGURE 13.11](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p311_fig13-11.jpg)
+
 **Fig. 13.11 Fundus photograph showing; A, Papillitis; B, Neuroretinitis**
 
-Labels in the figure: A; B.
+Labels in the figure: Papillitis (Fig. 13.11A) is characterised by hyperaemia; of the disc and blurring of the margins. Disc becomes; oedematous and physiological cup is obliterated (in; papillitis disc oedema rarely exceeds 2-3 D, while; in papilloedema it become 3-6 D). Retinal veins are; congested and tortuous. Splinter haemorrhages and fine; exudates may be seen on the disc. Slit-lamp examination; may reveal inflammatory cells in the vitreous.; Neuroretinitis. It is characterized by concomitant inflam-; mation of optic nerve head (papillitis) and inflammation; of retinal nerve fibre layer involving macula. Exudates; that form around the macula give the appearance of the; macular star (Fig. 13.11B).; Retrobulbar neuritis. In majority of the cases fundus appears; normal and the condition is typically defined as a disease; where neither the ophthalmologist nor the patient sees; anything. Occasionally, temporal pallor of the disc may be; seen.; A; B.
 
 - Brain MRI may show cerebral, brainstem, and/or cerebellar white matter lesions (plaques).
 

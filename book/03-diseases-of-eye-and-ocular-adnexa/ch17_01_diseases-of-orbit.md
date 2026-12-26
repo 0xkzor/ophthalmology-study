@@ -12,27 +12,13 @@
 
 - Bony orbit
 
-- Contents of orbit
-
-- Surgical spaces in orbit
-
 ## PROPTOSIS
-
-- Classification
-
-- Etiology
-
-- Investigations
-
-Enophthalmos
 
 ## DEVELOPMENTAL ANOMALIES OF THE ORBIT ORBITAL INFECTIONS AND INFLAMMATIONS
 
-Classification
+Subject Competencies: The student should be able to
 
-Orbital infections
-
-- Preseptal cellulitis
+OP2.6
 
 ### Non-infective orbital inflammations
 
@@ -61,10 +47,6 @@ Metastatic orbital tumours
 - Orbitotomy
 
 - Exenteration
-
-Subject Competencies: The student should be able to
-
-OP2.6
 
 OP2.4
 
@@ -104,6 +86,24 @@ Labels in a figure: Diseases of Orbit
 
 Labels in a figure: Periorbita and orbital fascia
 
+Labels in a figure: • Contents of orbit
+
+Labels in a figure: • Surgical spaces in orbit
+
+Labels in a figure: • Classification
+
+Labels in a figure: • Etiology
+
+Labels in a figure: • Investigations
+
+Labels in a figure: Enophthalmos
+
+Labels in a figure: Classification
+
+Labels in a figure: Orbital infections
+
+Labels in a figure: •Preseptal cellulitis
+
 Labels in a figure: Orbital cellulitis and intraorbital abscess
 
 Labels in a figure: Orbital mucormycosis
@@ -122,11 +122,15 @@ Labels in a figure: tumours.
 
 [p. 397]
 
+![FIGURE 17.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p397_fig17-1.jpg)
+
 **Fig. 17.1 Schematic coronal section through the orbits and nasal cavity**
 
-Labels in the figure: Crista galli-; Frontal bone; Greater wing of sphenoid-; Zygomatic bone-; Maxillary sinus; Vomer; Maxilla; Cribriform plate; Cavity of orbit; Superior nasal concha; Middle nasal concha; Perpendicular plate; Inferior nasal concha; Palate; -out; located at the junction of medial 1/3rd and lateral 2/3rd of; superior orbital margin transmits the supraorbital nerve and; artery (not vein).; Orbital apex; It (Fig. 17.2) is the posterior end of orbit where the four orbital; walls converge. It has two orifices.; •Superior orbital fissure which transmits a number of nerves,; Structures passing through the upper part of the superior; orbital fissure:; ⚫Lacrimal and frontal nerve (branches of ophthalmic division; •Trochlear nerve (IV nerve); ⚫Superior ophthalmic vein; • Recurrent branch of ophthalmic artery; Structures passing through the middle part of the superior; orbital fissure:; ⚫Oculomotor nerve (III)-superior and inferior divisions; .Abducens (VI) nerve; ⚫Nasociliary nerve (branch of ophthalmic division of; Structures passing through lower part of the superior orbital; fissure:.
+Labels in the figure: Crista galli-; Frontal bone; Greater wing of sphenoid-; Zygomatic bone-; Maxillary sinus; Vomer; Maxilla; Cribriform plate; Cavity of orbit; Superior nasal concha; Middle nasal concha; Perpendicular plate; Inferior nasal concha; Palate; -out; fissure:; located at the junction of medial 1/3rd and lateral 2/3rd of; superior orbital margin transmits the supraorbital nerve and; artery (not vein).; Orbital apex; It (Fig. 17.2) is the posterior end of orbit where the four orbital; walls converge. It has two orifices.; •Superior orbital fissure which transmits a number of nerves,; Structures passing through the upper part of the superior; orbital fissure:; ⚫Lacrimal and frontal nerve (branches of ophthalmic division; •Trochlear nerve (IV nerve); ⚫Superior ophthalmic vein; • Recurrent branch of ophthalmic artery; Structures passing through the middle part of the superior; orbital fissure:; ⚫Oculomotor nerve (III)-superior and inferior divisions; .Abducens (VI) nerve; ⚫Nasociliary nerve (branch of ophthalmic division of; Structures passing through lower part of the superior orbital.
 
 operations and, also accounts for ethmoiditis being the commonest cause of orbital cellulitis.
+
+### Orbital floor
 
 Inferior orbital wall (floor) is triangular in shape and the shortest of the orbital walls. It is formed by three bones, which from anterior to posterior are:
 
@@ -154,7 +158,7 @@ Applied aspects. It covers only posterior half of the eyeball.
 
 Therefore, palpation of the retrobulbar tumours is easier from this side. Because of its advantageous anatomical position, a surgical approach to the orbit by lateral orbitotomy is popular.
 
-### Orbital roof
+Orbital roof
 
 Roof of the orbit is triangular in shape and is formed mainly by the orbital plate of frontal bone, with a small contribution by lesser wing of sphenoid bone posteriorly at the apex of orbit
 
@@ -163,8 +167,6 @@ Applied aspects. Orbital roof separates the orbit from the cranial fossa and a d
 ### Base of the orbit
 
 Base of the orbit is the anterior end which opens in the face and is bounded by thick orbital margins. Supraorbital foramen
-
-Orbital floor
 
 Optic canal which transmits optic nerve and ophthalmic artery, lies between roof and medial wall of orbit. Optic canal is formed by the lesser wing and greater wing of sphenoid.
 
@@ -186,9 +188,11 @@ Inferior orbital fissure. It lies just below the superior orbital fissure as its
 
 [p. 398]
 
+![FIGURE 17.2](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p398_fig17-2.jpg)
+
 **Fig. 17.2 Schematic view of the orbital cavity and orbital rim**
 
-Labels in the figure: Supraorbital notch; Orbital plate of frontal bone; Orbital plate of; greater wing of sphenoid; Lateral orbital tubercle; Lacrimal bone; Ethmoid bone; Superior orbital fissure; Orbital plate of; zygomatic bone; Optic canal; Orbital plate; of maxilla.
+Labels in the figure: Orbital plate of frontal bone; Orbital plate of; greater wing of sphenoid; Lateral orbital tubercle; Superior orbital fissure; Orbital plate of; zygomatic bone; Supraorbital notch; Lacrimal bone; Ethmoid bone; Optic canal; Orbital plate; of maxilla.
 
 ## PERIORBITA AND ORBITAL FASCIA
 
@@ -238,9 +242,13 @@ Proptosis is defined as forward displacement of the eyeball beyond the line join
 
 2 3
 
-**Fig. 17.3 Schematic sections of the orbital cavity to demonstrate surgical spaces of the orbit. Above sagittal section; below coronal sections at levels A, B, C (1. subperiosteal space; 2. peripheral space; 3. central space; 4. Tenon's space; 5. peripheral and central spaces merged with each other at the orbital apex)**
+![FIGURE 17.3](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p399_fig17-3.jpg)
 
-Labels in the figure: 1; A 1 2 B; C; 2 3 B; C 5; A.
+**Fig. 17.3 Schematic sections of the orbital cavity to demonstrate surgical spaces of the orbit. Above sagittal section; below coronal sections at**
+
+Labels in the figure: A 1 2 B; 1; A; 2 3 B; C; C 5; cavernous sinus thrombosis (proptosis is initially unilateral; but ultimately becomes bilateral). Chronic inflammatory; lesions include: pseudotumours, tuberculoma, gumma and; sarcoidosis..
+
+levels A, B, C (1. subperiosteal space; 2. peripheral space; 3. central space; 4. Tenon's space; 5. peripheral and central spaces merged with each other at the orbital apex)
 
 ## CLASSIFICATION
 
@@ -260,15 +268,15 @@ Pulsating proptosis.
 
 Important causes of proptosis in each clinical group are listed here:
 
+A. Causes of unilateral proptosis
+
 1. Congenital conditions. These include: dermoid cyst, congenital cystic eyeball, and orbital teratoma.
 
 2. Traumatic lesions. These are: orbital haemorrhage, retained intraorbital foreign body, traumatic aneurysm and emphysema of the orbit.
 
-3. Inflammatory lesions. Acute inflammations are orbital cellulitis, abscess, thrombophlebitis, panophthalmitis, and cavernous sinus thrombosis (proptosis is initially unilateral but ultimately becomes bilateral). Chronic inflammatory lesions include: pseudotumours, tuberculoma, gumma and sarcoidosis.
+3. Inflammatory lesions. Acute inflammations are orbital cellulitis, abscess, thrombophlebitis, panophthalmitis, and
 
 4. Circulatory disturbances and vascular lesions. These are: angioneurotic oedema, orbital varix and aneurysms.
-
-A. Causes of unilateral proptosis
 
 5. Cysts of orbit. These include: haematic cyst, implantation cyst and parasitic cyst (hydatid cyst and cysticercus cellulosae).
 
@@ -288,11 +296,11 @@ B. Causes of bilateral proptosis
 
 2. Osteopathies: Osteitis deformans, rickets and acromegaly.
 
-3. Inflammatory conditions: Mikulicz's syndrome and late
+3. Inflammatory conditions: Mikulicz's syndrome and late stage of cavernous sinus thrombosis.
 
-4. Endocrinal exophthalmos: It may be thyrotoxic or
+4. Endocrinal exophthalmos: It may be thyrotoxic or thyrotropic.
 
-5. Tumours: These include symmetrical lymphoma or lymphosarcoma, secondaries from neuroblastoma, nephro-
+5. Tumours: These include symmetrical lymphoma or lymphosarcoma, secondaries from neuroblastoma, nephroblastoma, Ewing's sarcoma and leukaemic infiltration.
 
 6. Systemic diseases: Histiocytosis, systemic amyloidosis, xanthomatosis and Wegener's granulomatosis.
 

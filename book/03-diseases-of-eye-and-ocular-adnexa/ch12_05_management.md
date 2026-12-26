@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 12: Diseases of Retina. Part 5 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 12: Diseases of Retina. Part 5 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## MANAGEMENT
 
@@ -18,6 +18,8 @@ To prevent visual loss occurring from diabetic retinopathy a periodic follow-up 
 
 Every 2 months, in PDR with no high-risk characteristics.
 
+B. Investigations in a case of DR
+
 - Urine examination
 
 - Blood sugar estimation
@@ -25,6 +27,8 @@ Every 2 months, in PDR with no high-risk characteristics.
 - Renal function tests: serum creatinine, blood urea, and 24 hour urinary protein
 
 - Lipid profile
+
+- Haemogram
 
 - Glycosylated haemoglobin (HbA1C)
 
@@ -43,6 +47,8 @@ It is of first and foremost importance to stabilize DM metabolically. Not only t
 - Renal function tests. Target level are serum creatinine 1.0 mg%, blood urea 20-40 mg%, and 24-hour urinary protein <200 mg%.
 
 - Control of associated anaemia. Target haemoglobin >10 mg%.
+
+laser.
 
 - Control of associated hypertension. Target blood pressure levels: 130/80 mm Hg.
 
@@ -64,9 +70,7 @@ I. Treatment of NPDR
 
 - Pregnancy.
 
-B. Investigations in a case of DR a. Non-tractional DME
-
-- Haemogram
+a. Non-tractional DME
 
 1. Intravitreal anti-VEGF drugs. Vascular endothelial growth factor (VEGF) plays a pivotal role in the etiopathogenesis of diabetic maculopathy and retinopathy. Anti-VEGFs, e.g. Bevacizumab (1.25 mg) and Ranibizumab (0.5 mg) when given intravitreally in 0.1 mL vehicle lead to improvement in vision in >40% cases and stabilize vision in another >40% cases. These drugs should be preferred over laser therapy particularly in patients with:
 
@@ -80,7 +84,7 @@ B. Investigations in a case of DR a. Non-tractional DME
 
 2. Intravitreal steroids. Intravitreal triamcinolone acetonide (IVTA) (20 mg) is another drug which is effective. It restores inner retinal barrier and has some anti-VEGF effects as well. However, risk of glaucoma, steroid induced cataract, and increased vulnerability to endophthalmitis restrict its use. Hence, anti-VEGFS are preferred over IVTA these days. However, in recalcitrant cases IVTA may be given along with anti-VEGFs. Intravitreal dexamethasone slow release implant (Ozurdex) may be used as alternative to triamcinolone (which needs to be repeated every 2 months). Effect of Ozurdex lasts for about 6 months.
 
-3. Laser therapy. ETDRS had recommended focal laser for focal DME and grid laser for diffuse DME. Laser helps possibly by stimulating the RPE pump mechanism and by inhibiting VEGF release. Before the advert of anti-VEGFs, laser therapy, which only stabilizes the vision, was the mainstay in the treatment of DME. However, with the introduction of anti-VEGF drugs, which also improve vision, the role of laser therapy has become limited. Laser therapy is performed using double frequency YAG laser 532 nm or argon green laser, or diode laser.
+3. Laser therapy. ETDRS had recommended focal laser for focal DME and grid laser for diffuse DME. Laser helps possibly by stimulating the RPE pump mechanism and by inhibiting VEGF release. Before the advert of anti-VEGFs, laser therapy, which only stabilizes the vision, was the mainstay in the treatment of DME. However, with the introduction of anti-VEGF drugs, which also improve vision, the role of laser therapy has become limited. Laser therapy is performed using double frequency YAG laser 532 nm or argon green laser, or diode
 
 Macular photocoagulation. It is of two types:
 
@@ -98,9 +102,11 @@ Labels in a figure: )
 
 [p. 272]
 
+![FIGURE 12.15](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p272_fig12-15.jpg)
+
 **Fig. 12.15 Protocols of laser application in diabetic retinopathy: A, Focal treatment; B, Grid treatment; C, Panretinal photocoagulation**
 
-Labels in the figure: A; B; C.
+Labels in the figure: B; A; C.
 
 only for recalcitrant cases not responding to anti-VEGFs and intravitreal steroids.
 
@@ -110,7 +116,9 @@ b. Tractional DME
 
 Tractional DME with NPDR, treatment of choice is pars plana vitrectomy (PPV) with removal of posterior hyaloid.
 
-III. Treatment of PDR a. PDR without high-risk characteristics (HRCs), i.e. early or mild to moderate PDR
+III. Treatment of PDR
+
+a. PDR without high-risk characteristics (HRCs), i.e. early or mild to moderate PDR
 
 - Metabolic control of DM and associated risk factors
 
@@ -226,21 +234,17 @@ Retinopathy of prematurity (ROP) is a disorder of retina, predominantly occurrin
 
 Etiopathogenesis
 
-Risk Factors
+### Risk Factors
 
-- Stage 5. Total retinal detachment which is always funnel-shaped.
+The stimulus for new vessel formation, and hence ROP, may be precipitated by presence of one or more of the following
 
-The stimulus for new vessel formation, and hence ROP, may be precipitated by presence of one or more of the following risk factors:
+Zone I risk factors:
 
 Primary risk factors are:
 
-### Zones of ROP
-
-The retina is divided into three zones. The centre of the retinal map for ROP is the optic disc not the fovea as in other retinal charts (Fig. 12.17).
-
-### Zone I
-
 Prematurity (gestational age 34 weeks)
+
+.
 
 - Low birth weight (<2000 g)
 
@@ -254,7 +258,7 @@ Similarly, the severity of ROP is inversely proportional to gestational age.
 
 Pathogenesis. In the normal development of retina, the vascularization progresses in-utero from the disc margin (at 16 weeks of gestation), reaches the nasal ora serrata by 32-36 weeks and then up to temporal ora by another 4 weeks after birth, by the effect of VEGF.
 
-In premature birth, the production of VEGF is downregulated and vessel migration is halted. Thus, in premature infants-retina remains incompletely vascularized in the peripheral region. However, with growing age, because of increased metabolic demands, the oxygen regulated vasculo-endothelial growth factors (VEGFS) and non-oxygen regulated insulin like growth factors (IGF-1) are produced in excess resulting in neovascularization and fibrous proliferation progressively resulting in different stages of retinopathy of prematurity described below.
+and vessel migration is halted. Thus, in premature infants-retina remains incompletely vascularized in the peripheral region. However, with growing age, because of increased metabolic demands, the oxygen regulated vasculo-endothelial growth factors (VEGFS) and non-oxygen regulated insulin like growth factors (IGF-1) are produced in excess resulting in neovascularization and fibrous proliferation progressively resulting in different stages of retinopathy of prematurity described below.
 
 ### Clinical features
 
@@ -274,23 +278,31 @@ Stage 2. The line structure of stage 1 acquires a volume to form a ridge with he
 
 - Stage 4b. Subtotal retinal detachment involving the macula occur in this stage.
 
+- Stage 5. Total retinal detachment which is always funnel-shaped.
+
+### Zones of ROP
+
+The retina is divided into three zones. The centre of the retinal map for ROP is the optic disc not the fovea as in other retinal charts (Fig. 12.17).
+
 A circle drawn on the posterior pole, with the optic disc as the centre and twice the distance from the centre of disc to fovea as the radius, constitutes zone I. Any ROP in this zone is usually very severe because of a large peripheral area of avascular retina.
 
 ### Zone II
 
 A circle is drawn with the optic disc as the centre and the distance from the centre of disc to nasal ora serrata as the radius. The area between zone I and this boundary constitutes zone II
 
-.
+Labels in a figure: In premature birth, the production of VEGF is downregulated
 
 [p. 274]
 
+![FIGURE 12.16](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p274_fig12-16.jpg)
+
 **Fig. 12.16 Stages of retinopathy of prematurity (ROP): A, Stage 1-demarcation line; B, Stage 2-demarcation ridge; C, Stage 3-extraretinal neovascularization and proliferation; D, Stage 4b-subtotal retinal detachment involving macula; E, Stage 5-total retinal detachment**
 
-Labels in the figure: B; C; D.
+Labels in the figure: B; D; C.
 
 **Fig. 12.17 Division of retina into zones (I, II, III) and clock hour positions to depict involvement in retinopathy of prematurity.**
 
-Labels in the figure: 10; 12; 11; 1; 9 Zone I; 7; Zone II; Zone III; 5; 2; 3; 6.
+Labels in the figure: 12; 11; 1; 10; 2; 9 Zone I; 3; Zone II; Zone III; 7; 5; 6.
 
 ### Zone III
 
@@ -334,17 +346,9 @@ Indication of screening include:
 
 - Gestational age <34 weeks
 
-- Gestational age between 34 and 36 weeks but with one or more risk factors such as: Cardiorespiratory support,
-
-Prolonged oxygen therapy, Respiratory distress syndrome,
-
-Chronic lung disease, Fetal hemorrhage, Blood transfusion,
-
-Neonatal sepsis, Exchange transfusion, Intraventricular hemorrhage, Apneas, and Poor postnatal weight gain.
+- Gestational age between 34 and 36 weeks but with one
 
 - Infants with an unstable clinical course who are at high risk
-
-(as determined by the neonatologist or pediatrician).
 
 Screening by indirect ophthalmoscopy, should always be done in a neonatal ICU, as low birth weight babies are highly prone to infection:
 

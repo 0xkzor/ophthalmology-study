@@ -2,6 +2,12 @@
 
 ## LID RETRACTION
 
+Normally, the upper eyelid covers 1/6th of the cornea (about 2 mm). Lid retraction is labelled when the lid margin is either at or above the level of superior limbus.
+
+Causes of lid retraction are as below:
+
+1. Congenital. The lid retraction may occur isolated or in association with Duane's retraction syndrome and Down's syndrome.
+
 2. Thyroid eye disease is a very common cause (Fig. 15.46).
 
 3. Mechanical causes of lid retraction are:
@@ -22,11 +28,9 @@ Surgical overcorrection of ptosis, and
 
 - Effect of sympathomimetic eye drops
 
-- 
-
 [p. 378]
 
-### Treatment
+![FIGURE 15.46](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p378_fig15-46.jpg)
 
 **Fig. 15.46 Lid retraction (right more than left) in a patient with thyroid eye disease**
 
@@ -42,6 +46,8 @@ Dermatochalasis refers to presence of age related loose and redundant eyelid ski
 
 Dermatochalasis is caused by an age related loss of elasticity in the connective tissue of anterior lamina of eyelids.
 
+Clinical features
+
 - Dermatochalasis, also known as baggy eyes, and may involve upper or lower eyelids
 
 Characterised by formation of extra fold of loose skin which hangs down over the lid margin
@@ -50,11 +56,17 @@ Often of cosmetic concern, as it gives a tired and dull look. The excess tissue 
 
 - Decreased peripheral vision becomes annoying in some cases due to lateral hooding (Fig. 15.47).
 
+Differential diagnosis includes blepharochalasis (See page 359), lacrimal gland herniation, facial nerve palsy, floppy eyelid syndrome, brow ptosis and mechanical ptosis due to mass effect.
+
+![FIGURE 15.47](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p378_fig15-47.jpg)
+
+**Fig. 15.47 Dermatochalasis with lateral hooding**
+
+### Treatment
+
 Upper eyelid blepharoplasty, which tightens eyelid muscles and tissues, and removes excess fat and skin, is the surgical treatment of choice for dermatochalasis of upper lid.
 
 Lower eyelid blepharoplasty may be performed for fat herniation and excess tissues of the lower eyelids.
-
-Differential diagnosis includes blepharochalasis (See page 359), lacrimal gland herniation, facial nerve palsy, floppy eyelid syndrome, brow ptosis and mechanical ptosis due to mass effect.
 
 ## TUMOURS OF EYELIDS
 
@@ -67,8 +79,6 @@ Classification
 2. Pre-cancerous conditions. These are solar keratosis, carcinoma in situ and xeroderma pigmentosa.
 
 3. Malignant tumours. Commonly observed tumours include squamous cell carcinoma, basal cell carcinoma, malignant melanoma and sebaceous gland adenocarcinoma.
-
-Clinical features
 
 ## BENIGN TUMOURS
 
@@ -84,11 +94,13 @@ ii. Seborrhoeic keratosis (basal cell papilloma), derived from basal cells occur
 
 These are creamy-yellow plaque-like lesions which frequently involve the skin of upper and lower lids near the inner canthus (Fig. 15.48). Xanthelasma occurs more commonly in middle-aged women. Xanthelasma represents lipid deposits in
 
-**Fig. 15.47 Dermatochalasis with lateral hooding**
+![FIGURE 15.48](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p378_fig15-48.jpg)
 
 **Fig. 15.48 Xanthelasma**
 
 [p. 379]
+
+![FIGURE 15.49](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p379_fig15-49.jpg)
 
 **Fig. 15.49 Capillary haemangioma**
 
@@ -118,11 +130,17 @@ ii. Medical treatment includes:
 
 iii. Superficial radiotherapy may also be given for large tumours.
 
-iv. Surgery is rarely necessary, but can be combined in those which are not responding to pharmacological modalities. II. Naevus flammeus (port wine stain). It may occur pari passu or more commonly as a part of Sturge-Weber syndrome. It consists of dilated vascular channels and does not grow or regress like the capillary haemangioma. Unlike capillary hemangioma, Port wine stain does not blanch with pressure and becomes progressively more marked with time along with hypertrophy of soft tissue.
+iv. Surgery is rarely necessary, but can be combined in those which are not responding to pharmacological modalities.
+
+II. Naevus flammeus (port wine stain). It may occur pari passu or more commonly as a part of Sturge-Weber syndrome. It consists of dilated vascular channels and does not grow or regress like the capillary haemangioma. Unlike capillary hemangioma, Port wine stain does not blanch with pressure and becomes progressively more marked with time along with hypertrophy of soft tissue.
 
 III. Cavernous haemangiomas are developmental venous anomaly and usually occur after first decade of life. It consists
 
+![FIGURE 15.50](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p379_fig15-50.jpg)
+
 **Fig. 15.50 Neurofibroma upper eyelid**
+
+Labels in the figure: These are comparatively uncommon tumours that grow.
 
 of large endothelium-lined vascular channels and usually does not show any regression.
 
@@ -142,7 +160,7 @@ Diffuse or plexiform neurofibroma, which is usually associated with orbital invo
 
 Keratoacanthomas occur as nonpigmented protrusions with a keratin filled central crater.
 
-These are comparatively uncommon tumours that grow rapidly for 2 to 6 weeks and then spontaneously involute over a few months.
+rapidly for 2 to 6 weeks and then spontaneously involute over a few months.
 
 - Differential diagnosis need to be made sometimes from the squamous cell carcinoma
 
@@ -163,6 +181,8 @@ II. Acquired naevi Depending upon the depth of involvement acquired naevi are of
 - Compound naevi, are slightly elevated and share features of junctional and dermal naevi.
 
 [p. 380]
+
+![FIGURE 15.51](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p380_fig15-51.jpg)
 
 **Fig. 15.51 Divided naevi of eyelids**
 
@@ -202,9 +222,13 @@ Clinical features. It may present in four forms:
 
 Pigmented basal cell carcinoma.
 
+- 
+
 - Noduloulcerative basal cell carcinoma is the most common presentation. It starts as a small nodule which undergoes central ulceration with pearly rolled margins. The tumour grows by burrowing and destroying the tissues locally like a rodent and hence the name rodent ulcer (Fig. 15.52).
 
 Histological features. The most common pattern is solid basal cell carcinoma in which the dermis is invaded by irregular
+
+![FIGURE 15.52](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p380_fig15-52.jpg)
 
 **Fig. 15.52 Basal cell carcinoma lower eyelid**
 
@@ -242,15 +266,15 @@ Treatment is on the lines of basal cell carcinoma.
 
 It is a rare tumour arising from the Meibomian glands (western literature). However, Indian literature reports the sebaceous
 
-- 
-
 [p. 381]
+
+![FIGURE 15.53](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p381_fig15-53.jpg)
 
 **Fig. 15.53 Squamous cell carcinoma of upper lid**
 
 **Fig. 15.54 Meibomian gland carcinoma lower eyelid**
 
-Labels in the figure: Review Questions.
+Labels in the figure: Review Questions; 1. Draw and label the diagram of cut section of upper eyelid.; 2. Classify blepharitis and describe etiology, clinical features and treatment of bacterial ulcerative blepharitis.; 3. Classify blepharitis and describe etiology, clinical features, and treatment of seborrheic blepharitis.; 4. Briefly write differences between hordeolum externum and hordeolum internum.; 5. Describe etiology, clinical features, and treatment of chalazion.; 6. Enumerate causes, clinical features, and treatment of trichiasis.; 7. Enumerate types of entropion and describe etiology, clinical features, and treatment of cicatricial entropion.; 8. Enumerate types of entropion and describe etiology, clinical features, and treatment of involutional entropion.; 9. Enumerate types of ectropion and describe etiology, clinical features, and treatment of involutional ectropion..
 
 gland carcinoma being the commonest malignancy of eyelid followed by basal cell and squamous cell carcinoma.
 
@@ -261,6 +285,8 @@ Clinical features. It usually presents initially as a nodule
 (Fig. 15.54). Rarely, a diffuse tumour along the lid margin may be mistaken as chronic blepharitis.
 
 Short Answer Questions
+
+![FIGURE 15.55](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p381_fig15-55.jpg)
 
 **Fig. 15.55 Malignant melanoma**
 
@@ -281,24 +307,6 @@ Clinical features. It may present in three forms:
 Metastasis. The tumour spreads locally as well as to distant sites by lymphatics and bloodstream.
 
 Treatment. It is a radio-resistant tumour. Therefore, surgical excision with 5-10 mm margins (confirmed on frozen section) with reconstruction of the lid is the treatment of choice.
-
-1. Draw and label the diagram of cut section of upper eyelid.
-
-2. Classify blepharitis and describe etiology, clinical features and treatment of bacterial ulcerative blepharitis.
-
-3. Classify blepharitis and describe etiology, clinical features, and treatment of seborrheic blepharitis.
-
-4. Briefly write differences between hordeolum externum and hordeolum internum.
-
-5. Describe etiology, clinical features, and treatment of chalazion.
-
-6. Enumerate causes, clinical features, and treatment of trichiasis.
-
-7. Enumerate types of entropion and describe etiology, clinical features, and treatment of cicatricial entropion.
-
-8. Enumerate types of entropion and describe etiology, clinical features, and treatment of involutional entropion.
-
-9. Enumerate types of ectropion and describe etiology, clinical features, and treatment of involutional ectropion.
 
 10. Enumerate types of ectropion and describe etiology, clinical features, and treatment of cicatricial ectropion.
 

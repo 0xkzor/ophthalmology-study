@@ -1,20 +1,22 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 11 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 11 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## YTEAJROTAR
 
+![FIGURE 6.33](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p131_fig6-33.jpg)
+
 **Fig. 6.33 Anterior staphyloma: A, Diagrammatic cross-section; B, Clinical photograph**
 
-Labels in the figure: comeal graft; B; •The whorl-like pattern shows the direction of migration of; corneal epithelial cells. Occasionally, the condition had been; known to cause glare and surface discomfort which responds; to topical lubricants.; .It is also seen in patients with Fabry disease and its; ⚫The condition is generally asymptomatic, harmless and; reversible on stopping the drug.; A.
+Labels in the figure: comeal graft; A; B; .It is also seen in patients with Fabry disease and its; •The whorl-like pattern shows the direction of migration of; corneal epithelial cells. Occasionally, the condition had been; known to cause glare and surface discomfort which responds; to topical lubricants.; ⚫The condition is generally asymptomatic, harmless and; reversible on stopping the drug..
 
 patched after instilling antibiotic and atropine eye ointment.
 
 Epithelium grows over the pigmented area.
 
+carrier state.
+
 ## CORNEAL VERTICILLATA
 
 - This is a whorl-like opacity in the corneal epithelium seen in patients on long-term treatment with medications such as amiodarone, chloroquine, phenothiazines and indomethacin.
-
-carrier state.
 
 [p. 132]
 
@@ -50,9 +52,11 @@ Superficial corneal ulcers,
 
 - Regressive pannus. In it the corneal infiltration logs behind the vessels.
 
+![FIGURE 6.34](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p132_fig6-34.jpg)
+
 **Fig. 6.34 Corneal vascularization: A, Superficial; B, Terminal loop type; C, Brush type; D, Umbel type**
 
-Labels in the figure: D; B; A.
+Labels in the figure: B; D; A.
 
 Based on location, the pannus may be:
 
@@ -120,9 +124,7 @@ ii. Posterior lamellar keratoplasty (PLK), also known as endothelial keratoplast
 
 - Descemet's stripping endothelial keratoplasty (DSEK), done manually.
 
-- Descemet's stripping automated endothelial keratoplasty
-
-## (DSAEK).
+- Descemet's stripping automated endothelial keratoplasty (DSAEK).
 
 - Descemet's membrane endothelial keratoplasty (DMEK).
 
@@ -130,19 +132,9 @@ ii. Posterior lamellar keratoplasty (PLK), also known as endothelial keratoplast
 
 3. Small patch graft (for small defects), which may be full thickness or partial thickness.
 
-### Graft rejection
+### Indications
 
-It refers to the immunological response of the host to the donor corneal tissue. It can occur as early as 2 weeks and up to several years after grafting. Graft rejection is classically believed to be a delayed type of hypersensitivity response. Risk factors include younger age of recipient, previous graft failure, corneal vascularization, larger graft size, donor epithelium and massive blood transfusion.
-
-Clinical presentations include:
-
-- Epithelial rejection characterized by an elevated epithelial rejection line which stains with fluorescein. Kaye dots are white punctate epithelial opacities located anterior to the suture time.
-
-- Subepithelial infiltrates on the donor cornea known as Krachmer spots.
-
-- Stromal rejection is characterized by sudden onset of full thickness stromal haze in a previously clear graft.
-
-Indications
+Indications of penetrating keratoplasty
 
 1. Optical, i.e. to improve vision. Important indications are: corneal opacity, bullous keratopathy (most common), corneal dystrophies, advanced keratoconus.
 
@@ -180,11 +172,21 @@ Complications
 
 2. Late complications. These include graft rejection, recurrence of disease and astigmatism.
 
+### Graft rejection
+
+It refers to the immunological response of the host to the donor corneal tissue. It can occur as early as 2 weeks and up to several years after grafting. Graft rejection is classically believed to be a delayed type of hypersensitivity response. Risk factors include younger age of recipient, previous graft failure, corneal vascularization, larger graft size, donor epithelium and massive blood transfusion.
+
+Clinical presentations include:
+
+- Epithelial rejection characterized by an elevated epithelial rejection line which stains with fluorescein. Kaye dots are white punctate epithelial opacities located anterior to the suture time.
+
+- Subepithelial infiltrates on the donor cornea known as Krachmer spots.
+
+- Stromal rejection is characterized by sudden onset of full thickness stromal haze in a previously clear graft.
+
 - Endothelial rejection (most common and most serious) may present as:
 
-Indications of penetrating keratoplasty
-
-- Khodadoust line demarcating healthy and damaged
+- Khodadoust line demarcating healthy and damaged endothelium.
 
 - Diffuse endothelial rejection with lot of keratic precipitates.
 
@@ -210,13 +212,15 @@ Methods of corneal preservation
 
 - McCarey Kaufman (M-K) medium. It is of pink colour and comprises of: Tissue culture (TC) - 199, 5%, Dextran-40, HEPES buffer (to adjust pH at 7.4), and gentamycin 0.1 mg/mL. Donor corneoscleral rim can be preserved in the M-K medium up to 96 hours. It is the most commonly used method in India and world over. Corneoscleral rim can be excised in-situ from the cadaver or can be prepared in the laboratory from the enucleated eyeball (transported in moist chamber), and is immediately stored in the storage medium.
 
-Labels in a figure: endothelium.
-
 [p. 134]
 
-**Fig. 6.35 Technique of keratoplasty: A, Excision of donor corneal button; B and C, Excision of recipient corneal button; D, Suturing of donor button into recipient's bed; E, Showing pattern of continuous sutures in keratoplasty; F, Clinical photograph of a patient with interrupted sutures in keratoplasty**
+![FIGURE 6.35](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p134_fig6-35.jpg)
 
-Labels in the figure: A; B; C; D; E; F.
+**Fig. 6.35 Technique of keratoplasty: A, Excision of donor corneal button; B and C, Excision of recipient corneal button; D, Suturing of donor**
+
+Labels in the figure: B; A; E; D; C; F.
+
+button into recipient's bed; E, Showing pattern of continuous sutures in keratoplasty; F, Clinical photograph of a patient with interrupted sutures in keratoplasty
 
 **Table 6.1: Grading of donor cornea on slit-lamp biomicroscopic examination**
 
@@ -246,6 +250,10 @@ Organ culture method at 30°C to 37°C is useful for preservation up to 35 days.
 
 ## REFRACTIVE CORNEAL SURGERY
 
+Refractive corneal surgery includes:
+
+- Radial keratotomy (RK),
+
 - Astigmatic keratotomy (AK),
 
 - Photorefractive keratotomy (PRK),
@@ -270,17 +278,15 @@ Indications include:
 
 - Superficial corneal scars,
 
-Refractive corneal surgery includes:
-
-- Radial keratotomy (RK),
-
 - Corneal degenerations, e.g. band-shaped keratopathy, Salzmann's nodular degeneration and oil droplet keratopathy,
 
 [p. 135]
 
+![FIGURE 6.36](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p135_fig6-36.jpg)
+
 **Fig. 6.36 Keratoprosthesis: A, Boston K-Pro type I; B, Alfa Cor; C, Osteo-odonto**
 
-Labels in the figure: A; Review Questions; B.
+Labels in the figure: A; B; Review Questions; 1. Describe briefly pathogenesis of bacterial corneal ulcer.; 2. Write short note on hypopyon corneal ulcer.; 3. Write shortly about management of bacterial corneal ulcer..
 
 Epithelial dystrophies (e.g. Reis-Buckler dystrophy), and
 
@@ -307,81 +313,3 @@ Complications. Faint corneal haze is a usual end result of the PTK. Other compli
 - Induced hypermetropia, and
 
 - Secondary keractesia.
-
-## KERATOPROSTHESIS
-
-Keratoprosthesis refers to an artificial corneal device used in patients unsuitable for keratoplasty.
-
-Prerequisites for keratoprosthesis include bilateral blindness due to corneal diseases (not suitable for keratoplasty) with accurate perception of light, normal electrophysiological tests and absence of gross posterior segment disorders on ultrasonography.
-
-Common indications are:
-
-- Stevens-Johnson syndrome,
-
-. Chemical burns,
-
-- Ocular cicatricial pemphigoid,
-
-- Severe trachoma
-
-- Multiple previous failed corneal grafts.
-
-Types. Keratoprosthesis basically consists of a central optical cylindrical part made of polymethylmethacrylate (PMMA). Based on the surrounding fixation device, the commonly used keratoprosthesis of various designs are as below:
-
-1. Boston keratoprosthesis (Fig. 6.36A), also known as Boston K-Pro, consists of two plates with a cylinder, in one plate.
-
-Short Answer Questions
-
-It takes the shape of a collar stud button when fitted. It is fixed using the donor corneal graft. Boston K-Pro is of two types:
-
-- Boston K-Pro type I is used in patients with an adequate wet ocular surface with good blink reflex. Presently, it is the most commonly used K-Pro.
-
-- Boston K-Pro type II is used in patients with significant conjunctival scarring, dry eye and exposure. It is fitted through the lids.
-
-2. Alfa Cor keratoprosthesis (Fig. 6.36B) consists of an outer porous skirt made up of high water content PHEMA and a transparent central optic made from low water content PHEMA. An interpenetrating polymer network (IPN), which is a junction zone between the skirt and central optic and serves as a permanent bond. It has a refractive power close to that of human cornea. It is used less frequently because it requires a 2-stage procedure and there are problems with the retention as well.
-
-3. Modified Osteo-odonto-keratoprosthesis, i.e. MOOKP (Fig. 6.36C), is fixed with the help of patients own tooth root and alveolar bone. It is also used less frequently because it requires complex surgical procedure to be performed in three stages.
-
-4. Chondro-keratoprosthesis is fixed with patients own cartilage.
-
-5. Onycho-keratoprosthesis is fixed with patient's nails.
-
-6. Stanford keratoprosthesis is a recently introduced device which incorporates the grafting of bio-active factors with a change in the bulk material design.
-
-7. Singh and Worst collar-stud keratoprosthesis is fixed with stainless steel sutures, and is not popular presently.
-
-Complications include:
-
-- Extrusion of prosthesis,
-
-- Intractable glaucoma,
-
-- Retroprosthetic membrane formation,
-
-- Uveitis, and
-
-Retinal detachment.
-
-1. Describe briefly pathogenesis of bacterial corneal ulcer.
-
-2. Write short note on hypopyon corneal ulcer.
-
-3. Write shortly about management of bacterial corneal ulcer.
-
-[p. 136]
-
-4. Write briefly about herpes simplex epithelial keratitis.
-
-5. Write short note on herpes zoster ophthalmicus (HZO).
-
-6. Write short note on neuroparalytic keratitis.
-
-7. Write short note on keratoconus.
-
-Long Answer Questions
-
-1. A 50-year-old male presents with history of trauma with a plant twig followed by moderate pain, watering, defective vision, and whitish discoloration of cornea. Describe the differential diagnosis of the condition.
-
-2. A 60-year-old debilitated sick looking male patient presents with pain and skin vesicles limited to right side of forehead and upper eyelid followed by redness, watering, and defective vision in right eye. Describe etiology, clinical features, and management of the condition.
-
-Labels in a figure: Join for me @mbbsbookstreasury

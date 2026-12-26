@@ -52,7 +52,7 @@ Labels in a figure: ,
 | 8. | Posterior synechiae | Thick and broad based | Thin and tenuous |
 | 9. | Fundus | Nodular lesions | Diffuse involvement |
 
-Investigations include a battery of tests because of its varied etiology. However, an experienced ophthalmologist soon learns to order a few investigations of considerable value, which will differ in individual case depending upon the information gained from thorough clinical work up. A few common investigations required are listed here:
+varied etiology. However, an experienced ophthalmologist soon learns to order a few investigations of considerable value, which will differ in individual case depending upon the information gained from thorough clinical work up. A few common investigations required are listed here:
 
 1. Haematological investigations
 
@@ -98,9 +98,13 @@ X-rays of chest, paranasal sinuses, sacroiliac joints and lumbar spine.
 
 - Lungs and lymph node biopsy for sarcoidosis.
 
+Labels in a figure: Investigations include a battery of tests because of its
+
 [p. 156]
 
 ## ☐ TREATMENT OF IRIDOCYCLITIS
+
+I. Nonspecific treatment
 
 a. Local therapy
 
@@ -136,8 +140,6 @@ Dosage schedules. A wide variety of steroids are available. Usually, treatment i
 
 Daily therapy regime is preferred for marked inflammatory activity for at least 2 weeks.
 
-I. Nonspecific treatment
-
 . In the absence of acute disease, alternate day therapy regime should be chosen.
 
 . Tapering of dose of steroids is done by a week's interval and tapered completely in about 6-8 weeks in both the regimes. Note. Steroids (both topical and systemic) may cause many ocular (e.g. steroid-induced glaucoma and cataract) and systemic side-effects (Dyspepsia, peptic ulceration, mental changes, worsening of diabetes, osteoporosis, Cushingoid state, electrolyte imbalance and reactivation of infections such as tuberculosis). Hence, an eagle's eye watchfulness is required for it.
@@ -160,11 +162,7 @@ c. Physical measures
 
 II. Specific treatment of the cause
 
-Nonspecific treatment described above is very effective and usually controls the uveal inflammation, in most of the cases, but it does not cure the disease, resulting in relapses.
-
-and treat the underlying cause. Unfortunately, in spite of the advanced diagnostic tests, still it is not possible to ascertain the cause in a large number of cases.
-
-Therefore, all possible efforts should be made to find out
+Nonspecific treatment described above is very effective and usually controls the uveal inflammation, in most of the cases, but it does not cure the disease, resulting in relapses. Therefore, all possible efforts should be made to find out and treat the underlying cause. Unfortunately, in spite of the advanced diagnostic tests, still it is not possible to ascertain the cause in a large number of cases.
 
 Specific treatment of cause, e.g.:
 
@@ -179,6 +177,8 @@ When no cause is ascertained. A full course of broad spectrum antibiotics may be
 III. Treatment of complications
 
 1. Inflammatory glaucoma (hypertensive uveitis).
+
+are:
 
 - Drugs to lower intraocular pressure such as 0.5% timolol maleate eye drops twice a day and tablet acetazolamide (250 mg thrice a day) should be added, over and above the usual treatment of iridocyclitis.
 
@@ -208,29 +208,29 @@ Epidemiology
 
 - Gender. Males and females are equally affected.
 
+Etiology
+
 - Idiopathic in about 85% cases. Immunogenic predisposition is reported with a positive correlation with HLA-DR2.
 
 sarcoidosis, Lyme disease and multiple sclerosis.
 
-Symptoms
-
 Clinical features
+
+Symptoms
 
 - Asymptomatic in many cases,
 
-- Floaters of insidious onset is most common presentation, Blurring of vision and decreased vision may occur later, due to opacities in anterior vitreous
+- Floaters of insidious onset is most common presentation, Blurring of vision and decreased vision may occur later, due
 
-- 
+- to opacities in anterior vitreous
 
 - Pain, photophobia redness and posterior synechiae are conspicuously absent.
+
+### Signs
 
 Spillover anterior uveitis and vitritis are hallmark of intermediate uveitis. Signs include:
 
 Anterior segment signs. On cursory examination, eye looks white and quiet. Anterior segment may or may not show signs of minimal activity in the form of:
-
-Etiology
-
-Signs
 
 - Low-grade flare and cells,
 
@@ -240,7 +240,7 @@ Signs
 
 Posterior segment signs pathognomic of intermediate uveitis
 
-- Vitreous cells (+1 to +4), are:
+- Vitreous cells (+1 to +4),
 
 - Anterior vitreous condensation,
 
@@ -297,7 +297,5 @@ Step 3: Cryotherapy or indirect laser photocoagulation should be tried in cases 
 Labels in a figure: ,
 
 [p. 158]
-
-158 SECTION III+Diseases of Eye and Ocular Adnexa
 
 Step 4: Pars-plana vitrectomy is indicated in severe cases and when step 3 measures fail. It helps by removing inflammatory debris, antigenic load and possible traction on macula. Its role in tractional RD is unequivocal.

@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 4: Errors of Refraction, Accommodation and Asthenopia. Part 2 of 7. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 4: Errors of Refraction, Accommodation and Asthenopia. Part 2 of 6. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## PSEUDOPHAKIA
 
@@ -28,13 +28,15 @@ Pupil is blackish in colour but when light is thrown in pupillary area shining r
 
 - Visual status and refraction will vary depending upon the power of IOL implanted as described above.
 
-distance and near vision (in pseudophakia with consecutive refractive error) are required.
+Management of pseudophakia includes:
+
+1. Spectacles for near vision alone (in pseudophakia with emmetropia) or as bifocal/progressive glasses for both distance and near vision (in pseudophakia with consecutive refractive error) are required.
 
 2. LASIK or Advanced surface ablation (ASA) may be required in moderate consecutive refractive error.
 
 3. Intraocular lens (IOL) exchange or piggyback IOL is required when the consecutive refractive error is large.
 
-## MYOPIA
+MYOPIA
 
 Myopia or shortsightedness is a type of refractive error in which parallel rays of light coming from infinity are focused in front of the retina when accommodation is at rest (Fig. 4.4). Thus, in simple words, myopic eye has more converging power (>58.6D).
 
@@ -42,7 +44,7 @@ Myopia or shortsightedness is a type of refractive error in which parallel rays 
 
 Etiologically myopia may be of following types:
 
-1. Axial myopia results from increase in anteroposterior length of the eyeball. It is the commonest form. One mm increase
+1. Axial myopia results from increase in anteroposterior length of the eyeball. It is the commonest form. One mm increase in axial length results in -3D of myopia.
 
 2. Curvatural myopia occurs due to increased curvature of the cornea, lens or both. One mm decrease in radius of
 
@@ -78,13 +80,11 @@ Clinical varieties of myopia
 
 - Fundus examination may show myopic crescent.
 
-Management of pseudophakia includes:
-
-1. Spectacles for near vision alone (in pseudophakia with emmetropia) or as bifocal/progressive glasses for both
+![FIGURE 4.4](../../images/02-optics-and-refraction/ch04_p038_fig4-4.jpg)
 
 **Fig. 4.4 Refraction in a myopic eye**
 
-Labels in the figure: in axial length results in -3D of myopia.; of myopia. curvature of cornea results in -6D.
+Labels in the figure: of myopia. curvature of cornea results in -6D.
 
 [p. 39]
 
@@ -134,9 +134,7 @@ Half shutting of the eyes may be complained the child. The child does so to achi
 
 - A change in psychological outlook of the uncorrected myopic children is very common. Due to poor far vision and normal near vision, the children become introvert, studious and develop little interest in the outdoor activities.
 
-- Sex. More common in women than men.
-
-- Genetic. Inheritance in high myopia may be AD, AR, XLR. Autosomal dominant pathological myopia has been linked to genes 18p11.31 and 12q21.23.
+Signs
 
 - Prominent eyeballs. The myopic eyes typically are large and somewhat prominent.
 
@@ -174,21 +172,25 @@ It is unequivocal that the pathological myopia results from a rapid axial growth
 
 Race. More common in certain races like Chinese, Japanese, Arabs and Jews, uncommon among Negroes, Nubians and Sudanese.
 
+- Sex. More common in women than men.
+
+- Genetic. Inheritance in high myopia may be AD, AR, XLR. Autosomal dominant pathological myopia has been linked to genes 18p11.31 and 12q21.23.
+
 - Sex-linked, recessive inherited disorder status is being given to high myopia (>6D).
 
 Heredity-linked growth of retina is presumed to be determinant in development of myopia. The sclera due to its distensibility follows the retinal growth but the choroid undergoes degeneration due to stretching, which in turn causes degeneration of retina (Fig. 4.5).
 
 2. Role of general growth process, though minor, cannot be denied on the progress of myopia. Lengthening of the posterior segment of the globe commences only during the period of active growth and probably ends with the termination of the active growth. Therefore, the factors (such as nutritional deficiency, debilitating diseases, endocrine
 
-Signs
-
 Labels in a figure: by parents of
 
 [p. 40]
 
+![FIGURE 4.5](../../images/02-optics-and-refraction/ch04_p040_fig4-5.jpg)
+
 **Fig. 4.5 Etiological hypothesis for pathological myopia**
 
-Labels in the figure: SECTION II+Optics and Refraction; Genetic factors; (play major role); General growth process; (plays minor role); More growth of retina; Stretching of sclera; →Increased axial length; → Degeneration of choroid; → Degeneration of retina; → Degeneration of vitreous; Features of pathological; myopia.
+Labels in the figure: General growth process; Genetic factors; (plays minor role); (play major role); More growth of retina; Stretching of sclera; →Increased axial length; → Degeneration of choroid; Features of pathological; myopia; → Degeneration of retina; → Degeneration of vitreous.
 
 disturbances and indifferent general health) which affect the general growth process will also influence the progress of myopia.
 
@@ -212,15 +214,9 @@ Signs
 
 1. Prominent eyeballs. The eyes are often prominent, appearing elongated and even simulating an exophthalmos, especially in unilateral cases. The elongation of the eyeball mainly affects the posterior pole and surrounding area; the part of the eye anterior to the equator may be normal (Fig. 4.6).
 
-**Fig. 4.7 Myopic crescent**
-
-Labels in the figure: Retina; Choroid; Pigment epithelium; Sclera; Choroid Temporal; -myopic; Sclera crescent.
-
 2. Cornea is large.
 
 3. Anterior chamber is deep.
-
-**Fig. 4.6 Elongation of the eyeball posterior to equator in pathological myopia**
 
 4. Pupils are slightly large and react sluggishly to light.
 
@@ -232,11 +228,21 @@ a. Optic disc appears large and pale and at its temporal edge a characteristic m
 
 b. Degenerative changes in retina and choroid are common in progressive myopia (Fig. 4.8). These are characterized by:
 
-- Tessellated/Tigroid fundus—diffuse attenuation of RPE leads
+- Tessellated/Tigroid fundus—diffuse attenuation of RPE leads to visible choroidal vessels.
+
+![FIGURE 4.6](../../images/02-optics-and-refraction/ch04_p040_fig4-6.jpg)
+
+**Fig. 4.6 Elongation of the eyeball posterior to equator in pathological myopia**
+
+![FIGURE 4.7](../../images/02-optics-and-refraction/ch04_p040_fig4-7.jpg)
+
+**Fig. 4.7 Myopic crescent**
+
+Labels in the figure: Choroid Temporal; -myopic; Sclera crescent; Retina; Pigment epithelium; Choroid; Sclera.
+
+![FIGURE 4.8](../../images/02-optics-and-refraction/ch04_p040_fig4-8.jpg)
 
 **Fig. 4.8 Fundus changes in pathological myopia**
-
-to visible choroidal vessels.
 
 - Chorioretinal atrophic patches at the macula with a little heaping up of pigment around them.
 
@@ -299,6 +305,8 @@ Secondary myopia is caused by other eye diseases/factors which are not recognize
 4. Consecutive myopia may occur under following conditions:
 
 - Surgical overcorrection of hypermetropia
+
+- Pseudophakia with overcorrected IOL power
 
 5. Pseudomyopia/artificial myopia/accommodative myopia may occur due to spasm of accommodation.
 

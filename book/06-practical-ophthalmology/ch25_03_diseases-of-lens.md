@@ -2,6 +2,10 @@
 
 ## DISEASES OF LENS
 
+## A CASE OF SENILE CATARACT
+
+### Case Description
+
 Age and sex. It is seen equally in persons of either sex, usually above the age of 45 years (average 50-60 years).
 
 Presenting symptoms. Patient usually presents with a gradual, painless and progressive loss of vision. In the early stages, there may or may not be associated history of coloured haloes, uniocular polyopia, glare and misty vision.
@@ -52,10 +56,6 @@ Retinal function tests,
 
 ### Related Questions
 
-## A CASE OF SENILE CATARACT
-
-### Case Description
-
 What is your diagnosis?
 
 Senile cataract (immature, mature, hypermature or nuclear, depending upon the type of cataract).
@@ -72,11 +72,13 @@ I. Congenital and developmental cataract
 
 II. Acquired cataract
 
-1. Senile cataract
-
-2. Traumatic cataract
+Labels in a figure: Since, there is little hope of saving such an eye, evisceration
 
 Labels in a figure: of a patch of iris atrophy
+
+Labels in a figure: 1. Senile cataract
+
+Labels in a figure: 2. Traumatic cataract
 
 [p. 541]
 
@@ -90,25 +92,17 @@ Labels in a figure: of a patch of iris atrophy
 
 7. Toxic cataract, e.g.
 
-8. Cataract associated with skin diseases (dermatogenic
-
-9. Cataract associated with osseous diseases.
-
 10. Cataract associated with miscellaneous syndromes, e.g.
 
 B. Morphological classification (See Fig. 9.5)
 
 1. Capsular cataract: It involves the capsule and may be:
 
-a. Anterior capsular cataract b. Posterior capsular cataract.
-
 2. Cortical cataract: It involves the cortex of the lens.
 
-3. Nuclear cataract: It involves the nucleus of the crystalline lens.
+3. Nuclear cataract: It involves the nucleus of the crystalline
 
-4. Polar cataract: It involves the capsule and superficial part of the cortex in the polar region and may be:
-
-a. Anterior polar cataract b. Posterior polar cataract.
+4. Polar cataract: It involves the capsule and superficial part
 
 What are the types of senile cataract?
 
@@ -142,11 +136,11 @@ Name the complications which can occur during maturation of cortical cataract.
 
 a. Lens-induced glaucoma, which may be:
 
-1. Phacomorphic glaucoma (secondary narrow-angle glaucoma). It occurs due to intumescent (swollen) lens causing blockage of the angle of anterior chamber and pupil.
+1. Phacomorphic glaucoma (secondary narrow-angle
 
 2. Phacolytic glaucoma (secondary open-angle glaucoma).
 
-It occurs due to blockage of trabecular meshwork by macrophages laden with lens proteins leaked from the Morgagnian hypermature cataract.
+macrophages laden with lens proteins leaked from the Morgagnian hypermature cataract.
 
 treatment of which is hampered by the presence of lens opacities extraction (even with no hope of getting useful vision) in order to obtain a black pupil.
 
@@ -154,7 +148,7 @@ diabetes mellitus, hypertension, obstructive lung disorders and any potential so
 
 1. Retinal function tests
 
-2. Search for local source of infection, i.e. conjunctivitis,
+2. Search for local source of infection, i.e. conjunctivitis, dacryocystitis, blepharitis, etc.
 
 3. Intraocular pressure measurement.
 
@@ -166,11 +160,33 @@ Labels in a figure: c. Copper-induced and iron-induced cataracts (in
 
 Labels in a figure: chalcosis and siderosis respectively).
 
+Labels in a figure: 8. Cataract associated with skin diseases (dermatogenic
+
 Labels in a figure: cataract).
+
+Labels in a figure: 9. Cataract associated with osseous diseases.
 
 Labels in a figure: Dystrophic myotonica
 
 Labels in a figure: - Down's syndrome.
+
+Labels in a figure: a. Anterior capsular cataract
+
+Labels in a figure: b. Posterior capsular cataract.
+
+Labels in a figure: lens.
+
+Labels in a figure: of the cortex in the polar region and may be:
+
+Labels in a figure: a. Anterior polar cataract
+
+Labels in a figure: b. Posterior polar cataract.
+
+Labels in a figure: glaucoma). It occurs due to intumescent (swollen) lens
+
+Labels in a figure: causing blockage of the angle of anterior chamber and pupil.
+
+Labels in a figure: It occurs due to blockage of trabecular meshwork by
 
 Labels in a figure: b. Phacoanaphylaxis
 
@@ -218,8 +234,6 @@ Labels in a figure: 1. General physical and systemic examination to rule out:
 
 Labels in a figure: 2. Ocular examination with special reference to:
 
-Labels in a figure: dacryocystitis, blepharitis, etc.
-
 Labels in a figure: Name the retinal function tests that you would like to
 
 Labels in a figure: carry out before planning cataract surgery?
@@ -260,8 +274,6 @@ Labels in a figure: See pages 610-612.
 
 [p. 542]
 
-542 SECTION VI+Practical Ophthalmology
-
 ## A CASE OF CONGENITAL/DEVELOPMENTAL CATARACT
 
 ### Case Description
@@ -294,9 +306,29 @@ General physical and systemic examination should be carried out thoroughly with 
 
 Ocular examination. Conspicuous sign is leukocoria (white reflex in pupillary area). Make special note of visual acuity (if possible), any associated squint, nystagmus and other congenital anomalies such as microphthalmos, microcornea, aniridia, iris coloboma, and persistent pupillary membrane. Lens should be examined in detail after dilation of the pupil. If possible fundus should be examined to know the status of the posterior segment.
 
-Related Questions
+### Related Questions
+
+Name the types of congenital cataract.
 
 - Cataracta centralis pulverulenta (embryonic nuclear cataract)
+
+- Lamellar (zonular) cataract
+
+- Sutural cataract
+
+- Anterior polar cataract
+
+- Posterior polar cataract
+
+- Coronary cataract
+
+Blue dot punctate cataract
+
+- Total congenital cataract.
+
+Enumerate the etiological factors associated with congenital cataract.
+
+1. Heredity (about 3% cases)
 
 2. Maternal factors, e.g.
 
@@ -324,47 +356,27 @@ What is the differential diagnosis of a white pupillary reflex?
 
 How will you manage a case of congenital cataract?
 
-1. Small stationary lens opacities which do not interfere with
+1. Small stationary lens opacities which do not interfere with vision can safely be ignored.
 
-2. Incomplete central stationary cataracts may be treated
+2. Incomplete central stationary cataracts may be treated by optical iridectomy or use of mydriatics to improve the vision considerably.
 
-3. Complete cataracts should be removed surgically as early
+3. Complete cataracts should be removed surgically as early as possible.
 
 Name the surgical procedures in vogue for management of childhood cataracts.
 
-Name the types of congenital cataract.
-
-- Lamellar (zonular) cataract
-
-- Sutural cataract
-
-- Posterior polar cataract
-
-Enumerate the etiological factors associated with congenital cataract.
-
 1. Discission (needling) operation (almost obsolete)
 
-- Anterior polar cataract
+2. Anterior capsulotomy and irrigation aspiration of the lens matter with posterior continuous curvilinear capsulorhexis (PCCC) and anterior vitrectomy till 2 years of age.
 
-- Coronary cataract
-
-Blue dot punctate cataract
-
-- Total congenital cataract.
-
-2. Anterior capsulotomy and irrigation aspiration of the lens
-
-3. Irrigation aspiration of the lens matter with posterior
+3. Irrigation aspiration of the lens matter with posterior continuous curvilinear capsulorhexis (PCCC) till 8 years of age.
 
 4. Lensectomy.
 
 How should paediatric aphakia be corrected?
 
-1. Children above the age of 2 years can be corrected by
+1. Children above the age of 2 years can be corrected by implantation of posterior chamber intraocular lens during surgery.
 
-2. Those below the age of 2 years should preferably be
-
-1. Heredity (about 3% cases)
+2. Those below the age of 2 years should preferably be treated by extended wear contact lens. Spectacles can be
 
 Labels in a figure: stenosis (PS). septal defect (VSD) and pulmonary
 
@@ -394,27 +406,7 @@ Labels in a figure: Birth trauma
 
 Labels in a figure: Malnutrition in early infancy
 
-Labels in a figure: vision can safely be ignored.
-
-Labels in a figure: by optical iridectomy or use of mydriatics to improve the
-
-Labels in a figure: vision considerably.
-
-Labels in a figure: as possible.
-
-Labels in a figure: matter with posterior continuous curvilinear capsulorhexis
-
-Labels in a figure: (PCCC) and anterior vitrectomy till 2 years of age.
-
-Labels in a figure: continuous curvilinear capsulorhexis (PCCC) till 8 years of
-
-Labels in a figure: age.
-
-Labels in a figure: implantation of posterior chamber intraocular lens during
-
-Labels in a figure: surgery.
-
-Labels in a figure: treated by extended wear contact lens. Spectacles can be [p. 543] prescribed in bilateral cases. At a later stage, secondary IOL implantation may be considered.
+[p. 543]
 
 3. Epikeratophakia and keratophakia are still under trial.
 

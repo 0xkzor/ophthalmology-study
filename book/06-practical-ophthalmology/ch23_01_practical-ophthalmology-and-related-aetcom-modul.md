@@ -10,21 +10,21 @@
 
 ## PRACTICAL OPHTHALMOLOGY
 
-## AETCOM
+Introduction
 
 Components of practical ophthalmology
-
-Introduction
 
 - Clinical case presentation
 
 - Darkroom procedures
 
-- Objectively structured practical examination (OSPE)
-
 Modules related to clinical training
 
 ## OPHTHALMOLOGY LOGBOOK
+
+- 
+
+- Objectively structured practical examination (OSPE)
 
 - Objectively structured clinical examination (OSCE)
 
@@ -60,31 +60,29 @@ Therefore, it is imperative for them to learn and practice the art of medicine. 
 
 Practical (clinical) training in ophthalmology is imparted during the clinical postings as below:
 
-level services to the eye hospitals as per the indications.
-
 - Four weeks during second phase
-
-## COMPONENTS OF PRACTICAL OPHTHALMOLOGY
 
 - Four weeks during third phase
 
 Practical examinations in ophthalmology are conducted with the main aims to evaluate a student for his or her capability:
 
-- To identify and diagnose common eye diseases,
+- To identify and diagnose common eye diseases, level services to the eye hospitals as per the indications.
 
-- 
-
-23
+## COMPONENTS OF PRACTICAL OPHTHALMOLOGY
 
 Labels in a figure: Practical Ophthalmology
+
+Labels in a figure: 23
 
 Labels in a figure: and Related AETCOM
 
 Labels in a figure: Modules
 
+Labels in a figure: Skill demonstration exercises
+
 Labels in a figure: • Viva questions
 
-Labels in a figure: Skill demonstration exercises
+Labels in a figure: AETCOM
 
 Labels in a figure: • Introduction
 
@@ -93,6 +91,8 @@ Labels in a figure: Ophthalmic instruments and operative ophthalmology
 Labels in a figure: • Essentiality and utility
 
 Labels in a figure: •Templates for logbook
+
+Labels in a figure: below:
 
 Labels in a figure: • To provide primary eye care, and
 
@@ -109,8 +109,6 @@ Labels in a figure: described below.
 Labels in a figure: Commonly employed components of clinical training and
 
 Labels in a figure: evaluation (practical ophthalmology examinations) are as
-
-Labels in a figure: below:
 
 Labels in a figure: 1. Clinical case presentation
 
@@ -144,7 +142,9 @@ Note. Subject matter relevant to this part of practical ophthalmology is describ
 
 4. Objectively structured practical examination (OSPE) The OSPE allows an overall objectively structured method of evaluating a student for his/her in depth knowledge on the subject. Students should be trained during their clinical postings and then evaluated in OSPE during practical examinations. Subject matter related to ophthalmic instruments and common surgeries is described in Chapter 26, and that related to dark room appliances and procedures is given in Chapter 27.
 
-Commonly used spots for OSPE i. Any instrument used for ophthalmic surgery
+Commonly used spots for OSPE
+
+i. Any instrument used for ophthalmic surgery
 
 Questions planned are:
 
@@ -152,9 +152,7 @@ Questions planned are:
 
 - Enumerate its uses
 
-- Common complications in the surgical steps where this instrument is used and their management
-
-Subject matter relevant to this part of practical ophthalmology is described in Chapter 27.
+- Common complications in the surgical steps where this instrument is used and their management ophthalmology is described in Chapter 27.
 
 ii. Any appliance from dark room procedures such as:
 
@@ -184,21 +182,29 @@ Questions framed for evaluation
 
 - Enumerate its uses
 
-### Any alternate device to it
+Any alternate device to it
+
+- 
 
 Specific questions for each device.
 
-The subject matter related to this part of practical ophthalmology examination is described in Chapter 26.
+- ophthalmology examination is described in Chapter 26.
 
 5. Objectively structured clinical examination (OSCE) A trend for OSCE is increasing, as the students are judged for their ability to make spot diagnosis of various common eye diseases from the clinical photographs. OSCE becomes especially relevant in the event of lack of clinical material and compulsion to hold online examinations (e.g. as it occurred during COVID-19 pandemic).
 
 Photograph of a patient depicting some ocular diseases
 
-Questions framed are:
-
 Commonly used photographs are of a typical case of chalazion, Stye, Hordeolum internum, Entropian, Ectropian, Trichiasis, Ptosis, Pterygium, Vernal catarrh (cobblestone papillae), corneal opacity, corneal ulcer (bacterial, viral, fungal), iridocyclitis with typical signs, cataract, pseudophakia, esotropia, mucocoele (Dacryocystitis).
 
-i. Make after viewing this photograph spot diagnosis ii. Differential diagnosis of this condition iii. Investigations required iv. Treatment v.
+Questions framed are:
+
+i. Make after viewing this photograph spot diagnosis
+
+ii. Differential diagnosis of this condition
+
+iii. Investigations required
+
+iv. Treatment v.
 
 Note. The subject matter related to this part of practical examination is same as described for clinical cases in Chapter 25.
 
@@ -234,11 +240,11 @@ Other skills to be learnt
 
 Testing of unilateral ocular movement
 
-- 
-
-- 
-
 Labels in a figure: or store this instrument?
+
+Labels in a figure: Subject matter relevant to this part of practical
+
+Labels in a figure: The subject matter related to this part of practical
 
 [p. 493]
 
@@ -286,7 +292,7 @@ Communication-1, 2, 3, 4, and 5, respectively
 
 Learning objectives
 
-Module 1.3: The doctor patient relationship
+### Module 1.3: The doctor patient relationship
 
 Learning objectives: After attaining competency, the student should be able to:
 
@@ -298,13 +304,33 @@ Module 1.4, 2.1, 3.1, 3.3, and 4.1: The foundation of communication-1, 2, 3, 4, 
 
 After attaining competency, the student should be able to:
 
-- Demonstrate ability to communicate to patients in a patient, respectful, non-threatening, non-judgmental and empathetic manner patient queries to a patient undergoing a surgical procedure in a simulated environment and family in a simulated environment knowledge, technical skills, clinical reasoning, emotions, values and reflections in daily practice for the benefit of the individual patients and the community being served with patients and families that are positive, understanding, humane, ethical, empathetic, and trustworthy colleagues and families in a manner that encourages participation and shared decision-making.
+- Demonstrate ability to communicate to patients in a patient, respectful, non-threatening, non-judgmental and empathetic manner
+
+- Identify, discuss and defend, medico-legal, socio-cultural and ethical issues as they pertain to consent for surgical procedures patient queries to a patient undergoing a surgical procedure in a simulated environment and family in a simulated environment knowledge, technical skills, clinical reasoning, emotions, values and reflections in daily practice for the benefit of the individual patients and the community being served with patients and families that are positive, understanding, humane, ethical, empathetic, and trustworthy colleagues and families in a manner that encourages participation and shared decision-making.
 
 in patient care.
 
 ## OPHTHALMOLOGY LOGBOOK
 
-- Identify, discuss and defend, medico-legal, socio-cultural and ethical issues as they pertain to consent for surgical procedures
+Labels in a figure: ⚫Administer informed consent and appropriately address
+
+Labels in a figure: ⚫ Communicate diagnostic and therapeutic options to patient
+
+Labels in a figure: •Able to habitually and judiciously use the communication,
+
+Labels in a figure: •Demonstrate ability to establish professional relationships
+
+Labels in a figure: •Demonstrate ability to communicate with patients,
+
+Labels in a figure: Module 2.3: Health care as a right
+
+Labels in a figure: After attaining competency, the student should be able to:
+
+Labels in a figure: •Describe and discuss the role of justice as a guiding principle
+
+Labels in a figure: Assessment of skills related to attitude, ethics and
+
+Labels in a figure: communication (AETCOM)
 
 Labels in a figure: Assessment is a vital component of competency-based
 
@@ -328,29 +354,9 @@ Labels in a figure: corrective action including counseling should be initiated.
 
 Labels in a figure: Many of the tools in this module may appear subjective but
 
-Labels in a figure: very useful purpose.
-
 Labels in a figure: coupled with the experience of the assessor, they will serve a
 
-Labels in a figure: ⚫Administer informed consent and appropriately address
-
-Labels in a figure: ⚫ Communicate diagnostic and therapeutic options to patient
-
-Labels in a figure: •Able to habitually and judiciously use the communication,
-
-Labels in a figure: •Demonstrate ability to establish professional relationships
-
-Labels in a figure: •Demonstrate ability to communicate with patients,
-
-Labels in a figure: Module 2.3: Health care as a right
-
-Labels in a figure: After attaining competency, the student should be able to:
-
-Labels in a figure: •Describe and discuss the role of justice as a guiding principle
-
-Labels in a figure: Assessment of skills related to attitude, ethics and
-
-Labels in a figure: communication (AETCOM)
+Labels in a figure: very useful purpose.
 
 Labels in a figure: Essentiality and utility
 

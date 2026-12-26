@@ -10,7 +10,7 @@ Labels in a figure: :
 
 [p. 252]
 
-252 SECTION III+Diseases of Eye and Ocular Adnexa haemorrhage. The intragel haemorrhage may involve anterior, middle, posterior or the whole vitreous body.
+haemorrhage. The intragel haemorrhage may involve anterior, middle, posterior or the whole vitreous body.
 
 ### Causes
 
@@ -18,7 +18,7 @@ Causes of vitreous haemorrhage are:
 
 1. Retinal tear, PVD and RD may have associated vitreous haemorrhage.
 
-2. Trauma to eye, which may be blunt or perforating (with or
+2. Trauma to eye, which may be blunt or perforating (with or without retained intraocular foreign body) in nature. Trauma is most common cause in young male, <40 years of age.
 
 3. Inflammatory diseases such as erosion of the vessels in acute chorioretinitis and periphlebitis retinae primary (Eales' disease), or secondary to uveitis.
 
@@ -32,9 +32,7 @@ Causes of vitreous haemorrhage are:
 
 8. Bleeding disorders, e.g. purpura, haemophilia and scurvy.
 
-retinoblastoma and malignant melanoma of choroid.
-
-9. Neoplasms. Vitreous haemorrhage may occur from rupture of vessels due to acute necrosis in tumours like
+9. Neoplasms. Vitreous haemorrhage may occur from rupture of vessels due to acute necrosis in tumours like retinoblastoma and malignant melanoma of choroid.
 
 10. Other causes include Coat's diseases, radiation retinopathy, retinal capillary aneurysm, retinal macroaneurysm, Terson syndrome.
 
@@ -58,7 +56,7 @@ Signs
 
 - Distant direct ophthalmoscopy reveals black shadows against the red glow in small haemorrhages and no red glow in a large haemorrhage.
 
-- Direct and indirect ophthalmoscopy may show presence of blood in the vitreous cavity in small vitreous haemorrhage and non-visualization of fundus in large vitreous haemorrhage. Depending upon the location vitreous haemorrhage is labeled
+- Direct and indirect ophthalmoscopy may show presence of blood in the vitreous cavity in small vitreous haemorrhage and non-visualization of fundus in large vitreous haemorrhage. Depending upon the location vitreous haemorrhage is labeled as:
 
 - Anterior vitreous haemorrhage,
 
@@ -76,7 +74,7 @@ Fate of vitreous haemorrhage
 
 1. Complete absorption may occur without organization and the vitreous becomes clear within 4-8 weeks.
 
-2. Organization of haemorrhage with formation of a yellowish- white debris occurs in persistent or recurrent bleeding.
+2. Organization of haemorrhage with formation of a yellowish-white debris occurs in persistent or recurrent bleeding.
 
 3. Complications like vitreous liquefaction, degeneration and khaki cell glaucoma (in
 
@@ -121,12 +119,6 @@ Vitreous loss during cataract extraction.
 ### Surgical technique
 
 Anterior vitrectomy is performed through the primary or new limbal or clear corneal incision to manage the disturbed vitreous during cataract surgery or in aphakic keratoplasty. It should be performed using an automated vitrectomy machine. However, if the vitrectomy machine is not available, it can be performed with the help of a triangular cellulose sponge and de Wecker's or Vanna's scissors (sponge vitrectomy).
-
-as:
-
-Labels in a figure: without retained intraocular foreign body) in nature. Trauma
-
-Labels in a figure: is most common cause in young male, <40 years of age.
 
 Labels in a figure: aphakia) may occur.
 
@@ -180,17 +172,13 @@ An ideal vitreous substitute should be:
 
 Currently used vitreous substitutes in the absence of an ideal substitute are:
 
-Short Answer Questions
-
-2. Describe causes, clinical features and complications of posterior vitreous detachment (3. Enumerate causes of vitreous hemorrhage, and its management
-
-.
-
 Infusion
+
+![FIGURE 11.3](../../images/03-diseases-of-eye-and-ocular-adnexa/ch11_p253_fig11-3.jpg)
 
 **Fig. 11.3 Three-port pars plana vitrectomy using divided system approach**
 
-Labels in the figure: Review Questions; 1. Describe causes, clinical features and treatment of floaters in front of eyes.; Operating; microscope; Contact; lens; Suction; cutter; Vitrectomy; machine; Endoilluminator; light.
+Labels in the figure: Review Questions; Short Answer Questions; Operating; microscope; Contact; lens; Suction; cutter; Vitrectomy; machine; Endoilluminator; light; 1. Describe causes, clinical features and treatment of floaters in front of eyes.; PVD).; 2. Describe causes, clinical features and complications of posterior vitreous detachment ( 3. Enumerate causes of vitreous hemorrhage , and its.
 
 1. Air is commonly used internal tamponade in uncomplicated cases. It is absorbed within 3 days.
 
@@ -214,4 +202,6 @@ Agents used are perfluoro-n-octane, perfluorotributylamine, perfluorodecalin and
 
 5. Silicone oil allows more controlled retinal manipulation during operation and can be used for prolonged intraocular tamponade after retinal detachment surgery.
 
-## PVD).
+management
+
+.

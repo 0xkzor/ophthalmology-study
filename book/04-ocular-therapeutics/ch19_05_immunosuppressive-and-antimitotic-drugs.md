@@ -4,8 +4,6 @@
 
 Immunosuppressives refers to the agents used to control immune-mediated inflammation or tissue reaction.
 
-marrow suppressions. It may also cause hepatotoxicity.
-
 Uses and indications in ophthalmology
 
 1. Uveitis
@@ -20,17 +18,17 @@ Uses and indications in ophthalmology
 
 2. Corneal graft
 
+- Corneal graft rejections, and
+
 - Prevention of corneal graft rejection in prone patients.
 
 3-5 mg/kg body weight it is indicated in cases of uveitis, scleritis, Graves ophthalmopathy, cicatricial pemphigoid and myasthenia gravis as given below.
 
 Topically, cyclosporine is used as 0.05% bd in patient with refractory vernal keratoconjunctivitis, and dry eye syndrome.
 
-atopic keratoconjunctivitis (AKC) and refractory cases of
+atopic keratoconjunctivitis (AKC) and refractory cases of interfere with DNA replication and RNA transcription. It suppresses both T-cells and B-cells, but does not suppress humoral immunity.
 
-## VKC.
-
-interfere with DNA replication and RNA transcription. It suppresses both T-cells and B-cells, but does not suppress humoral immunity.
+marrow suppressions. It may also cause hepatotoxicity.
 
 cell-mediated immune reactions. In addition to being anti-inflammatory, it also diminishes chemotaxis.
 
@@ -44,13 +42,21 @@ retina, pterygium, OSSN and scar modulation.
 
 - Mechanism of action. It acts by crosslinking and inhibiting DNA synthesis and function. It's action is not specific to any particular cell cycle phase.
 
-- Corneal graft rejections, and
+Labels in a figure: acetaminophen.
+
+Labels in a figure: flurbiprofen.
+
+Labels in a figure: 6. Scleritis
+
+Labels in a figure: flufenamic acid.
+
+Labels in a figure: carprofen and diclofenac.
+
+Labels in a figure: NSAIDS may also suppress the inflammation in diffuse and
 
 Labels in a figure: 3. Immune-mediated corneal ulcer
 
 Labels in a figure: Mooren's ulcer.
-
-Labels in a figure: •Side effects include gastrointestinal intolerance and bone
 
 Labels in a figure: 4. Glaucoma filtration surgery
 
@@ -59,8 +65,6 @@ Labels in a figure: ⚫Prevention of bleb failure in high-risk cases.
 Labels in a figure: Treatment of bleb failure.
 
 Labels in a figure: 5. Recurrent pterygium
-
-Labels in a figure: 6. Scleritis
 
 Labels in a figure: 7. Cicatricial pemphigoid
 
@@ -102,11 +106,13 @@ Labels in a figure: 1. Azathioprine is a commonly used antimetabolite
 
 Labels in a figure: •Mechanism of action. It inhibits purine synthesis, which
 
+Labels in a figure: •Side effects include gastrointestinal intolerance and bone
+
 Labels in a figure: 2. Methotrexate is another commonly used antimetabolite.
 
-Labels in a figure: •Side effects are similar to azathioprine.
-
 Labels in a figure: Mechanism of action. It suppresses both humoral and
+
+Labels in a figure: •Side effects are similar to azathioprine.
 
 Labels in a figure: 3. 5-Fluorouracil is a commonly used antimetabolite in
 
@@ -132,7 +138,9 @@ b. Alkylating agents. These include:
 
 - Side effects are nausea, vomiting, cardiac toxicity, electrolyte imbalance, pancytopenia and hemorrhagic cystitis.
 
-## ANTI-ALLERGIC AND VASOCONSTRICTORS DRUGS
+## ANTI-ALLERGIC AND VASOCONSTRICTORS
+
+DRUGS
 
 Following categories of drugs are available for use in allergic conjunctivitis.
 
@@ -232,9 +240,9 @@ Tear substitute are available in following forms for topical use:
 
 - Indications. Severe drug eye syndrome. Cost is a deterrent to use.
 
-### Functions
-
 ## INTRAOCULAR IRRIGATING SOLUTIONS
+
+### Functions
 
 Intraocular irrigating solutions are the most essential tools for the modern cataract surgery and other intraocular surgeries.
 
@@ -318,17 +326,7 @@ from particulate matter, non-pyrogenic, non-antigenic, non-toxic and sterile suf
 
 irrigate the material out of the eye after the operation.
 
-the endothelium, separate the tissues, maintain the space and act as a lubricant
-
-It is only a viscous and not a viscoelastic substance. Its active ingredient is highly purified 2% hydroxypropyl methylcellulose.
-
-viscoelastic and non-inflammatory, it is the best available viscoelastic substance. However, being expensive, it is less popular than methylcellulose.
-
-methylcellulose.
-
-substance similar to sodium hyaluronate. It is also available as 1:3 mixture of 4% chondroitin sulfate and 3% sodium hyaluronate (Viscoat) and in combination with methylcellulose (Ocugel).
-
-Labels in a figure: .
+the endothelium, separate the tissues, maintain the space and act as a lubricant active ingredient is highly purified 2% hydroxypropyl methylcellulose.
 
 Labels in a figure: 3. Balanced salt solution (BSS) plus
 
@@ -342,13 +340,17 @@ Labels in a figure: phosphate (2.5), dextrose (5.11), oxidized glutathione (0.30
 
 Labels in a figure: and sodium bicarbonate (25).
 
-Labels in a figure: ),
-
 Labels in a figure: pH of BSS plus is 7.4,
 
 Labels in a figure: .
 
 Labels in a figure: Advantages of BSS plus are as below:
+
+Labels in a figure: ),
+
+Labels in a figure: .
+
+Labels in a figure: ),
 
 Labels in a figure: .Iso-osmotic with intraocular tissues.
 
@@ -386,19 +388,35 @@ Labels in a figure: Preparations
 
 Labels in a figure: 1. Methylcellulose. It is the most commonly used substance.
 
+Labels in a figure: It is only a viscous and not a viscoelastic substance. Its
+
 Labels in a figure: 2. Sodium hyaluronate (1%) (Healon). Being extremely
+
+Labels in a figure: viscoelastic and non-inflammatory, it is the best available
+
+Labels in a figure: viscoelastic substance. However, being expensive, it is less
+
+Labels in a figure: popular than methylcellulose.
 
 Labels in a figure: 3. Hypromellose (2%). It is a viscous substance similar to
 
+Labels in a figure: methylcellulose.
+
 Labels in a figure: 4. Chondroitin sulfate (20% and 50%). It is a viscoelastic
+
+Labels in a figure: substance similar to sodium hyaluronate. It is also
+
+Labels in a figure: available as 1:3 mixture of 4% chondroitin sulfate and 3%
+
+Labels in a figure: sodium hyaluronate (Viscoat) and in combination with
+
+Labels in a figure: methylcellulose (Ocugel).
 
 Labels in a figure: Alternatives to viscoelastic substances
 
 Labels in a figure: Substances used as alternative to viscoelastics for maintenance
 
-Labels in a figure: of anterior chamber are air, serum and other blood products
-
-Labels in a figure: ), [p. 452] and balanced salt solution. However, none of these match the properties of viscoelastic substances.
+Labels in a figure: of anterior chamber are air, serum and other blood products [p. 452] and balanced salt solution. However, none of these match the properties of viscoelastic substances.
 
 Clinical uses
 
@@ -408,7 +426,9 @@ i. Maintenance of anterior chamber;
 
 ii. Protection of corneal endothelium;
 
-iii. Coating the IOL and iv. Preventing the entry of blood and fluid in the anterior chamber.
+iii. Coating the IOL and
+
+iv. Preventing the entry of blood and fluid in the anterior chamber.
 
 2. Other uses. Viscoelastic substances are also useful in glaucoma surgery, keratoplasty, retinal detachment surgery and repair of the globe in perforating injuries.
 

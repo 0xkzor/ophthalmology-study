@@ -4,8 +4,6 @@
 
 [p. 356]
 
-15 Disorders of Eyelids
-
 ## CHAPTER
 
 ## CHAPTER OUTLINE
@@ -44,6 +42,8 @@ Inflammations of eyelid glands
 
 - Molluscum contagiosum
 
+Subject Competencies OP2.1
+
 ## EYELASH DEFORMITIES
 
 - Trichiasis
@@ -56,31 +56,15 @@ Inflammations of eyelid glands
 
 - Entropion
 
-Ectropion
-
 - Symblepharon
-
-Ankyloblepharon
-
-Blepharophimosis
 
 - Lagophthalmos
 
-Blepharospasm
-
 - Ptosis
-
-Lid retraction
 
 ## TUMOURS OF EYELIDS
 
 - Benign tumours
-
-Premalignant tumours
-
-Malignant tumours
-
-Subject Competencies OP2.1
 
 OP2.2
 
@@ -108,6 +92,24 @@ Position of lids. When the eye is open, the upper lid covers about one-sixth of 
 
 Canthi. The two lids meet each other at medial and lateral angles (or inner and outer canthi). In Caucasians with the lids open, the lateral canthus is about 2 mm higher than the medial canthus. Palpebral aperture. It is the elliptical space between the upper and the lower lid. When the eyes are open it measures about
 
+Labels in a figure: 15 Disorders of Eyelids
+
+Labels in a figure: : The student should be able to
+
+Labels in a figure: Ectropion
+
+Labels in a figure: Ankyloblepharon
+
+Labels in a figure: Blepharophimosis
+
+Labels in a figure: Blepharospasm
+
+Labels in a figure: Lid retraction
+
+Labels in a figure: Premalignant tumours
+
+Labels in a figure: Malignant tumours
+
 Labels in a figure: : Enumerate the causes, describe and discuss the etiology, clinical presentations and diagnostic features of common conditions of the lid
 
 Labels in a figure: and adnexa including hordeolum externum/internum, blepharitis, preseptal cellulitis, dacryocystitis, haemangioma, dermoid, ptosis,
@@ -126,8 +128,6 @@ Labels in a figure: : Describe the etiology, pathophysiology, ocular features, d
 
 Labels in a figure: : Enumerate the indications and describe the methods of tarsorrhaphy.
 
-Labels in a figure: : The student should be able to
-
 [p. 357]
 
 Orbital portion
@@ -136,51 +136,51 @@ Upper punctum
 
 Medial canthus
 
-Openings of tarsal glands
-
-- Gray line, also known as, the intermarginal sulcus, represents the underlying muscle Riolan just anterior to the tarsal plate. It divides the intermarginal strip into an anterior strip bearing 2-3 rows of lashes and a posterior strip on which openings of meibomian glands are arranged in a row. The splitting of the eyelids when required in operations is done at the level of gray line, into 2 parts.
-
-## STRUCTURE
-
 Lower punctum
 
-- Anterior lamina, comprising the skin, subcutaneous tissues and muscles;
-
-- Posterior lamina, comprising the tarsal plate and palpebral conjunctiva.
-
-Each eyelid consists (from anterior to posterior) of the following layers (Fig. 15.2):
-
-Orbicularis
-
-Sweat gland.
-
-Lash with
-
-Zeis gland Gray line
+Openings of tarsal glands
 
 Lower palpebral
 
+![FIGURE 15.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p357_fig15-1.jpg)
+
 **Fig. 15.1 Gross anatomy of the eyelid**
 
-Labels in the figure: Upper palpebral; furrow; Tarsal portion; Intermarginal; strip; 1. Skin. It is elastic, having a fine texture and is the thinnest; in the body.; 2. Subcutaneous areolar tissue. It is a very loose connective; tissue containing no fat. It is thus readily distended by oedema; or blood.; Lateral canthus; furrow; 3. Layer of striated muscle. It consists of:; Orbicularis muscle which forms an oval sheet across the eyelids.; It comprises three portions:; • Orbital part encircles the orbital margin.; • Preseptal part lies anterior to septum orbitale and is loosely; • Pretarsal part is adhered firmly to the tarsus. A portion of.
+Labels in the figure: Upper palpebral; furrow; Tarsal portion; or blood.; Intermarginal; strip; Lateral canthus; furrow; 1. Skin. It is elastic, having a fine texture and is the thinnest; in the body.; 2. Subcutaneous areolar tissue. It is a very loose connective; tissue containing no fat. It is thus readily distended by oedema; 3. Layer of striated muscle. It consists of:; Orbicularis muscle which forms an oval sheet across the eyelids.; It comprises three portions:; • Orbital part encircles the orbital margin.; • Preseptal part lies anterior to septum orbitale and is loosely; • Pretarsal part is adhered firmly to the tarsus. A portion of.
 
 10-11 mm vertically in the centre and about 28-30 mm horizontally.
-
-- The lateral, ciliary portion consists of a rounded anterior border, a sharp posterior border (muco-cutaneous junction) and an intermarginal strip (between the two borders).
-
-attached to it. At the junction of preseptal and pretarsal parts, the palpebral furrow is formed.
 
 Lid margin. It is about 2 mm broad and is divided into two parts by the punctum.
 
 - The medial, lacrimal portion is rounded and devoid of lashes or glands.
 
-the pretarsal fibres attaches to the anterior lacrimal crest and posterior lacrimal crest (called the Horner's muscle) plays a vital role in tear drainage. A small bundle of pretarsal muscle fibres that extends to the eyelid margin is called muscle of Rion.
+- The lateral, ciliary portion consists of a rounded anterior border, a sharp posterior border (muco-cutaneous junction) and an intermarginal strip (between the two borders).
 
-Lateral palpebral ligament
+- Gray line, also known as, the intermarginal sulcus, represents the underlying muscle Riolan just anterior to the tarsal plate. It divides the intermarginal strip into an anterior strip bearing 2-3 rows of lashes and a posterior strip on which openings of meibomian glands are arranged in a row. The splitting of the eyelids when required in operations is done at the level of gray line, into 2 parts.
+
+- Anterior lamina, comprising the skin, subcutaneous
+
+- Posterior lamina, comprising the tarsal plate and palpebral
+
+## STRUCTURE
+
+Each eyelid consists (from anterior to posterior) of the following layers (Fig. 15.2):
+
+Sweat gland.
+
+![FIGURE 15.2](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p357_fig15-2.jpg)
 
 **Fig. 15.2 Structure of the upper eyelid**
 
-Labels in the figure: Fat; Septum; Gland of Krause; Levator; Muller's muscle; Peripheral arcade; Gland of Wolfring; Meibomian gland; in the tarsal plate; Marginal arcade; Mucocutaneous; junction; Opening of; meibomian gland; Orbicularis muscle closes the eyelids and is supplied by; zygomatic branch of the facial nerve. Therefore, in paralysis; of facial nerve there occurs lagophthalmos which may be; complicated by exposure keratitis.; Levator palpebrae superioris muscle (LPS) is present in upper; eyelid only. It arises from the apex of the orbit and is inserted; by three parts on the skin of lid, anterior surface of the tarsal; plate and conjunctiva of superior fornix. It raises the upper; lid. It is supplied by the superior branch of oculomotor nerve.; 4. Submuscular areolar tissue. It is a layer of loose connective; tissue. The nerves and vessels lie in this layer. Therefore, to; anaesthetise lids, injection is given in this plane.; 5. Fibrous layer. It is the framework of the lids and consists of; two parts: the central tarsal plate and the peripheral septum; orbitale (Fig. 15.3).; i. Tarsal plate. There are two plates of dense connective tissue,; one for each lid, which give shape and firmness to the lids.; The upper and lower tarsal plates join with each other at; medial and lateral canthi; and are attached to the orbital; margins through medial and lateral palpebral ligaments. In; the substance of the tarsal plates lie meibomian glands in; parallel rows.; ii. Septum orbitale (palpebral fascia). It is a thin membrane; of connective tissue attached centrally to the tarsal plates; and peripherally to periosteum of the orbital margin. It is; Orbital septum; Medial palpebral; ligament; Inferior tarsus; Superior tarsus.
+Labels in the figure: tissues and muscles;; conjunctiva.; Fat; Gland of Krause; Septum; Levator; Muller's muscle; Orbicularis; Peripheral arcade; Gland of Wolfring; Meibomian gland; in the tarsal plate; Marginal arcade; Mucocutaneous; junction; Lash with; Opening of; Zeis gland Gray line; meibomian gland; Orbicularis muscle closes the eyelids and is supplied by; zygomatic branch of the facial nerve. Therefore, in paralysis; of facial nerve there occurs lagophthalmos which may be; complicated by exposure keratitis.; Levator palpebrae superioris muscle (LPS) is present in upper; eyelid only. It arises from the apex of the orbit and is inserted; by three parts on the skin of lid, anterior surface of the tarsal; plate and conjunctiva of superior fornix. It raises the upper; lid. It is supplied by the superior branch of oculomotor nerve.; 4. Submuscular areolar tissue. It is a layer of loose connective; tissue. The nerves and vessels lie in this layer. Therefore, to; anaesthetise lids, injection is given in this plane.; 5. Fibrous layer. It is the framework of the lids and consists of; two parts: the central tarsal plate and the peripheral septum; orbitale (Fig. 15.3).; i. Tarsal plate. There are two plates of dense connective tissue,; one for each lid, which give shape and firmness to the lids.; The upper and lower tarsal plates join with each other at; medial and lateral canthi; and are attached to the orbital; margins through medial and lateral palpebral ligaments. In; the substance of the tarsal plates lie meibomian glands in; parallel rows.; ii. Septum orbitale (palpebral fascia). It is a thin membrane; of connective tissue attached centrally to the tarsal plates; and peripherally to periosteum of the orbital margin. It is; Orbital septum; Lateral; Medial palpebral; ligament; Inferior tarsus; Superior tarsus.
+
+attached to it. At the junction of preseptal and pretarsal parts, the palpebral furrow is formed.
+
+the pretarsal fibres attaches to the anterior lacrimal crest and posterior lacrimal crest (called the Horner's muscle) plays a vital role in tear drainage. A small bundle of pretarsal muscle fibres that extends to the eyelid margin is called muscle of Rion.
+
+palpebral ligament
+
+![FIGURE 15.3](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p357_fig15-3.jpg)
 
 **Fig. 15.3 Tarsal plates and septum orbitale**
 
@@ -206,7 +206,11 @@ perforated by nerves, vessels and levator palpebrae superioris (LPS) muscle, whi
 
 Arteries of the lids (medial and lateral palpebral) form marginal arterial arcades which lie in the submuscular plane in front of the tarsal plate, 2 mm away from the lid margin, in the upper lid and about 4 mm away in the lower lid. In the upper lid, another arcade (superior arterial arcade) is formed which lies near the upper border of the tarsal plate. Branches go forward and backward from these arches to supply various structures.
 
-Glands of Wolfring
+![FIGURE 15.4](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p358_fig15-4.jpg)
+
+**Fig. 15.4 Glands of eyelids**
+
+Labels in the figure: Lacrimal gland; Glands of Krause; Superior fornix; Glands of Manz; Bulbar conjunctiva; Glands of Wolfring-; Meibomian gland-; Glands of Zeis; Tarsal conjunctiva; Glands of Moll; Inferior fornix; Glands of Wolfring; Glands of Krause; pre; and the condition is called ablepharon..
 
 Veins. These are arranged in two plexuses: a post-tarsal which drains into ophthalmic veins and a pre-tarsal opening into subcutaneous veins.
 
@@ -234,33 +238,29 @@ Sensory nerve supply is derived from branches of the trigeminal nerve such as la
 
 7. Epiblepharon refers to a congenital anomaly in which a horizontal fold of tissue rides above the lower eyelid margin. It usually disappears with the growth of face and needs no surgical correction.
 
-**Fig. 15.4 Glands of eyelids**
-
-Labels in the figure: Lacrimal gland; Glands of Krause; Superior fornix; Glands of Manz; Glands of Wolfring-; Meibomian gland-; Glands of Zeis; Glands of Moll; Bulbar conjunctiva; Tarsal conjunctiva; Inferior fornix; Glands of Krause; pre; and the condition is called ablepharon..
+![FIGURE 15.5](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p358_fig15-5.jpg)
 
 **Fig. 15.5 Congenital coloboma upper lid**
 
 [p. 359]
 
-hypoproteinaemia and severe anaemia.
-
-eyelids
-
-9. Congenital ankyloblepharon is a rare anomaly in which single or multiple strands of connective tissue join the upper and lower lid margins anywhere but never at medial and lateral canthi. Such a congenital ankyloblepharon is also called ankyloblepharon filiforme adnatum (AFA). It should be surgically divided to prevent amblyopia.
-
-10. Congenital entropion. See page 366.
+![FIGURE 15.6](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p359_fig15-6.jpg)
 
 **Fig. 15.6 Cryptophthalmos**
 
-Labels in the figure: 2. General causes are congestive heart failure, renal failure,; Blepharochalasis (Fig. 15.7) or blepharochalasis syndrome is; a rare condition characterized by two phases:; Active phase of episodic (recurrent) inflammation of the; • Quiescent phase of boggy eyelid skin fold; Etiology; Exact etiology is not known. Following factors have been; implicated:; ⚫ Puberty and hormonal changes may play modulatory role; ⚫A variant of angioneurotic oedema.
+Labels in the figure: Etiology; 2. General causes are congestive heart failure, renal failure,; Blepharochalasis (Fig. 15.7) or blepharochalasis syndrome is; a rare condition characterized by two phases:; Active phase of episodic (recurrent) inflammation of the; • Quiescent phase of boggy eyelid skin fold; Exact etiology is not known. Following factors have been; implicated:; ⚫A variant of angioneurotic oedema; ⚫ Puberty and hormonal changes may play modulatory role.
 
 8. Euryblepharon refers to unilateral or bilateral horizontal widening of palpebral fissure. It is usually associated with lateral canthal malposition and lateral ectropion. Congenital euryblepharon usually involves the lateral portion of lower eyelids.
+
+9. Congenital ankyloblepharon is a rare anomaly in which single or multiple strands of connective tissue join the upper and lower lid margins anywhere but never at medial and lateral lids.
+
+canthi. Such a congenital ankyloblepharon is also called ankyloblepharon filiforme adnatum (AFA). It should be surgically divided to prevent amblyopia.
+
+10. Congenital entropion. See page 366.
 
 11. Congenital ectropion. See page 370.
 
 ## OEDEMA OF EYELIDS
-
-and lip becomes swollen) is suggested.
 
 ## TYPES OF EYELID OEDEMA
 
@@ -268,54 +268,22 @@ Owing to the looseness of the tissues, oedema of the lids is of common occurrenc
 
 I. Inflammatory oedema. It is seen in the following conditions.
 
-1. Inflammations of the lid itself, which include dermatitis, stye, hordeolum internum, insect bites, cellulitis and lid abscess.
+1. Inflammations of the lid itself, which include dermatitis,
 
-2. Inflammations of the conjunctiva, such as acute purulent, membranous and pseudomembranous conjunctivitis.
+2. Inflammations of the conjunctiva, such as acute purulent,
 
-3. Inflammations of the lacrimal sac, i.e. acute dacryocystitis and lacrimal abscess.
+3. Inflammations of the lacrimal sac, i.e. acute dacryocystitis
 
-4. Inflammations of the lacrimal gland, i.e. acute dacryoadenitis.
+4. Inflammations of the lacrimal gland, i.e. acute
 
-5. Inflammations of the eyeball, such as acute iridocyclitis, endophthalmitis and panophthalmitis.
+5. Inflammations of the eyeball, such as acute iridocyclitis,
 
-## BLEPHAROCHALASIS
+6. Inflammations of the orbit, which include orbital cellulitis,
 
-infiltration of the dermis and loss of elastic fibres.
-
-lids.
-
-The disease usually begins in pubertal age group and is equally common in males and females and peaks in teenage lasts for 2-3 days and may occur several times a year.
-
-6. Inflammations of the orbit, which include orbital cellulitis, orbital abscess and pseudotumour.
-
-There occurs lid laxity, loose skin fold overhanging the lid margin and a pseudoepicanthal fold formation
-
-- Entropion, ectropion, orbital fat prolapse and lacrimal gland prolapse have also been reported to occur
-
-- Ptosis due to levator dehiscence is also reported to occur
+7. Inflammations of the paranasal sinuses, e.g. maxillary
 
 II. Solid oedema of the lids. It is chronic thickening of the lids, which usually follows recurrent attacks of erysipelas. It resembles inflammatory oedema of the lids but is harder in consistency.
 
-- This often makes the young patient appear much older than their actual age. At this stage, blepharochalasis can easily be mistaken for dermatochalasis, the disease of elderly, usually beginning after four decades of life.
-
-7. Inflammations of the paranasal sinuses, e.g. maxillary sinusitis.
-
 III. Passive oedema of the lids. It may occur due to local or general causes.
 
-1. Local causes are: cavernous sinus thrombosis, head injury and angioneurotic oedema.
-
-**Fig. 15.7 Blepharochalasis**
-
-Labels in the figure: Association with Ascher syndrome (in which upper eyelid; •Pathological characteristic finding reported is lymphocytic; Clinical features; Phase of episodic eyelid inflammation is characterized by:; .Recurrent attacks of inflammation involving both upper; •The attack of painless eyelid swelling (non-pitting oedema); Quiescent phase of baggy eyelid folds; Quiescent phase occurs when, following recurrent attacks; of eyelid oedema, the skin stretches and becomes atrophic.; The quiescent phase occurs within 10 years of onset of active; phase and is characterized by:; • 'Cigarette paper skin' that appear thin and finely wrinkled; Medical treatment of active phase with systemic and topical; steroid, anti-histaminic and anti-inflammatory drugs, has; not been reported to change the overall course of the disease.; Treatment.
-
-[p. 360]
-
-Surgical treatment in quiescent phase, depending on the clinical situation, may include:
-
-- Blepharoplasty
-
-- Levator aponeurosis dehiscence repair
-
-- Eyelid tightening
-
-- Canthal tendon reattachment
+1. Local causes are: cavernous sinus thrombosis, head injury hypoproteinaemia and severe anaemia.

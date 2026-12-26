@@ -22,8 +22,6 @@ other eye diseases like Diabetic Retinopathy, Glaucoma Management, Laser Techniq
 
 [p. 482]
 
-482 SECTION VSystemic and Community Ophthalmology
-
 Upgradation of software for Management Information System for better implementation and monitoring and monitoring.
 
 - Digitalization of eye care services-IEC messages, whats app. groups for stakeholders, etc.
@@ -46,9 +44,7 @@ Two types of eye camps are:
 
 Note. As mentioned earlier the recent emphasis is on the 'Reach-in-Approach'
 
-Screening eye camps (Reach-in-Approach). According to revised strategies, emphasis is to shift from 'Reach-out' to the 'Reach-in-Approach'
-
-In 'Reach-in-Approach, the 'screening camps' are held in rural and remote areas where eye-care facilities are not available. Patients are provided comprehensive eye-care services including refraction. Patients in need of cataract surgery are then transported to the nearest well-equipped hospitals (Base hospital approach). For performing ophthalmic surgery, following guidelines laid down by Government of India should be adhered to:
+Screening eye camps (Reach-in-Approach). According to revised strategies, emphasis is to shift from 'Reach-out' to the 'Reach-in-Approach' in rural and remote areas where eye-care facilities are not available. Patients are provided comprehensive eye-care services including refraction. Patients in need of cataract surgery are then transported to the nearest well-equipped hospitals (Base hospital approach). For performing ophthalmic surgery, following guidelines laid down by Government of India should be adhered to:
 
 At least one anaesthetist with arrangements to meet common emergencies should be available.
 
@@ -126,6 +122,8 @@ Treatment for eye diseases under ABY
 
 Almost all eye diseases producing vision impairment and blindness are covered under ABY and thus plays a big role in preventive ophthalmology.
 
+Labels in a figure: In 'Reach-in-Approach, the 'screening camps' are held
+
 Labels in a figure: )
 
 [p. 483]
@@ -136,7 +134,7 @@ Eye bank is an organization which deals with the collection, storage and distrib
 
 ## FUNCTIONS OF AN EYE BANK
 
-1. Promotion of eye donation by increasing awareness about eye donation to the general public.
+1. Promotion of eye donation by increasing awareness about
 
 2. Registration of the pledger for eye donation.
 
@@ -144,11 +142,13 @@ Eye bank is an organization which deals with the collection, storage and distrib
 
 4. Receiving and processing the donor eyes.
 
-5. Preservation of the tissue for short, intermediate, long or very long-term.
+5. Preservation of the tissue for short, intermediate, long or
 
 6. Distribution of the donor tissues to the corneal surgeons.
 
-7. Research activities for improvement of the preservation methodology, corneal substitute and utilization of the other components of eye.
+7. Research activities for improvement of the preservation
+
+Eye bank personnel
 
 1. Eye bank in-charge. He should be a qualified ophthalmologist to evaluate, process and distribute the donor tissue.
 
@@ -194,25 +194,23 @@ Eye collection centres are the peripheral satellites of an eye bank for better f
 
 200,000. About 4-5 collection centres are attached with each eye bank. Functions of eye collection centre are:
 
+- Local publicity for eye donation.
+
 Registration of voluntary donors.
 
 - Arrangement for collection of eyes after death.
 
 - Initial processing, packing and transportation of collected eyes to the attached eye bank.
 
+Personnel needed for eye collection centre are:
+
+- Ophthalmic technician trained in eye bank.
+
 Local honorary workers/voluntary agencies like Lions Club, Rotary Club, etc. to boost the eye donation campaign.
 
 trained in enucleation available on call.
 
 death; all that is needed is a clear healthy cornea.
-
-Eye bank personnel
-
-- Local publicity for eye donation.
-
-Personnel needed for eye collection centre are:
-
-- Ophthalmic technician trained in eye bank.
 
 transplanted to one blind person.
 
@@ -234,7 +232,17 @@ Blinds not amenable to curable measures receive comprehensive rehabilitation.
 
 ## MAGNITUDE OF GLOBAL BLINDNESS AND VISION IMPAIRMENT: SOME FACTS
 
+Labels in a figure: eye donation to the general public.
+
+Labels in a figure: very long-term.
+
+Labels in a figure: methodology, corneal substitute and utilization of the other
+
+Labels in a figure: components of eye.
+
 Labels in a figure: ⚫Services of honorary ophthalmic surgeon or medical officer
+
+Labels in a figure: Legal aspect
 
 Labels in a figure: The collection and use of donated eyes come under the
 
@@ -243,8 +251,6 @@ Labels in a figure: preview of 'The Transplantation of Human Organs Act, 1994.
 Labels in a figure: Facts about eye donation
 
 Labels in a figure: • Almost anyone at any age can pledge to donate eyes after
-
-Labels in a figure: Legal aspect
 
 Labels in a figure: ⚫ The eyes have to be removed within six hours of death.
 

@@ -26,15 +26,13 @@ A. Predisposing factors
 
 B. Factors responsible for stasis of tears in lacrimal sac
 
-1. Anatomical factors, which retard drainage of tears include: comparatively narrow bony canal, partial canalization of membranous NLD and excessive membranous folds in
+1. Anatomical factors, which retard drainage of tears include: comparatively narrow bony canal, partial canalization of membranous NLD and excessive membranous folds in NLD.
 
-## NLD.
+2. Foreign bodies in the sac may block opening of NLD.
 
 3. Excessive lacrimation, primary or reflex, causes stagnation of tears in the sac.
 
 4. Mild grade inflammation of lacrimal sac due to associated recurrent conjunctivitis may block the NLD by epithelial debris and mucus plugs. It is the commonest one.
-
-2. Foreign bodies in the sac may block opening of NLD.
 
 5. Obstruction of lower end of the NLD by nasal diseases such as polyps, hypertrophied inferior concha, marked degree of deviated nasal septum, tumours and atrophic rhinitis causing stenosis may also cause stagnation of tears in the lacrimal sac.
 
@@ -62,11 +60,13 @@ Dacryocystography reveals block in NLD, a normal-sized lacrimal sac with healthy
 
 Characteristic features include constant epiphora associated with a swelling just below the inner canthus (Fig. 16.12).
 
-- Regurgitation test. Milky or gelatinous mucoid fluid regurgitates from the lower punctum on pressing the swelling. Dacryocystography at this stage reveals a distended sac with blockage somewhere in the NLD.
+- Regurgitation test. Milky or gelatinous mucoid fluid regurgitates from the lower punctum on pressing the swelling. Dacryocystography at this stage reveals a distended sac with
 
-- 
+- blockage somewhere in the NLD.
 
 - Encysted mucocele. Sometimes due to continued chronic infection, opening of both the canaliculi into the sac are blocked and a large fluctuant swelling is seen at the inner canthus with a negative regurgitation test. This is called encysted mucocele.
+
+![FIGURE 16.12](../../images/03-diseases-of-eye-and-ocular-adnexa/ch16_p390_fig16-12.jpg)
 
 **Fig. 16.12 Lacrimal mucocele**
 
@@ -110,13 +110,13 @@ DCR is contraindicated.
 
 Indications of DCT include:
 
-Rarely cavernous sinus thrombosis and very rarely generalized septicaemia may also develop.
-
 - Markedly shrunken and fibrosed sac
 
 - Specific infection like tuberculosis, syphilis, leprosy or mycotic infections of sac
 
 - Tumours of sac
+
+- Gross nasal diseases like atrophic rhinitis
 
 - Surgical procedure (See page 392).
 
@@ -126,13 +126,15 @@ Rarely cavernous sinus thrombosis and very rarely generalized septicaemia may al
 
 Acute dacryocystitis is an acute suppurative inflammation of the lacrimal sac, characterised by presence of a painful swelling in the region of sac.
 
-- Gross nasal diseases like atrophic rhinitis
+Rarely cavernous sinus thrombosis and very rarely generalized septicaemia may also develop.
 
 **Fig. 16.13 Acute dacryocystitis: Stage of lacrimal abscess**
 
-Labels in the figure: Etiology; These include:; • Acute conjunctivitis,; •Conversion of corneal abrasion into corneal ulceration,; • Lid abscess,; ⚫Osteomyelitis of lacrimal bone,; •Orbital cellulitis,; • Facial cellulitis and acute ethmoiditis.; Acute dacryocystitis may develop in two ways:; 1. As an acute exacerbation of chronic dacryocystitis.; 2. As an acute peridacryocystitis due to direct involvement; from the neighbouring infected structures such as: paranasal; sinuses, surrounding bones and dental abscess or caries teeth; in the upper jaw.; ■Causative organisms. Commonly involved are Streptococcus; haemolyticus, Pneumococcus and Staphylococcus.; Clinical features; Clinical features of acute dacryocystitis can be divided into; 3 stages:; 1. Stage of cellulitis. It is characterised by a painful swelling; in the region of lacrimal sac associated with epiphora and; constitutional symptoms such as fever and malaise. The; swelling is red, hot, firm and tender. Redness and oedema; also spread to the lids and cheek. When treated resolution; may occur at this stage. However, if untreated, self-resolution; is rare.; 2. Stage of lacrimal abscess. Continued inflammation causes; occlusion of the canaliculi due to oedema. The sac is filled; with pus, distends and its anterior wall ruptures forming a; pericystic swelling. In this way, a large fluctuant swelling; the lacrimal abscess is formed. It usually points below and; to the outer side of the sac, owing to gravitation of pus and; presence of medial palpebral ligament in the upper part; (Fig. 16.13).; 3. Stage of fistula formation. When the lacrimal abscess is left; unattended, it discharges spontaneously, leaving an external; fistula below the medial palpebral ligament (Fig. 16.14).; Rarely, the abscess may open up into the nasal cavity forming; an internal fistula.; Complications.
+Labels in the figure: Etiology; 3 stages:; is rare.; Acute dacryocystitis may develop in two ways:; 1. As an acute exacerbation of chronic dacryocystitis.; 2. As an acute peridacryocystitis due to direct involvement; from the neighbouring infected structures such as: paranasal; sinuses, surrounding bones and dental abscess or caries teeth; in the upper jaw.; ■Causative organisms. Commonly involved are Streptococcus; haemolyticus, Pneumococcus and Staphylococcus.; Clinical features; Clinical features of acute dacryocystitis can be divided into; 1. Stage of cellulitis. It is characterised by a painful swelling; in the region of lacrimal sac associated with epiphora and; constitutional symptoms such as fever and malaise. The; swelling is red, hot, firm and tender. Redness and oedema; also spread to the lids and cheek. When treated resolution; may occur at this stage. However, if untreated, self-resolution; 2. Stage of lacrimal abscess. Continued inflammation causes; occlusion of the canaliculi due to oedema. The sac is filled; with pus, distends and its anterior wall ruptures forming a; pericystic swelling. In this way, a large fluctuant swelling; the lacrimal abscess is formed. It usually points below and; to the outer side of the sac, owing to gravitation of pus and; presence of medial palpebral ligament in the upper part; (Fig. 16.13).; 3. Stage of fistula formation. When the lacrimal abscess is left; unattended, it discharges spontaneously, leaving an external; fistula below the medial palpebral ligament (Fig. 16.14).; Rarely, the abscess may open up into the nasal cavity forming; an internal fistula.; Complications; These include:; • Acute conjunctivitis,; •Conversion of corneal abrasion into corneal ulceration,; • Lid abscess,; ⚫Osteomyelitis of lacrimal bone,; •Orbital cellulitis,; • Facial cellulitis and acute ethmoiditis..
 
 [p. 392]
+
+![FIGURE 16.14](../../images/03-diseases-of-eye-and-ocular-adnexa/ch16_p392_fig16-14.jpg)
 
 **Fig. 16.14 Acute dacryocystitis: Stage of external lacrimal fistula**
 
@@ -142,11 +144,7 @@ Treatment
 
 2. Anti-inflammatory and analgesics drugs and hot fomentation relieve pain and oedema
 
-- Endonasal surgical DCR
-
-3. Drainage of lacrimal abscess, if formed, should be done with a small incision in the inferior part
-
-The pus should be gently squeezed out and dressing should be done with betadine soaked roll gauze. Pus should be sent for Gram staining and culture sensitivity testing.
+3. Drainage of lacrimal abscess, if formed, should be done with a small incision in the inferior part be done with betadine soaked roll gauze. Pus should be sent for Gram staining and culture sensitivity testing.
 
 Note. Probing and irrigation is not done in acute dacryocystitis. DCT or DCR operation, depending upon the condition of lacrimal sac, along with fistulectomy, if fistula is formed should be carried out after few weeks of control of acute infection, otherwise recurrence will occur.
 
@@ -155,6 +153,8 @@ Note. Probing and irrigation is not done in acute dacryocystitis. DCT or DCR ope
 Dacryocystorhinostomy (DCR) operation can be performed by following techniques:
 
 - Conventional external approach, DCR and
+
+- Endonasal surgical DCR
 
 - Endonasal laser DCR
 
@@ -172,9 +172,13 @@ Conventional external approach DCR (Fig. 16.15)
 
 5. Exposure of nasal mucosa. A 15 mm × 10 mm bony osteum is made by removing the anterior lacrimal crest and the bones forming lacrimal fossa, exposing the thick pinkish white nasal mucosa (Fig. 16.15C).
 
-**Fig. 16.15 Surgical steps of external dacryocystorhinostomy: A, Skin incision; B, Exposure of bony lacrimal fossa; C, Preparation of bony osteum and exposure of nasal mucosa; D, Preparation of flaps of the nasal mucosa and lacrimal sac; E, Suturing of posterior flaps: F, Suturing of anterior flaps**
+![FIGURE 16.15](../../images/03-diseases-of-eye-and-ocular-adnexa/ch16_p392_fig16-15.jpg)
 
-Labels in the figure: A; B; D E; Lacrimal; sac; C; F.
+**Fig. 16.15 Surgical steps of external dacryocystorhinostomy: A, Skin incision; B, Exposure of bony lacrimal fossa; C, Preparation of bony**
+
+Labels in the figure: The pus should be gently squeezed out and dressing should; B; A; D E; Lacrimal; sac; C; F.
+
+osteum and exposure of nasal mucosa; D, Preparation of flaps of the nasal mucosa and lacrimal sac; E, Suturing of posterior flaps: F, Suturing of anterior flaps
 
 [p. 393]
 
@@ -202,9 +206,11 @@ Surgical steps of endonasal DCR are (Fig. 16.16):
 
 assisted DCR).
 
+![FIGURE 16.16](../../images/03-diseases-of-eye-and-ocular-adnexa/ch16_p393_fig16-16.jpg)
+
 **Fig. 16.16 Surgical steps of endonasal DCR: A, Endoscopic identification of sac area in the middle meatus; B and C, Opening created in the middle meatus; D, Stenting of rhinostomy opening with fine silicone tubes**
 
-Labels in the figure: of; to; 2. Identification of sac area. A 20-gauge light pipe is inserted via; the upper canaliculi into the sac. With the help of endoscope,; the sac area which is transilluminated by the light pipe is; identified (Fig. 16.16A) and a further injection of lignocaine; with adrenaline is made below the nasal mucosa in this area.; 3. Creation of opening in the nasal mucosa, bones forming the; lacrimal fossa and posteromedial wall of sac can be accomplished; by two techniques:; i. By cutting the tissues with appropriate instruments or; ii. By ablating with Holmium YAG laser (endoscopic laser-; Note. The size of opening is about 12 mm × 10 mm (Fig.; 16.16B).; 4. Stenting of rhinostomy opening. The outflow system is then; stinted using fine silicone tubes passed via the superior and; inferior canaliculi into the rhinostomy and secured with a; process of knotting (Fig. 16.16C). Nasal packing and dressing; is done.; 5. Postoperative care and removal of silastic lacrimal stents. After; 24 hours of operation nasal packs are removed and patient; is advised to use decongestant, antibiotic and steroid nasal; B; D.
+Labels in the figure: of; to; 16.16B).; is done.; B; D; 2. Identification of sac area. A 20-gauge light pipe is inserted via; the upper canaliculi into the sac. With the help of endoscope,; the sac area which is transilluminated by the light pipe is; identified (Fig. 16.16A) and a further injection of lignocaine; with adrenaline is made below the nasal mucosa in this area.; 3. Creation of opening in the nasal mucosa, bones forming the; lacrimal fossa and posteromedial wall of sac can be accomplished; by two techniques:; i. By cutting the tissues with appropriate instruments or; ii. By ablating with Holmium YAG laser (endoscopic laser-; Note. The size of opening is about 12 mm × 10 mm (Fig.; 4. Stenting of rhinostomy opening. The outflow system is then; stinted using fine silicone tubes passed via the superior and; inferior canaliculi into the rhinostomy and secured with a; process of knotting (Fig. 16.16C). Nasal packing and dressing; 5. Postoperative care and removal of silastic lacrimal stents. After; 24 hours of operation nasal packs are removed and patient; is advised to use decongestant, antibiotic and steroid nasal.
 
 [p. 394]
 

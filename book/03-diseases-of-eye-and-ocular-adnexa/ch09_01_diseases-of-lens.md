@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 9: Diseases of Lens. Part 1 of 10. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 9: Diseases of Lens. Part 1 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 # Chapter 9 Diseases of Lens
 
@@ -6,7 +6,9 @@
 
 ## CHAPTER
 
-## ANATOMY AND PHYSIOLOGY CHAPTER OUTLINE
+## CHAPTER OUTLINE
+
+## ANATOMY AND PHYSIOLOGY
 
 - Applied anatomy
 
@@ -20,8 +22,6 @@ Acquired cataract
 
 - Common varieties of acquired cataracts
 
-Management of cataract in adults
-
 - 
 
 ### Cataract surgery
@@ -30,13 +30,11 @@ Management of cataract in adults
 
 Surgical techniques for cataract extraction
 
-Intracapsular cataract extraction
-
 - Conventional extracapsular cataract extraction
 
-Manual small incision cataract surgery
+Subject Competencies: The student should be able to
 
-Phacoemulsification.
+OP7.1: Describe the surgical anatomy and the metabolism of the lens.
 
 childhood cataract
 
@@ -62,11 +60,13 @@ Topographical types
 
 - Microspherophakia
 
-Subject Competencies: The student should be able to
-
-OP7.1: Describe the surgical anatomy and the metabolism of the lens.
+AN41.2
 
 OP7.2
+
+OP7.3
+
+OP7.4
 
 OP7.5: To participate in the team for cataract surgery.
 
@@ -76,41 +76,41 @@ OP7.6: Administer informed consent and counsel patients for cataract surgery in 
 
 ## APPLIED ANATOMY
 
+- 
+
 Gross anatomy
 
 - Shape, transparency and location. The lens is a transparent, biconvex, crystalline structure placed between iris and the vitreous in a saucer shaped depression, the patellar fossa.
+
+- Diameter is 9-10 mm.
 
 - Thickness varies with age from 3.5 mm (at birth) to 5 mm
 
 (at extreme of age).
 
-AN41.2
-
 - Weight varies from 135 mg (0-9 years) to 255 mg (40-80 years of age). Lens grows in size throughout life.
 
-- Surfaces. Anterior surface is less convex (radius of curvature
-
-- 
-
-10 mm) than the posterior (radius of curvature 6 mm).
+- Surfaces. Anterior surface is less convex (radius of curvature 10 mm) than the posterior (radius of curvature 6 mm).
 
 Equator refers to the circumference of lens where its anterior and posterior surfaces of the lens meet.
-
-- Diameter is 9-10 mm.
 
 Attachments of the lens
 
 - Peripherally, i.e., all 360° at the equator, the lens is attached to the ciliary body through the zonules of Zinn.
 
-OP7.3
-
 - Posteriorly, there are circular adhesions (about 8-9 mm in diameter) between the posterior capsule and anterior hyaloid surface of the vitreous. These are known as hyaloideocapsular ligament of Weiger or retrolental ligament. This circular attachment is termed as Egglet's line. The potential space between the anterior hyaloid face and
-
-OP7.4
 
 Labels in a figure: 9
 
 Labels in a figure: Diseases of Lens
+
+Labels in a figure: Management of cataract in adults
+
+Labels in a figure: Intracapsular cataract extraction
+
+Labels in a figure: Manual small incision cataract surgery
+
+Labels in a figure: Phacoemulsification.
 
 Labels in a figure: • Surgical techniques of extracapsular cataract extraction for
 
@@ -150,11 +150,19 @@ i. Nucleus. It is the central part containing the oldest fibres. It consists of 
 
 Refractive index
 
+1.38
+
 1.41 Nucleus
 
 1.39 (Mean)
 
-1.38
+![FIGURE 9.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p176_fig9-1.jpg)
+
+**Fig. 9.1 Structure of the crystalline lens**
+
+Labels in the figure: Equator; (Area of active mitosis); É cells columnar,; A cells; actively dividing; (epithelial cells); and elongating to; Capsule; form new lens; Anterior epithelium; fibres; Cortex; Adult; Infantile; Fetal; 4 μm; Embryonic; (Posterior; pole); 21 μm (Anterior; 23 μm (Posterior; pre-equatorial; pre-equatorial; zone); zone); 17 μm (Equator).
+
+![FIGURE 9.2](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p176_fig9-2.jpg)
 
 **Fig. 9.2 Y-shaped sutures of the foetal nuclear fibres**
 
@@ -184,19 +192,17 @@ According to new concept the zonular fibres run a more or less complex but conti
 
 3. Zonular fork refers to the consolidated bundle of zonular fibres which bend at right angle from the anterior margin of pars plicata towards the lens after dividing into three zonular limbs:
 
-**Fig. 9.1 Structure of the crystalline lens**
-
-Labels in the figure: (Area of active mitosis); Equator; (epithelial cells); A cells; É cells columnar,; actively dividing; Capsule; Anterior epithelium; and elongating to; form new lens; fibres; Cortex; Adult; Infantile; Fetal; Embryonic; 4 μm; (Posterior; pole); 21 μm (Anterior; pre-equatorial; zone); 23 μm (Posterior; pre-equatorial; zone); 17 μm (Equator).
-
 - Anterior zonular limb fibres are denser and insert on the anterior lens capsule about 1.5-2.0 mm from the equator.
 
 - Equatorial zonular limb fibres are sparse and fan out in a brush-like manner to get inserted into the lens capsule of equatorial region.
 
 [p. 177]
 
+![FIGURE 9.3](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p177_fig9-3.jpg)
+
 **Fig. 9.3 Arrangement of main zonular fibres (New concept)**
 
-Labels in the figure: 1. Pars orbicularis 4. Anterior zonular limb; 2. Zonular plexus 5. Equatorial zonular limb; 3. Zonular fork 6. Posterior zonular limb; Aqueous humour; 66%; 20; Na-K ATPase; 4.5; 125; 18; 1; 5-9; + 25; S 33%; Active transport (pump) Diffusion (leak) S Synthesis; 1.
+Labels in the figure: 1; 1. Pars orbicularis 4. Anterior zonular limb; 2. Zonular plexus 5. Equatorial zonular limb; 3. Zonular fork 6. Posterior zonular limb; Aqueous humour; 66%; Na+ 144; 20; Na-K ATPase; K+; 4.5; 125; сг 110; 18; 1; Glucose 6; Lactic acid 7.4 14; Glutathione 0 S 12; Inositol 0.1; 5-9; Amino acids 5; + 25; S 33%; Proteins 0.04%; Active transport (pump) Diffusion (leak) S Synthesis.
 
 - Posterior zonular limb fibres are inserted on the posterior lens capsule about 1 to 1.5 mm from the equator.
 
@@ -206,9 +212,9 @@ Labels in the figure: 1. Pars orbicularis 4. Anterior zonular limb; 2. Zonular p
 
 The crystalline lens is a transparent structure playing main role in the focussing mechanism for vision by performing following functions:
 
-- Contribute about 35% of refractive power of the eye, about 16-19D out of the total 60D.
-
 - Transmits and refracts the light entering
+
+- Contribute about 35% of refractive power of the eye, about 16-19D out of the total 60D.
 
 - Absorbs ultraviolet rays of <350 nm wavelength and thus prevents damage to the retina.
 
@@ -242,27 +248,13 @@ Lens requires a continuous supply of energy (ATP) for active transport of ions a
 
 Water 99%
 
-Na+ 144
+![FIGURE 9.4](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p177_fig9-4.jpg)
 
-K+ сг 110
-
-Glucose 6
-
-Lactic acid 7.4 14
-
-Glutathione 0 S 12
-
-Inositol 0.1
-
-Amino acids 5
-
-Proteins 0.04%
-
-**Fig. 9.4 Chemical composition of the lens vis-a-vis aqueous humour and the chemical exchange (pump-leak mechanism) between them. Values are in mmol/kg of lens water unless otherwise stated**
+**Fig. 9.4 Chemical composition of the lens vis-a-vis aqueous humour**
 
 Labels in the figure: the eye..
 
-dehydration, and for a continuous protein and GSH synthesis. Most of the energy produced is utilized in the epithelium which is the major site of all active transport processes. Only about 10-20% of the ATP generated is used for protein synthesis.
+and the chemical exchange (pump-leak mechanism) between them. Values are in mmol/kg of lens water unless otherwise stated dehydration, and for a continuous protein and GSH synthesis. Most of the energy produced is utilized in the epithelium which is the major site of all active transport processes. Only about 10-20% of the ATP generated is used for protein synthesis.
 
 Source of nutrient supply. The crystalline lens, being an avascular structure is dependent for its metabolism on chemical exchanges with the aqueous humour.
 
@@ -304,7 +296,7 @@ Glucose is very essential for the normal working of the lens. Metabolic activity
 
 2. Pentose, Hexose, Monophosphate (HMP) shunt is responsible for metabolism of 15% of glucose.
 
-3. Kreb's citric acid cycle metabolises only a small proportion
+3. Kreb's citric acid cycle metabolises only a small proportion by the oxidative process.
 
 4. Sorbitol pathway is relatively inconsequential in the normal lens; however, it is extremely important in the production of cataract in diabetic and galactosemic patients.
 

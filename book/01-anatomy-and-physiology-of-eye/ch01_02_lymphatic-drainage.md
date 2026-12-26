@@ -4,19 +4,15 @@
 
 Lymphatics draining the eyelids and conjunctival tissues are arranged in two groups (Fig. 1.12):
 
-1. Medial group of lymphatics drain into the submandibular
+1. Medial group of lymphatics drain into the submandibular lymph nodes, and
 
-2. Lateral group of lymphatics drain into the sub-auricular
+2. Lateral group of lymphatics drain into the sub-auricular lymph nodes.
 
-Cerebellum
-
-Cilio-spinal-
-
-**Fig. 1.11 Course of ocular sympathetic nerves**
+![FIGURE 1.12](../../images/01-anatomy-and-physiology-of-eye/ch01_p008_fig1-12.jpg)
 
 **Fig. 1.12 Lymphatic drainage of eyelids, conjunctiva and orbital tissues**
 
-Labels in the figure: ***; Gasserian ganglion; Ophthalmic division; of V nerve; lymph nodes, and; centre; lymph nodes.; Nasociliary nerve; Long ciliary nerve; Cavernous plexus; Carotid plexus; Superior cervical ganglion; Middle cervical ganglion; centre; Inferior cervical ganglion; Annulus of Vieussens; Pre-auricular; lymph node; Sub-mandibular; lymph node.
+Labels in the figure: ***; Gasserian ganglion; Ophthalmic division; of V nerve; Nasociliary nerve; sympathetic; Long ciliary nerve; centre; Cerebellum; Cavernous plexus; Carotid plexus; Superior cervical ganglion; Middle cervical ganglion; Cilio-spinal-; Inferior cervical ganglion; centre; Annulus of Vieussens; Pre-auricular; lymph node; Sub-mandibular; lymph node.
 
 [p. 9]
 
@@ -40,7 +36,9 @@ Primordia from which eyeball and its related structures are derived include:
 
 it will be helpful to understand the formation of optic vesicle, lens placode, optic cup and changes in the surrounding mesenchyme, which play a major role in the development of the eye and its related structures.
 
-## FORMATION OF OPTIC VESICLE AND OPTIC STALK
+## FORMATION OF OPTIC VESICLE AND OPTIC
+
+STALK
 
 The area of neural plate (Fig. 1.13A) which forms the prosencephalon develops a linear thickened area, the optic plate on either side (Fig. 1.13B), which soon becomes depressed to form the optic sulcus (Fig. 1.13C). Meanwhile the neural plate gets converted into prosencephalic vesicle. As the optic sulcus deepens, the walls of the prosencephalon overlying the sulcus bulge out to form the optic vesicle (Figs 1.13D, E and F). The proximal part of the optic vesicle becomes constricted and elongated to form the optic stalk (Figs 1.13G and H).
 
@@ -52,9 +50,11 @@ The optic vesicle grows laterally and comes in contact with the surface ectoderm
 
 The optic vesicle is converted into a double-layered optic cup. It appears from Fig. 1.15 that this has happened because
 
+![FIGURE 1.13](../../images/01-anatomy-and-physiology-of-eye/ch01_p009_fig1-13.jpg)
+
 **Fig. 1.13 Formation of the optic vesicle and optic stalk**
 
-Labels in the figure: Before going into the development of individual structure,; Neural plate; A; Thickening; (optic plate); B; C; Optic sulcus; Optic vesicle; Prosencephalon; E; F; Optic vesicle; Lens; placode.; Mesenchyme; G; Optic stalk.; Optic; vesicle; H.
+Labels in the figure: Before going into the development of individual structure,; Neural plate; A; Thickening; (optic plate); B; Optic sulcus; C; Optic vesicle; Prosencephalon; F; E; Optic vesicle; Lens; Optic stalk.; placode.; Optic; Mesenchyme; vesicle; H; G.
 
 the developing lens has invaginated itself into the optic vesicle. In fact conversion of the optic vesicle to the optic cup is due to differential growth of the walls of the vesicle. The margins of optic cup grow over the upper and lateral sides of the lens to enclose it. However, such a growth does not take place over the inferior part of the lens, and therefore, the walls of the cup show deficiency in this part. This deficiency extends to some distance along the inferior surface of the optic stalk and is called the choroidal or fetal fissure (Fig. 1.15).
 
@@ -64,19 +64,23 @@ Mesenchyme is a type of undifferentiated connective tissue. It is derived from t
 
 Optic cup Surface ectoderm
 
-C D
+### C D
+
+![FIGURE 1.14](../../images/01-anatomy-and-physiology-of-eye/ch01_p009_fig1-14.jpg)
 
 **Fig. 1.14 Formation of lens vesicle and optic cup**
 
-Labels in the figure: Optic vesicle; A; Lens; placode; B; Lens.
+Labels in the figure: Optic vesicle; Lens; placode; B; A; Lens.
 
 [p. 10]
+
+![FIGURE 1.15](../../images/01-anatomy-and-physiology-of-eye/ch01_p010_fig1-15.jpg)
 
 **Fig. 1.15 Optic cup and stalk seen from below to show the choroidal fissure**
 
 neuroectodermal structure formed between the developing neural tube and the surface ectoderm.
 
-The developing neural tube (from which central nervous system develops) is surrounded by mesenchyme, which subsequently condenses to form meninges. An extension of this mesenchyme also covers the optic vesicle. Later, this mesenchyme differentiates to form a superficial fibrous layer (corresponding to dura) and a deeper vascular layer (corresponding to pia-arachnoid) (Fig. 1.16).
+system develops) is surrounded by mesenchyme, which subsequently condenses to form meninges. An extension of this mesenchyme also covers the optic vesicle. Later, this mesenchyme differentiates to form a superficial fibrous layer (corresponding to dura) and a deeper vascular layer (corresponding to pia-arachnoid) (Fig. 1.16).
 
 Fibrous layer of mesenchyme forms (Fig. 1.17):
 
@@ -90,11 +94,19 @@ Vascular layer of mesenchyme forms (Fig. 1.17):
 
 - Iridopupillary membrane, is formed from the anterior part of vascular layer of mesenchyme. In the peripheral region, it attaches to the anterior part of the optic cup to form the iris. The central part of this lamina is pupillary membrane which also forms the tunica vasculosa lentis, which gives nourishment to the developing lens (Fig. 1.17).
 
+![FIGURE 1.16](../../images/01-anatomy-and-physiology-of-eye/ch01_p010_fig1-16.jpg)
+
+**Fig. 1.16 Developing optic cup surrounded by mesenchyme**
+
+Labels in the figure: The developing neural tube (from which central nervous; Pia-arachnoid; Dura mater; Diencephalon; At 8 months, all layers of retina are seen histologically,; Thin outer wall of optic; cup forms pigmented; layer of retina; Thick inner wall forms; nervous layer of retina; This part forms; epithelial layers; of iris and ciliary body; Optical part of retina.
+
 Ciliary body
+
+![FIGURE 1.17](../../images/01-anatomy-and-physiology-of-eye/ch01_p010_fig1-17.jpg)
 
 **Fig. 1.17 Derivation of various structures of the eyeball**
 
-Labels in the figure: Iris; Choroid-; Sclera; Dura; Cornea; Anterior chamber; Lens; Hyaloid; Hyaloid artery; Optic nerve.
+Labels in the figure: Cornea; Iris; Anterior chamber; Lens; Hyaloid; Choroid-; Hyaloid artery; Sclera; Optic nerve; Dura.
 
 - Choroid and ciliary body are formed from the posterior part of the vascular layer of mesenchyme.
 
@@ -116,9 +128,7 @@ but maturation of the photoreceptors continues after birth. It explains why visu
 
 Pigment epithelial layer. Cells of the outer wall of the optic cup become pigmented. Its posterior part forms the pigmented epithelium of retina and the anterior part continues forward in ciliary body and iris as their anterior pigmented epithelium.
 
-**Fig. 1.16 Developing optic cup surrounded by mesenchyme**
-
-Labels in the figure: Pia-arachnoid; Dura mater; Diencephalon; At 8 months, all layers of retina are seen histologically,; Thin outer wall of optic; cup forms pigmented; layer of retina; Thick inner wall forms; nervous layer of retina; This part forms; epithelial layers; Optical part of retina; of iris and ciliary body.
+![FIGURE 1.18](../../images/01-anatomy-and-physiology-of-eye/ch01_p010_fig1-18.jpg)
 
 **Fig. 1.18 Development of the retina**
 
@@ -142,11 +152,13 @@ The crystalline lens is developed from the surface ectoderm as below:
 
 Lens placode and lens vesicle formation (See page 9 and Fig. 1.14). Primary lens fibres. The cells of posterior wall of lens vesicle elongate rapidly to form the primary lens fibres which obliterate the cavity of lens vesicle. The primary lens fibres are formed up to 3rd month of gestation and are preserved as the compact core of lens, known as embryonic nucleus (Fig. 1.19).
 
-Secondary lens fibres are formed from equatorial cells of anterior epithelium which remain active throughout life. Since the secondary lens fibres are laid down concentrically, the lens on section has a laminated appearance. Depending upon the period of development, the secondary lens fibres are named as below:
+![FIGURE 1.19](../../images/01-anatomy-and-physiology-of-eye/ch01_p011_fig1-19.jpg)
 
 **Fig. 1.19 Development of the crystalline lens**
 
-Labels in the figure: (; 0; 1; 0; 1; 1; Lens vesicle (late); Lens vesicle (early); Embryonic lens (nucleus).
+Labels in the figure: (; 0; 1; Lens vesicle (early); 0; 1; Lens vesicle (late); 1; Embryonic lens (nucleus).
+
+Secondary lens fibres are formed from equatorial cells of anterior epithelium which remain active throughout life. Since the secondary lens fibres are laid down concentrically, the lens on section has a laminated appearance. Depending upon the period of development, the secondary lens fibres are named as below:
 
 - Fetal nucleus (3rd to 8th month),
 
@@ -200,6 +212,8 @@ Eyelids are formed by reduplication of surface ectoderm above and below the corn
 
 [p. 12]
 
+![FIGURE 1.20](../../images/01-anatomy-and-physiology-of-eye/ch01_p012_fig1-20.jpg)
+
 **Fig. 1.20 Development of the eyelids, conjunctiva and lacrimal gland**
 
 called the conjunctival sac. The folds thus formed contain some mesoderm which would form the muscles of the lid and the tarsal plate. The lids separate after the seventh month of intrauterine life.
@@ -226,7 +240,9 @@ All the extraocular muscles develop in a closely associated manner by mesodermal
 
 ## SUMMARY OF OCULAR EMBRYOLOGY
 
-## STRUCTURES DERIVED FROM THE EMBRYONIC LAYERS
+## STRUCTURES DERIVED FROM THE EMBRYONIC
+
+LAYERS
 
 Based on the above description, the various structures derived from the embryonic layers are given below:
 
@@ -237,6 +253,8 @@ Based on the above description, the various structures derived from the embryoni
 Epithelium of the cornea
 
 Epithelium of the conjunctiva
+
+.
 
 - Lacrimal gland
 
@@ -276,11 +294,11 @@ Blood vessels of choroid, iris, ciliary vessels, central retinal artery, other v
 
 - Stroma of iris
 
-- Sheaths of optic nerve
-
 - Ciliary muscle
 
 - Trabecular meshwork
+
+- Sheaths of optic nerve
 
 4. Mesoderm
 
@@ -299,7 +317,5 @@ Upper and medial walls of the orbit
 - Lower and lateral walls of orbit
 
 - Connective tissue of the lower eyelid.
-
-.
 
 [p. 13]

@@ -14,6 +14,8 @@ Systemic toxoplasmosis (most common cause of retinochoroiditis) occurs in humans
 
 It is much more common than the acquired form, and the infestation is acquired by the foetus through transplacental route from the mother contracting acute infestation during pregnancy. When pregnant females catch disease, about
 
+![FIGURE 8.18](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p161_fig8-18.jpg)
+
 **Fig. 8.18 Head light in fog-appearance due to severe vitritis**
 
 49% infants are born with the disease which may be active or inactive at birth.
@@ -64,6 +66,8 @@ Treatment. It consists of periocular (posterior sub-Tenon) injection of steroid 
 
 It is thought to be caused by the fungus Histoplasma capsulatum (though the fungus has not been isolated from the affected eyes); as the disease is more common in areas where histoplasmosis is endemic (e.g. Mississippi-Ohio- Missouri river valley) and 90% of patients with POHS show positive histoplasmin skin test. POHS has also been reported from United Kingdom, suggesting that perhaps some other etiological agents are also capable of producing the disease. Clinical features
 
+POHS is characterised by following features:
+
 Histo spots. These are atrophic spots scattered in the mid-retinal periphery. They are roundish, yellowish-white lesions measuring 0.2 to 0.7 disc diameter in size. These begin to appear in early childhood and represent the scars of disseminated histoplasma choroiditis.
 
 Macular lesion. It starts as atrophic macular scar (macular histo spot); followed by a hole in the Bruch's membrane, which then allows ingrowth of capillaries leading to subretinal choroidal neovascularisation. Leakage of fluid from the neovascular membrane causes serous detachment, which when complicated by repeated haemorrhages constitutes haemorrhagic detachment. Ultimately, there develops fibrous disciform scar, which is associated with a marked permanent visual loss.
@@ -100,8 +104,6 @@ It consists of:
 
 - Pars plana vitrectomy is required for Candida endophthalmitis.
 
-POHS is characterised by following features:
-
 ## V. VIRAL UVEITIS
 
 ## UVEITIS IN HERPES ZOSTER OPHTHALMICUS
@@ -131,6 +133,8 @@ Treatment. Keratitis is treated with antiviral drugs and cycloplegics. Steroids 
 ## CYTOMEGALOVIRUS RETINITIS
 
 Cytomegalovirus (CMV) retinitis usually occurs in immuno-compromised patients, e.g. those suffering from AIDS, on cytotoxic chemotherapy, or long-term immunosuppression following renal transplantation. It is the most frequent (40% prevalence) ocular opportunistic infection in patients with AIDS. It occurs only when CD4+ counts <50 cells mm.³ However, since the advent of Highly Active Antiretroviral Therapy (HAART) there has occured a dramatic reduction in CMV retinitis.
+
+- 
 
 ### Clinical features
 
@@ -190,8 +194,6 @@ Aspirin to prevent arterial occlusion.
 
 Vitrectomy with silicon oil injection for associated retinal detachment.
 
-- 
-
 ## PROGRESSIVE OUTER RETINAL NECROSIS
 
 Progressive outer retinal necrosis (PORN) is a very rare devastating necrotizing retinitis caused by a Varicella Zoster Virus (VZV) infection in immunocompromised patients (usually in patients suffering with AIDS with CD4+ T-cell counts <50/mm²).
@@ -209,39 +211,3 @@ Treatment consists of intravenous injection of ganciclovir or foscarnet combined
 ## B. NON-INFECTIOUS UVEITIS
 
 ## I. UVEITIS ASSOCIATED WITH NON-INFECTIOUS SYSTEMIC DISEASES
-
-## UVEITIS IN SARCOIDOSIS
-
-Sarcoidosis is a granulomatous multi-system disease of unknown etiology, characterised by formation of noncaseating epithelioid cell granuloma in the affected tissue. The disease typically affects young adults (20-50 years), being more common in females than males, and more common in those of African heritage than Caucasians. Systemically, it frequently presents with bilateral hilar lymphadenopathy, pulmonary infiltration, skin and ocular lesions.
-
-Pathology: T helper cell CD4+ mediated process, with peripheral anergy due to type IV hypersensitivity response. Basic lesion is a noncaseating granuloma.
-
-### Ocular lesions
-
-Ocular lesions, occur in 20-50% patients with sarcoidosis and include sarcoid uveitis, conjunctival lesions and lacrimal gland involvement.
-
-1. Sarcoid uveitis
-
-Sarcoid uveitis accounts for 2% cases and may be anterior, intermediate, posterior or panuveitis.
-
-1. Anterior uveitis. Typically presents as granulomatous iridocyclitis characterized by iris nodules, large mutton fat KPs (in a triangular distribution), anterior chamber cells and flare, and posterior synechiae. Lofgren syndrome refers to erythema nodosum, bilateral hilar lymphadenopathy and acute iritis.
-
-2. Intermediate uveitis is characterized by vitreous cells, snowball opacities and snowbanking.
-
-3. Posterior uveitis lesions include choroidal and retinal granulomas, cystoid macular oedema, periphlebitis retinae with sheathing, appearing as candle wax droppings. Peripheral multifocal chorioretinitis characterised by small, punched out atrophic spots, are highly suggestive of sarcoidosis.
-
-4. Panuveitis. Bilateral, and granulomatous
-
-Uveoparotid fever (Heerfordt's syndrome). It is characterised by bilateral granulomatous pan-uveitis, painful enlargement of parotid glands, cranial nerve palsies, skin rashes, fever and malaise.
-
-Complications of sarcoid uveitis include complicated cataract, inflammatory glaucoma and cystoid macular oedema.
-
-II. Other ocular lesions of sarcoidosis
-
-1. Conjunctival lesions include sarcoid nodules, and keratoconjunctivitis sicca.
-
-2. Lacrimal glands may be enlarged. When associated with diffuse swelling of salivary glands, constitute the so called Mickulicz's syndrome.
-
-### Diagnosis and treatment
-
-Diagnosis. Once suspected clinically, it is supported by positive Kveim test, abnormal X-ray chest (in 90% cases) and raised levels of serum angiotensin converting enzyme (ACE). Confirmation of the disease is made by histological proof from biopsy of the conjunctival nodule, skin lesions or enlarged lymph node. Treatment of sarcoid uveitis is on general lines (See page 164). In short, topical, periocular and systemic steroids constitute the treatment of sarcoid uveitis, depending upon the severity.

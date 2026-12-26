@@ -6,7 +6,12 @@ HDR=re.compile(r'^(CHAPTER|SECTION)$')
 def strip_furniture(L,H):
     """remove running header (SECTION x + title / CHAPTER n + title) and page number: only words in the top band"""
     out=[];info={}
+    HRE=re.compile(r'^(\d{1,3}\s+)?(SECTION\s+[IVX]+|CHAPTER\s*\d+)\s*[+✦♦⚫•�◆]?\s*\S')
     for l in L:
+        if l['y0']<0.125*H and HRE.match(l['t'].strip()):
+            m=re.findall(r'(?:^|\s)(\d{1,3})(?=\s|$)',l['t']);
+            if m:info['num']=int(m[0]) if re.match(r'^\d',l['t'].strip()) else int(m[-1])
+            continue
         if l['y0']<0.125*H:
             ws=l['words'];t=[w[0] for w in ws];keep=list(ws)
             k=next((i for i,w in enumerate(t) if HDR.match(w) and i+1<len(t) and (t[i+1] in('+','♦','⚫','•','�','✦','◆','◼') or re.fullmatch(r'\d{1,2}[+♦⚫•�]?',t[i+1]) or re.fullmatch(r'[IVX]+\+?',t[i+1]) or t[i+1].endswith('+'))),None)
@@ -83,6 +88,25 @@ def tables_on(n):
         if os.path.exists('tools/tables.json'):
             for k,v in json.load(open('tools/tables.json',encoding='utf8')).items():_TB[v['page']].append(dict(id=k,**v))
     return _TB.get(n,[])
+def reorder(L,W):
+    """reading order: full-width lines split the page into bands; inside a band the left column (top to bottom) comes before the right column."""
+    def kind(l):
+        if l['x0']<0.46*W and l['x1']>0.54*W:return 'F'
+        return 'L' if (l['x0']+l['x1'])/2<0.5*W else 'R'
+    if not any(kind(l)=='R' for l in L) or not any(kind(l)=='L' for l in L):
+        return sorted(L,key=lambda l:(l['y0'],l['x0']))
+    F=sorted([l for l in L if kind(l)=='F'],key=lambda l:l['y0']);out=[];prev=-1
+    bounds=[f['y0'] for f in F]+[1e9]
+    rest=[l for l in L if kind(l)!='F'];used=set()
+    lo=-1
+    for bi,f in enumerate(F+[None]):
+        hi=f['y0'] if f else 1e9
+        band=[l for l in rest if lo<=l['y0']<hi]
+        out+=sorted([l for l in band if kind(l)=='L'],key=lambda l:(l['y0'],l['x0']))
+        out+=sorted([l for l in band if kind(l)=='R'],key=lambda l:(l['y0'],l['x0']))
+        if f:out.append(f)
+        lo=hi if f else lo
+    return out
 def fixchars(t):
     t=re.sub(r'(\d)\s?�',r'\1°',t)
     return t
@@ -92,7 +116,7 @@ def bullet(t):
 
 CAPS=re.compile(r"^[^a-z]*[A-Z][^a-z]*$")
 def is_caps(t):
-    s=re.sub(r'[^A-Za-z]','',t);return len(s)>=3 and s.isupper()
+    s=re.sub(r'[^A-Za-z]','',t);return len(s)>=3 and s.isupper() and (len(s)>=7 or (len(t.split())>=2 and len(s)>=5))
 def blocks(n):
     """returns (blocks,info). block = dict(kind,text,y0,x0,col,lines=[idx])"""
     j=load('vflat',n);W,H=j['w'],j['h'];L,info=strip_furniture(apply_fixes(vlines(n),n),H);L=regroup(L,W)
@@ -102,6 +126,7 @@ def blocks(n):
             cx=(l['x0']+l['x1'])/2;cy=(l['y0']+l['y1'])/2
             return any(b['bbox'][0]-10<=cx<=b['bbox'][2]+10 and b['bbox'][1]-10<=cy<=b['bbox'][3]+10 for b in TB)
         L=[l for l in L if not inside(l)]
+    L=reorder(L,W)
     for l in L:
         l['t']=fixchars(l['t'])
     # column margins from long lines
@@ -115,9 +140,17 @@ def blocks(n):
     pitch=sorted(L[i+1]['y0']-L[i]['y0'] for i in range(len(L)-1) if 0<L[i+1]['y0']-L[i]['y0']<150)
     pitch=pitch[len(pitch)//2] if pitch else 55
     labs=[]
-    for l in L:
-        m=cm[col(l)]
-        l['lab']=bool((m and not is_caps(l['t']) and l['x0']>m[0]+60 and not l['t'].startswith('Fig')) or (len(l['t'].strip())<=1 and l['t'].strip().isalpha()))
+    for i,l in enumerate(L):
+        m=cm[col(l)];lab=False
+        if m and not is_caps(l['t']) and not l['t'].startswith('Fig'):
+            d=l['x0']-m[0]
+            if d>110:lab=True
+            elif d>35:
+                pv=L[i-1] if i>0 else None
+                body=pv is not None and not pv.get('lab') and col(pv)==col(l) and 0<l['y0']-pv['y0']<1.8*pitch and pv['x1']>=m[1]-0.1*(m[1]-m[0])
+                lab=not body
+        if len(l['t'].strip())<=1 and l['t'].strip().isalpha():lab=True
+        l['lab']=lab
     B=[];cur=None
     def flush():
         nonlocal cur
@@ -143,10 +176,11 @@ def blocks(n):
             pm=cm[col(prev)]
             pfull=pm and prev['x1']>=pm[1]-0.07*(pm[1]-pm[0])
             gap=l['y0']-prev['y0']
-            if pfull and col(prev)==c and gap<1.7*pitch and not re.match(r'^(\d{1,2}|[A-Za-z])[.)]\s',t):newp=False
+            if pfull and col(prev)==c and gap<1.7*pitch and not re.match(r'^(\d{1,2}|[A-Za-z]|[ivxIVX]{1,5})[.)]\s',t):newp=False
         if cur and cur['kind']=='cap' and kind=='p' and prev is not None and not isb:
             pm=cm[col(prev)];pfull=pm and prev['x1']>=pm[1]-0.07*(pm[1]-pm[0])
-            if pfull and col(prev)==c and l['y0']-prev['y0']<1.7*pitch:newp=False;kind='cap'
+            c0=(L[cur['idx'][0]]['x0']+L[cur['idx'][0]]['x1'])/2;cc=(l['x0']+l['x1'])/2
+            if pfull and col(prev)==c and l['y0']-prev['y0']<1.7*pitch and abs(cc-c0)<110 and l['x0']>(pm[0]+25 if pm else 0):newp=False;kind='cap'
         if kind=='h2' and cur and cur['kind']=='h2' and col(prev)==c and l['y0']-prev['y0']<1.6*pitch:newp=False
         if newp:
             flush();cur=dict(kind=kind,text=t2,y0=l['y0'],x0=l['x0'],col=c,bullet=isb,idx=[i])
@@ -161,6 +195,32 @@ def blocks(n):
         below=[b for b in caps if b['y0']>=lb['y0']-50];near=min(below or caps,key=lambda b:abs(b['y0']-lb['y0'])) if caps else None
         if near is None:B.append(dict(kind='labels',text=lb['text'],y0=lb['y0'],x0=lb['x0'],col=0,bullet=False,idx=[]));continue
         near.setdefault('labels',[]).append(lb['text'])
+    # figure boxes: from the last text line above the caption down to the caption
+    H0=0.105*H
+    for b in B:
+        if b['kind']!='cap' or not b.get('idx'):continue
+        cl=[L[i] for i in b['idx']];cx0=min(l['x0'] for l in cl);cx1=max(l['x1'] for l in cl);cy0=min(l['y0'] for l in cl);cy1=max(l['y1'] for l in cl)
+        wide=(cx1-cx0)>0.55*W
+        c=0 if (cx0+cx1)/2<0.5*W else 1
+        if wide:fx0,fx1=(cm[0] or (0.06*W,0.45*W))[0]-70,(cm[1] or cm[0] or (0,0.94*W))[1]+70
+        else:
+            m=cm[c] or (0.06*W,0.94*W);fx0,fx1=m[0]-70,m[1]+70
+        top=H0
+        for l in L:
+            if l.get('lab') or l['y1']>=cy0-15:continue
+            if any(l is cl_ for cl_ in cl):continue
+            if (l['x1']-l['x0'])<0.3*((cm[0] or cm[1] or (0,0.4*W))[1]-(cm[0] or cm[1] or (0,0.4*W))[0]) and not is_caps(l['t']):continue
+            lx=(l['x0']+l['x1'])/2
+            if l['x1']<fx0 or l['x0']>fx1:continue
+            if not wide and (lx<fx0 or lx>fx1):continue
+            top=max(top,l['y1'])
+        for ob in B:
+            if ob is b or ob['kind']!='cap' or not ob.get('idx'):continue
+            ol=[L[i] for i in ob['idx']]
+            oy1=max(l['y1'] for l in ol);ox=(min(l['x0'] for l in ol)+max(l['x1'] for l in ol))/2
+            if oy1<cy0-15 and (wide or (fx0<=ox<=fx1)):top=max(top,oy1)
+        if cy0-top<140:continue
+        b['fig']=[int(max(0,fx0)),int(top+6),int(min(W,fx1)),int(cy1+12)]
     for tb in TB:
         bx=tb['bbox'];full=(bx[2]-bx[0])>0.6*W;tc=0 if (bx[0]+bx[2])/2<0.5*W else 1
         blk=dict(kind='table',text=tb['id'],y0=bx[1],x0=bx[0],col=tc,bullet=False,idx=[],tid=tb['id'])

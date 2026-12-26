@@ -10,6 +10,8 @@ The most widely adopted classification to describe uveitis is anatomical, which 
 
 Posterior uveitis
 
+- Panuveitis
+
 ## DEFINITION
 
 Anterior uveitis (AU) is inflammation of the uveal tissue from iris up to pars plicata of ciliary body, i.e. anterior uveal tissue. It may be subdivided into:
@@ -19,8 +21,6 @@ Anterior uveitis (AU) is inflammation of the uveal tissue from iris up to pars p
 - Iridocyclitis in which iris and pars plicata part of ciliary body are equally involved, and
 
 - Anterior cyclitis, in which pars plicata part of ciliary body is predominantly affected.
-
-- Panuveitis
 
 ## ETIOLOGY
 
@@ -88,11 +88,13 @@ Labels in a figure: .
 
 [p. 151]
 
+![FIGURE 8.8](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p151_fig8-8.jpg)
+
 **Fig. 8.8 Signs of anterior uveitis: A, Diagrammatic depiction; B, Clinical photograph of a patient with acute anterior uveitis**
 
-Labels in the figure: A; Circumcorneal; congestion; Segmental; posterior synechia; Festooned pupil; Keratic precipitates; B.
+Labels in the figure: Circumcorneal; congestion; Segmental; posterior synechia; Festooned pupil; Keratic precipitates; A; B.
 
-1992 90
+1992 90 do
 
 Atoomalguk worl
 
@@ -126,13 +128,15 @@ D. Anterior chamber signs include:
 
 Laser flare-cell photometry: Automated method for assessment of blood aqueous barrier breakdown and thus evaluation of aqueous cells and flare.
 
-2. Aqueous cells. It is an early feature of iridocyclitis. The cells should be counted in an oblique slit-lamp beam, 1 mm do
+2. Aqueous cells. It is an early feature of iridocyclitis. The cells should be counted in an oblique slit-lamp beam, 1 mm
 
 [p. 152]
 
+![FIGURE 8.10](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p152_fig8-10.jpg)
+
 **Fig. 8.10 Aqueous flare: A, Diagrammatic depiction; B, Clinical photograph of the patient**
 
-Labels in the figure: acute anterior uveitis.; B.
+Labels in the figure: B; acute anterior uveitis..
 
 long and 1 mm wide, with maximal light intensity and magnification, and graded as per 'Standardization of Uveitis Nomenclature (SUN)' working group as below:
 
@@ -150,11 +154,9 @@ long and 1 mm wide, with maximal light intensity and magnification, and graded a
 
 3. Hypopyon. When exudates are heavy and thick, they settle down in lower part of the anterior chamber as hypopyon (sterile pus in the anterior chamber) (Fig. 8.11).
 
-- Dense immobile hypopyon, slow to absorb due to high fibrin shifts with the head position and is quick to absorb.
+- Dense immobile hypopyon, slow to absorb due to high fibrin content, is seen in HLA-B27
 
-content, is seen in HLA-B27
-
-Hypopyon in Behcet's syndrome, also known as cold hypopyon, has minimal fibrin and, therefore, is mobile, i.e.,
+Hypopyon in Behcet's syndrome, also known as cold hypopyon, has minimal fibrin and, therefore, is mobile, i.e., shifts with the head position and is quick to absorb.
 
 - Haemorrhagic hypopyon is a feature of uveitis associated with herpetic infection, trauma, ophthalmia nodosa and rubeosis iridis.
 
@@ -164,9 +166,11 @@ Hypopyon in Behcet's syndrome, also known as cold hypopyon, has minimal fibrin a
 
 - Funnel-shaped in annular synechiae with iris bombe.
 
+![FIGURE 8.11](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p152_fig8-11.jpg)
+
 **Fig. 8.11 Hypopyon in acute anterior uveitis**
 
-Labels in the figure: SECTION III+Diseases of Eye and Ocular Adnexa; A.
+Labels in the figure: A.
 
 5. Changes in the angle of anterior chamber are observed with gonioscopic examination. In active stage, cellular deposits and in chronic stage peripheral anterior synechiae may be seen.
 
@@ -194,21 +198,17 @@ ii. Annular posterior synechiae (ring synechiae) are 360° adhesions of pupillar
 
 [p. 153]
 
-**Fig. 8.13 Annular posterior synechiae**
+![FIGURE 8.12](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p153_fig8-12.jpg)
 
-Labels in the figure: Busacca nodule; Koeppe's nodule bounding; abilon; A.
+**Fig. 8.12 Iris nodules: A, Diagrammatic depiction; B, Clinical**
 
-**Fig. 8.12 Iris nodules: A, Diagrammatic depiction; B, Clinical photograph showing Koeppe's nodules at the pupillary margins in a patient with sarcoidosis**
+Labels in the figure: B; or sub abit; faires to song bus.
 
-Labels in the figure: or sub abit; faires to song bus; B.
+photograph showing Koeppe's nodules at the pupillary margins in a patient with sarcoidosis
 
-B4 to vise no iii. Total posterior synechiae due to plastering of the whole posterior surface of iris with the anterior capsule of lens are rarely formed in acute plastic type of uveitis. This results in deepening of anterior chamber (Fig. 8.14).
-
-bowwdesin suosdam
+iii. Total posterior synechiae due to plastering of the whole posterior surface of iris with the anterior capsule of lens are rarely formed in acute plastic type of uveitis. This results in deepening of anterior chamber (Fig. 8.14).
 
 5. Neovascularisation of iris (rubeosis iridis) develops in some eyes with chronic iridocyclitis and in Fuchs heterochromic iridocyclitis. Pseudo-rubeosis refers to appearance like neovascularization, due to dilated iris.
-
-**Fig. 8.14 Total posterior synechiae causing deep anterior chamber**
 
 F. Pupillary signs include:
 
@@ -219,6 +219,18 @@ F. Pupillary signs include:
 3. Ectropion pupillae (eversion of pupillary margin). It may develop due to contraction of fibrinous exudate on the anterior surface of the iris.
 
 4. Pupillary reaction becomes sluggish or may even be absent due to oedema and hyperaemia of iris which hamper its movements.
+
+![FIGURE 8.13](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p153_fig8-13.jpg)
+
+**Fig. 8.13 Annular posterior synechiae**
+
+Labels in the figure: Busacca nodule; Koeppe's nodule bounding; A; abilon.
+
+B4 to vise no bowwdesin suosdam
+
+**Fig. 8.14 Total posterior synechiae causing deep anterior chamber**
+
+![FIGURE 8.15](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p153_fig8-15.jpg)
 
 **Fig. 8.15 Iridocyclitis with posterior synechiae, festooned pupil and complicated cataract**
 

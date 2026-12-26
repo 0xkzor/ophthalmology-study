@@ -8,21 +8,19 @@ Ophthalmia neonatorum, or neonatal conjunctivitis is the name given to bilateral
 
 Infection may occur in three ways: before birth, during birth or after birth.
 
-1. Before birth infection is very rare through the infected
+1. Before birth infection is very rare through the infected liquor amnii in mothers with ruptured membranes.
 
-2 During birth. In vaginally delivered infants, the most with forceps.
+2 During birth. In vaginally delivered infants, the most common mode of infection is from the infected birth canal especially when the child is born with face presentation or with forceps.
 
 3. After birth. Infection may occur during first bath of newborn or from the clothes or fingers soiled with infected lochia. Causative agents
 
 1. Chemical neonatal conjunctivitis. It is caused by povidone iodine or antibiotics used for prophylaxis (in older days silver nitrate was the common cause).
 
-2. Gonococcal infection was considered a serious disease in the past, as it used to be responsible for 50% of blindness as well as effective methods of prophylaxis and treatment have almost eliminated it in developed countries. However, in many developing countries, it still continues to be a problem.
+2. Gonococcal infection was considered a serious disease in the past, as it used to be responsible for 50% of blindness in children. But, the decline in the incidence of gonorrhoea as well as effective methods of prophylaxis and treatment have almost eliminated it in developed countries. However, in many developing countries, it still continues to be a problem.
 
-3. Other bacterial infections, responsible for ophthalmia species, Streptococcus haemolyticus, and Streptococcus pneumoniae.
+3. Other bacterial infections, responsible for ophthalmia neonatorum are Staphylococcus aureus, Haemophilus species, Streptococcus haemolyticus, and Streptococcus pneumoniae.
 
-4. Neonatal inclusion conjunctivitis, caused by serotypes D to
-
-5.
+4. Neonatal inclusion conjunctivitis, caused by serotypes D to K of Chlamydia trachomatis, is at present the commonest cause of ophthalmia neonatorum in developed countries. 5.
 
 [p. 76]
 
@@ -48,11 +46,11 @@ Symptoms and signs
 
 1. Pain and tenderness in the eyeball.
 
-2. Conjunctival discharge. It is purulent in gonococcal ophthalmia neonatorum (Fig. 5.22) and mucoid or muco- conjunctivitis.
+2. Conjunctival discharge. It is purulent in gonococcal ophthalmia neonatorum (Fig. 5.22) and mucoid or mucopurulent in other bacterial cases and neonatal inclusion conjunctivitis.
 
-3. Lids are usually swollen in infective cases. Eyelids and
+3. Lids are usually swollen in infective cases. Eyelids and periocular vesicles may occur in HSV infection.
 
-4. Conjunctiva may show hyperaemia and chemosis. There conjunctivitis and herpes simplex ophthalmia neonatorum.
+4. Conjunctiva may show hyperaemia and chemosis. There might be mild papillary response in neonatal inclusion conjunctivitis and herpes simplex ophthalmia neonatorum. Follicular response is typically absent in infants because of immaturity of lymphoid system up to 6-8 weeks of life.
 
 5. Corneal involvement, though rare, may occur in the form of superficial punctate keratitis especially in herpes simplex ophthalmia neonatorum.
 
@@ -71,6 +69,12 @@ Prophylactic treatment is always better than curative. Prophylaxis needs antenat
 - Deliveries should be conducted under hygienic conditions taking all aseptic measures.
 
 - The newborn baby's closed lids should be thoroughly cleansed and dried.
+
+![FIGURE 5.22](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p076_fig5-22.jpg)
+
+**Fig. 5.22 Gonococcal ophthalmic neonatorum**
+
+Labels in the figure: Incubation period; 6 hours; 1-2 days; 2-5 days; 5-7 days; >7 days.
 
 3. Postnatal measures include:
 
@@ -114,10 +118,6 @@ If the gonococcal isolate is proved to be susceptible to penicillin, crystalline
 
 4. Neonatal inclusion conjunctivitis responds well to topical tetracycline 1% or erythromycin 0.5% eye ointment qid for 3 weeks. However, systemic erythromycin 50 mg/kg/day in three or four divided days for 2-3 weeks should also be given since the presence of Chlamydia agents in the conjunctiva implies colonization of upper respiratory tract as well. Alternatively azithromycin suspension 20 mg/kg either as a single dose or once daily for 3 days should be administered. Both parents should also be treated with systemic erythromycin.
 
-**Fig. 5.22 Gonococcal ophthalmic neonatorum**
-
-Labels in the figure: Incubation period; 6 hours; 1-2 days; 2-5 days; 5-7 days; >7 days; purulent in other bacterial cases and neonatal inclusion; periocular vesicles may occur in HSV infection.; might be mild papillary response in neonatal inclusion; Follicular response is typically absent in infants because of; immaturity of lymphoid system up to 6-8 weeks of life..
-
 5. Herpes simplex conjunctivitis is usually a self-limiting disease. However, topical antiviral drugs control the infection more effectively and may prevent the recurrence. High dose intravenous acyclovir is indicated in cases suspected of having systemic herpes infection.
 
 [p. 77]
@@ -147,6 +147,8 @@ Clinical features: It is the name given to a group of conditions characterised b
 - Unilateral granulomatous conjunctivitis (nodular elevations surrounded by follicles),
 
 - Preauricular lymphadenopathy, and
+
+- Fever.
 
 Common causes are tularaemia, cat-scratch disease (Bartonella henselae infection), tuberculosis, syphilis, sporotrichosis and lymphogranuloma venereum, etc.
 
@@ -204,15 +206,13 @@ Pathological features of simple allergic conjunctivitis comprise vascular, cellu
 
 1. Vascular response is characterised by sudden and extreme vasodilation and increased permeability of conjunctival vessels leading to exudation.
 
-2. Cellular response is in the form of conjunctival infiltration
+2. Cellular response is in the form of conjunctival infiltration and exudation in the discharge of eosinophils, plasma cells and mast cells producing histamine and histamine-like substances.
 
-3. Conjunctival response is in the form of boggy swelling
+3. Conjunctival response is in the form of boggy swelling of conjunctiva followed by increased connective tissue formation and mild papillary hyperplasia.
 
 Clinical features
 
 Symptoms
-
-- Fever.
 
 - Intense itching and burning sensation in the with
 
@@ -244,37 +244,27 @@ Treatment
 
 - SAC patients may benefit from staying indoor during times of high pollen counts, using room and car air conditioners, and keeping windows closed.
 
-Labels in a figure: and exudation in the discharge of eosinophils, plasma cells
-
-Labels in a figure: and mast cells producing histamine and histamine-like
-
-Labels in a figure: substances.
-
-Labels in a figure: of conjunctiva followed by increased connective tissue
-
-Labels in a figure: formation and mild papillary hyperplasia.
-
 Labels in a figure: eyes associated
 
 [p. 78]
 
 - PAC patients may benefit from covering beddings with plastic covers, removing carpets and avoiding pets.
 
-2. Cold compresses may reduce swelling and may provide
+2. Cold compresses may reduce swelling and may provide some additional relief.
 
-3. Artificial tears like carboxymethyl cellulose provide
+3. Artificial tears like carboxymethyl cellulose provide soothing effect.
 
-4. Topical vasoconstrictors like naphazoline, antizoline and
+4. Topical vasoconstrictors like naphazoline, antizoline and tetrahydrozoline provide immediate decongestion.
 
-5. Mast cell stabilizers such as sodium cromoglycate and
+5. Mast cell stabilizers such as sodium cromoglycate and nedocromil sodium are very effective in preventing recurrences in atopic cases.
 
-6. Dual action antihistamines and mast cell stabilizers such as
+6. Dual action antihistamines and mast cell stabilizers such as azelastine, olopatadine, ketotifen and bepotastine are very effective for exacerbations. Bepotastine has an additional action of suppressing the migration of eosinophils into inflamed tissues.
 
-7. Non-steroidal anti-inflammatory drugs (NSAIDs) like
+7. Non-steroidal anti-inflammatory drugs (NSAIDs) like ketorolac tromethamine and diclofenac help by decreasing the activity of cyclo-oxygenase an enzyme responsible for arachidonic acid metabolism which in turn reduce prostaglandin production.
 
-8. Steroid eye drops should preferably be avoided. However,
+8. Steroid eye drops should preferably be avoided. However, these may be prescribed for short duration in severe and non-responsive patients. These help by blocking most allergic inflammatory cascade
 
-9. Systemic antihistaminic drugs are useful in acute cases with
+9. Systemic antihistaminic drugs are useful in acute cases with marked itching.
 
 ## VERNAL KERATOCONJUNCTIVITIS (VKC) OR SPRING CATARRH
 
@@ -288,17 +278,27 @@ Predisposing factors
 
 1. Age and sex. Onset is around 5 years; more common in boys than girls and resolves by early teens.
 
-2. Season. More common in summer; hence the name spring
+2. Season. More common in summer; hence the name spring catarrh seems to be a misnomer. Recently, it is being labelled as 'Warm weather conjunctivitis. Seasonal exacerbation, is common, but patients may have symptoms year-round.
 
-Pathology
+3. Climate. More prevalent in tropics, less in temperate zones and almost non-existent in cold climate.
 
-2. Adenoid layer shows marked cellular infiltration by
+4. Other atopic manifestations, such as eczema or asthma, are associated in 40-75% patients with VKC.
 
-3. Fibrous layer shows proliferation which later on undergoes
+5. Family history of atopy is found in 40-60% of patients. Pathology
 
-4. Conjunctival vessels also show proliferation, increased papillae in the upper tarsal conjunctiva.
+1. Conjunctival epithelium in papillary region contains large number of mast cells, eosinophils and undergoes
 
-Clinical features
+2. Adenoid layer shows marked cellular infiltration by mast cells, eosinophils, plasma cells, lymphocytes and histiocytes.
+
+3. Fibrous layer shows proliferation which later on undergoes hyaline changes.
+
+4. Conjunctival vessels also show proliferation, increased permeability and vasodilation.
+
+papillae in the upper tarsal conjunctiva.
+
+### Clinical features
+
+Symptoms. Spring catarrh is characterised by:
 
 - Marked burning and itching sensation which is usually intolerable and accentuated when patient comes in a warm humid atmosphere. Itching is more marked with palpebral form of disease.
 
@@ -312,35 +312,31 @@ Other associated symptoms include: mild photophobia, lacrimation, stringy (ropy)
 
 - Dennie Morgan line, an extra lower lid crease, is seen in some cases.
 
-4. Other atopic manifestations, such as eczema or asthma, are
+- Maxwell-Lyon sign-refers to pseudomembrane formation due to ropy discharge when the upper eyelid is everted and exposed to heat.
 
 2. Bulbar limbal VKC. It is characterised by:
 
 - Dusky red triangular congestion of bulbar conjunctiva in palpebral area,
 
-3. Climate. More prevalent in tropics, less in temperate zones
-
 - Limbal papillae occur as gelatinous, thickened confluent accumulation of tissue around the limbus (Fig. 5.24A), and
 
 - Presence of discrete whitish raised dots along the limbus (Horner-Tranta's spots) (Fig. 5.24B).
 
-5. Family history of atopy is found in 40-60% of patients.
-
-1. Conjunctival epithelium in papillary region contains
-
-Symptoms. Spring catarrh is characterised by:
-
-- Maxwell-Lyon sign-refers to pseudomembrane formation due to ropy discharge when the upper eyelid is everted and exposed to heat.
+![FIGURE 5.23](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p078_fig5-23.jpg)
 
 **Fig. 5.23 Palpebral form of vernal keratoconjunctivitis**
 
-Labels in the figure: some additional relief.; soothing effect.; tetrahydrozoline provide immediate decongestion.; nedocromil sodium are very effective in preventing; recurrences in atopic cases.; azelastine, olopatadine, ketotifen and bepotastine are very; effective for exacerbations. Bepotastine has an additional; action of suppressing the migration of eosinophils into; inflamed tissues.; ketorolac tromethamine and diclofenac help by decreasing; the activity of cyclo-oxygenase an enzyme responsible; for arachidonic acid metabolism which in turn reduce; prostaglandin production.; these may be prescribed for short duration in severe and; non-responsive patients. These help by blocking most; allergic inflammatory cascade; marked itching.; catarrh seems to be a misnomer. Recently, it is being labelled; as 'Warm weather conjunctivitis. Seasonal exacerbation, is; common, but patients may have symptoms year-round.; hyperplasia and sends downward projections into the; subepithelial tissue.; mast cells, eosinophils, plasma cells, lymphocytes and; histiocytes.; hyaline changes.; permeability and vasodilation.; All these pathological changes lead to formation of multiple; associated in 40-75% patients with VKC.; and almost non-existent in cold climate.; large number of mast cells, eosinophils and undergoes.
+Labels in the figure: hyperplasia and sends downward projections into the; subepithelial tissue.; All these pathological changes lead to formation of multiple.
 
 [p. 79]
+
+![FIGURE 5.24](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p079_fig5-24.jpg)
 
 **Fig. 5.24 Bulbar form of VKC depicting: A, Gelatinous membrane around limbus; B, Tranta's spots at limbus**
 
 Labels in the figure: A; B; A.
+
+![FIGURE 5.25](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p079_fig5-25.jpg)
 
 **Fig. 5.25 Artist's diagram of mixed form of vernal keratoconjunctivitis**
 
@@ -361,6 +357,8 @@ Vernal keratopathy. Corneal involvement in VKC (vernal keratopathy) is more freq
 - Subepithelial scarring occurs in the form of a ring scar.
 
 - Pseudogerontoxon can develop in recurrent limbal disease and is characterised by a classical 'cupid's bow' outline.
+
+![FIGURE 5.26](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p079_fig5-26.jpg)
 
 **Fig. 5.26 Vernal keratopathy: A, Vernal corneal plaque; B, Shield ulcer**
 
@@ -392,9 +390,9 @@ metholone (0.1%), loteprednol (0.5%), prednisolone, betamethasone or dexamethaso
 
 B. Topical lubricating and mucolytics should be used as adjuvants
 
-1. Artificial tears, such as carboxymethyl cellulose, provide
+1. Artificial tears, such as carboxymethyl cellulose, provide soothing effect.
 
-2. Acetyl cysteine (0.5%) used topically has mucolytic
+2. Acetyl cysteine (0.5%) used topically has mucolytic properties and is useful in the treatment of early plaque formation.
 
 C. Systemic therapy is required in severe cases only.
 

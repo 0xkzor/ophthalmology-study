@@ -12,10 +12,6 @@
 
 ## INTRODUCTION
 
-Clinical methods
-
-Clinical skill exercises
-
 ## HISTORY AND EXAMINATION
 
 History
@@ -34,7 +30,9 @@ Ocular examination
 
 ### Record of an ophthalmic case
 
-## TECHNIQUES OF OCULAR EXAMINATION AND DIAGNOSTIC TESTS
+## TECHNIQUES OF OCULAR EXAMINATION AND DIAGNOSTIC
+
+TESTS
 
 - Oblique illumination
 
@@ -44,25 +42,17 @@ Ocular examination
 
 - Perimetry
 
-Fundus fluorescein angiography
+Subject Competencies: The student should be able to
 
 - Electroretinography and electro-oculography
-
-Visually evoked response (VER)
-
-Ocular ultrasonography
 
 - Optical coherence tomography
 
 ## SPECIAL EVALUATION SCHEMES*
 
-Evaluation of a case of glaucoma
-
 - Examination of a case of squint
 
 - Evaluation of a case of epiphora
-
-Evaluation of a case of dry eye
 
 - Evaluation of a case of proptosis
 
@@ -80,11 +70,15 @@ Laboratory investigations*
 
 * Discussed in the related chapters
 
-Subject Competencies: The student should be able to
+OP1.3
 
 OP3.1
 
 OP3.2
+
+OP6.4
+
+OP8.3
 
 PY10.20 Demonstrate testing of visual acuity, colour and field of vision involunteer/simulated environment.
 
@@ -92,15 +86,13 @@ PY10.19 Describe and discuss auditory and visual evoke potentials.
 
 ## INTRODUCTION
 
-Clinical methods in ophthalmology. It includes the methods
-
-OP1.3
-
-OP8.3 of clinico-investigative approach for a patient, divided into three components:
-
-OP6.4
+Clinical methods in ophthalmology. It includes the methods of clinico-investigative approach for a patient, divided into three components:
 
 History and examination
+
+- Special evaluation schemes, and
+
+- Laboratory and radiological investigations
 
 ## HISTORY AND EXAMINATION
 
@@ -110,21 +102,37 @@ The importance of painstaking meticulous history cannot be overemphasized. The c
 
 - Demographic data
 
-- Special evaluation schemes, and
+Clinical skill exercises are highlighted wherever these appear ⚫ Chief presenting complaints in the text of this chapter.
 
-- Laboratory and radiological investigations
-
-Clinical skill exercises are highlighted wherever these appear ⚫ Chief presenting complaints
-
-- History of present illness in the text of this chapter.
+- History of present illness
 
 Labels in a figure: Clinical Methods and Skill
 
 Labels in a figure: Exercises in Ophthalmology
 
+Labels in a figure: Clinical methods
+
+Labels in a figure: Clinical skill exercises
+
+Labels in a figure: Fundus fluorescein angiography
+
+Labels in a figure: Visually evoked response (VER)
+
+Labels in a figure: Ocular ultrasonography
+
+Labels in a figure: Evaluation of a case of glaucoma
+
+Labels in a figure: Evaluation of a case of dry eye
+
+Labels in a figure: IC
+
+Labels in a figure: De
+
 Labels in a figure: : Demonstrate the steps in performing the visual acuity assessment for distance vision, near vision, colour vision, the pin-hole test and
 
 Labels in a figure: the menace and blink reflexes.
+
+Labels in a figure: Re
 
 Labels in a figure: : Elicit document and present an appropriate history in a patient presenting with a "red eye" including congestion, discharge, pain.
 
@@ -137,12 +145,6 @@ Labels in a figure: : Describe and distinguish hyphema and hypopyon.
 Labels in a figure: : Demonstrate the correct technique of a fundus examination and describe and distinguish the funduscopic features in a normal
 
 Labels in a figure: condition and in conditions causing an abnormal retinal examination.
-
-Labels in a figure: De
-
-Labels in a figure: Re
-
-Labels in a figure: IC
 
 [p. 495]
 
@@ -168,7 +170,7 @@ Occupation. An information about patient's occupation is helpful since ophthalmi
 
 - Photo-ophthalmitis is known in welders not taking adequate protective measures.
 
-In addition, information about the patient's occupation is useful in providing ocular health education and patient's visual rehabilitation.
+is useful in providing ocular health education and patient's visual rehabilitation.
 
 Religion. Recording the religion of the patient may be helpful in ascertaining the diseases which are more common in a particular community. It also helps in knowing the aptitude and practices prevalent in different communities for various common eye problems.
 
@@ -228,7 +230,9 @@ syphilis, leprosy may sometimes explain the occurrence of present ocular disease
 
 ## FAMILY HISTORY
 
-## COMMON OCULAR SYMPTOMS AND THEIR CAUSES
+## COMMON OCULAR SYMPTOMS AND THEIR
+
+CAUSES
 
 Acute iridocyclitis
 
@@ -250,6 +254,10 @@ Corneal dystrophies
 
 - Refractive errors.
 
+Labels in a figure: error.
+
+Labels in a figure: In addition, information about the patient's occupation
+
 Labels in a figure: A probe into history of past illness should be made to know:
 
 Labels in a figure: ⚫History of similar ocular complaint in the past. It is especially
@@ -269,8 +277,6 @@ Labels in a figure: Efforts should be made to establish familial predisposition
 Labels in a figure: of inheritable ocular disorders like congenital cataract,
 
 Labels in a figure: ptosis, squint, corneal dystrophies, glaucoma and refractive
-
-Labels in a figure: error.
 
 Labels in a figure: 1. Defective vision. It is the commonest ocular symptom.
 
@@ -315,8 +321,6 @@ Labels in a figure: Gradual painless defective vision
 Labels in a figure: • Corneal degenerations
 
 [p. 496]
-
-496 SECTION VI+Practical Ophthalmology
 
 Gradual painful defective vision
 
@@ -406,11 +410,17 @@ Distortion of vision
 
 - Central serous chorioretinopathy
 
-## ARMD CNVM
+ARMD
+
+CNVM
 
 - Keratoconus
 
 - Corneal irregularity.
+
+Glare
+
+- Early cataract
 
 Corneal oedema
 
@@ -435,6 +445,14 @@ Coloured halos. Patient may perceive coloured halos around the light. It is a fe
 - Corneal edema, e.g. bullous keratopathy
 
 Early stages of cataract
+
+- Mucopurulent conjunctivitis.
+
+Diplopia, i.e. perceiving double images of an object is a very annoying symptom. It should be ascertained whether it occurs even when the normal eye is closed (uniocular diplopia) or only when both eyes are open (binocular diplopia). Common causes of diplopia are:
+
+Uniocular diplopia
+
+Subluxated lens
 
 - Double pupil
 
@@ -484,25 +502,11 @@ Affections of uveal tissue: Iritis, cyclitis, iridocyclitis.
 
 - Orbital cellulitis.
 
-- Early cataract
-
-- Mucopurulent conjunctivitis.
-
-Diplopia, i.e. perceiving double images of an object is a very annoying symptom. It should be ascertained whether it occurs even when the normal eye is closed (uniocular diplopia) or only when both eyes are open (binocular diplopia). Common causes of diplopia are:
-
-Uniocular diplopia
-
-Subluxated lens
-
-Glare
-
 Labels in a figure: rarely).
 
 [p. 497]
 
 - Central lacrimation (psychical lacrimation). The exact area concerned with central lacrimation is still not known. It is seen in emotional states, voluntary lacrimation and hysterical lacrimation.
-
-- Deviation of the eyeball (squint)
 
 Epiphora, i.e. watering from the eyes due to blockage in the flow of normally formed tears somewhere in the lacrimal drainage system.
 
@@ -544,6 +548,8 @@ Dacryolithiasis, and
 
 - Blepharitis
 
+- Dry eye
+
 - Trachoma and other conjunctival inflammations
 
 - Trichiasis and entropion.
@@ -553,6 +559,8 @@ Dacryolithiasis, and
 7. Ocular pain. Pain in and around the eyes should be probed for its onset, severity, type and associated symptoms. It is a feature of ocular inflammations and acute glaucoma. Ocular pain may also occur as referred pain from the inflammation of surrounding structures such as sinusitis, dental caries and abscess.
 
 8. Asthenopic symptoms. Asthenopia refers to mild eyeache, headache and tiredness of the eyes which are aggravated by near work. Asthenopia is a feature of extraocular muscle imbalance and uncorrected mild refractive errors especially astigmatism.
+
+- Deviation of the eyeball (squint)
 
 - Protrusion of the eyeball (proptosis)
 
@@ -564,4 +572,4 @@ Dacryolithiasis, and
 
 Swelling on the lids (e.g. chalazion and tumours)
 
-(These specific symptoms have been discussed in the concerned chapters).
+concerned chapters).

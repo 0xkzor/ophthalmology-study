@@ -120,6 +120,8 @@ Complications of pinguecula include its inflammation, intraepithelial abscess fo
 
 [p. 85]
 
+![FIGURE 5.31](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p085_fig5-31.jpg)
+
 **Fig. 5.31 Pinguecula**
 
 Treatment. In routine, no treatment is required for pinguecula. However, when cosmetically unaccepted and if so desired, it may be excised. When inflamed, it is treated with topical steroid.
@@ -152,11 +154,7 @@ Demography
 
 - Laterality: It may be unilateral or bilateral. Usually present on the nasal side but may also occur on the temporal side. Symptoms
 
-- Foreign body sensation and irritation may be experienced.
-
-- Defective vision occurs when it encroaches the pupillary area or due to corneal astigmatism induced by fibrosis in the regressive stage.
-
-- Diplopia may occur occasionally due to limitation of ocular movements.
+![FIGURE 5.32](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p085_fig5-32.jpg)
 
 **Fig. 5.32 Pterygium**
 
@@ -192,6 +190,12 @@ Regressive pterygium is thin, atrophic, attenuated with very little vascularity.
 
 - Cosmetic intolerance may be the only issue in otherwise Complications asymptomatic condition in early stages.
 
+- Foreign body sensation and irritation may be experienced.
+
+- Defective vision occurs when it encroaches the pupillary area or due to corneal astigmatism induced by fibrosis in the regressive stage.
+
+- Diplopia may occur occasionally due to limitation of ocular movements.
+
 - ⚫ Cystic degeneration and infection are infrequent.
 
 - Neoplastic change to epithelioma, fibrosarcoma or malignant melanoma, may occur rarely.
@@ -214,9 +218,11 @@ Pterygium must be differentiated from pseudopterygium. Pseudopterygium is a fold
 | 4. Stages | Either progressive, regressive or stationary | Always stationary |
 | 5. Probe test | Probe cannot be passed underneath | A probe can be passed under the neck |
 
-Treatment episode such as chemical burn, marginal corneal ulcer, corneal trauma and cicatrizing conjunctivitis. It results due to adhesions of chemosed bulbar conjunctiva with the peripheral de-epithelialised corneal surface.
+episode such as chemical burn, marginal corneal ulcer, corneal trauma and cicatrizing conjunctivitis. It results due to adhesions of chemosed bulbar conjunctiva with the peripheral de-epithelialised corneal surface.
 
 Differences between pterygium and pseudopterygium are given in Table 5.4.
+
+### Treatment
 
 Medical treatment of not much use.
 
@@ -246,9 +252,15 @@ Old methods to prevent recurrence (not used now) included transplantation of pte
 
 Surgical technique of pterygium excision
 
-**Fig. 5.33 Surgical technique of pterygium excision: A, Dissection of head from the cornea; B, Excision of pterygium tissue under the conjunctiva; C, Conjunctival limbal autograft after excising the pterygium**
+- After topical anaesthesia, eye is cleansed, draped and exposed using universal eye speculum.
+
+![FIGURE 5.33](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p086_fig5-33.jpg)
+
+**Fig. 5.33 Surgical technique of pterygium excision: A, Dissection**
 
 Labels in the figure: A; B; C.
+
+of head from the cornea; B, Excision of pterygium tissue under the conjunctiva; C, Conjunctival limbal autograft after excising the pterygium
 
 - Head of the pterygium is lifted and dissected off the cornea very meticulously (Fig. 5.33A).
 
@@ -262,13 +274,7 @@ Pterygium tissue is then excised taking care not to damage the underlying medial
 
 ## CONCRETIONS
 
-Etiology. Concretions are formed due to accumulation of inspissated mucus and dead epithelial cell debris into the conjunctival depressions called loops of Henle. They are commonly seen in elderly people in a degenerative condition and also in patients with scarring stage of trachoma. The name concretion is a misnomer, as they are not calcareous deposits. Clinical features. Concretions are seen on palpebral conjunctiva, more commonly on upper than the lower. They may also be seen in lower fornix. These are yellowish white, hard looking,
-
-- After topical anaesthesia, eye is cleansed, draped and exposed using universal eye speculum.
-
-[p. 87]
-
-raised areas, varying in size from pin point to pin head (See Fig. 5.13). Being hard, they may produce foreign body sensations and lacrimation by rubbing the corneal surface. Occasionally, they may even cause corneal abrasions.
+Etiology. Concretions are formed due to accumulation of inspissated mucus and dead epithelial cell debris into the conjunctival depressions called loops of Henle. They are commonly seen in elderly people in a degenerative condition and also in patients with scarring stage of trachoma. The name concretion is a misnomer, as they are not calcareous deposits. Clinical features. Concretions are seen on palpebral conjunctiva, more commonly on upper than the lower. They may also be seen in lower fornix. These are yellowish white, hard looking, [p. 87] raised areas, varying in size from pin point to pin head (See Fig. 5.13). Being hard, they may produce foreign body sensations and lacrimation by rubbing the corneal surface. Occasionally, they may even cause corneal abrasions.
 
 Treatment. It consists of their removal with the help of a hypodermic needle under topical anaesthesia.
 

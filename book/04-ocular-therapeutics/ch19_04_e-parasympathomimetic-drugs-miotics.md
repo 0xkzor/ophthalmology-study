@@ -64,11 +64,11 @@ These are the second class of compounds, which are administered systemically to 
 
 glycerol, mannitol, isosorbide and urea.
 
+### Mechanism of action
+
 Hyperosmotic agents increase the plasma tonicity. Thus, the osmotic pressure gradient created between the blood and vitreous draws sufficient water out of the eyeball, thereby significantly lowering the IOP.
 
-Mechanism of action
-
-Indications
+### Indications
 
 These are used as additive therapy for rapidly lowering the
 
@@ -78,11 +78,13 @@ Preparations and doses
 
 1. Glycerol. It is a frequently used oral hyperosmotic agent. Its recommended dose is 1-1.5 gm/kg body weight. It is used as a 50% solution. So, glycerol (50 to 80 mL in adults) is mixed with equal amount of lemon juice (preferably) or water before administering orally. Its action starts in 10 minutes, peaks in 30 minutes and lasts for about 5-6 hours. It can be given repeatedly. It is metabolised to glucose in the body. Thus, its repeated use in diabetics is not recommended.
 
+2. Mannitol. It is the most widely used intravenous hyperosmotic agent. It is indicated when the oral agents are felt to be insufficient or when they cannot be taken for reasons such as nausea. Its recommended dose is 1-2 gm/kg body weight. It is used as a 20% solution. It should be administered very rapidly over 20-30 minutes. Its action peaks in 30 minutes and lasts for
+
 ## H. OMIDENEPAG ISOPROPYL
 
 ## ANTIGLAUCOMA DRUGS: MECHANISM OF LOWERING IOP AT A GLANCE
 
-### Epinephrine, Dipivefrine
+Epinephrine, Dipivefrine
 
 Carbonic anhydrase inhibitors (e.g. acetazolamide, dorzolamide).
 
@@ -99,21 +101,7 @@ Carbonic anhydrase inhibitors (e.g. acetazolamide, dorzolamide).
 | Cyclopentolate | 0.5% and 1% solution | • Cycloplegia<br>• Mydriasis | • Photosensitivity<br>• Blurred vision |
 | Tropicamide | 0.5% and 1% solution | • Cycloplegia<br>• Mydriasis | • Photosensitivity<br>• Blurred vision |
 
-2. Mannitol. It is the most widely used intravenous hyperosmotic agent. It is indicated when the oral agents are felt to be insufficient or when they cannot be taken for reasons such as nausea. Its recommended dose is 1-2 gm/kg body weight. It is used as a 20% solution. It should be administered very rapidly over 20-30 minutes. Its action peaks in 30 minutes and lasts for
-
-Labels in a figure: Drugs which increase trabecular outflow
-
-Labels in a figure: Miotics (e.g. pilocarpine)
-
-Labels in a figure: ⚫ Epinephrine, Dipivefrine
-
-Labels in a figure: • Bimatoprost.
-
-Labels in a figure: • Brimonidine
-
-Labels in a figure: • Apraclonidine.
-
-Labels in a figure: Drugs which decrease aqueous production
+Labels in a figure: 19.4.
 
 Labels in a figure: about 6 hours. It does not enter the glucose metabolism and
 
@@ -147,11 +135,27 @@ Labels in a figure: uveoscleral outflow by modulation of ECM and MMP. It also
 
 Labels in a figure: improves deep superior sulcus.
 
+Labels in a figure: Drugs which increase trabecular outflow
+
+Labels in a figure: Miotics (e.g. pilocarpine)
+
+Labels in a figure: ⚫ Epinephrine, Dipivefrine
+
+Labels in a figure: • Bimatoprost.
+
 Labels in a figure: Ripasudil and Netarsudil
 
 Labels in a figure: Drugs which increase uveoscleral outflow
 
 Labels in a figure: • Prostaglandins (latanoprost)
+
+Labels in a figure: • Brimonidine
+
+Labels in a figure: • Apraclonidine.
+
+Labels in a figure: Drugs which decrease aqueous production
+
+Labels in a figure: ,
 
 Labels in a figure: •Alpha receptor stimulators in ciliary process (e.g.
 
@@ -161,13 +165,9 @@ Labels in a figure: •Beta blockers (e.g. timolol, betaxolol, levobunolol).
 
 Labels in a figure: glycerol, mannitol, urea).
 
-Labels in a figure: ,
-
 Labels in a figure: Hyperosmotic agents (e.g.
 
 Labels in a figure: Commonly used cycloplegic drugs are summarised in Table
-
-Labels in a figure: 19.4.
 
 [p. 448]
 
@@ -177,7 +177,7 @@ Labels in a figure: 19.4.
 
 These are 21-C compounds secreted by the adrenal cortex. They have potent anti-inflammatory, anti-allergic and antifibrotic actions. Corticosteroids reduce inflammation by reduction of leukocytic and plasma exudation, maintenance of cellular membrane integrity with inhibition of tissue swelling, inhibition of lysosome release from granulocytes, increased stabilisation of intracellular lysosomal membranes and suppression of circulating lymphocytes.
 
-The corneal penetrance of topical steroids depends on the lipophilicity of the formulation and the integrity of the corneal epithelium.
+the lipophilicity of the formulation and the integrity of the corneal epithelium.
 
 Classification and relative anti-inflammatory drug potency
 
@@ -249,6 +249,8 @@ A. NSAIDS available for systemic use can be grouped as follows:
 
 2. Pyrazolone derivatives, e.g. phenylbutazone, oxyphenbutazone, aminopyrine and apazone.
 
+Labels in a figure: The corneal penetrance of topical steroids depends on
+
 Labels in a figure: ointment
 
 Labels in a figure: As 0.5% suspension acetate and
@@ -307,15 +309,15 @@ Labels in a figure: the dose of 20 mg/mL
 
 [p. 449]
 
-3. Para-aminophenol derivatives, e.g. phenacetin and acetaminophen.
+3. Para-aminophenol derivatives, e.g. phenacetin and
 
 4. Indole derivatives, e.g. indomethacin and sulindac.
 
-5. Propionic acid derivatives, e.g. ibuprofen, naproxen and flurbiprofen.
+5. Propionic acid derivatives, e.g. ibuprofen, naproxen and
 
-6. Anthranilic acid derivatives, e.g. mefenamic acid and flufenamic acid.
+6. Anthranilic acid derivatives, e.g. mefenamic acid and
 
-7. Other newer NSAIDS, e.g. ketorolac tromethamine, carprofen and diclofenac.
+7. Other newer NSAIDS, e.g. ketorolac tromethamine,
 
 B. Topical ophthalmic NSAIDS preparations available include:
 
@@ -337,10 +339,14 @@ Ophthalmic indications of NSAIDS
 
 100 mg TDS or indomethacin 25 mg BD.
 
-NSAIDS may also suppress the inflammation in diffuse and nodular varieties of scleritis, but are not likely to control the necrotizing form.
+nodular varieties of scleritis, but are not likely to control the necrotizing form.
 
 2. Uveitis. NSAIDs are usually not used as the primary agents in therapy of uveitis. They are, however, useful in the long-term therapy of recurrent anterior uveitis, initially controlled by steroid therapy. Phenylbutazone is of use in uveitis associated with ankylosing spondylitis.
 
-3. Cystoid macular oedema (CME). Topical and/or systemic antiprostaglandin drugs are effective in preventing the postoperative CME occurring after cataract operation. The drug (e.g. 0.03% flurbiprofen eye drops) is started 2 days preoperatively and continued for 6-8 weeks postoperatively.
+3. Cystoid macular oedema (CME). Topical and/or systemic antiprostaglandin drugs are effective in preventing the
+
+VKC.
+
+postoperative CME occurring after cataract operation. The drug (e.g. 0.03% flurbiprofen eye drops) is started 2 days preoperatively and continued for 6-8 weeks postoperatively.
 
 4. Preoperatively to maintain dilatation of the pupil. Flurbiprofen drops used every 5 minutes for 2 hours preoperatively are very effective in maintaining the pupillary dilatation during the operation of extracapsular cataract extraction with or without intraocular lens implantation.

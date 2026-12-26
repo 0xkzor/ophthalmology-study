@@ -18,9 +18,9 @@ Investigations
 
 - OCT optic disc may show:
 
-- In affected carriers; thickening of temporal retinal fibers
+- In affected carriers; thickening of temporal retinal fibers is seen
 
-- In patients, thickening of superior and inferior fibers is
+- In patients, thickening of superior and inferior fibers is seen in acute phase
 
 - Fluorescein angiography shows no leakage from the disc or microangiopathic vessel.
 
@@ -48,17 +48,21 @@ Inheritance; AD
 
 - 
 
+![FIGURE 13.12](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p312_fig13-12.jpg)
+
 **Fig. 13.12 Flowchart depicting pathogenesis of congenital and acquired mitochondrial optic neuropathy**
 
-Labels in the figure: is seen; seen in acute phase; When OA supervenes, pathognomonic sign is nerve fibre; layer dropout of small fibres of the papillomacular bundle; Acquired; Congenital; Nutritional; deficiencies; Mitochondrial; Toxic agents point mutations; Deranged mitochondrial oxidative; phosphorylation; Decreased ATP production; Disturbed axonal transport; (which is highly energy dependent); Papillomacular bundle are more affected; (due to long unmyelinated and thin neurons); Optic neuropathy.
+Labels in the figure: When OA supervenes, pathognomonic sign is nerve fibre; layer dropout of small fibres of the papillomacular bundle; Acquired; Congenital; Mitochondrial; Nutritional; Toxic agents point mutations; deficiencies; Deranged mitochondrial oxidative; phosphorylation; Decreased ATP production; Disturbed axonal transport; (which is highly energy dependent); Papillomacular bundle are more affected; (due to long unmyelinated and thin neurons); Optic neuropathy.
 
 [p. 313]
 
 Behr Hereditary Optic Neuropathy
 
+Deritance: AR
+
 Age at presentation: 1st decade
 
-### Deritance: AR
+- 
 
 Systemic associations: Ataxia, nystagmus. MR
 
@@ -73,22 +77,6 @@ Syndrome is characterized by association of Diabetes insipidus,
 Diabetes Mellitus, Optic Atrophy and Deafness (DIDMOAD)
 
 ### Autosomal Heredity Optic Atrophy
-
-## TOXIC AND NUTRITIONAL OPTIC NEUROPATHIES
-
-Toxic and nutritional optic neuropathy (previously known as toxic amblyopia) is basically chronic optic neuropathy.
-
-Wherein visual loss results from damage to the optic nerve fibres (papillomacular bundle due to the effects of exogenous
-
-(commonly) or endogenous (rarely) toxins. The effect of toxins is usually exaggerated, if the patient has concurrent deficiency of vitamin B12 B, and folic acid and that is why the condition is commonly addressed as toxic nutritional optic neuropathy. It is frequently bilateral and has a chronic course with permanent visual deterioration.
-
-Taxic agents involved may be tobacco, ethyl alcohol, methyl alcohol, ethylene glycol, lead, arsenic, cannabis, indica, carbon disulphide, various drugs like quinine, chloroquine, ethambutol, isoniazid, streptomycin, digitalis (digoxin) amiodarone, NSAIDs, vigabatrin and disulfiram
-
-### Pathogenesis
-
-Factors involved in the pathogenesis of toxic and nutritional optic neuropathy have a common mode of damage by impacting mitochondrial oxidative phosphorylation. Thus, the toxic and nutritional optic neuropathies are actually acquired mitochondrial optic neuropathies; and so their pathogenesis is akin to congenital mitochondrial optic neuropathies (Leber's hereditary optic neuropathy and Kjer's optic neuropathy), as summarized in Fig. 13.12.
-
-Common Clinical Features
 
 Autosomal hereditary optic atrophy is of two types.
 
@@ -108,7 +96,25 @@ Temporal pallor of optic disc is usually present.
 
 - Centrocaecal scotoma in visual field.
 
-Associations, include congenital or progressive deafness or anania occurs
+Associations, include congenital or progressive deafness or anania
+
+## TOXIC AND NUTRITIONAL OPTIC NEUROPATHIES
+
+Toxic and nutritional optic neuropathy (previously known as toxic amblyopia) is basically chronic optic neuropathy.
+
+Wherein visual loss results from damage to the optic nerve fibres (papillomacular bundle due to the effects of exogenous
+
+(commonly) or endogenous (rarely) toxins. The effect of toxins is usually exaggerated, if the patient has concurrent deficiency of vitamin B12 B, and folic acid and that is why the condition is commonly addressed as toxic nutritional optic neuropathy. It is frequently bilateral and has a chronic course with permanent visual deterioration.
+
+Taxic agents involved may be tobacco, ethyl alcohol, methyl alcohol, ethylene glycol, lead, arsenic, cannabis, indica, carbon disulphide, various drugs like quinine, chloroquine, ethambutol, isoniazid, streptomycin, digitalis (digoxin) amiodarone, NSAIDs, vigabatrin and disulfiram
+
+### Pathogenesis
+
+Factors involved in the pathogenesis of toxic and nutritional optic neuropathy have a common mode of damage by impacting mitochondrial oxidative phosphorylation. Thus, the toxic and nutritional optic neuropathies are actually acquired mitochondrial optic neuropathies; and so their pathogenesis is akin to congenital mitochondrial optic neuropathies (Leber's hereditary optic neuropathy and Kjer's optic neuropathy), as summarized in Fig. 13.12.
+
+### Common Clinical Features
+
+Bilateral, insidious progressive visual loss with dyschroma- topsia occurs
 
 Ethyl alcohol toxic optic neuropathy entity.
 
@@ -120,9 +126,7 @@ Ethyl alcohol toxic optic neuropathy entity.
 
 Treatment. It consists of:
 
-- Complete cessation of tobacco and alcohol consumption Hydroxocobalamin 1000 ug intramuscular injections weekly
-
-Bilateral, insidious progressive visual loss with dyschroma- topsia for 10 weeks
+- Complete cessation of tobacco and alcohol consumption Hydroxocobalamin 1000 ug intramuscular injections weekly for 10 weeks
 
 - Thiamine 100 mg BD
 
@@ -140,9 +144,9 @@ It usually occurs in association with tobacco optic neuropathy. However, it may 
 
 Clinical feature and treatment is similar to tobacco amblyopia, but the prognosis is not so good.
 
-- 
-
 Labels in a figure: .
+
+Labels in a figure: ,
 
 Labels in a figure: .Bilateral centrocecal scotoma
 
@@ -186,13 +190,11 @@ Labels in a figure: Clinical features. The condition usually occurs in men betwe
 
 Labels in a figure: 40 and 60 years and is characterised by:
 
-Labels in a figure: ,
-
 [p. 314]
 
-Unlike ethyl alcohol (which produces toxic optic neuropathy), poisoning by methyl alcohol (methanol) is typically acute, usually resulting in optic atrophy and permanent blindness. Etiology. It usually occurs due to intake of wood alcohol or methylated spirit in cheap adulterated or fortified beverages. Sometimes, it may also be absorbed by inhalation of fumes in industries, where methyl alcohol is used as a solvent. Rarely, it may also be absorbed from the skin following prolonged daily use of liniments.
+Methyl alcohol
 
-### Methyl alcohol
+Unlike ethyl alcohol (which produces toxic optic neuropathy), poisoning by methyl alcohol (methanol) is typically acute, usually resulting in optic atrophy and permanent blindness. Etiology. It usually occurs due to intake of wood alcohol or methylated spirit in cheap adulterated or fortified beverages. Sometimes, it may also be absorbed by inhalation of fumes in industries, where methyl alcohol is used as a solvent. Rarely, it may also be absorbed from the skin following prolonged daily use of liniments.
 
 Pathogenesis. Methyl alcohol is metabolised very slowly and thus stays for a longer period in the body. It is oxidised into formic acid and formaldehyde in the tissues. These toxic agents cause oedema followed by degeneration of the ganglion cells of the retina (Fig. 13.12), resulting in complete blindness due to optic atrophy.
 
@@ -206,13 +208,11 @@ Treatment includes:
 
 2. Administration of alkali to overcome acidosis should be done in early stages. Soda bicarb may be given orally or intravenously (500 mL of 5% solution).
 
-3. Ethyl alcohol. It should also be given in early stages. It competes with the methyl alcohol for the enzyme alcohol dehydrogenase, thus preventing the oxidation of methanol to formaldehyde. It should be given in small frequent doses,
+3. Ethyl alcohol. It should also be given in early stages. It competes with the methyl alcohol for the enzyme alcohol dehydrogenase, thus preventing the oxidation of methanol to formaldehyde. It should be given in small frequent doses, 90 cc every 3 hours for 3 days.
 
-4. Eliminative treatment by diaphoresis in the form of
+4. Eliminative treatment by diaphoresis in the form of peritoneal dialysis is also helpful by washing the alcohol and formaldehyde from the system.
 
-5. Prognosis is usually poor; death may occur due to acute
-
-Quinine toxic optic neuropathy
+5. Prognosis is usually poor; death may occur due to acute poisoning. Blindness often occurs in those who survive. Quinine toxic optic neuropathy
 
 Quinine overdose produces toxic optic neuropathy. However, it is reported that it may occur even with small doses of the drug in susceptible individuals.
 
@@ -262,21 +262,11 @@ Ocular presentations of GCA, other than AAION include:
 
 Features of AAION are as follows:
 
-Visual loss is usually marked (visual acuity <6/60) and sudden, may be preceded by TIA and general features of
-
-## GCA.
+Visual loss is usually marked (visual acuity <6/60) and sudden, may be preceded by TIA and general features of GCA.
 
 - RAPD is present.
 
 Labels in a figure: toxic optic neuropathy
-
-Labels in a figure: 90 cc every 3 hours for 3 days.
-
-Labels in a figure: peritoneal dialysis is also helpful by washing the alcohol
-
-Labels in a figure: and formaldehyde from the system.
-
-Labels in a figure: poisoning. Blindness often occurs in those who survive.
 
 [p. 315]
 
@@ -288,9 +278,7 @@ Labels in a figure: poisoning. Blindness often occurs in those who survive.
 
 Investigations
 
-- Fundus fluorescein angiography reveals delayed choroidal filling, an important differentiating sign of AAION from
-
-## NAION.
+- Fundus fluorescein angiography reveals delayed choroidal filling, an important differentiating sign of AAION from NAION.
 
 - Visual fields show typical altitudinal hemianopia involving the inferior (commonly) or superior half (Fig. 13.13).
 
@@ -333,6 +321,8 @@ Clinical features of NAION vis-a-vis AAION can be summarized as below:
 - Age of presentation is slightly younger, i.e. mean age is 60 years as compared to 70 years in AAION.
 
 - Sex. NAION is equally common in males and females while AAION is more common in females than males.
+
+![FIGURE 13.13](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p315_fig13-13.jpg)
 
 **Fig. 13.13 Altitudinal hemianopia in AION**
 

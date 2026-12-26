@@ -8,19 +8,25 @@
 
 Age and sex. Though more common in children, blepharitis may occur at any age equally in both sexes.
 
-- Acute iridocyclitis
-
-- 
+Labels in a figure: Pigmentary glaucoma
 
 Labels in a figure: Neovascular glaucoma
 
-Labels in a figure: Pigmentary glaucoma
+Labels in a figure: i. Intumescent (swollen) cataractous lens (See Fig. 10.21)
 
-Labels in a figure: (ICE) syndromes
+Labels in a figure: ii. Anterior subluxated lens
+
+Labels in a figure: iii. Spherophakia.
 
 Labels in a figure: blockage of
 
+Labels in a figure: trabeculae by the lens particles following rupture of the
+
+Labels in a figure: lens or after ECCE.
+
 Labels in a figure: It is characterized by a markedly raised intraocular
+
+Labels in a figure: Glaucomatocyclitic crisis.
 
 [p. 549]
 
@@ -57,6 +63,8 @@ How will you differentiate squamous blepharitis from ulcerative blepharitis?
 What are the complications of ulcerative blepharitis? When not treated for a long time, the following complications may occur:
 
 1. Chronic conjunctivitis
+
+2. Trichiasis
 
 3. Madarosis (sparseness or absence of lashes)
 
@@ -106,8 +114,6 @@ Differential diagnosis. Stye (hordeolum externum) should be differentiated from 
 
 Related Questions
 
-2. Trichiasis
-
 What is a chalazion?
 
 Chalazion is also known as tarsal or meibomian cyst. It is a chronic noninfective granulomatous inflammation of the meibomian gland.
@@ -122,13 +128,7 @@ What is hordeolum internum? How will you differentiate it from hordeolum externu
 
 Hordeolum internum is a suppurative inflammation of the meibomian gland associated with blockage of the duct. It may occur as primary staphylococcal infection of the meibomian gland or due to secondary infection in a chalazion (infected chalazion).
 
-Labels in a figure: It is characterized by a localized, hard, red, tender swelling
-
-[p. 550]
-
-550 SECTION VI+Practical Ophthalmology
-
-Its symptoms are similar to hordeolum externum except that pain is more intense due to the swelling being deeply embedded in the dense fibrous tissue. On examination it can be differentiated from hordeolum externum by the facts that in it, the point of maximum tenderness and swelling is away from the lid margin and that pus usually points on the tarsal conjunctiva (seen as a yellowish area on everting the lid) and not on the root of cilia.
+Labels in a figure: It is characterized by a localized, hard, red, tender swelling [p. 550] that pain is more intense due to the swelling being deeply embedded in the dense fibrous tissue. On examination it can be differentiated from hordeolum externum by the facts that in it, the point of maximum tenderness and swelling is away from the lid margin and that pus usually points on the tarsal conjunctiva (seen as a yellowish area on everting the lid) and not on the root of cilia.
 
 When not treated, what complications can occur in a case of chalazion?
 
@@ -154,7 +154,7 @@ How do you treat a case of chalazion?
 
 Describe the steps of incision and curettage of a chalazion.
 
-anaesthesia is obtained by topical instillation of 4% Xylocaine drops in the conjunctival sac by topical 4 Xylocaine drops in the conjunctival sac and infiltration the lid in the region of chalazion with 2% Xylocaine.
+anaesthesia is obtained by topical instillation of 4% Xylocaine drops in the conjunctival sac by topical 4 Xylocaine drops in the conjunctival sac and infiltration
 
 2. A chalazion clamp is applied with its fenestrated side on the conjunctival side and the lid is everted.
 
@@ -184,7 +184,7 @@ Presenting symptoms and past history exploration are similar to a case of trichi
 
 Ocular examination reveals inturned lid margin (See Figs. 15.19 and 15.20). Depending upon the degree of inturning the entropion can be divided into three grades. In grade I entopion, only the posterior lid border is inrolled. Grade II entropion includes inturning up to the intermarginal strip, while in grade III, the whole lid margin including the anterior lid border is inturned.
 
-Examination may also reveal signs of the causative disease. Related Questions
+Related Questions
 
 ### Define trichiasis
 
@@ -222,13 +222,11 @@ How will you treat a case of trichiasis?
 
 1. Epilation: It is a temporary measure.
 
-2. Electrolysis: After local infiltration of anaesthesia, a current with destroyed follicles are then removed with the help of
+2. Electrolysis: After local infiltration of anaesthesia, a current of 2 milliampere is passed for about 10 seconds through a fine needle inserted into the lash root. The loosened cilia with destroyed follicles are then removed with the help of an epilation forceps.
 
-3. Cryoepilation: After infiltration anaesthesia, the cryoprobe
+3. Cryoepilation: After infiltration anaesthesia, the cryoprobe (-20°C) is applied for 20 to 25 seconds to the external lid margin. The loosened lash is pulled with an epilation forceps.
 
-4. Surgical correction: It is similar to cicatricial entropion and
-
-Define entropion.
+4. Surgical correction: It is similar to cicatricial entropion and should be employed when many cilia are misdirected. Define entropion.
 
 Entropion refers to turning in of the lid margin.
 
@@ -238,23 +236,17 @@ Depending upon the cause, entropion may be of the following types:
 
 1. Congenital entropion
 
+Labels in a figure: Its symptoms are similar to hordeolum externum except
+
 Labels in a figure: %
 
 Labels in a figure: of
 
-Labels in a figure: of 2 milliampere is passed for about 10 seconds through a
-
-Labels in a figure: fine needle inserted into the lash root. The loosened cilia
-
-Labels in a figure: an epilation forceps.
-
-Labels in a figure: (-20°C) is applied for 20 to 25 seconds to the external lid
-
-Labels in a figure: margin. The loosened lash is pulled with an epilation forceps.
-
-Labels in a figure: should be employed when many cilia are misdirected.
+Labels in a figure: the lid in the region of chalazion with 2% Xylocaine.
 
 Labels in a figure: 1
+
+Labels in a figure: Examination may also reveal signs of the causative disease.
 
 [p. 551]
 
@@ -276,19 +268,49 @@ What are the causes of cicatricial entropion?
 
 5. Stevens-Johnson syndrome.
 
-Name the surgical techniques employed for correcting
+Name the surgical techniques employed for correcting cicatricial entropion.
+
+1. Resection of skin and muscle
+
+2. Resection of skin, muscle and tarsus
+
+3. Modified Burow's operation
 
 4. Jaesche-Arlt's operation
 
 5. Modified Ketssey's operation.
 
-4. Tucking of inferior lid retractors (Jones, Reeh and Wobig operation)
+Name the surgical techniques used to correct a senile
 
-Examination may also reveal signs of etiological condition such as scar in cicatricial ectropion (See Fig. 15.27B) and seventh nerve palsy in paralytic ectropion.
+(involutional) entropion.
+
+1. Modified Wheeler's operation
+
+2. Bick's procedure with Reeh's modification
+
+3. Weiss operation
+
+4. Tucking of inferior lid retractors (Jones, Reeh and Wobig
+
+5. Lateral tarsal strip.
+
+## A CASE OF ECTROPION
+
+### Case Description
+
+Presenting symptoms include watering (epiphora) and cosmetic disfigurement. Patients may also have symptoms of associated chronic conjunctivitis which include irritation, discomfort and mild photophobia.
+
+Ocular examination. The lid margin is outrolled (See Fig.
+
+15.27). Depending upon the degree of outrolling, ectropion can be divided into three grades. In grade I ectropion, only the punctum is everted. In grade II ectropion lid margin is everted and palpebral conjunctiva is visible while in grade III the fornix is also visible.
+
+such as scar in cicatricial ectropion (See Fig. 15.27B) and seventh nerve palsy in paralytic ectropion.
 
 ## RELATED QUESTIONS
 
 What is ectropion?
+
+Outrolling or outward turning of the lid margin is called ectropion.
 
 What are the types of ectropion?
 
@@ -304,39 +326,11 @@ What is the treatment of senile ectropion?
 
 Depending upon the severity of the ectropion, following three operations are commonly performed:
 
-3. Byron-Smith's modified Kuhnt-Szymanowski operation cicatricial entropion.
-
-1. Resection of skin and muscle
-
-2. Resection of skin, muscle and tarsus
-
-3. Modified Burow's operation
-
-Name the surgical techniques used to correct a senile
-
-(involutional) entropion.
-
-2. Bick's procedure with Reeh's modification
-
-5. Lateral tarsal strip.
-
-## A CASE OF ECTROPION
-
-### Case Description
-
-Presenting symptoms include watering (epiphora) and cosmetic disfigurement. Patients may also have symptoms of associated chronic conjunctivitis which include irritation, discomfort and mild photophobia.
-
-Ocular examination. The lid margin is outrolled (See Fig.
-
-15.27). Depending upon the degree of outrolling, ectropion can be divided into three grades. In grade I ectropion, only the punctum is everted. In grade II ectropion lid margin is everted and palpebral conjunctiva is visible while in grade III the fornix is also visible.
-
-Outrolling or outward turning of the lid margin is called ectropion.
-
 1. Medial conjunctivoplasty
 
-1. Modified Wheeler's operation
+2. Horizontal shortening
 
-3. Weiss operation
+3. Byron-Smith's modified Kuhnt-Szymanowski operation
 
 ## A CASE OF PTOSIS
 
@@ -348,9 +342,13 @@ Eyelid crease and function of orbicularis Presence of Jaw winking phenomenon Ass
 
 ## RELATED QUESTIONS
 
-2. Horizontal shortening
-
 Labels in a figure: What is a
+
+Labels in a figure: operation)
+
+Labels in a figure: Examination may also reveal signs of etiological condition
+
+Labels in a figure: .
 
 Labels in a figure: symblepharon?
 
@@ -359,8 +357,6 @@ Labels in a figure: Symblepharon is a condition in which lids become adherent
 Labels in a figure: with the eyeball. It results from healing of the kissing raw
 
 Labels in a figure: surfaces of the palpebral and bulbar conjunctiva.
-
-Labels in a figure: .
 
 Labels in a figure: What are the common causes of symblepharon?
 
@@ -452,15 +448,13 @@ I. Congenital ptosis which may be:
 
 II. Acquired ptosis includes:
 
-3. Aponeurotic ptosis
-
-4. Mechanical ptosis.
-
 How do you grade ptosis?
 
 Depending upon the amount of ptosis in mm, it is graded as follows:
 
 1. Mild ptosis (2 mm)
+
+2. Moderate ptosis (3 mm)
 
 3. Severe ptosis (4 mm).
 
@@ -472,7 +466,7 @@ Good
 
 Fair
 
-Poor
+### Poor
 
 Which test is carried out to confirm the diagnosis in a patient with ptosis suspected of myasthenia gravis?
 
@@ -498,19 +492,7 @@ I. Benign tumours
 
 II. Precancerous conditions
 
-2. Carcinoma in-situ
-
-3. Xeroderma pigmentosa.
-
 III. Malignant tumours
-
-1. Squamous-cell carcinoma
-
-2. Basal-cell carcinoma
-
-3. Malignant melanoma
-
-4. Sebaceous gland carcinoma.
 
 Which is the most common malignant tumour of the lids? Basal-cell carcinoma.
 
@@ -529,8 +511,6 @@ Each eyelid from anterior to posterior consists of the following layers:
 3. Layer of striated muscle (orbicularis oculi and levator palpebrae superioris in upper lid only)
 
 4. Submuscular areolar tissue
-
-2. Moderate ptosis (3 mm)
 
 5. Fibrous layer (tarsal) plate and septum orbitale
 

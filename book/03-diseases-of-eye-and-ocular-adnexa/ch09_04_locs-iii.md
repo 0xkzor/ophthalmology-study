@@ -1,12 +1,12 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 9: Diseases of Lens. Part 4 of 10. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 9: Diseases of Lens. Part 4 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## (LOCS III)
 
-P3
+![FIGURE 9.19](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p188_fig9-19.jpg)
 
 **Fig. 9.19 A, Lens opacity classification system (LOCS) III; B, Slit-lamp biomicroscopic grading of nucleus hardness in cataractous lens**
 
-Labels in the figure: Nuclear; C; o; l; o; r; /; Opalescence; Lens opacities classification system III; 0; Posterior; Cortical; Subcapsular; No1 NC1 No2 NC2 No3 NC3; No4 NC4 No5 NC5 No6 NC6; C1; C2; C4; C5; 99; P1; P2; P4; P5; Grade 1 Grade 2 Grade 3; Grade 4 Grade 5.
+Labels in the figure: Lens opacities classification system III; Opalescence; Nuclear; /; C; o; l; o; r; No1 NC1 No2 NC2 No3 NC3; Cortical; C2; C1; Subcapsular; Posterior; P1; P2; Grade 1 Grade 2 Grade 3; 0; No4 NC4 No5 NC5 No6 NC6; 99; C4; C5; P3; P4; P5; Grade 4 Grade 5.
 
 [p. 189]
 
@@ -28,51 +28,11 @@ Differential diagnosis
 
 1. Immature senile cataract (ISC) can be differentiated from the nuclear sclerosis without any cataract as shown in Table 9.3.
 
-may act as antigen and induce antigen-antibody reaction leading to phacoanaphylactic uveitis.
-
 2. Mature senile cataract can be differentiated from retrolental causes of white pupillary reflex (leucocoria) as shown in Table 9.4.
 
 Complications
 
 1. Phacoanaphylactic uveitis. Lens proteins may leak into the anterior chamber in hypermature cataract. These proteins
-
-2. Lens-induced glaucoma. It may occur by different mechanisms:
-
-i. Phacomorphic glaucoma is caused by intumescent (swollen and cataractous) lens. It is a type of secondary angle closure glaucoma. It is the most common type of lens-induced glaucoma.
-
-ii. Phacolytic glaucoma. Lens proteins are leaked into the anterior chamber in cases with Morgagnian type hypermature cataract. These proteins are engulfed by the macrophages. The swollen macrophages clog the trabecular meshwork leading to increase in IOP. Thus, the phacolytic glaucoma is a type of secondary open angle glaucoma (for details See page 240).
-
-iii. Phacotopic glaucoma. Hypermature cataractous lens may subluxate/dislocate and cause glaucoma by blocking the pupil or angle of anterior chamber.
-
-3. Subluxation or dislocation of lens. It may occur due to degeneration of zonules in hypermature stage.
-
-## TRAUMATIC CATARACT
-
-See page 423.
-
-## CATARACT IN SYSTEMIC DISEASES
-
-### Diabetic cataract
-
-Diabetes is associated with two types of cataracts:
-
-1. Senile cataract in diabetics appears at an early age and progresses rapidly. Nuclear type of senile cataract is more common vis-a-vis cortical cataract in diabetic patients.
-
-2. True diabetic cataract. The classical diabetic cataract is also called 'snowflake cataract' or 'snowstorm cataract'. It is a rare condition, usually occurring in young adults (more common in patients with type 1 DM) due to osmotic over hydration of the lens. Osmotic over hydration of the lens occurs due to accumulation of sorbitol, when glucose is metabolized by NADPH+ dependent aldose reductase. Initially, a large number of fluid vacuoles appear underneath the anterior and posterior capsules, which is soon followed by appearance of bilateral snowflake-like white opacities in the cortex (Fig. 9.20A). Such opacities may resolve spontaneously or mature within a few days.
-
-### Galactosaemic cataract
-
-It is associated with inborn error of galactose metabolism. Galactosaemia occurs in two forms:
-
-1. Classical galactosaemia occurs due to deficiency of galactose-1 phosphate uridyltransferase (GPUT):
-
-- Patients present with failure to thrive, diarrohea, vomiting, mental retardation, hepatomegaly and cataract within first few weeks of life.
-
-- Diagnosed by urine assay which shows presence of reducing substances.
-
-2. A related disorder occurs due to deficiency of galactokinase
-
-Characteristic features. Galactosaemia is frequently associated with the development of bilateral cataract (oil droplet central lens opacities) (Fig. 9.20B). The lens changes may be reversible
 
 **Table 9.3: Immature senile cataract versus nuclear sclerosis**
 
@@ -99,9 +59,51 @@ Characteristic features. Galactosaemia is frequently associated with the develop
 | 4. Slit-lamp examination shows cataractous lens | 4. Slit-lamp examination shows transparent lens with white reflex behind the lens |
 | 5. Ultrasonography normal | 5. Ultrasonography reveals opacity in the vitreous cavity |
 
-Labels in a figure: (GK) and patient presents only with cataract.
+days.
+
+may act as antigen and induce antigen-antibody reaction leading to phacoanaphylactic uveitis.
+
+2. Lens-induced glaucoma. It may occur by different mechanisms:
+
+i. Phacomorphic glaucoma is caused by intumescent (swollen and cataractous) lens. It is a type of secondary angle closure glaucoma. It is the most common type of lens-induced glaucoma.
+
+ii. Phacolytic glaucoma. Lens proteins are leaked into the anterior chamber in cases with Morgagnian type hypermature cataract. These proteins are engulfed by the macrophages. The swollen macrophages clog the trabecular meshwork leading to increase in IOP. Thus, the phacolytic glaucoma is a type of secondary open angle glaucoma (for details See page 240).
+
+iii. Phacotopic glaucoma. Hypermature cataractous lens may subluxate/dislocate and cause glaucoma by blocking the pupil or angle of anterior chamber.
+
+3. Subluxation or dislocation of lens. It may occur due to degeneration of zonules in hypermature stage.
+
+## TRAUMATIC CATARACT
+
+See page 423.
+
+## CATARACT IN SYSTEMIC DISEASES
+
+### Diabetic cataract
+
+Diabetes is associated with two types of cataracts:
+
+1. Senile cataract in diabetics appears at an early age and progresses rapidly. Nuclear type of senile cataract is more common vis-a-vis cortical cataract in diabetic patients.
+
+2. True diabetic cataract. The classical diabetic cataract is also called 'snowflake cataract' or 'snowstorm cataract'. It is a rare condition, usually occurring in young adults (more common in patients with type 1 DM) due to osmotic over hydration of the lens. Osmotic over hydration of the lens occurs due to accumulation of sorbitol, when glucose is metabolized by NADPH+ dependent aldose reductase. Initially, a large number of fluid vacuoles appear underneath the anterior and posterior capsules, which is soon followed by appearance of bilateral snowflake-like white opacities in the cortex (Fig. 9.20A). Such opacities may resolve spontaneously or mature within a few
+
+Galactosaemic cataract
+
+It is associated with inborn error of galactose metabolism. Galactosaemia occurs in two forms:
+
+1. Classical galactosaemia occurs due to deficiency of galactose-1 phosphate uridyltransferase (GPUT):
+
+- Patients present with failure to thrive, diarrohea, vomiting, mental retardation, hepatomegaly and cataract within first few weeks of life.
+
+- Diagnosed by urine assay which shows presence of reducing substances.
+
+2. A related disorder occurs due to deficiency of galactokinase (GK) and patient presents only with cataract.
+
+Characteristic features. Galactosaemia is frequently associated with the development of bilateral cataract (oil droplet central lens opacities) (Fig. 9.20B). The lens changes may be reversible
 
 [p. 190]
+
+![FIGURE 9.20](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p190_fig9-20.jpg)
 
 **Fig. 9.20 A, Snow-flake (diabetic) cataract; B, Oil droplet cataract**
 
@@ -123,7 +125,13 @@ Inborn error of copper metabolism results in Wilson's disease (hepatolenticular 
 
 - 'Sunflower cataract' characterised by yellowish brown dots (Fig. 9.21) may be observed rarely in such patients due to the deposition of cuprous oxide in the anterior lens capsule and subcapsular cortex in a stellate pattern.
 
-- 'Kayser-Fleischer ring' (KF ring), i.e. a golden ring due to deposition of copper in the peripheral part of Descemet's membrane in the cornea, is a more commonly observed ocular feature of Wilson's disease.
+- 'Kayser-Fleischer ring' (KF ring), i.e. a golden ring due to deposition of copper in the peripheral part of Descemet's
+
+![FIGURE 9.21](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p190_fig9-21.jpg)
+
+**Fig. 9.21 Sunflower cataract**
+
+membrane in the cornea, is a more commonly observed ocular feature of Wilson's disease.
 
 ### Cataract in Lowe's syndrome
 
@@ -139,7 +147,7 @@ Myotonic dystrophy is a type of muscular dystrophy characterized by delayed musc
 
 Cataract occurs in about 90% of the patients with myotonic dystrophy in the third decade. Typically the cataract starts as iridescent cortical cataract, subsequently it progress to subcapsular and wedge-shaped cortical spokes often in a star like conformation (Fig. 9. 22). Later it may be indistinguishable from cortical cataract.
 
-**Fig. 9.21 Sunflower cataract**
+![FIGURE 9.22](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p190_fig9-22.jpg)
 
 **Fig. 9.22 Christmas tree cataract seen in myotonic dystrophy**
 
@@ -163,6 +171,8 @@ Cataract occurs due to associated hypocalcemia in the form of: lamellar cataract
 
 It refers to opacification of the lens secondary to some other intraocular disease.
 
+### Etiology
+
 The lens depends for its nutrition on intraocular fluids. Therefore, any condition in which the ocular circulation is disturbed or in which inflammatory toxins are formed, will disturb nutrition of the crystalline lens, resulting in development of complicated cataract. Some important ocular conditions giving rise to complicated cataract are listed here.
 
 1. Inflammatory conditions. These include uveal inflammations (like iridocyclitis, pars planitis, choroiditis), hypopyon corneal ulcer and endophthalmitis. Anterior uveitis is the most common cause of complicated cataract.
@@ -179,11 +189,17 @@ The lens depends for its nutrition on intraocular fluids. Therefore, any conditi
 
 Typically, the complicated cataract starts as posterior subcapsular cortical cataract (PSC). The opacity is irregular in outline and variable in density. In the beam of slit-lamp, the opacities have:
 
+'Breadcrumb' appearance.
+
 .'Polychromatic luster, i.e. appearance of iridescent coloured particles of reds, greens and blue is a very characteristic sign (Rainbow cataract).
+
+- Diffuse yellow-haze is seen in the adjoining cortex.
+
+![FIGURE 9.23](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p191_fig9-23.jpg)
 
 **Fig. 9.23 Complicated cataract with healed iridocyclitis**
 
-Labels in the figure: CHAPTER 9+Diseases of Lens 191.
+Labels in the figure: Therefore, it is recommended that all patients with.
 
 Slowly the opacity spreads in the rest of the cortex, and finally the entire lens becomes opaque, giving dirty white (Fig. 9.23) or chalky white appearance.
 
@@ -193,11 +209,9 @@ Slowly the opacity spreads in the rest of the cortex, and finally the entire len
 
 Corticosteroid-induced cataract
 
-### Etiology
-
 Posterior subcapsular opacities are associated with the use of topical as well as systemic steroids. Exact relationship between dose and duration of corticosteroid therapy with the development of cataract is still unclear. However, in general, prolonged use of steroids in high doses may result in cataract formation. Children are more susceptible than adults.
 
-Therefore, it is recommended that all patients with diseases requiring prolonged corticosteroids therapy should be regularly examined on slit-lamp by an ophthalmologist. Further, intermittent regimes should be preferred over regular therapy and whenever possible steroids should be substituted by nonsteroidal anti-inflammatory drugs (NSAIDs).
+diseases requiring prolonged corticosteroids therapy should be regularly examined on slit-lamp by an ophthalmologist. Further, intermittent regimes should be preferred over regular therapy and whenever possible steroids should be substituted by nonsteroidal anti-inflammatory drugs (NSAIDs).
 
 ### Miotics-induced cataract
 
@@ -207,15 +221,11 @@ Anterior subcapsular granular type of cataract may be associated with long-term 
 
 Other drugs associated with fine toxic cataracts are amiodarone, chlorpromazine, busulphan, gold and allopurinol.
 
-'Breadcrumb' appearance.
-
 ## RADIATIONAL CATARACT
 
 Exposure to almost all types of radiant energy is known to produce cataract by causing damage to the lens epithelium. Following types are known:
 
 1. Infrared (heat) cataract
-
-- Diffuse yellow-haze is seen in the adjoining cortex.
 
 Prolonged exposure (over several years) to infra-red rays may cause discoid posterior subcapsular opacities and true exfoliation of the anterior capsule. It is typically seen in [p. 192] persons working in glass industries, so also called as 'glass-blower's or 'glass-worker's cataract.
 
@@ -240,7 +250,3 @@ Lens opacities associated with cutaneous disease are termed syndermatotic catara
 - Typically the cataract occurs as shield like dense anterior subcapsular plaque that wrinkles the anterior capsule (Shield cataract). Posterior subcapsular opacities may also occur. Shield cataract are often bilateral and may mature quickly.
 
 - Other skin disorders associated with cataract include poikiloderma, vasculare atrophicus, scleroderma and keratosis follicularis.
-
-## MANAGEMENT OF CATARACT IN ADULTS
-
-Treatment of cataract essentially consists of its surgical removal, as there is no effective medical treatment. However, certain nonsurgical measures may be of help, in peculiar circumstances, till surgery is taken up.

@@ -15,7 +15,7 @@ First message to copy into Claude:
 |---|---|
 | [index.md](index.md) | The 28 chapters and where they are |
 | [book/](book/) | The text, one folder per Section |
-| [images/](images/) | Pictures of the tables |
+| [images/](images/) | Pictures of the tables and of the figures |
 | [pages/](pages/) | A picture of every page of the book |
 | [abbreviations.md](abbreviations.md) | Short forms found in the text |
 | [verification_report.md](verification_report.md) | What was checked, and how well |

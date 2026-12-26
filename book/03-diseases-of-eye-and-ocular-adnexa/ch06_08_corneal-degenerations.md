@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 8 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 8 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## CORNEAL DEGENERATIONS
 
@@ -86,13 +86,13 @@ Clinical features
 
 It is also an age-related change seen frequently in elderly people. It appears as bilateral chalky white opacities in the interpalpebral area both nasally and temporally. There may or may not be a clear area between opacity and the limbus. The opacity is at the level of Bowman's membrane.
 
+![FIGURE 6.18](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p119_fig6-18.jpg)
+
 **Fig. 6.18 Arcus senilis**
 
 Labels in the figure: .; )..
 
 [p. 120]
-
-120 SECTION III+Diseases of Eye and Ocular Adnexa
 
 ### Hassall-Henle Bodies
 
@@ -102,9 +102,9 @@ Hassall-Henle bodies are drop-like excrescences of hyaline material projecting i
 
 Fatty Degeneration (Lipoid Keratopathy)
 
-1. Primary lipid keratopathy is a rare condition which occurs Fatty degeneration of cornea is characterised by whitish or yellowish deposits. The fat deposits mostly consist of cholesterol and fatty acids. Initially fat deposits are intracellular but some become extracellular with necrosis of stromal cells. Lipid keratopathy can be primary or secondary.
+Fatty degeneration of cornea is characterised by whitish or yellowish deposits. The fat deposits mostly consist of cholesterol and fatty acids. Initially fat deposits are intracellular but some become extracellular with necrosis of stromal cells. Lipid keratopathy can be primary or secondary.
 
-in a cornea free of vascularization. Serum lipid levels are normal in such patients.
+1. Primary lipid keratopathy is a rare condition which occurs in a cornea free of vascularization. Serum lipid levels are normal in such patients.
 
 2. Secondary lipid keratopathy occurs in vascularised cornea secondary to diseases such as corneal infections, interstitial keratitis, ocular trauma, glaucoma, and chronic iridocyclitis.
 
@@ -124,13 +124,15 @@ Treatment of the condition when it causes visual disturbance is keratoplasty.
 
 Amyloid degeneration of cornea is characterised by deposition of amyloid material underneath its epithelium. It is very rare condition and occurs in primary (in a healthy cornea) and secondary forms (in a diseased cornea).
 
-- Chronic ocular diseases (most common cause) complicated by band keratopathy include chronic uveitis in adults, children with Still's disease, phthisis bulbi, chronic glaucoma, chronic keratitis and ocular trauma.
-
 Calcific Degeneration (Band Shape Keratopathy) Band shape keratopathy (BSK) is essentially a degenerative change associated with deposition of calcium salts in Bowman's membrane, most superficial part of stroma and in deeper layers of epithelium.
 
 Etiology
 
+- Idiopathic or primary BSK is familial.
+
 - Age-related BSK is common and affects otherwise healthy cornea.
+
+- Chronic ocular diseases (most common cause) complicated by band keratopathy include chronic uveitis in adults, children with Still's disease, phthisis bulbi, chronic glaucoma, chronic keratitis and ocular trauma.
 
 - Conditions associated with hypercalcaemia such as hypercalcaemia, hyperphosphataemia, hyperuricaemia, chronic renal failure and sarcoidosis may also be the cause of BSK.
 
@@ -144,7 +146,7 @@ Treatment
 
 2. Phototherapeutic keratectomy (PTK) with excimer laser is very effective in clearing the cornea.
 
-3. Lamellar keratoplasty (LK) may be performed when the
+3. Lamellar keratoplasty (LK) may be performed when the band keratopathy is obscuring useful vision.
 
 4. Treatment of underlying causative disease.
 
@@ -154,11 +156,9 @@ Etiology. This condition occurs in eyes with recurrent attacks of phlyctenular k
 
 Pathogenesis. In Salzmann's nodular degeneration, raised hyaline plaques are deposited between epithelium and
 
-- Idiopathic or primary BSK is familial.
+![FIGURE 6.19](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p120_fig6-19.jpg)
 
 **Fig. 6.19 Band-shaped keratopathy in a patient with chronic uveitis**
-
-Labels in the figure: band keratopathy is obscuring useful vision..
 
 [p. 121]
 
@@ -196,6 +196,10 @@ Etiology. It typically occurs in men who work outdoors, especially in hostile cl
 
 Clinical features. In this condition, amber-coloured spheroidal granules (small droplets) accumulate at the level of Bowman's membrane and anterior stroma in the interpalpebral zone.
 
+![FIGURE 6.20](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p121_fig6-20.jpg)
+
+**Fig. 6.20 Salzmann's nodular degeneration**
+
 The droplets appear oily but are not made of lipids. These are made up of protein material with elastic features.
 
 In due course of time the droplets enlarge to form large corneal nodules with raised corneal epithelium (Fig. 6.21).
@@ -232,11 +236,13 @@ Complications such as perforation (due to mild trauma) and pseudopterygia may de
 
 Treatment is non-specific. In severe thinning, a patch of corneal graft may be required.
 
-**Fig. 6.20 Salzmann's nodular degeneration**
+![FIGURE 6.21](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p121_fig6-21.jpg)
 
 **Fig. 6.21 Spheroid corneal degeneration**
 
 [p. 122]
+
+![FIGURE 6.22](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p122_fig6-22.jpg)
 
 **Fig. 6.22 Terrien's marginal degeneration**
 
@@ -248,55 +254,21 @@ Corneal dystrophy refers to a group of disorders characterized by the non-inflam
 
 The International Committee for Classification of Corneal Dystrophies (IC3D) in 2008 has proposed a new classification of corneal dystrophies, which in addition to the anatomic basis (site primarily involved) also incorporates the current clinical, pathological and genetic basis.
 
-However, in this book a simplified modification of this classification is used as given below:
+classification is used as given below:
 
 I. Epithelial and subepithelial dystrophies
 
-1. Epithelial basement membrane dystrophy (EBMD 2. Meesmann corneal dystrophy (MECD)
-
-3. Epithelial recurrent erosion dystrophy (ERED).
-
-5. Lisch epithelial corneal dystrophy (LECD).
-
-6. Gelatinous drop-like corneal dystrophy (GDLD).
-
 II. Bowman layer dystrophies
-
-1. Reis-Bucklers corneal dystrophy (RBCD) granular
-
-2. Thiel-Behnke corneal dystrophy (TBCD).
-
-3. Grayson-Wilbrandt corneal dystrophy (GWCD).
 
 III. Stromal dystrophies
 
-1. Lattice corneal dystrophy
+![FIGURE 6.23](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p122_fig6-23.jpg)
 
-2. Granular corneal dystrophy
+**Fig. 6.23 Epithelial basement membrane dystrophy 3. Macular corneal dystrophy (MCD). 4. Schnyder corneal dystrophy (SCD). 5. Congenital stromal corneal dystrophy (CSCD). 6. Fleck corneal dystrophy (FCD). 7. Central cloudy dystrophy of Francois (CCDF).**
 
-## (GCD 2)
-
-**Fig. 6.23 Epithelial basement membrane dystrophy**
-
-Labels in the figure: .; ).; corneal dystrophy type 3.; ).; i. Granular corneal dystrophy, type 1 (classic) (GCD 1); ii. Granular corneal dystrophy, type 2 (granular lattice); iii. Granular corneal dystrophy, type 3 (GCD 3); inheritance documented..
-
-3. Macular corneal dystrophy (MCD).
-
-4. Schnyder corneal dystrophy (SCD).
-
-5. Congenital stromal corneal dystrophy (CSCD).
-
-6. Fleck corneal dystrophy (FCD).
-
-7. Central cloudy dystrophy of Francois (CCDF).
+Labels in the figure: However, in this book a simplified modification of this; ).; 1. Epithelial basement membrane dystrophy ( EBMD 2. Meesmann corneal dystrophy ( MECD ); .; 3. Epithelial recurrent erosion dystrophy (ERED).; ).; 5. Lisch epithelial corneal dystrophy (LECD).; 6. Gelatinous drop-like corneal dystrophy (GDLD).; 1. Reis-Bucklers corneal dystrophy (RBCD) granular; corneal dystrophy type 3.; 2. Thiel-Behnke corneal dystrophy (TBCD).; 3. Grayson-Wilbrandt corneal dystrophy (GWCD).; 1. Lattice corneal dystrophy; 2. Granular corneal dystrophy; i. Granular corneal dystrophy, type 1 (classic) (GCD 1); ii. Granular corneal dystrophy, type 2 (granular lattice); (GCD 2); iii. Granular corneal dystrophy, type 3 (GCD 3); 1. Fuchs endothelial corneal dystrophy (FECD).; 2. Posterior polymorphous corneal dystrophy (PPCD).; 3. Congenital hereditary endothelial dystrophy.; inheritance documented..
 
 IV. Descemet membrane and endothelial dystrophies
-
-1. Fuchs endothelial corneal dystrophy (FECD).
-
-2. Posterior polymorphous corneal dystrophy (PPCD).
-
-3. Congenital hereditary endothelial dystrophy.
 
 Note.
 

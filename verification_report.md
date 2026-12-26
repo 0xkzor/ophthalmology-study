@@ -14,7 +14,7 @@ Made 2026-12-27 by program and by looking at the page pictures. This book is a P
 | Disagreements looked at in the page photo | 368 of the unclear ones (plus 92 numbers that only the second reader saw): **49 corrections** made (for example `≥` read as `>`, `Adnexa` read as `Aanexa`, `to`/`of`/`is` that were cut off, `H2O2`, `HCO3-`, `KMnO4`) |
 | Disagreements NOT looked at | about 1,600 places where the base reading was kept because the second reading was clearly noise (known word vs garbage, look-alike marks, same words in another order) and about 386 on the index pages (PDF 630-659) |
 | Numbered tables | 58 of 58 written by hand from the photo, cell by cell, each with its picture. One reading each (no second full pass) |
-| Figures | NOT cut out. Captions are kept; words inside drawings are listed under the caption as "Labels in the figure". Use the page pictures. |
+| Figures | 588 of 656 captions have a picture cut out by program (the part of the page between the last text line above and the caption). About 72 pictures were looked at on contact sheets: the cut is usually right; some have a sliver of neighbouring text or are a little too wide/narrow. 68 captions have no picture (no room found above the caption): use the page pictures. Words inside drawings are listed under the caption as "Labels in the figure". |
 | Page pictures | all 660 in `pages/` |
 | Chapter openings | all 28 found and checked on the photo |
 

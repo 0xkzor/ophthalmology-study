@@ -46,7 +46,9 @@ Partners of Vision 2020: Right to Sight
 
 1. World Health Organization (WHO),
 
-II. Task Force of International NGOs, which has following members:
+II. Task Force of International NGOs, which has following
+
+## VISION FOR THE FUTURE
 
 - International Agency for Prevention of Blindness (IAPB)
 
@@ -66,15 +68,21 @@ Sight Savers International
 
 - Operation Eye Sight Universal
 
+- The Carter Centre.
+
 ### Objective of vision 2020
 
 Objective of this global initiative was to eliminate avoidable blindness by the year 2020 and to reduce the global burden of blindness.
 
-Implementation of vision 2020
-
-- The Carter Centre.
+### Implementation of vision 2020
 
 Vision 2020 was implemented through four phases of five year plans, the first one started in 2000, second in 2005, third in 2010, and fourth in 2015. This initiative culminated in 2020.
+
+particularly by encouraging national ophthalmologic societies to support the initiative and become involved.
+
+effective organizations.
+
+## GLOBAL EYE HEALTH: VISION BEYOND 2020
 
 Strategic Approaches: Global Perspective, Strategic approaches of Vision 2020: Right to Sight (Global perspective) were:
 
@@ -88,7 +96,7 @@ Strategic Approaches: Global Perspective, Strategic approaches of Vision 2020: R
 
 Mobilization of resources.
 
-### Disease prevention and control
+Disease prevention and control
 
 Globally, WHO identified major blinding eye conditions for immediate attention to achieve the goals of Vision 2020 which were:
 
@@ -118,13 +126,7 @@ Monitoring of progress. To monitor progress a small number of key indicators wer
 
 - Cataract surgical rate (CSR) and cataract surgical coverage
 
-## (CSC). VISION FOR THE FUTURE
-
-particularly by encouraging national ophthalmologic societies to support the initiative and become involved.
-
-effective organizations.
-
-## GLOBAL EYE HEALTH: VISION BEYOND 2020
+(CSC).
 
 to provide recommendations on feasible global targets for the implementation of the recommendations of the world report on vision countries to assess the provision of eye care services.
 
@@ -134,13 +136,11 @@ Labels in a figure: Vision for the future (VFTF): International Ophthalmology
 
 Labels in a figure: Strategic Plan to Preserve and Restore Vision, launched in
 
+Labels in a figure: members:
+
 Labels in a figure: February 2001, was another global initiative (in addition to
 
 Labels in a figure: Vision 2020) for prevention of blindness.18
-
-Labels in a figure: ,
-
-Labels in a figure: ,
 
 Labels in a figure: Implementation of this programme was done by International
 
@@ -169,6 +169,10 @@ Labels in a figure: • Helping national ophthalmologic societies develop more
 Labels in a figure: The year 2020 marks the culmination of the global initiative
 
 Labels in a figure: Vision 2020: Right to Sight to eliminate avoidable blindness,.
+
+Labels in a figure: ,
+
+Labels in a figure: ,
 
 Labels in a figure: This initiative provided the framework for national
 
@@ -292,9 +296,9 @@ The approach to achieving the goals of 2030 in Sight centres around these three 
 
 ## REFERENCES
 
-1. Patricia BE. "Rationale for a Program in Community
+1. Patricia BE. "Rationale for a Program in Community Ophthalmology." Journal of the National Medical Association. 1979;71(2):145-8.
 
-2. World report on vision. Geneva: World Health Organization;
+2. World report on vision. Geneva: World Health Organization; 2019. Licence: CC BY-NC-SA 3.0 IGO.
 
 3. WHO (1966). Epi and Vital Statis. Rep. 19:437.
 
@@ -302,75 +306,27 @@ The approach to achieving the goals of 2030 in Sight centres around these three 
 
 5. WHO (1977). International Classification of Diseases. 1:242.
 
-6. Vashist P, Senjam SS, Gupta V, Gupta N, Kumar A. Definition of
+6. Vashist P, Senjam SS, Gupta V, Gupta N, Kumar A. Definition of blindness under National Programme for Control of Blindness: Do we need to revise it?. Indian J Ophthalmol. 2017;65:92-6.
 
-7. The National Blindness and Visual Impairment Survey
+7. The National Blindness and Visual Impairment Survey 2015-2019, National Programme for Control of Blindness and Visual Impairment, Directorate General of Health Services, Ministry of Health and Family Welfare, Government of India, New Delhi.
 
-8. WHO: Vision impairment and blindness, Fact Sheet Updated
+8. WHO: Vision impairment and blindness, Fact Sheet Updated October, 2017 (http://www.who.int/mediacentre/factsheets/ fs282/en/).
 
-9. Thylefors B, et al. Global Data on Blindness. Bull. WHO
+9. Thylefors B, et al. Global Data on Blindness. Bull. WHO 1995;73(1):115-21.
 
-10. Government of India, National Survey on Blindness: 1999-2001,
+10. Government of India, National Survey on Blindness: 1999-2001, Report 2002.
 
-11. Rapid Assessment of Avoidable Blindness (RAAB) in India
+11. Rapid Assessment of Avoidable Blindness (RAAB) in India (2006-2007); PLoS One. 2008;3(8): e2867.
 
-12. Vashist P, Senjam SS, Gupta V, Gupta N, Kumar A. Definition of
+12. Vashist P, Senjam SS, Gupta V, Gupta N, Kumar A. Definition of blindness under National Programme for Control of Blindness: Do we need to revise it?. Indian J Ophthalmol. 2017;65(2):92-6. doi:10.4103/ijo.IJO_869_16
 
-13. Strategic plan for Vision 2020: The Right to sight initiative in
+13. Strategic plan for Vision 2020: The Right to sight initiative in India, National Programme for control of blindness, Director General of Health Services, Ministry of Health and Family Welfare Government of India.
 
-14. Government of India (1992), Present Status of National
+14. Government of India (1992), Present Status of National Programme for Control of Blindness, Ophthalmology Section, DGHS, New Delhi; 1992.
 
-15. Vision 2020: The Right to Sight India, Strategic Plan April 2021
+15. Vision 2020: The Right to Sight India, Strategic Plan April 2021 to March 2026, Board of Management, Vision 2020 India, 1st July 2021.
 
 Labels in a figure: .
-
-Labels in a figure: Ophthalmology." Journal of the National Medical Association.
-
-Labels in a figure: 1979;71(2):145-8.
-
-Labels in a figure: 2019. Licence: CC BY-NC-SA 3.0 IGO.
-
-Labels in a figure: blindness under National Programme for Control of Blindness:
-
-Labels in a figure: Do we need to revise it?. Indian J Ophthalmol. 2017;65:92-6.
-
-Labels in a figure: 2015-2019, National Programme for Control of Blindness and
-
-Labels in a figure: Visual Impairment, Directorate General of Health Services,
-
-Labels in a figure: Ministry of Health and Family Welfare, Government of India,
-
-Labels in a figure: New Delhi.
-
-Labels in a figure: October, 2017 (http://www.who.int/mediacentre/factsheets/
-
-Labels in a figure: fs282/en/).
-
-Labels in a figure: 1995;73(1):115-21.
-
-Labels in a figure: Report 2002.
-
-Labels in a figure: (2006-2007); PLoS One. 2008;3(8): e2867.
-
-Labels in a figure: blindness under National Programme for Control of Blindness:
-
-Labels in a figure: Do we need to revise it?. Indian J Ophthalmol. 2017;65(2):92-6.
-
-Labels in a figure: doi:10.4103/ijo.IJO_869_16
-
-Labels in a figure: India, National Programme for control of blindness, Director
-
-Labels in a figure: General of Health Services, Ministry of Health and Family
-
-Labels in a figure: Welfare Government of India.
-
-Labels in a figure: Programme for Control of Blindness, Ophthalmology Section,
-
-Labels in a figure: DGHS, New Delhi; 1992.
-
-Labels in a figure: to March 2026, Board of Management, Vision 2020 India, 1st
-
-Labels in a figure: July 2021.
 
 [p. 487]
 
@@ -378,17 +334,17 @@ Labels in a figure: July 2021.
 
 SEA-Ophthal. 2000;177.
 
-plan to Preserve and Restore Vision; 2001.
-
 17. WHO (2013), Universal Eye Health: A Global Action Plan
 
 2014-2019 (Resolution WHA 66.4).
 
-com720210723
-
 Short Answer Questions
 
 1. Describe briefly about causes of avoidable blindness in India..
+
+plan to Preserve and Restore Vision; 2001.
+
+com720210723
 
 2. Enumerate common causes of blindness in India noted in The National Blindness and Visual Impairment Survey 2015-2019.
 
@@ -400,8 +356,8 @@ Short Answer Questions
 
 6. Briefly describe eye donation and eye banking in India.
 
+Labels in a figure: Review Questions
+
 Labels in a figure: 18. Vision for the Future, International ophthalmology strategic
 
 Labels in a figure: 19. United Nations targets vision for everyone: https:www.healio.
-
-Labels in a figure: Review Questions

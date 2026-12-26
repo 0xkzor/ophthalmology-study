@@ -22,31 +22,17 @@ Globe rupture may occur in two ways:
 
 1. Direct rupture may occur, though rarely, at the site of injury.
 
+and dislocation of the lens.
+
+it is decreased.
+
 commotio retinae, choroidal rupture, and retinal tears.
-
-4. Traumatic proliferative retinopathy (Retinitis proliferans).
-
-It may occur secondary to vitreous haemorrhage, forming tractional bands.
-
-5. Retinal detachment. It may follow retinal tears or vitreo- retinal tractional bands.
 
 under general anaesthesia to save the eyeball whenever possible.
 
-IX. Intraocular pressure changes in closed-globe injury
-
-1. Traumatic glaucoma. It may occur due to multiple factors, which are described in detail on page 242.
-
-2. Traumatic hypotony. It may follow temporary damage to the ciliary body (ciliary shock) or there may occur permanent damage to the ciliary body which may even result in phthisis bulbi.
-
-1. Myopia may follow ciliary spasm or rupture of zonules or anterior shift of the lens.
-
 and atropine.
 
-6. Concussion changes at macula. Traumatic macular oedema is usually followed by pigmentary degeneration. Sometimes, a macular cyst is formed, which on rupture may be converted into a lamellar or full thickness macular hole.
-
-X. Traumatic changes in the refraction salvation is not possible.
-
-2. Hypermetropia and loss of accommodation may result from damage to the ciliary body (cycloplegia).
+salvation is not possible.
 
 ## B. GLOBE LACERATION
 
@@ -58,7 +44,9 @@ as bullet injuries and iron foreign bodies in lathe workers.
 
 1. Mechanical effects of the trauma or physical changes. These are discussed later in detail.
 
-2. Introduction of infection. Sometimes, pyogenic organisms enter the eye during open globe injuries, multiply there and can cause varying degree of infection depending upon the virulence and host defence mechanism. These include: ring abscess of the cornea, sloughing of the cornea, [p. 426] purulent iridocyclitis, endophthalmitis or panophthalmitis (See pages 166-169). Rarely tetanus and infection by gas-forming organisms (Clostridium welchii) may also occur.
+2. Introduction of infection. Sometimes, pyogenic organisms enter the eye during open globe injuries, multiply there and can cause varying degree of infection depending upon the virulence and host defence mechanism. These include: ring abscess of the cornea, sloughing of the cornea,
+
+[p. 426]
 
 3. Post-traumatic iridocyclitis. It is of frequent occurrence and if not treated properly can cause devastating damage, a rare but most dangerous complication of a perforating injury. It is described separately (See page 423).
 
@@ -84,9 +72,11 @@ ii. Complicated corneal wounds. These are associated with prolapse of iris (Fig.
 
 4. Wounds of the lens. Extensive lens ruptures with vitreous loss should be managed as above. Small wounds in the anterior
 
+![FIGURE 18.9](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p426_fig18-9.jpg)
+
 **Fig. 18.9 Corneal tear with iris prolapse**
 
-Labels in the figure: sinks at the bottom. A tiny foreign body may be concealed; in the angle of anterior chamber, and visualised only on; gonioscopy.; the iris after entering through pupil or after making a hole; in the iris.; or inside the lens. Either an opaque track may be seen in; the lens or the lens may become completely cataractous.; various routes, which are depicted in Fig. 18.11..
+Labels in the figure: purulent iridocyclitis, endophthalmitis or panophthalmitis; (See pages 166-169). Rarely tetanus and infection by gas-; forming organisms (Clostridium welchii) may also occur..
 
 capsule may seal and lead on to traumatic cataract; which may be in the form of a localised stationary cataract, early or late rosette cataract, or complete (total) cataract. These should be treated on general lines (See pages 192-206).
 
@@ -130,29 +120,69 @@ Traumatic lesions produced by intraocular foreign bodies include:
 
 Locations of IOFB. Having entered the eye through the cornea or sclera a foreign body may be retained at any of the following sites (Fig. 18.10):
 
-1. Anterior chamber. In the anterior chamber, the IOFB usually
+1. Anterior chamber. In the anterior chamber, the IOFB usually sinks at the bottom. A tiny foreign body may be concealed in the angle of anterior chamber, and visualised only on gonioscopy.
 
 2. Iris. Here the foreign body is usually entangled in the stroma.
 
-3. Posterior chamber. Rarely, a foreign body may sink behind
+3. Posterior chamber. Rarely, a foreign body may sink behind the iris after entering through pupil or after making a hole in the iris.
 
-4. Lens. Foreign body may be present on the anterior surface
+4. Lens. Foreign body may be present on the anterior surface or inside the lens. Either an opaque track may be seen in the lens or the lens may become completely cataractous.
 
-5. Vitreous cavity. A foreign body may reach here through
+5. Vitreous cavity. A foreign body may reach here through various routes, which are depicted in Fig. 18.11.
 
 [p. 427]
 
 4
-
-7. Orbital cavity. A foreign body piercing the eyeball may occasionally cause double perforation and come to rest in the orbital tissues.
-
-### B. Introduction of Infection
 
 **Fig. 18.10 Common sites for retention of an intraocular foreign body:**
 
 1. anterior chamber; 2, iris; 3, lens; 4, vitreous; 5, retina; 6, choroid;
 
 7, sclera; 8, orbital cavity
+
+F.B.
+
+Sclera
+
+Cornea
+
+4
+
+Pupil
+
+Choroid
+
+Iris
+
+3
+
+2
+
+Zonules Retina
+
+Lens
+
+Vitreous cavity
+
+1
+
+2
+
+3
+
+**Fig. 18.11 Logarithmic (A) and diagrammatic (B) depiction of routes of**
+
+Labels in the figure: A; B.
+
+access of a foreign body in the vitreous, through: 1, cornea, iris, lens;
+
+2, cornea, pupil, lens; 3, cornea, iris, zonules; 4, sclera, choroid, retina
+
+6. Retina, choroid and sclera. A foreign body may obtain access to these structures through corneal route or directly from scleral perforation.
+
+7. Orbital cavity. A foreign body piercing the eyeball may occasionally cause double perforation and come to rest in the orbital tissues.
+
+### B. Introduction of Infection
 
 Intraocular infection is the real danger to the eyeball. Fortunately, small flying metallic foreign bodies are usually sterile due to the heat generated on their commission. However, pieces of the wood and stones carry a great chance of infection. Unfortunately, once intraocular infection is established it usually ends in endophthalmitis or even panophthalmitis.
 
@@ -162,33 +192,17 @@ I. Reactions of Inorganic foreign body
 
 Depending upon its chemical nature following 4 types of reactions are noted in the ocular tissues:
 
-1. No reaction is produced by the inert substances which foreign body occurs with lead and aluminium particles. include glass, plastic, porcelain, gold, silver and platinum.
+1. No reaction is produced by the inert substances which include glass, plastic, porcelain, gold, silver and platinum.
 
-2. Local irritative reaction leading to encapsulation of the
+2. Local irritative reaction leading to encapsulation of the foreign body occurs with lead and aluminium particles.
 
 3. Suppurative reaction is excited by pure copper, zinc, nickel and mercury particles.
-
-F.B.
-
-Cornea
-
-Sclera
 
 4. Specific reactions are produced by iron (Siderosis bulbi)
 
 and copper alloys (Chalcosis).
 
-Choroid
-
-Siderosis bulbi
-
-Iris
-
-Zonules Retina
-
-Lens
-
-### Vitreous cavity
+### Siderosis bulbi
 
 It refers to the ocular degenerative changes produced by an iron foreign body. Siderosis bulbi usually occurs after 2 months to 2 years of the injury. However, earliest changes have been reported after 9 days of trauma.
 
@@ -200,25 +214,13 @@ Clinical manifestations include:
 
 2. Iris. It is first stained greenish and later on turns reddish brown (heterochromia iridis).
 
-Pupil
-
 3. Retina develops pigmentary degeneration which resembles retinitis pigmentosa. Electroretinography (ERG) shows progressive attenuation of the b-wave over time.
 
 4. Secondary open angle glaucoma may occur due to degenerative changes in the trabecular meshwork.
 
-**Fig. 18.11 Logarithmic (A) and diagrammatic (B) depiction of routes of**
-
-Labels in the figure: B; A.
-
-access of a foreign body in the vitreous, through: 1, cornea, iris, lens;
-
-2, cornea, pupil, lens; 3, cornea, iris, zonules; 4, sclera, choroid, retina
-
 ### Chalcosis
 
 It refers to the specific changes produced by the alloy of copper in the eye.
-
-6. Retina, choroid and sclera. A foreign body may obtain access to these structures through corneal route or directly from scleral perforation.
 
 Mechanism of chalcosis. Copper ions from the alloy are dissociated electrolytically and deposited under the membranous structures of the eye. Unlike iron ions these do not enter into a chemical combination with the proteins of the cells and thus produce no degenerative changes.
 
@@ -226,27 +228,13 @@ Clinical features include:
 
 1. Kayser-Fleischer ring. It is a golden brown ring which occurs due to deposition of copper under peripheral parts of the Descemet's membrane of the cornea.
 
-2
-
-2
-
-1
-
-3
-
-3
-
-4
-
 [p. 428]
-
-428 SECTION III+Diseases of Eye and Ocular Adnexa
 
 2. Sunflower cataract. It is produced by deposition of copper under the posterior capsule of the lens.
 
-It is brilliant golden green in colour and arranged like the petals of a sunflower.
+3. Retina. It may show deposition of golden plaques at the posterior pole which reflect the light with a metallic sheen.
 
-3. Retina. It may show deposition of golden plaques at the posterior pole which reflect the light with a metallic sheen. II. Reaction of organic foreign bodies
+II. Reaction of organic foreign bodies
 
 The organic foreign bodies such as wood and other vegetative materials produce a proliferative reaction characterised by the formation of giant cell. Caterpillar hair produces ophthalmia nodosum, which is characterised by a severe granulomatous iridocyclitis with nodule formation.
 
@@ -276,7 +264,13 @@ It is a matter of extreme importance particularly as the patient is often unawar
 
 3. Plain X-rays orbit. Anteroposterior and lateral views are still being used for the location of IOFB, as most foreign bodies are radio-opaque. However, several workers feel there is no use of plain film radiology (PFR), as CT images are required for suspected IOFB, even if PFR is negative.
 
-4. Localization of IOFB. Once IOFB is suspected clinically and later confirmed, on fundus examination and/or X-rays, its exact localization is mandatory to plan the proper removal. Following techniques may be used:
+4. Localization of IOFB. Once IOFB is suspected clinically and later confirmed, on fundus examination and/or X-rays, its
+
+![FIGURE 18.12](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p428_fig18-12.jpg)
+
+**Fig. 18.12 Fundus photograph depicting intravitreal foreign body**
+
+exact localization is mandatory to plan the proper removal. Following techniques may be used:
 
 i. Radiographic localization. Before the advent of ultrasonography and CT scan, different specialized radiographic techniques were used to localize IOFBS; which are now obsolete. However, a simple limbal ring method which was used in past is described below:
 
@@ -284,9 +278,13 @@ i. Radiographic localization. Before the advent of ultrasonography and CT scan, 
 
 ii. Ultrasonographic (B-scan) localization. It is being used increasingly these days. It can tell the position of base metalic and non-metalic (non-radioopaque) foreign bodies. Further, USB also helps in noting the associated conditions such as retinal detachment, vitreous and suprachoroidal haemorrhages, and vitreous incarceration in coats of eyeball at the site of perforation.
 
+![FIGURE 18.13](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p428_fig18-13.jpg)
+
 **Fig. 18.13 Limbal ring used for localization of an intraocular foreign body seen in anteroposterior view of X-ray**
 
-**Fig. 18.12 Fundus photograph depicting intravitreal foreign body**
+Labels in the figure: It is brilliant golden green in colour and arranged like the; petals of a sunflower..
+
+![FIGURE 18.14](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p428_fig18-14.jpg)
 
 **Fig. 18.14 Limbal ring method of radiographic localization of IOFB: Lateral view with eyeball in straight position**
 
@@ -298,9 +296,9 @@ iv. Magnetic resonance imaging (MRI) is not recommended as a general screening t
 
 MRI is contraindicated in the presence of metallic Intraocular ocular foreign body. However, after the CT has excluded the presence of a metallic IO foreign body; MRI has a special role in localizing small plastic or wooden IO foreign bodies.
 
-IOFB should always be removed, except:
-
 Treatment
+
+IOFB should always be removed, except:
 
 - When it is inert and probably sterile
 
@@ -316,28 +314,34 @@ is used for the removal of magnetic foreign body. Method of removal depends upon
 
 (Fig. 18.16).
 
+![FIGURE 18.15](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p429_fig18-15.jpg)
+
+**Fig. 18.15 Hand-held magnet**
+
+Labels in the figure: 0990 275; ⚫Magnetic foreign body is removed with a hand-held magnet.; Non-magnetic foreign body is picked up with toothless; 2. Foreign body entangled in the iris tissue (magnetic as well as; non-magnetic) is removed by performing sector iridectomy; of the part containing foreign body.; 3. Foreign body in the lens. Magnet extraction is usually difficult; for intralenticular foreign bodies. Therefore, magnetic foreign; body should also be treated as non-magnetic foreign body. An; extracapsular cataract extraction (ECCE) with intraocular lens; implantation should be performed. The foreign body may be; evacuated itself along with the lens matter or may be removed; with the help of forceps.; 4. Foreign body in the vitreous and the retina is removed by the; posterior route as follows:; safely with a powerful magnet without causing much damage; to the intraocular structures.; ■ An intravitreal foreign body is preferably removed through; a pars plana sclerotomy (5 mm from the limbus) (Fig. 18.17; position 'A'). At the site chosen for incision, conjunctiva is; reflected and the incision is given in the sclera concentric to; the limbus. A preplaced suture is passed and lips of the wound; are retracted. A nick is given in the underlying pars plana part; of the ciliary body. And the foreign body is removed with the; help of a powerful hand-held electromagnet. Preplaced suture; is tied to close the scleral wound. Conjunctiva is stitched with; one or two interrupted sutures.; ■ For an intraretinal foreign body, the site of incision should; be as close to the foreign body as possible (Fig. 18.17 position; 'B'). A trapdoor scleral flap is created, the choroidal bed is; treated with diathermy, choroid is incised and foreign body; is removed with either forceps or external magnet.; ii. Forceps removal with pars plana vitrectomy. This technique; is used to remove all non-magnetic foreign bodies and those; B.
+
+![FIGURE 18.16](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p429_fig18-16.jpg)
+
+**Fig. 18.16 Removal of a magnetic intraocular foreign body from the anterior chamber: A, The wrong incision; B, Correct incision**
+
+Labels in the figure: EE; A; B.
+
 It may come out with a gush of aqueous.
 
 forceps.
 
 i. Magnetic removal. This technique is used to remove a magnetic foreign body that can be well localized and removed
 
-**Fig. 18.15 Hand-held magnet**
-
-Labels in the figure: ⚫Magnetic foreign body is removed with a hand-held magnet.; Non-magnetic foreign body is picked up with toothless; 2. Foreign body entangled in the iris tissue (magnetic as well as; non-magnetic) is removed by performing sector iridectomy; of the part containing foreign body.; 3. Foreign body in the lens. Magnet extraction is usually difficult; for intralenticular foreign bodies. Therefore, magnetic foreign; body should also be treated as non-magnetic foreign body. An; extracapsular cataract extraction (ECCE) with intraocular lens; implantation should be performed. The foreign body may be; evacuated itself along with the lens matter or may be removed; with the help of forceps.; 4. Foreign body in the vitreous and the retina is removed by the; posterior route as follows:; safely with a powerful magnet without causing much damage; to the intraocular structures.; 0990 275; ■ An intravitreal foreign body is preferably removed through; a pars plana sclerotomy (5 mm from the limbus) (Fig. 18.17; position 'A'). At the site chosen for incision, conjunctiva is; reflected and the incision is given in the sclera concentric to; the limbus. A preplaced suture is passed and lips of the wound; are retracted. A nick is given in the underlying pars plana part; of the ciliary body. And the foreign body is removed with the; help of a powerful hand-held electromagnet. Preplaced suture; is tied to close the scleral wound. Conjunctiva is stitched with; one or two interrupted sutures.; ■ For an intraretinal foreign body, the site of incision should; be as close to the foreign body as possible (Fig. 18.17 position; 'B'). A trapdoor scleral flap is created, the choroidal bed is; treated with diathermy, choroid is incised and foreign body; is removed with either forceps or external magnet.; ii. Forceps removal with pars plana vitrectomy. This technique; is used to remove all non-magnetic foreign bodies and those; B.
-
-**Fig. 18.16 Removal of a magnetic intraocular foreign body from the anterior chamber: A, The wrong incision; B, Correct incision**
-
-Labels in the figure: EE; B; A.
+![FIGURE 18.17](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p429_fig18-17.jpg)
 
 **Fig. 18.17 Removal of a magnetic intraocular foreign body from posterior segment**
 
 [p. 430]
 
-430 SECTION III+Diseases of Eye and Ocular Adnexa
+![FIGURE 18.18](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p430_fig18-18.jpg)
 
 **Fig. 18.18 Removal of a non-magnetic foreign body through pars plana**
 
-Labels in the figure: 1; It; sl; A; 3; 11.
+Labels in the figure: 11; A; It; sl; 1; 3; capsule are more vulnerable..
 
 magnetic foreign bodies that cannot be safely removed with a magnet. In this technique, the foreign body is removed with vitreous forceps after performing three-pore pars plana vitrectomy under direct visualization using an operating microscope (Fig. 18.18).

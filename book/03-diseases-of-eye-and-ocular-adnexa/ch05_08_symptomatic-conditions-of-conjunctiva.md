@@ -26,7 +26,9 @@ i. Direct irritants such as a foreign body, misdirected cilia, concretions, dust
 
 ii. Reflex hyperaemia due to eye strain, from inflammations of nasal cavity, lacrimal passages and lids.
 
-iii. Hyperaemia associated with systemic febrile conditions. iv. Nonspecific inflammation of conjunctiva.
+iii. Hyperaemia associated with systemic febrile conditions.
+
+iv. Nonspecific inflammation of conjunctiva.
 
 2. Recurrent or chronic hyperaemia. It often occurs due to chronic exposure to irritant as in chronic smokers, chronic alcoholics, people residing in dusty, ill ventilated rooms, workers exposed to prolonged heat, in patients suffering from rosacea and insomnia or otherwise having less sleep.
 
@@ -92,15 +94,21 @@ Signs. On examination, subconjunctival haemorrhage looks as a flat sheet of homo
 
 Natural course. In traumatic subconjunctival haemorrhage, posterior limit is visible when it is due to local trauma to eyeball, and not visible when it is due to head injury or injury to the orbit. Most of the time it is absorbed completely within 7 to 21 days. During absorption, colour changes are noted from bright red to orange and then yellow. In severe cases, some pigmentation may be left behind after absorption.
 
+![FIGURE 5.34](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p088_fig5-34.jpg)
+
+**Fig. 5.34 Subconjunctival haemorrhage**
+
+Labels in the figure: Parenchymatous xerosis is characterized by marked.
+
 Treatment
 
 - Treat the cause when discovered.
 
 - Cold compresses to check the bleeding in the initial stage and hot compresses may help in absorption of blood in late stages.
 
-- Placebo therapy with astringent and lubricant eye drops. Psychotherapy and assurance to the patient is most important part of treatment.
+- Placebo therapy with astringent and lubricant eye drops. Psychotherapy and assurance to the patient is most important.
 
-.
+part of treatment.
 
 ## XEROSIS OF CONJUNCTIVA
 
@@ -136,10 +144,6 @@ Treatment of conjunctival xerosis consists of:
 
 Normal conjunctiva is a thin transparent structure. In the bulbar region, underlying sclera and a fine network of episcleral and conjunctival vessels can be easily visualized.
 
-**Fig. 5.34 Subconjunctival haemorrhage**
-
-Labels in the figure: Parenchymatous xerosis is characterized by marked.
-
 [p. 89]
 
 In the palpebral region and fornices, it looks pinkish because of underlying fibrovascular tissue.
@@ -160,8 +164,6 @@ Causes. Conjunctiva may show discolouration in various local and systemic diseas
 
 6. Brown pigmentation. Its common causes can be grouped as under:
 
-a. Non-melanocytic pigmentation b. Melanocytic pigmentation
-
 ## CYSTS AND TUMOURS
 
 ## CYSTS OF CONJUNCTIVA
@@ -174,13 +176,15 @@ The common cystic lesions of the conjunctiva are:
 
 3. Retention cysts. These occur occasionally due to blockage of ducts of accessory lacrimal glands of Krause in chronic
 
+![FIGURE 5.35](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p089_fig5-35.jpg)
+
 **Fig. 5.35 Conjunctival epithelial melanosis**
+
+![FIGURE 5.36](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p089_fig5-36.jpg)
 
 **Fig. 5.36 Congenital melanosis oculi**
 
-Labels in the figure: i. Endogenous pigmentation. It is seen in patients with; Addison's disease and ochronosis.; ii. Exogenous pigmentation. It may follow long-term; use of adrenaline for glaucoma. Argyrosis may also; present as dark brown pigmentation.; i. Conjunctival epithelial melanosis (Fig. 5.35). It; develops in early childhood, and then remains; stationary. It is found in 90% of the blacks. The; pigmented spot freely moves with the movement of; conjunctiva. It has got no malignant potential and; hence no treatment is required.; ii. Subepithelial melanosis. It may occur as an isolated; anomaly of conjunctiva (congenital melanosis; oculi, Fig. 5.36) or in association with the ipsilateral; hyperpigmentation of the face (oculodermal; melanosis or naevus of Ota).; iii. Pigmented tumours. These can be benign naevi,; precancerous melanosis or malignant melanoma..
-
-inflammatory conditions, viz., trachoma and pemphigus. Retention cysts are more common in upper fornix.
+Labels in the figure: a. Non-melanocytic pigmentation; i. Endogenous pigmentation. It is seen in patients with; Addison's disease and ochronosis.; ii. Exogenous pigmentation. It may follow long-term; use of adrenaline for glaucoma. Argyrosis may also; present as dark brown pigmentation.; b. Melanocytic pigmentation; i. Conjunctival epithelial melanosis (Fig. 5.35). It; develops in early childhood, and then remains; stationary. It is found in 90% of the blacks. The; pigmented spot freely moves with the movement of; conjunctiva. It has got no malignant potential and; hence no treatment is required.; ii. Subepithelial melanosis. It may occur as an isolated; anomaly of conjunctiva (congenital melanosis; oculi, Fig. 5.36) or in association with the ipsilateral; hyperpigmentation of the face (oculodermal; melanosis or naevus of Ota).; iii. Pigmented tumours. These can be benign naevi,; precancerous melanosis or malignant melanoma.; inflammatory conditions, viz., trachoma and pemphigus.; Retention cysts are more common in upper fornix..
 
 4. Epithelial implantation cyst (traumatic cyst). It may develop following implantation of conjunctival epithelium in the deeper layers, due to surgical or non-surgical injuries of conjunctiva.
 
@@ -200,47 +204,85 @@ Conjunctival cysts need a careful surgical excision. The excised cyst should alw
 
 Classification
 
-Non-pigmented tumours i. Congenital: Dermoid and lipodermoid (choristomas). ii. Benign: Simple granuloma, papilloma, adenoma, fibroma and angiomas.
+Non-pigmented tumours
+
+i. Congenital: Dermoid and lipodermoid (choristomas).
+
+ii. Benign: Simple granuloma, papilloma, adenoma, fibroma and angiomas.
 
 [p. 90]
+
+![FIGURE 5.37](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p090_fig5-37.jpg)
 
 **Fig. 5.37 Cysticercosis of conjunctiva**
 
 Labels in the figure: of Eye and Ocular Adnexa.
 
-iii. Premalignant: Intraepithelial epithelioma (Bowen's disease). iv. Malignant: Epithelioma or squamous cell carcinoma, basal
-
 Fig. 5.
 
-Pigmented tumours i. Benign: Naevi or congenital moles.
+2. Papilloma. It is a benign
 
-ii. Precancerous melanosis: Superficial spreading melanoma iii. Malignant: Primary melanoma (malignant melanoma).
+iii. Premalignant: Intraepithelial epithelioma (Bowen's disease).
 
-A. Non-pigmented tumours
+at inner canthus, fornice:
 
-I. Congenital tumours
+iv. Malignant: Epithelioma or squamous cell carcinoma, basal cell carcinoma.
 
-1. Dermoids. These are common congenital tumours which usually occur at the limbus. They appear as solid white masses, firmly fixed to the cornea (Fig. 5.38). Dermoid consists of collagenous connective tissue, sebaceous glands and hair, lined by epidermoid epithelium. Treatment is simple excision.
+Pigmented tumours
 
-2. Lipodermoid (Fig. 5.39). It is a congenital tumour, usually found at the limbus or outer canthus. It appears as soft, yellowish white, movable subconjunctival mass. It consists of fatty tissue and the surrounding dermis-like connective tissue, hence the name lipodermoid. Sometimes, the epibulbar dermoids or lipo- dermoids may be associated with accessory auricles and other congenital defects (Goldenhar's syndrome). II. Benign tumours
-
-2. Papilloma. It is a benign at inner canthus, fornice:
+i. Benign: Naevi or congenital moles.
 
 cocks comb type of conju tendency to undergo mal complete excision.
 
-3. Fibroma. It is a rare soft occurring in lower fornix.
+3. Fibroma. It is a rare soft
 
-1. Simple granuloma. It consists of an extensive polypoid, cauliflower-like growth of granulation tissue. Simple granulomas are common following squint surgery, as foreign body granuloma and following inadequately scraped chalazion.
+ii. Precancerous melanosis: Superficial spreading melanoma and lentigo maligna (Hutchinson's freckle).
 
-- Treatment consists of complete surgical removal.
+occurring in lower fornix.
+
+iii. Malignant: Primary melanoma (malignant melanoma).
+
+A. Non-pigmented tumours
+
+### I. Congenital tumours
 
 III. Premalignant tumours
 
-Bowen's intraepithelial epithe rare, precancerous condition squamous neoplasia (OSSN IV. Malignant tumours
+Bowen's intraepithelial epithe rare, precancerous condition squamous neoplasia (OSSN
 
-1. Squamous cell carcinoma (e] occurs at the transitional zo margin. The tumour invade be fixed to underlying tissue squamous cell carcinomas c 380). Now it is also include neoplasia (OSSN).
+1. Dermoids. These are common congenital tumours which
 
-Ocular Surface Squamous Neop neoplasia (OSSN) is the terr spectrum of dysplastic char conjunctiva, cornea and lin dysplasia, carcinoma-in-situ, intraepithelial neoplasia (CIN) (SCC). CIN is characterised intraepithelial neoplasia with a without involvement of the un While, SCC occurs when nec basement membrane and invad few CIN progress to SCC.
+IV. Malignant tumours usually occur at the limbus. They appear as solid white masses,
+
+1. Squamous cell carcinoma (e] firmly fixed to the cornea (Fig. 5.38). Dermoid consists of occurs at the transitional zo collagenous connective tissue, sebaceous glands and hair, margin. The tumour invade lined by epidermoid epithelium. Treatment is simple excision.
+
+be fixed to underlying tissue
+
+2. Lipodermoid (Fig. 5.39). It is a congenital tumour, usually squamous cell carcinomas c found at the limbus or outer canthus. It appears as soft,
+
+380). Now it is also include yellowish white, movable subconjunctival mass. It consists of fatty tissue and the surrounding dermis-like connective tissue, neoplasia (OSSN).
+
+hence the name lipodermoid. Sometimes, the epibulbar
+
+Ocular Surface Squamous Neop dermoids or lipo- dermoids may be associated with accessory neoplasia (OSSN) is the terr auricles and other congenital defects (Goldenhar's syndrome).
+
+II. Benign tumours spectrum of dysplastic char conjunctiva, cornea and lin dysplasia, carcinoma-in-situ,
+
+1. Simple granuloma. It consists of an extensive polypoid, intraepithelial neoplasia (CIN)
+
+cauliflower-like growth of granulation tissue. Simple
+
+(SCC). CIN is characterised granulomas are common following squint surgery, as foreign intraepithelial neoplasia with a body granuloma and following inadequately scraped chalazion.
+
+without involvement of the un
+
+- Treatment consists of complete surgical removal.
+
+![FIGURE 5.38](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p090_fig5-38.jpg)
+
+**Fig. 5.38 Limbal dermoid**
+
+While, SCC occurs when nec basement membrane and invad few CIN progress to SCC.
 
 Risk factors for OSSN include:
 
@@ -258,13 +300,11 @@ Risk factors for OSSN include:
 
 - Light complexion.
 
-**Fig. 5.38 Limbal dermoid**
-
-Labels in the figure: cell carcinoma.; and lentigo maligna (Hutchinson's freckle)..
-
 Pathogenesis. Since OSSN usually a been postulated that various prec
 
 [p. 91]
+
+![FIGURE 5.40](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p091_fig5-40.jpg)
 
 **Fig. 5.40 Squamous cell carcinoma at the limbus**
 
@@ -272,7 +312,11 @@ act on the stem cells causing their abnormal maturation and proliferation result
 
 Clinical features. Since, initially, it is not possible to clinically differentiate between squamous dysplasia, carcinoma-in-situ and SCC; so that term OSSN is used. Three morphological patterns are described:
 
-i. Leukoplakic form appears as a focal thickening of the ii. Papillomatous form appears as well-defined soft iii. Gelatinous form appears as an ill-defined translucent
+i. Leukoplakic form appears as a focal thickening of the epithelium with overlying hyperkeratotic plaque,
+
+ii. Papillomatous form appears as well-defined soft vascularised mass, and
+
+iii. Gelatinous form appears as an ill-defined translucent thickening.
 
 Over the period, a nodular tumour involving the stroma deeply may occur as SCC (Fig. 5.40).
 
@@ -292,9 +336,9 @@ B. Pigmented tumours
 
 1. Naevi or congenital moles. These are common pigmented lesions, usually presenting as grey gelatinous, brown or black, flat or slightly raised nodules on the bulbar conjunctiva, mostly near the limbus (Fig. 5.41). They usually appear during early childhood and may increase in size at puberty or during pregnancy. Histologically, they resemble their cutaneous brethren. Malignant change is very rare and when occurs is indicated by sudden increase in size or increase in pigmentation or appearance of signs of inflammation.
 
-**Fig. 5.41 Conjunctival naevus**
+![FIGURE 5.41](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p091_fig5-41.jpg)
 
-Labels in the figure: epithelium with overlying hyperkeratotic plaque,; vascularised mass, and; thickening..
+**Fig. 5.41 Conjunctival naevus**
 
 Therefore, excision is usually indicated for cosmetic reasons and rarely for medical reasons. Whatever may be the indication, excision should be complete.
 
@@ -322,10 +366,6 @@ Topical chemotherapy such as mitomycin-C or interferon alpha 2b, in the form of 
 
 [p. 92]
 
-92 SECTION III+Diseases of Eye and Ocular Adnexa
-
-Review Questions
-
 Short Answer Questions
 
 1. Discuss differential diagnosis of acute red eye.
@@ -344,16 +384,10 @@ Short Answer Questions
 
 8. Describe etiology, clinical features, and management of viral conjunctivitis.
 
-Long Answer Questions
+Long Answer Questions and superadded pain,
 
-1. A 10-year-old child presents with history of marked itching sensation in both eyes for the last two years
+1. A 10-year-old child presents with history of marked itching sensation in both eyes for the last two years excessive watering and marked loss of vision in right eye for the last 15 days. Describe etiology, clinical features, and management of most probable disease.
 
-2. A 40-year-old male presents with acute red eye, purulent discharge, pain and swelling of eyelids for the last 10 days and superadded features, and management of most probable disease.
+2. A 40-year-old male presents with acute red eye, purulent discharge, pain and swelling of eyelids for the last 10 days and superadded painful loss of vision for the last 2 days. Describe etiology, clinical features, and management of most probable disease.
 
-and superadded pain,
-
-Labels in a figure: excessive watering and marked loss of vision in right eye for the last 15 days. Describe etiology, clinical features, and management of
-
-Labels in a figure: most probable disease.
-
-Labels in a figure: painful loss of vision for the last 2 days. Describe etiology, clinical
+Labels in a figure: Review Questions

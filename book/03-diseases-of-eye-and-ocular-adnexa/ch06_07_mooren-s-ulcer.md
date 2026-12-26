@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 7 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 7 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## MOOREN'S ULCER
 
@@ -24,9 +24,11 @@ Signs. Features of Mooren's ulcer are shown in Fig. 6.14.
 
 [p. 115]
 
+![FIGURE 6.14](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p115_fig6-14.jpg)
+
 **Fig. 6.14 Mooren's ulcer: A, Diagrammatic depiction; B, Clinical photograph**
 
-Labels in the figure: B; A.
+Labels in the figure: A; B; tetracycline (250 mg QID x 3 weeks, TDS × 3 weeks, BID ×; 3 weeks, and once a day for 3 months)..
 
 - Peripheral ulcer is associated with undermining of the epithelium and superficial stromal lamellae at the advancing border which forms a characteristic whitish overhanging edge. Base of the ulcer soon becomes vascularized. The spread may be self-limiting or progressive.
 
@@ -62,19 +64,15 @@ Rosacea keratitis occurs as yellowish white marginal infiltrates, and small ulce
 
 1. Local treatment. Rosacea keratitis responds to topical steroids, and lubricants but recurrences are very common.
 
-2. Systemic treatment. The essential and most effective treatment of rosacea keratitis is a long course of systemic tetracycline (250 mg QID x 3 weeks, TDS × 3 weeks, BID × 3 weeks, and once a day for 3 months).
+2. Systemic treatment. The essential and most effective treatment of rosacea keratitis is a long course of systemic
 
 ## |NON-ULCERATIVE KERATITIS
 
 ## SUPERFICIAL PUNCTATE KERATITIS (SPK)
 
-Superficial punctate keratitis is characterised by occurrence of multiple, spotty lesions in the superficial layers of cornea.
+Superficial punctate keratitis is characterised by occurrence of multiple, spotty lesions in the superficial layers of cornea. It may result from a number of conditions, identification of which (causative condition) might not be possible most of the times.
 
-which (causative condition) might not be possible most of the times.
-
-It may result from a number of conditions, identification of
-
-Causes
+### Causes
 
 Some important causes of superficial punctate keratitis are listed here.
 
@@ -114,9 +112,13 @@ Morphological types
 
 ## SECTION
 
-**Fig. 6.15 Morphological types of superficial punctate keratitis. diagrammatic depictions and clinical photographs of: A and B, Punctate epithelial; C and D, Punctate sub-epithelial keratitis; E and F, Punctate combined epithelial and subepithelial keratitis; G and H, Filamentary keratitis**
+![FIGURE 6.15](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p116_fig6-15.jpg)
 
-Labels in the figure: A B; C; E; F; III + Diseases of Eye and Ocular Adnexa; G; H.
+**Fig. 6.15 Morphological types of superficial punctate keratitis.**
+
+Labels in the figure: III + Diseases of Eye and Ocular Adnexa; A B; C; E; F; G; H.
+
+diagrammatic depictions and clinical photographs of: A and B, Punctate epithelial; C and D, Punctate sub-epithelial keratitis; E and F, Punctate combined epithelial and subepithelial keratitis; G and H, Filamentary keratitis
 
 ### Clinical features
 
@@ -198,6 +200,8 @@ Signs include (Fig. 6.16):
 
 [p. 117]
 
+![FIGURE 6.16](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p117_fig6-16.jpg)
+
 **Fig. 6.16 Superior limbic keratoconjunctivitis: A, Diagrammatic depiction; B, Clinical photograph**
 
 Labels in the figure: A; B.
@@ -226,11 +230,11 @@ It is a type of chronic, recurrent bilateral superficial punctate keratitis, whi
 
 Exact etiology is not known.
 
-Clinical features
-
 - A viral origin has been suggested without any conclusion.
 
 - An allergic or dyskeratotic nature also has been suggested owing to its response to steroids.
+
+Clinical features
 
 - Age and sex. It may involve all ages with no sex predilection.
 
@@ -280,9 +284,9 @@ Common conditions associated with filamentary keratopathy are:
 
 6. Systemic disorders like diabetes mellitus, ectodermal dysplasia and psoriasis.
 
-Clinical features
-
 7. Idiopathic.
+
+Clinical features
 
 ### Symptoms
 
@@ -296,15 +300,13 @@ Corneal examination reveals (See Figs 6.15G and H):
 
 [p. 118]
 
-118 SECTION III+Diseases of Eye and Ocular Adnexa
-
 Superficial punctate keratitis of varying degree is usually associated with corneal filaments.
 
 Treatment
 
-1. Management of filaments include their mechanical
+1. Management of filaments include their mechanical debridement and patching for 24 hours followed by lubricating drops.
 
-2. Therapeutic soft contact lenses may be useful in recurrent
+2. Therapeutic soft contact lenses may be useful in recurrent cases.
 
 3. Treatment of the underlying cause to prevent recurrence.
 
@@ -330,7 +332,7 @@ Causes of interstitial keratitis are:
 
 - Others. Sarcoidosis, onchocerciasis, Cogan syndrome, rheumatoid arthritis, malaria.
 
-A few important types of interstitial keratitis are described briefly.
+briefly.
 
 Syphilitic (Luetic) Interstitial Keratitis
 
@@ -340,9 +342,11 @@ Syphilitic interstitial keratitis is associated more frequently (90%) with conge
 
 It is now generally accepted that the disease is a manifestation of local antigen-antibody reaction. It is presumed that Treponema pallidum invades the cornea and sensitizes it during the period of its general diffusion throughout the body in the foetal stage. Later a small scale fresh invasion by Treponema or its toxins excite the inflammation in the sensitized cornea. The inflammation is usually triggered by an injury or an operation on the eye.
 
+![FIGURE 6.17](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p118_fig6-17.jpg)
+
 **Fig. 6.17 Interstitial keratitis: Salmon patch appearance**
 
-Labels in the figure: debridement and patching for 24 hours followed by; lubricating drops.; cases..
+Labels in the figure: A few important types of interstitial keratitis are described; The clinical features of interstitial keratitis can be divided.
 
 ### Clinical features
 
@@ -354,7 +358,7 @@ Interstitial keratitis characteristically forms one of the late manifestations o
 
 - Vestibular deafness.
 
-The clinical features of interstitial keratitis can be divided into three stages: initial progressive stage, florid stage and stage of regression.
+into three stages: initial progressive stage, florid stage and stage of regression.
 
 1. Initial progressive stage. The disease begins with oedema of the endothelium and deeper stroma, secondary to anterior uveitis, as evidenced by the presence of keratic precipitates (KPS). There is associated pain, lacrimation, photophobia, blepharospasm and circumcorneal injection followed by a diffuse corneal haze giving it a ground glass appearance. This stage lasts for about 2 weeks.
 

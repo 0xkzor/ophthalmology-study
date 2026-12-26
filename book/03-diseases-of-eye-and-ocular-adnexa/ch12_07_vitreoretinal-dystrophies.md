@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 12: Diseases of Retina. Part 7 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 12: Diseases of Retina. Part 7 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## VITREORETINAL DYSTROPHIES
 
@@ -10,13 +10,17 @@ Vitreoretinal dystrophies or vitreoretinopathies include:
 
 - Favre-Goldmann syndrome,
 
+- Familial exudative vitreoretinopathy,
+
+- Erosive vitreoretinopathy,
+
 - Dominant neovascular inflammatory vitreoretinopathy, and
 
 - Dominant vitreoretinochoroidopathy.
 
-Note. Characteristic features of some conditions are mentioned here.
+Note. Characteristic features of some conditions are mentioned
 
-### Wagner's syndrome
+Wagner's syndrome
 
 Wagner's syndrome has an autosomal dominant (AD) inheritance with following features:
 
@@ -28,9 +32,7 @@ Wagner's syndrome has an autosomal dominant (AD) inheritance with following feat
 
 - Cataract may develop as late complication.
 
-Stickler syndrome
-
-6. Retinal prosthesis may be of help for blind patients with retinitis pigmentosa:
+### Stickler syndrome
 
 Stickler syndrome, also known as hereditary arthro-ophthalmopathy, is an autosomal dominant connective tissue disorder characterized by following features:
 
@@ -48,7 +50,9 @@ Ectopia lentis is occasionally associated.
 
 Pre-senile cataract occurs in 50% cases.
 
-II. Orofacial abnormalities include flattened nasal bridge, maxillary hypoplasia, cleft palate and high arched palate. III. Arthropathy is characterized by stiff, painful, prominent and hyperextensible large joints.
+II. Orofacial abnormalities include flattened nasal bridge, maxillary hypoplasia, cleft palate and high arched palate.
+
+III. Arthropathy is characterized by stiff, painful, prominent and hyperextensible large joints.
 
 Other features include deafness and mitral valve prolapse. Favre-Goldmann syndrome
 
@@ -66,7 +70,7 @@ Vitreous shows syneresis but the cavity is not optically empty.
 
 ## HEREDITARY MACULAR DYSTROPHIES
 
-Common heredomacular dystrophies can be classified according to the anatomical level of retinal involvement as below:
+Common heredomacular dystrophies can be classified according to the anatomical level of retinal involvement as
 
 - Inner retina: X-linked juvenile retinoschisis.
 
@@ -80,11 +84,11 @@ X-linked juvenile retinoschisis is thought to be due to Muller cell dysfunction 
 
 Characteristic features include:
 
-- Familial exudative vitreoretinopathy,
+Labels in a figure: Gradual progressive loss of vision during first or second
 
-- Erosive vitreoretinopathy,
+Labels in a figure: decade of life; which may remain then stable until the fifth
 
-Gradual progressive loss of vision during first or second decade of life; which may remain then stable until the fifth or sixth decade.
+Labels in a figure: or sixth decade.
 
 [p. 280]
 
@@ -128,11 +132,11 @@ Clinical picture of Best vitelliform macular dystrophy can be divided into five 
 
 Electrophysiological tests. Hallmark of Best disease is normal ERG with abnormal EOG (electro-oculogram). EOG is always abnormal and hence investigation of choice. Arden ratio is typically <1.50/150%.
 
-OCT shows hyperreflective material beneath and within the
-
-## RPE.
+OCT shows hyperreflective material beneath and within the RPE.
 
 Fundus autofluorescence shows intense hyperautofluorescence of the yellowish lesions and hypoautofluorescence of the atrophic area.
+
+![FIGURE 12.20](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p280_fig12-20.jpg)
 
 **Fig. 12.20 Best disease: vitelliform disease (egg yolk lesion at macula)**
 
@@ -170,19 +174,19 @@ Stargardt's disease, butterfly-shaped dystrophy, bull's eye dystrophy and centra
 
 C. Acquired maculopathies include:
 
-1. Traumatic lesions. These include traumatic macular oedema, traumatic macular degeneration, macular haemorrhage and macular hole (See page 425).
+1. Traumatic lesions. These include traumatic macular
 
 2. Inflammations, i.e. central chorioretinitis (See page 158).
 
 3. Solar retinopathy, i.e. photoretinitis.
 
-4. Degenerations. Important conditions are age-related macular degeneration (ARMD), and myopic degeneration.
+4. Degenerations. Important conditions are age-related
 
-5. Metabolic disorders include: diabetic maculopathy and sphingolipidosis.
+5. Metabolic disorders include: diabetic maculopathy and
 
-6. Toxic maculopathies include: chloroquine and phenothiazine-induced maculopathy.
+6. Toxic maculopathies include: chloroquine and
 
-7. Miscellaneous acquired maculopathies. A few common conditions are:
+7. Miscellaneous acquired maculopathies. A few common
 
 - Central serous chorioretinopathy (CSCR),
 
@@ -236,6 +240,20 @@ ring reflex.
 
 Small yellow grey elevations may be seen due to RPE detachment.
 
+Labels in a figure: appear.
+
+Labels in a figure: oedema, traumatic macular degeneration, macular
+
+Labels in a figure: haemorrhage and macular hole (See page 425).
+
+Labels in a figure: macular degeneration (ARMD), and myopic degeneration.
+
+Labels in a figure: sphingolipidosis.
+
+Labels in a figure: phenothiazine-induced maculopathy.
+
+Labels in a figure: conditions are:
+
 Labels in a figure: which appears later, consists of a central burnt-out hole in the
 
 Labels in a figure: pigment epithelium surrounded by aggregation of mottled
@@ -245,8 +263,6 @@ Labels in a figure: pigment. Ophthalmoscopically, it appears as a bean- or
 Labels in a figure: kidney-shaped pigmented spot with yellowish white centre
 
 Labels in a figure: in the foveal region. In worst cases, typical macular hole may
-
-Labels in a figure: appear.
 
 Labels in a figure: Treatment
 
@@ -288,6 +304,10 @@ Labels in a figure: •Emotional stress, may also predispose
 
 Labels in a figure: •Pregnancy (usually 3rd trimester), and
 
+Labels in a figure: • Cushing's disease are also reported as risk factors
+
+Labels in a figure: •Helicobacter pylori infection.
+
 Labels in a figure: Pathogenesis is not known exactly. Various theories have been
 
 Labels in a figure: postulated. Presently, the most accepted theory is of 'choroidal
@@ -318,6 +338,8 @@ Labels in a figure: Symptoms. Patient may present with:
 
 Labels in a figure: • Sudden painless loss of vision (6/9-6/24)
 
+Labels in a figure: •Relative positive scotoma, micropsia and metamorphopsia.
+
 Labels in a figure: Signs. Biomicroscopic fundus examination reveals:
 
 Labels in a figure: • Mild elevation of macular area, demarcated by a circular
@@ -328,13 +350,9 @@ Labels in a figure: •Subretinal deposits may be seen.
 
 Labels in a figure: •Multifocal pigmentary changes suggest chronicity.
 
-Labels in a figure: • Cushing's disease are also reported as risk factors
-
-Labels in a figure: •Helicobacter pylori infection.
-
-Labels in a figure: •Relative positive scotoma, micropsia and metamorphopsia.
-
 [p. 282]
+
+![FIGURE 12.21](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p282_fig12-21.jpg)
 
 **Fig. 12.21 Fundus photograph showing central serous retinopathy**
 
@@ -364,9 +382,13 @@ Investigations
 
 Differential diagnosis of CSR includes other entities which may produce serous detachment of sensory retina in macular area. These include optic pit, idiopathic polypoidal choroidal vasculopathy, macular hole with serous detachment, choroidal tumors and pigment epithelial defect (PED).
 
-**Fig. 12.22 Fundus fluorescein angiogram showing ink-blot pattem; A, and smoke-stack pattern; B, of hyperfluorescence in central serous retinopathy; and C, OCT picture of CSR**
+![FIGURE 12.22](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p282_fig12-22.jpg)
 
-Labels in the figure: C; B.
+**Fig. 12.22 Fundus fluorescein angiogram showing ink-blot pattem;**
+
+Labels in the figure: B; C.
+
+A, and smoke-stack pattern; B, of hyperfluorescence in central serous retinopathy; and C, OCT picture of CSR
 
 Treatment
 

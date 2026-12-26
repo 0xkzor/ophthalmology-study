@@ -12,8 +12,6 @@
 
 - Ciliary body
 
-- Choroid
-
 ## CONGENITAL ANOMALIES OF UVEAL TRACT
 
 - Heterochromia of iris
@@ -26,15 +24,11 @@
 
 General considerations
 
-- Definition
+- Of iris
 
-- Classification
+Subject Competencies: The student should be able to
 
-- Etiology bre
-
-Non-suppurative uveitis
-
-- Anterior uveitis (Iridocyclitis)
+OP6.1
 
 - Intermediate uveitis
 
@@ -66,25 +60,17 @@ Panophthalmitis
 
 Of ciliary body
 
-- Of iris
-
-Subject Competencies: The student should be able to
-
 OP6.2: Identify and distinguish acute iridocyclitis from chronic iridocyclitis.
 
-OP6.3: Enumerate systemic conditions that can present as iridocyclitis and describe their ocular manifestations. OP6.8: Enumerate and choose the appropriate investigation for patients with conditions affecting the uvea. OP6.10 Counsel patients with conditions of the iris and anterior chamber about their diagnosis, therapy and OP6.1
+OP6.3: Enumerate systemic conditions that can present as iridocyclitis and describe their ocular manifestations. OP6.8: Enumerate and choose the appropriate investigation for patients with conditions affecting the uvea. OP6.10 Counsel patients with conditions of the iris and anterior chamber about their diagnosis, therapy and
 
 ## APPLIED ANATOMY
 
 Uveal tissue constitutes the middle vascular coat of the eyeball. From anterior to posterior, it can be divided into three parts, namely, iris, ciliary body and choroid. However, the entire uveal tract is developmentally, structurally and functionally one indivisible structure.
 
-of the ciliary body. It divides the space between the cornea and lens into anterior and posterior chambers. Root of iris is the thinnest part and, thus, most common site for traumatic detachment (iridodialysis).
+Iris is the anterior most part of the uveal tract. It is a thin circular disc corresponding to the diaphragm of a camera. In its centre is an aperture of about 4 mm diameter called pupil which regulates the amount of light reaching the retina. At periphery, the iris is attached to the middle of anterior surface of the ciliary body. It divides the space between the cornea and lens into anterior and posterior chambers. Root of iris is the thinnest part and, thus, most common site for traumatic detachment (iridodialysis).
 
-Macroscopic appearance
-
-## IRIS
-
-Iris is the anterior most part of the uveal tract. It is a thin circular disc corresponding to the diaphragm of a camera. In its centre is an aperture of about 4 mm diameter called pupil which regulates the amount of light reaching the retina. At periphery, the iris is attached to the middle of anterior surface
+### Macroscopic appearance
 
 Anterior surface of the iris can be divided into a ciliary zone and a pupillary zone by a zigzag line called collarette (Fig. 8.1).
 
@@ -100,29 +86,45 @@ Labels in a figure: quille beinergiq to atalanos be smore
 
 Labels in a figure: Isblood
 
-Labels in a figure: Blood supply of uveal tract
+Labels in a figure: ms or dil CHAPTER OUTLINE
 
 Labels in a figure: odelli si to 2
 
 Labels in a figure: alasidozdů bns nogallo
 
+Labels in a figure: ⚫ Choroid
+
+Labels in a figure: Blood supply of uveal tract
+
 Labels in a figure: shall note bed
+
+Labels in a figure: • Definition
+
+Labels in a figure: • Classification
+
+Labels in a figure: • Etiology bre
 
 Labels in a figure: Pathology has got vis
 
-Labels in a figure: ms or dil CHAPTER OUTLINE
+Labels in a figure: Non-suppurative uveitis
+
+Labels in a figure: • Anterior uveitis (Iridocyclitis)
 
 Labels in a figure: : Describe clinical signs of intraocular inflammation and enumerate the features that distinguish granulomatous from non-granuloma-
 
 Labels in a figure: tous inflammation. Identify acute iridocyclitis from chronic condition.
 
-Labels in a figure: prognosis in an empathetic
-
 Labels in a figure: manner in a simulated environment.
+
+Labels in a figure: IRIS
+
+Labels in a figure: prognosis in an empathetic
 
 [p. 144]
 
 Ciliary zone
+
+![FIGURE 8.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p144_fig8-1.jpg)
 
 **Fig. 8.1 Macroscopic appearance of anterior surface of iris**
 
@@ -196,9 +198,11 @@ Capillaries
 
 Internal limiting membrane
 
+![FIGURE 8.2](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p145_fig8-2.jpg)
+
 **Fig. 8.2 Microscopic structure of: A, Iris and ciliary body; B, Ciliary process**
 
-Labels in the figure: Cornea; Limbus; Canal of Schlemm; Sclera; Trabecular meshwork; Dilator pupillae; Sphincter pupillae; Anterior limiting layer; Stroma; Anterior epithelial layer; Posterior epithelial layer; Lens; A; -Internal limiting membrane; Non-pigmented epithelium; Pigmented epithelium; Stroma; Supraciliary lamina; Ciliary body; Iris; B.
+Labels in the figure: Cornea; Limbus; Canal of Schlemm; Sclera; Trabecular meshwork; Dilator pupillae; Sphincter pupillae; Anterior limiting layer; Iris; Stroma; Anterior epithelial layer; Posterior epithelial layer; Lens; -Internal limiting membrane; Non-pigmented epithelium; Stroma; Ciliary body; Pigmented epithelium; Supraciliary lamina; A; B.
 
 - Inner non-pigmented epithelial layer cells are connected through tight junctions and form part of the inner blood aqueous-barrier
 
@@ -215,6 +219,8 @@ Labels in the figure: Cornea; Limbus; Canal of Schlemm; Sclera; Trabecular meshw
 ## CHOROID
 
 Choroid is posterior most part of the vascular coat of the eyeball. It extends from optic disc to the ora serrata. Its inner surface is smooth, brown and lies in contact with pigment epithelium of the retina. The outer surface is rough and lies in contact with the sclera. Choroid has firm attachments with sclera at openings for optic nerve, vortex veins and posterior ciliary arteries and nerves.
+
+![FIGURE 8.3](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p145_fig8-3.jpg)
 
 **Fig. 8.3 Microscopic structure of the choroid**
 
@@ -242,24 +248,16 @@ The uveal tract is supplied by three sets of arteries (Fig. 8.4):
 
 2. Long posterior ciliary arteries. These are two in number, nasal and temporal. These pierce the sclera obliquely on medial and lateral side of the optic nerve and run forward in the suprachoroidal space to reach the ciliary muscle, without giving any branch. At the anterior end of ciliary muscle these anastomose with each other and with the anterior ciliary arteries and give rise to branches which supply the ciliary body.
 
-3. Anterior ciliary arteries. These are derived from the muscular branches of ophthalmic artery. These are 7 in number, i.e. 2 each from arteries of superior rectus, inferior rectus, and medial rectus muscle and one from that of lateral rectus muscle. These arteries pass anteriorly in the episclera, give branches to sclera, limbus and conjunctiva and ultimately pierce the sclera near the limbus to enter the ciliary muscle; where they anastomose with the two long posterior ciliary arteries to form the circulus arteriosus major, near the root of iris. Several branches arise from the circulus arteriosus major and supply the ciliary processes (one branch for each process). Similarly, many branches from this major arterial circle run radially through the iris towards pupillary margin, where they anastomose with each other to form circulus arteriosus minor.
+3. Anterior ciliary arteries. These are derived from the muscular branches of ophthalmic artery. These are 7 in number, i.e. 2 each from arteries of superior rectus, inferior rectus, and medial rectus muscle and one from that of lateral rectus muscle. These arteries pass anteriorly in the episclera, give branches to sclera, limbus and conjunctiva and ultimately
 
-Venous drainage
-
-A series of small veins which drain blood from the iris, ciliary body and choroid join to form the vortex veins. The vortex veins are four in number-superior temporal, inferior temporal, superior nasal and inferior nasal. They pierce the sclera behind the equator and drain into superior and inferior ophthalmic veins, which in turn, drain into the cavernous sinus (See Fig. 1.7, page 6).
+![FIGURE 8.4](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p146_fig8-4.jpg)
 
 **Fig. 8.4 Blood supply of uveal tract**
 
 Labels in the figure: Iris vessels; Branch of anterior ciliary vein; from ciliary muscle; Major arterial circle of iris; Anterior ciliary vessels.; -Rectus; Vein from ciliary muscle to; vortex vein; Vortex vein; Episcleral vessels; Long posterior ciliary artery; Short posterior ciliary arteries; Dural vessels; Pial vessels; Central retinal artery; Central retinal vein.
 
-## CONGENITAL ANOMALIES OF UVEAL TRACT
+pierce the sclera near the limbus to enter the ciliary muscle; where they anastomose with the two long posterior ciliary arteries to form the circulus arteriosus major, near the root of iris. Several branches arise from the circulus arteriosus major and supply the ciliary processes (one branch for each process). Similarly, many branches from this major arterial circle run radially through the iris towards pupillary margin, where they anastomose with each other to form circulus arteriosus minor.
 
-## HETEROCHROMIA OF IRIS
+### Venous drainage
 
-It refers to variations in the iris colour and is a common congenital anomaly.
-
-- Heterochromia iridis, colour of one iris differs from the other.
-
-- Heterochromia iridium, one sector of the iris differs from the remainder of iris.
-
-Congenital heterochromia must be differentiated from the acquired heterochromia as seen in heterochromic cyclitis, siderosis, Horner's syndrome, pigmentary glaucoma and malignant melanoma of iris.
+A series of small veins which drain blood from the iris, ciliary body and choroid join to form the vortex veins. The vortex veins are four in number-superior temporal, inferior temporal, superior nasal and inferior nasal. They pierce the sclera behind the equator and drain into superior and inferior ophthalmic veins, which in turn, drain into the cavernous sinus (See Fig. 1.7, page 6).

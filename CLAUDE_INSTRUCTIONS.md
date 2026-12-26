@@ -94,7 +94,7 @@ This example shows the style only. Never answer from it: search the book every t
 ### What is where
 - `book/<NN-section>/` = the text, one folder per Section of the book, one file per part of a chapter: `chNN_PP_topic.md` (NN = chapter, PP = part in book order). Also `book/00-front-matter/` (cover and the CBME competency contents), `book/07-annexure/`, `book/08-book-index/` (the book's own subject index, 30 pages, and the back cover). Section title pages (with the chapter list of the section) are in each Section folder.
 - Added by the repo builder (NOT book text): the `<!-- ... -->` comment lines, `[p. N]` page markers, Markdown signs (`#`, `**`, `|`, `<br>`), picture links, lines that start with `Labels in the figure:`, and the words `*(added: ...)*` inside tables.
-- `images/<NN-section>/` = pictures of the tables (`chNN_pPPP_tableX-Y.jpg`, PPP = printed page).
+- `images/<NN-section>/` = pictures of the tables (`chNN_pPPP_tableX-Y.jpg`, PPP = printed page) and of the figures (`chNN_pPPP_figX-Y.jpg`).
 - `pages/` = a picture of every page. `pages/p146.jpg` = printed page 146. `pages/pdfNNN.jpg` = PDF page NNN that has no printed number (cover, contents).
 - `index.md` = all chapters with folder and printed pages. `book/<folder>/index.md` = files and headings of each chapter. `abbreviations.md` = abbreviations collected by program from "long form (ABBR)" in the text (not book text). `chapters.csv`, `manifest.json` = lists. `notes/` = notes by the repo builder (print notes, unclear places). `verification_report.md`, `tools/`, `tests/`, `raw/` = how it was made and checked: never use them for medical facts.
 - **The only files you may open when answering:** this file, `index.md`, `abbreviations.md`, `chapters.csv`, `book/`, `images/`, `pages/`, `notes/print-notes.md`, `notes/unclear.md`.
@@ -126,8 +126,9 @@ Allowed: a simple meaning of a medical word or an everyday comparison, only unde
 - A fact that you read only in the text file and did not check in the page or table picture must say so (add "text only") when it is a dose, number or criterion.
 
 ### Figures (rules 8, 14)
-- Figures are NOT cut out as separate pictures in this repo. Under a figure caption (`**Fig. 8.4 ...**`) the files give `Labels in the figure:` = words printed inside the drawing (order and grouping are only roughly right).
-- Say what a figure SHOWS only if you opened the page picture (`pages/pNNN.jpg`) yourself in this answer. Otherwise use only its printed caption.
+- Most figures were cut out by program as pictures (`images/<NN-section>/chNN_pPPP_figX-Y.jpg`, linked above the figure caption). The cut can be a little too wide or too narrow (a sliver of neighbouring text, or a figure that continues past the picture); if it matters, open the page picture `pages/pPPP.jpg`.
+- Under a caption the files give `Labels in the figure:` = words printed inside the drawing (order and grouping are only roughly right).
+- Say what a figure SHOWS only if you opened the figure picture or the page picture yourself in this answer. Otherwise use only its printed caption.
 
 ### Tables (rules 8, 10, 13)
 - Every numbered table (58 of them) was written by hand from the picture, cell by cell, and has its own picture above it in the file (`![picture of TABLE x-y](...)`). A cell or a row may still be wrong: before you quote a value, open the table picture and look at the cell.

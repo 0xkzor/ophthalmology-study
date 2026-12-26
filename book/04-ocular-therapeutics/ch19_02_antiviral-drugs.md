@@ -74,6 +74,8 @@ Preparations. It is available as 0.1% eye drops and 0.5% eye ointment.
 
 Indications and doses: Since, the intraocular penetration of topically applied IDU is very poor, it is not of much value in the treatment of chronic stromal herpetic keratitis. It is mainly used in acute epithelial herpetic keratitis. IDU drops are used one hourly during day and two hourly during night and has to be continued till microscopic staining disappears.
 
+Labels in a figure: Its molecule is relatively small and lipid soluble. Therefore,
+
 [p. 441]
 
 **Table 19.2: Commonly used antiviral agents**
@@ -113,6 +115,8 @@ Preparation: It is not commercially available at present. 5% solution used as dr
 
 Mechanism of action. It is a DNA inhibitor with same mechanism as IDU
 
+Preparation. It is available as 1% eye drops.
+
 Dose. One drop is instilled 4 hourly. If no improvement occurs in 14 days, it is better to change to some other antiviral drug. Toxicity. It is least toxic. It may cause mild superficial punctate keratitis on prolonged use.
 
 5. Acyclovir (Acycloguanosine). It has proved to be an extremely safe and effective agent and is effective in most forms of herpes simplex and herpes zoster infections.
@@ -130,8 +134,6 @@ Side-effects. A few cases show slight punctate epithelial keratopathy which ceas
 8. Interferons. These are nontoxic, species-specific proteins possessing broad-spectrum antiviral activity. However, it is still not available for commercial use.
 
 9. Immunoglobulins. These preparations may be useful in the treatment or prophylaxis of certain viral diseases especially in patients with immune deficiencies.
-
-Preparation. It is available as 1% eye drops.
 
 10. Ganciclovir. It is used for the treatment of CMV retinitis in immunocompromised individuals. Dose: 5 mg/kg body [p. 442] weight every 12 hours for 2-3 weeks, followed by a permanent maintenance dose of 5 mg/kg once daily for 5 out of 7 days.
 
@@ -193,7 +195,7 @@ Amphotericin B-deoxycholate, and
 
 - Intravenous/Oral: 50-150 mg qd divided into four doses. Topical application of 5% pimaricin suspension produces effective concentrations within the corneal stroma but not in intraocular fluid.
 
-It is the drug of choice for Fusarium solani keratitis. It adheres well to the surface of the ulcer, making the contact time of the antifungal agent with the eye greater. It is not recommended for injection.
+adheres well to the surface of the ulcer, making the contact time of the antifungal agent with the eye greater. It is not recommended for injection.
 
 ### II. Imidazole antifungal drugs
 
@@ -233,6 +235,8 @@ Labels in a figure: 0.005 mg/0.1 mL (5 μg)
 
 Labels in a figure: 5% solution
 
+Labels in a figure: It is the drug of choice for Fusarium solani keratitis. It
+
 [p. 443]
 
 2. Indications: Fungal keratitis, Acanthamoeba keratitis, Fungal endophthalmitis.
@@ -245,19 +249,27 @@ Available for oral and topical use.
 
 - Posaconazole. It is a triazole antifungal drug.
 
+(OD).
+
 - Spectrum. It is used for treatment of orbital mucormycosis, and invasive infections by Candida species in severely immunocompromised patients. It is given in the dose of 600 mg/day on day 1, followed by 300 mg/day for minimum 3 months.
 
-- Isavuconazole. It displays fungicidal action by disrupting the biosynthesis of ergosterol, which is a key component of fungal cell membrane.
+- Isavuconazole. It displays fungicidal action by disrupting the biosynthesis of ergosterol, which is a key component of fungal flow.
+
+cell membrane.
 
 - Spectrum. It is active against Aspergillus, Candida and mucor, especially in patients who are unable to tolerate posaconazole.
 
-Recommended dose for both oral and IV administration is 200 mg every 8 hours for 6 doses given over a period of 48 hours, followed by maintenance dose of 200 mg daily.
+is 200 mg every 8 hours for 6 doses given over a period of 48 hours, followed by maintenance dose of 200 mg daily.
+
+### III. Pyridine
 
 Flucytosine, which is a fluorinated salt of pyrimidine. Its mechanism of action is not clear.
 
 1. Spectrum: Candida, Cryptococcus
 
 2. Indications: Fungal ophthalmitis
+
+3. Topical dose: 1% solution
 
 4. Intravenous/Oral dose: 50-150 mg QID divided into four doses.
 

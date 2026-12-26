@@ -4,8 +4,6 @@
 
 [p. 473]
 
-22
-
 ## CHAPTER
 
 ## CHAPTER OUTLINE
@@ -16,13 +14,13 @@ Definitions: Vision impairment and blindness
 
 - Vision impairment
 
-Concept of prevention and control of blindness
-
 . Blindness
+
+Concept of prevention and control of blindness
 
 ## BLINDNESS AND VISION IMPAIRMENT IN INDIA
 
-Magnitude and causes of vision impairment and blindness in
+Magnitude and causes of vision impairment and blindness in India
 
 - Magnitude of vision impairment and blindness in India
 
@@ -40,15 +38,11 @@ Impairment
 
 - Plan of Action and Activities
 
-- Vision 2020: Right to Sight in India; Strategic Plan 2021-2026
+Subject Competencies: The student should be able to
 
 - Role of eye camps in prevention of blindness
 
-Role of National Health Insurance Schemes in prevention of visual impairment and blindness
-
 - Eye banking
-
-Rehabilitation of the blind
 
 ## GLOBAL BLINDNESS AND VISION IMPAIRMENT
 
@@ -62,10 +56,6 @@ Developed versus developing countries
 
 Global initiatives for prevention of blindness
 
-WHO: Prevention of blindness programme
-
-Vision 2020: The Right to Sight
-
 - Universal Eye Health: A Global Action Plan
 
 - Vision for the future (VFTF)
@@ -73,10 +63,6 @@ Vision 2020: The Right to Sight
 - Global Eye Health: Vision beyond 2020
 
 - Vision for everyone: A United Nations resolution
-
-2030 in sight: Ending avoidable sight loss
-
-Subject Competencies: The student should be able to
 
 OP9.4 Enumerate, describe and discuss the causes of avoidable blindness and the National Programms for Control of Blindness (including
 
@@ -96,13 +82,27 @@ Community ophthalmology, over the years, has developed as an important disciplin
 
 Categories as per WHO, Eleventh Revision of International Classification of Diseases (ICD), The International Classification of Diseases 11 (May 2019), classifies vision
 
-India
+Labels in a figure: 22
 
 Labels in a figure: Community Ophthalmology
 
 Labels in a figure: Inception and present status
 
+Labels in a figure: • Vision 2020: Right to Sight in India; Strategic Plan 2021-2026
+
 Labels in a figure: Me
+
+Labels in a figure: Role of National Health Insurance Schemes in prevention of
+
+Labels in a figure: visual impairment and blindness
+
+Labels in a figure: Rehabilitation of the blind
+
+Labels in a figure: WHO: Prevention of blindness programme
+
+Labels in a figure: Vision 2020: The Right to Sight
+
+Labels in a figure: 2030 in sight: Ending avoidable sight loss
 
 Labels in a figure: vision 2020).
 
@@ -172,9 +172,7 @@ Curable blindness is that in which vision can be restored by timely intervention
 
 ## CONCEPT OF PREVENTION AND CONTROL OF BLINDNESS
 
-secondary or tertiary:
-
-Prevention and control of blindness can be primary,
+Prevention and control of blindness can be primary, secondary or tertiary:
 
 I. Primary prevention, i.e. prevention of blinding disease before it occurs, e.g.:
 
@@ -226,9 +224,13 @@ Prevalence of blindness and visual impairment in overall population
 
 . Prevalence of blindness (BCVA/Pinhole <3/60 in better eye): 0.32%
 
+Prevalence of blindness and visual impairment in population aged ≥50 years
+
 - Prevalence of blindness (PVA <3/60 in better eye): 1.99%
 
 - Prevalence of visual impairment (PVA <6/18 in better eye):
+
+13.76%
 
 - Prevalence of blindness (BCVA/Pinhole <3/60 in better eye): 1.75%
 
@@ -241,14 +243,6 @@ Survey India 2015-2019, the causes of visual impairment and blindness are depict
 Major causes of blindness in population aged ≥50 years
 
 - Refractive error: 0.1%
-
-All globe/CNS abnormality (amblyopia): 25.0%
-
-Phthisis: 12.5%
-
-Prevalence of blindness and visual impairment in population aged ≥50 years
-
-Cataract surgical complications (including PCO): 5.9%
 
 - Aphakia uncorrected: 1.7%
 
@@ -266,13 +260,17 @@ Phthisis: 2.8%
 
 - Diabetic retinopathy: 1.2%
 
-## ARMD: 0.7%
+ARMD: 0.7%
 
 - Other posterior segment disease: 5.9%
 
 All other globe/CNS abnormalities: 0.5%
 
-13.76%
+All globe/CNS abnormality (amblyopia): 25.0%
+
+Phthisis: 12.5%
+
+Cataract surgical complications (including PCO): 5.9%
 
 ## VISUAL DISABILITY IN INDIA
 
@@ -288,25 +286,19 @@ All other globe/CNS abnormalities: 0.5%
 
 - To reduce the prevalence of blindness in population from 1.38% (ICMR 1971-1974) to 0.31 by 2000 AD.
 
-## ARMD (0.7)
+![FIGURE 22.1](../../images/05-systemic-and-community-ophthalmology/ch22_p475_fig22-1.jpg)
 
 **Fig. 22.1 Causes of blindness (PVA<3/60 better eye) in population aged ≥ 50 years'**
 
-Labels in the figure: Major causes of blindness in population aged 0-49 years; . Corneal opacity: 37.5%; •Other/undetermined: 25.0%; Major causes of visual impairment in population aged ≥50 years; .Cataract: 71.2%; .Refractive error: 13.4%; Major causes of visual impairment in population aged 0-49 years; .Refractive error: 29.6%; .Cataract: 25.4%; ⚫All globe/CNS abnormality (amblyopia): 15.5%; •Corneal opacity: 14%; Categories and percentage of visual disability; As per National Programme for Control of Blindness and; Visual Impairment (NPCB & VI) of India 12-a new criteria of; visual disability categories and percentage has been evolved; in 2017 (Fig. 22.2 and Table 22.2).; India was the first country in the world to launch the 'National; Programme for Control of Blindness (NPCB)' in year 1976 as; 0.5%; 5.9%; -0.1%; 0.7%-; -1.7%; 1.2%; 5.5%; 2.8%-; 7.4%; 0.8%; 7.2%; Refractive error (0.1); Aphakia uncorrected (1.7); ☐ Cataract untreated (66.2); ☐ Cataract surgical complications (7.2); Trachomatous corneal opacity (0.8); Non-trachomatous corneal opacity (7.4); Phthisis (2.8); Glaucoma (5.5); Diabetic retinopathy (1.2); Other posterior segment disease (5.9); 66.2%; All other globe/CNS abnormalities (0.5).
+Labels in the figure: 0.5%; -0.1%; 5.9%; -1.7%; 0.7%-; 1.2%; 5.5%; 2.8%-; 7.4%; 0.8%; 7.2%; 66.2%; Major causes of blindness in population aged 0-49 years; . Corneal opacity: 37.5%; •Other/undetermined: 25.0%; Major causes of visual impairment in population aged ≥50 years; .Cataract: 71.2%; .Refractive error: 13.4%; Major causes of visual impairment in population aged 0-49 years; .Refractive error: 29.6%; .Cataract: 25.4%; ⚫All globe/CNS abnormality (amblyopia): 15.5%; •Corneal opacity: 14%; Categories and percentage of visual disability; As per National Programme for Control of Blindness and; Visual Impairment (NPCB & VI) of India 12-a new criteria of; visual disability categories and percentage has been evolved; in 2017 (Fig. 22.2 and Table 22.2).; India was the first country in the world to launch the 'National; Programme for Control of Blindness (NPCB)' in year 1976 as; Refractive error (0.1); Aphakia uncorrected (1.7); ☐ Cataract untreated (66.2); ☐ Cataract surgical complications (7.2); Trachomatous corneal opacity (0.8); Non-trachomatous corneal opacity (7.4); Phthisis (2.8); Glaucoma (5.5); Diabetic retinopathy (1.2); ARMD (0.7); Other posterior segment disease (5.9); All other globe/CNS abnormalities (0.5).
 
 [p. 476]
 
-## 6/24 6/36 6/60 3/60 2/60 1/60 HMCF
-
-Yellow: Right eye is better eye
-
-Brown: Left eye is better eye only better eye
-
-Fields to be taken into account for determining the %
+![FIGURE 22.2](../../images/05-systemic-and-community-ophthalmology/ch22_p476_fig22-2.jpg)
 
 **Fig. 22.2 Categories and percentage of visual disability: A, Based on best corrected visual acuity (BCVA); B, Based on extent of visual field¹²**
 
-Labels in the figure: Left eye vision [Best corrected visual activity (BCVA)]; R; i; g; h; t; e; y; e; v; i; s; i; o; n; [; B; e; s; t; c; o; r; r; e; c; t; e; d; v; i; s; u; a; l; a; c; t; i; v; i; t; y; (; B; C; V; A; )] 6/6 to; 6/18; to PL; Field of vision around centre of fixation; 6/6 to; 6/18 0% 10% 10% 10% 20% 30% 30% 30%; 6/24 10% 40% 40% 40% 50% 60% 60% 60%; Left eye; <40° to; 20°; <20° to; 10°; <10°; 6/36 10% 40% 40% 40% 50% 60% 60% 60%; 6/60 10% 40% 40% 40% 50% 60% 60% 60%; R; i; g; h; t; e; y; e; <40° to 40% 50% 60%; 20°; 3/60; <20° to 50% 70% 80%; 10°; 20% 50% 50% 50% 70% 80% 80% 80%; 2/60 30% 60% 60% 60% 80% 90% 90% 90%; <10° 60% 80% 100%; 1/60 30% 60% 60% 60% 80% 90% 90% 90%; HMCF to; PL. 30% 60% 60% 60% 80% 80% 90%; 100%.
+Labels in the figure: Left eye vision [Best corrected visual activity (BCVA)]; 6/24 6/36 6/60 3/60 2/60 1/60 HMCF; )] 6/6 to; 6/18; to PL; B; C; V; 6/6 to; A; (; 6/18 0% 10% 10% 10% 20% 30% 30% 30%; a; c; t; i; v; 6/24 10% 40% 40% 40% 50% 60% 60% 60%; i; t; y; v; i; s; 6/36 10% 40% 40% 40% 50% 60% 60% 60%; u; a; l; c; o; 6/60 10% 40% 40% 40% 50% 60% 60% 60%; r; r; e; c; t; e; d; 3/60; 20% 50% 50% 50% 70% 80% 80% 80%; B; e; s; t; [; 2/60 30% 60% 60% 60% 80% 90% 90% 90%; v; i; s; i; o; n; 1/60 30% 60% 60% 60% 80% 90% 90% 90%; e; y; e; R; HMCF to; i; g; 100%; PL. 30% 60% 60% 60% 80% 80% 90%; h; t; Field of vision around centre of fixation; Left eye; <10°; <20° to; <40° to; 10°; 20°; <40° to 40% 50% 60%; 20°; e; y; e; R; i; g; <20° to 50% 70% 80%; h; t; 10°; <10° 60% 80% 100%; Yellow: Right eye is better eye; Brown: Left eye is better eye only better eye; Fields to be taken into account for determining the %.
 
 **Table 22.2: Categories and percentage of visual disability¹²**
 

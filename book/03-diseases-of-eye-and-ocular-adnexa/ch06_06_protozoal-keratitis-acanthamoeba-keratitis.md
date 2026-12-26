@@ -1,10 +1,8 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 6 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 6 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## PROTOZOAL KERATITIS ACANTHAMOEBA KERATITIS
 
 Acanthamoeba keratitis has gained importance because of its increasing incidence, difficulty in diagnosis and unsatisfactory treatment.
-
-- 
 
 Labels in a figure: dolorosa.
 
@@ -46,9 +44,11 @@ Epithelial roughening and irregularities, often mistaken for punctate epitheliop
 
 - Pseudodendrites formation, occurs and at this stage, it is commonly mistaken for herpes simplex keratitis (Fig. 6.12A).
 
+![FIGURE 6.12](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p111_fig6-12.jpg)
+
 **Fig. 6.12 Acanthamoeba keratitis: A, Acanthamoeba pseudodendrites; B, Radial keratoneuritis; C, Ring infiltrate; D, Ring abscess**
 
-Labels in the figure: A; B; C; D.
+Labels in the figure: A; C; B; D.
 
 [p. 112]
 
@@ -106,11 +106,11 @@ It is usually unsatisfactory.
 
 1. Non-specific treatment is on the general lines for corneal ulcer (See page 102).
 
-2. Specific treatment a. Topical antiamoebic agents (cysticidal) include:
+2. Specific treatment
 
-include: Propamidine isethionate (0.1%), and hexamidine (0.1%).
+a. Topical antiamoebic agents (cysticidal) include:
 
-- Aromatic
+- Aromatic include: Propamidine isethionate (0.1%), and hexamidine (0.1%).
 
 - Biguanides, the cationic antiseptics, act by inhibiting the membrane function. These include: Polyhexamethylene biguanide (PHMB), 0.02% and chlorhexidine, 0.02%.
 
@@ -168,7 +168,7 @@ Labels in a figure: diamidines, which act by inhibiting DNA synthesis,
 
 B. Acquired
 
-1. Following alcohol-block or electrocoagulation of Gasserian
+1. Following alcohol-block or electrocoagulation of Gasserian ganglion or section of the sensory root of trigeminal nerve for trigeminal neuralgia.
 
 2. A neoplasm pressing on Gasserian ganglion.
 
@@ -278,11 +278,9 @@ Treatment
 
 2. Treatment of the corneal ulcer once developed is on the general lines (See page 102). Tarsorrhaphy is invariably required when it is not possible to treat the cause or when recovery of the cause (e.g. facial palsy) is not anticipated.
 
-Labels in a figure: ganglion or section of the sensory root of trigeminal nerve
-
-Labels in a figure: for trigeminal neuralgia.
-
 [p. 114]
+
+![FIGURE 6.13](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p114_fig6-13.jpg)
 
 **Fig. 6.13 Trophic corneal ulcers: A, Neurotrophic; B, Exposure keratitis (Note punctate epithelial defects in the lower third of cornea)**
 

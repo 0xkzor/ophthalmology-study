@@ -20,9 +20,11 @@ Incubation period of the disease is 5-14 days.
 
 Symptoms are similar to acute mucopurulent conjunctivitis and include:
 
+![FIGURE 5.17](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p072_fig5-17.jpg)
+
 **Fig. 5.17 Signs of acute follicular conjunctivitis**
 
-Labels in the figure: to; o; improve personal a; n; d; environmental; India was declared free of infective trachoma in 2017. In.
+Labels in the figure: environmental; improve personal a; n; to; d; o; India was declared free of infective trachoma in 2017. In.
 
 - Ocular discomfort, foreign body sensation,
 
@@ -114,25 +116,31 @@ Epidemic keratoconjunctivitis (EKC),
 
 Epidemic Keratoconjunctivitis (EKC)
 
-It is a type of acute follicular conjunctivitis mostly associated with superficial punctate keratitis and usually occurs in epidemics, hence the name epidemic keratoconjunctivitis
-
-## (EKC).
+It is a type of acute follicular conjunctivitis mostly associated with superficial punctate keratitis and usually occurs in epidemics, hence the name epidemic keratoconjunctivitis (EKC).
 
 ### Etiology
 
 EKC is mostly caused by adenoviruses type 8, 19 and 37 with type 8 being the classic cause. The condition is markedly contagious and spreads through contact with contaminated fingers, solutions and tonometers.
 
+### Clinical features
+
 Incubation period after infection is about 8 days and virus is shed from the inflamed eye for 2-3 weeks.
 
-### Clinical features
+### Symptoms
 
 Symptoms are similar to severe form of acute catarrhal conjunctivitis and include:
 
 - Redness of sudden onset associated with watering, usually profuse, with mild mucoid discharge,
 
+Ocular discomfort and foreign body sensation,
+
 - Photophobia, usually mild, becomes marked when cornea is involved.
 
+![FIGURE 5.18](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p073_fig5-18.jpg)
+
 **Fig. 5.18 Acute follicular adenoviral conjunctivitis**
+
+![FIGURE 5.19](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p073_fig5-19.jpg)
 
 **Fig. 5.19 Pseudomembrane and petechial subconjunctival haemorrhage in acute epidemic keratoconjunctivitis (EKC)**
 
@@ -148,9 +156,7 @@ Eyelids are swollen causing narrowing of palpebral aperture. Conjunctival signs 
 
 - Papillary reaction may also be seen in many cases.
 
-- Petechial subconjunctival haemorrhages may be seen in
-
-Symptoms severe adenoviral conjunctivitis (Fig. 5.19).
+- Petechial subconjunctival haemorrhages may be seen in severe adenoviral conjunctivitis (Fig. 5.19).
 
 - Pseudomembrane lining the lower fornix and palpebral conjunctiva (Fig. 5.19) may be formed in about 3% patients with severe inflammation.
 
@@ -160,13 +166,11 @@ Corneal involvement occurs in about 80% of cases and is characterized by followi
 
 Superficial punctate keratitis (SPK), a typical feature of EKC (Fig. 5.20), usually occurs after 10 days of onset of symptoms and lasts for 3 weeks even after subsidence of conjunctival inflammation.
 
-Ocular discomfort and foreign body sensation,
-
 - Subepithelial infiltrates may develop under the focal epithelial lesions in 20-50% of cases. These opacities may be initially disabling and may persist for months to years.
 
 [p. 74]
 
-SECTION III+Diseases of Eye and Ocular Adnexa
+![FIGURE 5.20](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p074_fig5-20.jpg)
 
 **Fig. 5.20 Superficial punctate keratitis in EKC**
 
@@ -276,13 +280,17 @@ The disease is mainly caused by picornaviruses (enterovirus type 70) which are R
 
 [p. 75]
 
+![FIGURE 5.21](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p075_fig5-21.jpg)
+
 **Fig. 5.21 Acute haemorrhagic conjunctivitis**
 
-Labels in the figure: liquor amnii in mothers with ruptured membranes.; common mode of infection is from the infected birth canal; especially when the child is born with face presentation or; in children. But, the decline in the incidence of gonorrhoea; neonatorum are Staphylococcus aureus, Haemophilus; K of Chlamydia trachomatis, is at present the commonest; cause of ophthalmia neonatorum in developed countries.; Herpes simplex ophthalmia neonatorum is a rare condition; caused by herpes simplex-II virus from the infected birth; canal..
+Labels in the figure: Herpes simplex ophthalmia neonatorum is a rare condition; caused by herpes simplex-II virus from the infected birth; canal..
 
 ### Clinical features
 
 The disease has occurred in an epidemic form in the far East, Africa and England and hence the name 'epidemic haemorrhagic conjunctivitis (EHC)' has been suggested. An epidemic of the disease was first recognized in Ghana in 1969 at the time when Apollo XI spacecraft was launched, hence the name 'Apollo conjunctivitis.
+
+- Incubation period of EHC is very short (1-2 days).
 
 - Symptoms include pain, redness, watering, mild photophobia, transient blurring of vision and lid swelling.
 
@@ -304,6 +312,8 @@ Supportive measures are same as in EKC.
 
 Acute herpetic follicular conjunctivitis is always an accompaniment of the 'primary herpetic infection, which mainly occurs in small children and in adolescents.
 
+### Etiology
+
 The disease is commonly caused by herpes simplex virus type 1 and spreads by kissing or other close personal contacts. HSV type 2 associated with genital infections, may also involve the eyes in adults as well as children, though rarely.
 
 ### Clinical features
@@ -323,9 +333,5 @@ Acute herpetic follicular conjunctivitis is usually a unilateral affection with 
 Primary herpetic infection is usually self-limiting.
 
 - The topical antiviral drugs control the infection effectively and prevent recurrences.
-
-- Incubation period of EHC is very short (1-2 days).
-
-Etiology
 
 - Supportive measures are similar to EKC.

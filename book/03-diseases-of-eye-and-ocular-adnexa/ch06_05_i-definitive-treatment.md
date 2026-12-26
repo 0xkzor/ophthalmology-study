@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 5 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 5 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## I. DEFINITIVE TREATMENT
 
@@ -22,7 +22,9 @@ of choice. Now it is reserved for resistant cases, cases with noncompliance and 
 
 - Valacyclovir 500 mg p.o. bid.
 
-B. Non-specific supportive therapy and physical and general measures are same as for bacterial corneal ulcer (See page 102). II. Stromal keratitis
+B. Non-specific supportive therapy and physical and general measures are same as for bacterial corneal ulcer (See page 102).
+
+II. Stromal keratitis
 
 Stromal keratitis accounts for 20-48% cases of recurrent ocular HSV disease. It occurs in two forms:
 
@@ -70,7 +72,9 @@ Keratoplasty should be deferred until the eye has been quiet with little or no s
 
 ### III. HSV endothelitis
 
-Pathogenesis. It occurs due to delayed hypersensitivity (type IV) reaction to the HSV antigen. Primarily, there occurs endotheliitis. Endothelial damage results in corneal stromal oedema due to imbibition of aqueous humour.
+Pathogenesis. It occurs due to delayed hypersensitivity (type
+
+IV) reaction to the HSV antigen. Primarily, there occurs endotheliitis. Endothelial damage results in corneal stromal oedema due to imbibition of aqueous humour.
 
 Symptoms include photophobia, mild-to-moderate ocular discomfort, and a reduction in visual acuity.
 
@@ -134,6 +138,8 @@ General considerations
 
 - Frontal nerve involvement in HZO is more frequent than involvement of other branches of ophthalmic nerve, i.e. lacrimal and nasociliary nerves.
 
+- Ocular involvement in HZO occurs in about 50% of cases due to affection of nasociliary nerve.
+
 - Rarely, ocular involvement may also occur due to the affection of the maxillary nerve (2nd division of the trigeminal nerve).
 
 - Hutchinson's rule, which implies that ocular involvement is frequent if the side or tip of nose presents vesicles (cutaneous involvement of nasociliary nerve), is useful but not infallible.
@@ -141,8 +147,6 @@ General considerations
 - Lesions are strictly limited to one side of the midline of head. Clinical stages of H. zoster ophthalmicus are:
 
 I. Acute stage lesions, which may totally resolve within few weeks.
-
-- Ocular involvement in HZO occurs in about 50% of cases due to affection of nasociliary nerve.
 
 II. Chronic stage lesions, which may persist for years.
 
@@ -176,6 +180,8 @@ Skin lesions occur in following sequence:
 
 Maculo-papular rashes, characterized by erythematous areas occur to begin with. So, the skin of eyelid and other
 
+![FIGURE 6.10](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p108_fig6-10.jpg)
+
 **Fig. 6.10 Cutaneous lesions of herpes zoster ophthalmicus**
 
 [p. 109]
@@ -188,7 +194,7 @@ affected areas becomes red and oedematous, mimicking erysipelas (cellulitis).
 
 - Crusting ulcers are then formed due to bursting of the pustules and vesicles, which dry up after 2-3 weeks.
 
-- Depigmented pitted scars and areas of residual skin destruction are left after healing and shedding of the crusts.
+- Depigmented pitted scars and areas of residual skin destruc- tion are left after healing and shedding of the crusts.
 
 Zoster sine herpetic lesions refer to the shingles without the skin rashes and is known to occur in some cases. It may be more common than previously realized.
 
@@ -198,7 +204,7 @@ Ocular lesions usually appear at the subsidence of skin eruptions and may presen
 
 1. Conjunctivitis is one of the most common lesion of herpes zoster. It may occur as:
 
-- Mucopurulent conjunctivitis with petechial haemorrhages
+- Mucopurulent conjunctivitis with petechial haemorrhages or
 
 - Acute follicular conjunctivitis with regional lymphadenopathy.
 
@@ -206,7 +212,7 @@ Ocular lesions usually appear at the subsidence of skin eruptions and may presen
 
 2. Zoster keratitis occurs in 40% of all patients and sometimes may precede the neuralgia or skin lesions. It may occur in several forms (Fig. 6.11):
 
-- Epithelial keratitis. To begin with there occurs fine or coarse punctate epithelial keratitis (Figs 6.11A and B). It is followed by microdendritic epithelial ulcers (Figs 6.11C and D) which unlike dendritic ulcers of herpes simplex are usually peripheral and stellate rather than exactly dendritic in shape. In contrast to Herpes simplex dendrites, they have tapered ends which lack bulbs. So, also labelled as pseudodendritic keratitis.
+- Epithelial keratitis. To begin with there occurs fine or coarse punctate epithelial keratitis (Figs 6.11A and B). It is followed by microdendritic epithelial ulcers (Figs 6.11C and D) 5 which unlike dendritic ulcers of herpes simplex are usually peripheral and stellate rather than exactly dendritic in shape. In contrast to Herpes simplex dendrites, they have tapered ends which lack bulbs. So, also labelled as pseudodendritic keratitis.
 
 Nummular keratitis (Figs 6.11E and F) characterised by anterior stromal infiltrates is seen in about one-third number of total cases. It typically occurs as multiple tiny granular deposits surrounded by a halo of stromal haze. After healing 'nummular scars' are left behind.
 
@@ -222,9 +228,13 @@ Nummular keratitis (Figs 6.11E and F) characterised by anterior stromal infiltra
 
 6. Secondary glaucoma. It may occur due to trabeculitis in early stages and synechial angle closure in late stages.
 
-**Fig. 6.11 Types of zoster keratitis. Diagrammatic depictions and clinical photographs of: A and B, Punctate epithelial keratitis; C and D, Microdendritic epithelial ulcer; E and F, Nummular keratitis; G and H, Disciform keratitis**
+![FIGURE 6.11](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p109_fig6-11.jpg)
 
-Labels in the figure: A; C; D; E; F; G; H; about 1% of cases. •Optic neuritis occurs in; t; e; e; a; e; e; S.
+**Fig. 6.11 Types of zoster keratitis. Diagrammatic depictions and**
+
+Labels in the figure: S; e; a; e; t; e; e; A; D; C; F; E; G; H; about 1% of cases. •Optic neuritis occurs in.
+
+clinical photographs of: A and B, Punctate epithelial keratitis; C and D, Microdendritic epithelial ulcer; E and F, Nummular keratitis; G and H, Disciform keratitis
 
 7. Anterior segment necrosis and phthisis bulbi, may occur rarely as a result from zoster vasculitis and ischemia.
 
@@ -240,9 +250,7 @@ Herpes zoster ophthalmicus may also be associated with other neurological compli
 
 Chronic stage lesions are basically sequelae of acute stage, which may persist for up to 10 years.
 
-1. Post-herpetic neuralgia refers to persistence of pain (for more than 1 month) even after subsidence of eruptive phase of or
-
-5 [p. 110] zoster. It occurs in about 10% cases. Pain is mild to moderate in intensity, worsens at night and is aggravated by touch and heat. But sometimes, it may persist for years with little diminution of intensity. There occurs some anaesthesia of the affected skin which when associated with continued postherpetic neuralgia is called anaesthesia
+1. Post-herpetic neuralgia refers to persistence of pain (for more than 1 month) even after subsidence of eruptive phase of [p. 110] zoster. It occurs in about 10% cases. Pain is mild to moderate in intensity, worsens at night and is aggravated by touch and heat. But sometimes, it may persist for years with little diminution of intensity. There occurs some anaesthesia of the affected skin which when associated with continued postherpetic neuralgia is called anaesthesia
 
 2. Lid lesions, which occur as sequelae of scarring include ptosis, trichiasis, entropion and notching.
 
@@ -298,6 +306,8 @@ III. Local therapy for ocular lesions
 
 Topical steroid eye drops 4 times a day.
 
+- 
+
 - Cycloplegics such as cyclopentolate eye drops BD or atropine eye ointment OD.
 
 - Topical acyclovir 3% eye ointment should be instilled 5 times a day for about 2 weeks.
@@ -310,9 +320,7 @@ Topical steroid eye drops 4 times a day.
 
 - Acetazolamide 250 mg, QID.
 
-cysteine 5 to 10%, three times a day.
-
-4. For mucous plaques, add topical mucolytics, e.g. acetyl
+4. For mucous plaques, add topical mucolytics, e.g. acetyl cysteine 5 to 10%, three times a day.
 
 5. For persistent epithelial defects use:
 

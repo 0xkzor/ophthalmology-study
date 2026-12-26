@@ -10,23 +10,27 @@
 
 ## APPLIED ANATOMY
 
-- Attachments
-
 ## DISORDERS OF THE VITREOUS
 
-Developmental disorders
+Learning Objectives: The student should be able to
 
-- Persistent hyperplastic primary vitreous
+- Enumerate causes of floaters in front of the eyes.
 
-Vitreous liquefaction
+- Describe clinical features of PVD.
 
-Vitreous detachments
+- Enumerate causes of vitreous haemorrhage.
 
-- Posterior vitreous detachment (PVD)
+## APPLIED ANATOMY
 
-Vitreous opacities
+Vitreous humour is an inert, transparent, jelly-like structure that fills the posterior four-fifth (80%) of the cavity of eyeball. Vitreous body is somewhat spherical posteriorly and has a cup-shaped depression (patellar fossa) anteriorly. Thus, it conforms to the contour of retina behind and that of lens in front. It is about 4 mL in volume and 4 gm in weight.
 
-- Muscae volitantes
+Functions. Vitreous is a hydrophilic gel that serves:
+
+- Optical functions
+
+- Mechanically stabilizes the volume of the globe, and
+
+It is a pathway for nutrients to reach the lens and retina. Embryologically, the vitreous body is the secondary or definitive vitreous secreted by neuroectoderm of optic cup. During development, when this secondary vitreous fills the cavity, primary or primitive vitreous (mesenchymal in origin) along with hyaloid vessels is pushed anteriorly and ultimately disappear. Tertiary vitreous is developed from neuroectoderm in the ciliary region and is represented by the ciliary zonules.
 
 - Vitreous aggregates and condensation with liquefaction
 
@@ -50,29 +54,7 @@ Techniques
 
 - Anterior vitrectomy: Limbal approach
 
-Pars plana vitrectomy
-
-### Vitreous substitutes
-
-Learning Objectives: The student should be able to
-
-- Enumerate causes of floaters in front of the eyes.
-
-- Describe clinical features of PVD.
-
-- Enumerate causes of vitreous haemorrhage.
-
-## APPLIED ANATOMY
-
-Vitreous humour is an inert, transparent, jelly-like structure that fills the posterior four-fifth (80%) of the cavity of eyeball. Vitreous body is somewhat spherical posteriorly and has a cup-shaped depression (patellar fossa) anteriorly. Thus, it conforms to the contour of retina behind and that of lens in front. It is about 4 mL in volume and 4 gm in weight.
-
-Functions. Vitreous is a hydrophilic gel that serves:
-
-- Optical functions
-
-- Mechanically stabilizes the volume of the globe, and
-
-It is a pathway for nutrients to reach the lens and retina. Embryologically, the vitreous body is the secondary or definitive vitreous secreted by neuroectoderm of optic cup. During development, when this secondary vitreous fills the cavity, primary or primitive vitreous (mesenchymal in origin) along with hyaloid vessels is pushed anteriorly and ultimately disappear. Tertiary vitreous is developed from neuroectoderm in the ciliary region and is represented by the ciliary zonules.
+Vitreous substitutes
 
 ### Chemical structure
 
@@ -90,11 +72,29 @@ Labels in a figure: Diseases of Vitreous
 
 Labels in a figure: Chemical structure
 
+Labels in a figure: • Attachments
+
+Labels in a figure: Developmental disorders
+
+Labels in a figure: •Persistent hyperplastic primary vitreous
+
+Labels in a figure: Vitreous liquefaction
+
+Labels in a figure: Vitreous detachments
+
+Labels in a figure: • Posterior vitreous detachment (PVD)
+
 Labels in a figure: Detachment of the vitreous base and the anterior vitreous
+
+Labels in a figure: Vitreous opacities
+
+Labels in a figure: • Muscae volitantes
 
 Labels in a figure: Inflammatory vitreous opacities
 
 Labels in a figure: Enumerate vitreous substitutes.
+
+Labels in a figure: Pars plana vitrectomy
 
 [p. 249]
 
@@ -102,9 +102,11 @@ Cloquet's canal
 
 Posterior hyaloid membrane
 
+![FIGURE 11.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch11_p249_fig11-1.jpg)
+
 **Fig. 11.1 Gross anatomy of the vitreous**
 
-Labels in the figure: Ora serrata; Wieger's ligament; Space of Berger; Anterior hyaloid-; membrane; Viterous base; 4 mm; hours, days and weeks. Because of this fact vitreous potassium; levels are frequently used as an indicator of time lapsed after; death (postmortem interval).; between the optic nerve and the back of the lens, called; hyaloid vessel This vessel carries nutrients and oxygen to; the developing parts of anterior section of eye. This hyaloid; vessel along with surrounding embryonic material is called; primary vitreous. Hyaloid vessels and primary vitreous begin; to involute in the second month of gestation giving way to; the secondary vitreous (the vitreous humor). Small remnants; of the system are common findings in healthy adults, e.g.; Bergmeister papilla (tuft of tissue at the optic disc) and; Mittendorf dot (tag of tissue on the posterior capsule of lens).; However, extensive remnants of this "hyaloid vessel-primary; vitreous" system are called persistent hyperplastic primary; vitreous.; Persistent hyperplastic primary vitreous (PHPV); Persistent hyperplastic primary vitreous (PHPV), now also; termed as 'Persistent Fetal Vasculature Syndrome (PFVS)', is; a developmental disorder of vitreous.; Clinical features. PHPV is almost always unilateral (90%).; Bilateral cases are rare and may be associated with trisomy; 13 (Patau syndrome), trisomy 22, Norries disease and Walkers; Warburg syndrome. PHPV may present as anterior form or; posterior form, most often elements of both are present.; Anterior PHPV occurs when the remnant vascular stalk is; attached to the back of lens but no longer extends back to the; optic nerve. The whitish plaque is fused with the posterior; capsule of lens.; Posterior PHPV occurs when the remnant vascular stalk is; arising off the optic nerve head but not reaching the lens and.
+Labels in the figure: Ora serrata; Wieger's ligament; Space of Berger; Anterior hyaloid-; membrane; Viterous base; 4 mm; vitreous.; hours, days and weeks. Because of this fact vitreous potassium; levels are frequently used as an indicator of time lapsed after; death (postmortem interval).; Persistent hyperplastic primary vitreous (PHPV); Persistent hyperplastic primary vitreous (PHPV), now also; termed as 'Persistent Fetal Vasculature Syndrome (PFVS)', is; a developmental disorder of vitreous.; between the optic nerve and the back of the lens, called; hyaloid vessel This vessel carries nutrients and oxygen to; the developing parts of anterior section of eye. This hyaloid; vessel along with surrounding embryonic material is called; primary vitreous. Hyaloid vessels and primary vitreous begin; to involute in the second month of gestation giving way to; the secondary vitreous (the vitreous humor). Small remnants; of the system are common findings in healthy adults, e.g.; Bergmeister papilla (tuft of tissue at the optic disc) and; Mittendorf dot (tag of tissue on the posterior capsule of lens).; However, extensive remnants of this "hyaloid vessel-primary; vitreous" system are called persistent hyperplastic primary; Clinical features. PHPV is almost always unilateral (90%).; Bilateral cases are rare and may be associated with trisomy; 13 (Patau syndrome), trisomy 22, Norries disease and Walkers; Warburg syndrome. PHPV may present as anterior form or; posterior form, most often elements of both are present.; Anterior PHPV occurs when the remnant vascular stalk is; attached to the back of lens but no longer extends back to the; optic nerve. The whitish plaque is fused with the posterior; capsule of lens.; Posterior PHPV occurs when the remnant vascular stalk is; arising off the optic nerve head but not reaching the lens and.
 
 remains loosely attached to the internal limiting membrane of the retina throughout life with a potential space called subhyaloid space. These membranes cannot be discerned in a normal eye unless the lens has been extracted and posterior vitreous detachment has occurred.
 
@@ -112,7 +114,7 @@ remains loosely attached to the internal limiting membrane of the retina through
 
 Down this canal ran the hyaloid artery of the foetus.
 
-Attachments
+### Attachments
 
 Outer surface of vitreous cortex is attached to the surrounding structures strongest to the weakest attachments are (Fig.
 
@@ -134,17 +136,13 @@ Around the fovea (attachment is weaker than around the disc),
 
 ### Applied aspect
 
-During the development of eye, a blood vessel runs
-
 After death, vitreous putrefaction occurs much later than the other body fluids. Further, after death the potassium levels in vitreous rise progressively in a predictable manner within
 
 ## DISORDERS OF THE VITREOUS
 
 ## DEVELOPMENTAL DISORDERS OF VITREOUS
 
-[p. 250]
-
-250 SECTION III+Diseases of Eye and Ocular Adnexa thus not usually causing cataract. Most often some elements of both anterior and posterior PHPV, are present.
+During the development of eye, a blood vessel runs [p. 250] thus not usually causing cataract. Most often some elements of both anterior and posterior PHPV, are present.
 
 Features as PHPV:
 
@@ -154,9 +152,7 @@ Features as PHPV:
 
 - Tractional retinal detachment and retinal folds are features of posterior PHPV.
 
-- Congenital cataract, shallow anterior chamber, angle closure glaucoma, long ciliary processes and recurrent intraocular haemorrhage are more common with anterior
-
-## PVPV.
+- Congenital cataract, shallow anterior chamber, angle closure glaucoma, long ciliary processes and recurrent intraocular haemorrhage are more common with anterior PVPV.
 
 Differential diagnosis needs to be made from other causes of leucocoria especially retinoblastoma, congenital cataract and retinopathy of prematurity. Computerised tomography (CT) scanning helps in diagnosis by presence of calcification in retinoblastoma.
 
@@ -196,6 +192,8 @@ Clinical features. On slit-lamp biomicroscopy, the vitreous liquefaction (synchy
 
 It refers to the separation of the cortical vitreous from the retina anywhere posterior to vitreous base (3-4 mm wide area of attachment of vitreous to the ora serrata). PVD with vitreous liquefaction (synchysis) and collapse (syneresis) is of common occurrence in majority of the normal subjects above the age of 65 years (Fig. 11.2).
 
+![FIGURE 11.2](../../images/03-diseases-of-eye-and-ocular-adnexa/ch11_p250_fig11-2.jpg)
+
 **Fig. 11.2 Posterior vitreous detachment with synchysis and syneresis**
 
 Labels in the figure: Vitreous synersis; Posterior vitreous; detachment; Synchytic fluid.
@@ -204,9 +202,7 @@ Labels in the figure: Vitreous synersis; Posterior vitreous; detachment; Synchyt
 
 Previously, it was thought that it occurs in eyes with senile liquefaction, developing a hole in the posterior hyaloid membrane. The synchytic fluid collects between the posterior hyaloid membrane and the internal limiting membrane of the retina, and leads to PVD up to the base along with collapse of the remaining vitreous gel (syneresis). However, now it is believed that collagen cross-linking and selective loss of retinal adherence rather than the cavity formation are the primary events.
 
-Causes. All causes of vitreous gel liquefaction described above (most common being the age related liquefaction) can induce
-
-## PVD.
+Causes. All causes of vitreous gel liquefaction described above (most common being the age related liquefaction) can induce PVD.
 
 These changes occur more frequently in:
 
@@ -278,9 +274,9 @@ These consist of exudates poured into the vitreous in patients with anterior uve
 
 It is the commonest cause of vitreous opacities. Condensation of the collagen fibrillar network is a feature of the vitreous degeneration which may be senile, myopic, post-traumatic or post-inflammatory in origin.
 
-Amyloid degeneration generalised familial amyloidosis.
+Amyloid degeneration
 
-It is a rare condition usually bilateral in which amorphous amyloid material is deposited in the vitreous as a part of the
+It is a rare condition usually bilateral in which amorphous amyloid material is deposited in the vitreous as a part of the generalised familial amyloidosis.
 
 Vitreous opacities in amyloidosis are characteristically linear with footplate attachments to the retina and the posterior lens surface. These opacities in the anterior vitreous gel produce a characteristic, glasswood appearance.
 

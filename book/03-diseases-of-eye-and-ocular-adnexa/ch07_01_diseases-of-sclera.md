@@ -6,15 +6,15 @@
 
 ## CHAPTER
 
-## APPLIED ANATOMY
-
-- Thickness
-
 ## CHAPTER OUTLINE
 
-- Apertures
+## APPLIED ANATOMY
 
-- Microscopic structure
+## INFLAMMATIONS OF SCLERA
+
+Subject Competencies: The student should be able to
+
+OP5.1
 
 ## STAPHYLOMAS
 
@@ -28,15 +28,7 @@ Ciliary staphyloma
 
 Posterior staphyloma
 
-## INFLAMMATIONS OF SCLERA
-
-- Episcleritis
-
-- Scleritis
-
-- Blue sclera
-
-Subject Competencies: The student should be able to
+OP5.2
 
 ## APPLIED ANATOMY
 
@@ -72,13 +64,21 @@ Microscopic structure. Histologically, sclera consists of following three layers
 
 Nerve supply. Sclera is supplied by branches from the long ciliary nerves which pierce it 2-4 mm from the limbus to form a plexus.
 
-OP5.2
-
-OP5.1
-
 Labels in a figure: 7
 
 Labels in a figure: Diseases of Sclera
+
+Labels in a figure: • Thickness
+
+Labels in a figure: • Apertures
+
+Labels in a figure: ⚫ Microscopic structure
+
+Labels in a figure: ⚫ Episcleritis
+
+Labels in a figure: • Scleritis
+
+Labels in a figure: ⚫ Blue sclera
 
 Labels in a figure: new vess
 
@@ -92,19 +92,19 @@ Labels in a figure: and management of scleritis.
 
 [p. 138]
 
-## SPCA
+## VC LPCA
 
 and ciliary vein
 
-## VC LPCA LCN SCN
+## LPCA MR
 
-## VC VC SCN SPCA LPCA LPCA MR
+![FIGURE 7.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch07_p138_fig7-1.jpg)
 
-## VC VC
+**Fig. 7.1 Apertures in the sclera: A, As seen in sagittal section of the**
 
-**Fig. 7.1 Apertures in the sclera: A, As seen in sagittal section of the eye and B, Posterior view (SCN, short ciliary nerve; SPCA, short posterior ciliary artery; LPCA, long posterior ciliary artery; VC, vena verticosa)**
+Labels in the figure: IR; B.
 
-Labels in the figure: streptococcal toxins is also reported.; B.
+eye and B, Posterior view (SCN, short ciliary nerve; SPCA, short posterior ciliary artery; LPCA, long posterior ciliary artery; VC, vena verticosa)
 
 ## INFLAMMATIONS OF SCLERA
 
@@ -118,7 +118,7 @@ Etiology
 
 2. Systemic diseases associated with episcleritis, include gout, rosacea, psoriasis and connective tissue diseases.
 
-3. Hypersensitivity reaction to endogenous tubercular or
+3. Hypersensitivity reaction to endogenous tubercular or streptococcal toxins is also reported.
 
 4. Infectious episcleritis may be caused by herpes zoster virus, syphilis, Lyme disease and tuberculosis.
 
@@ -126,9 +126,11 @@ Etiology
 
 Histologically, there occurs localised lymphocytic infiltration of episcleral tissue associated with oedema and congestion of overlying Tenon's capsule and conjunctiva.
 
-**Fig. 7.2 Episcleritis: A, Diffuse; B, Nodular IR**
+![FIGURE 7.2](../../images/03-diseases-of-eye-and-ocular-adnexa/ch07_p138_fig7-2.jpg)
 
-Labels in the figure: Anterior; apertures; Middle apertures; at equator; Optic Posterior; apertures and; structures; passing them; nerve; Anterior; ciliary artery; SO; SR; LR; 10; A; A.
+**Fig. 7.2 Episcleritis: A, Diffuse; B, Nodular**
+
+Labels in the figure: Anterior; Middle apertures; apertures; at equator; SPCA; Optic Posterior; apertures and; nerve; structures; passing them; Anterior; ciliary artery; LCN; SCN; A; SR; SO; VC VC; SCN; SPCA; LPCA; LR; 10; VC VC; A.
 
 ### Clinical features
 
@@ -181,7 +183,9 @@ Treatment
 
 Scleritis refers to an inflammation of the sclera proper. It is a comparatively serious disease which may cause visual impairment and even loss of the eye if treated inadequately. Fortunately, its incidence is much less than that of episcleritis. It usually occurs in elderly patients (40-70 years) involving females more than the males.
 
-### Etiology
+Etiology
+
+- 
 
 Overall about 50% cases of scleritis are associated with some systemic diseases, most common being connective tissue diseases.
 
@@ -213,11 +217,7 @@ I. Anterior scleritis (98%)
 
 a. Non-necrotizing scleritis (85%)
 
-1. Diffuse
-
-2. Nodular b. Necrotizing scleritis (13%)
-
-2. Without inflammation (scleromalacia perforans).
+b. Necrotizing scleritis (13%)
 
 II. Posterior scleritis (2%)
 
@@ -233,8 +233,6 @@ Symptoms
 
 - Diminution of vision may occur occasionally.
 
-- 
-
 ### Signs
 
 A. Immune-mediated non-infectious scleritis
@@ -249,6 +247,10 @@ Salient features of different clinical types of non-infectious scleritis are as 
 
 2. Non-necrotizing anterior nodular scleritis. It is characterised by one or two hard, purplish elevated immovable scleral nodules, usually situated near the limbus (Fig. 7.4). Sometimes, the nodules are arranged in a ring around the limbus (annular scleritis).
 
+Labels in a figure: 1. Diffuse
+
+Labels in a figure: 2. Nodular
+
 Labels in a figure: 1. With inflammation
 
 Labels in a figure: Vaso-occlusive
@@ -257,11 +259,15 @@ Labels in a figure: Granulomatous
 
 Labels in a figure: Surgically induced
 
+Labels in a figure: 2. Without inflammation (scleromalacia perforans).
+
 [p. 140]
+
+![FIGURE 7.3](../../images/03-diseases-of-eye-and-ocular-adnexa/ch07_p140_fig7-3.jpg)
 
 **Fig. 7.3 Non-necrotizing anterior diffuse scleritis**
 
-**Fig. 7.5 Anterior necrotizing scleritis with inflammation**
+![FIGURE 7.4](../../images/03-diseases-of-eye-and-ocular-adnexa/ch07_p140_fig7-4.jpg)
 
 **Fig. 7.4 Non-necrotizing anterior nodular scleritis**
 
@@ -274,6 +280,12 @@ Labels in a figure: Surgically induced
 ### II. Posterior scleritis
 
 It is an inflammation involving the sclera behind the equator. The condition is frequently misdiagnosed. It is characterised
+
+![FIGURE 7.5](../../images/03-diseases-of-eye-and-ocular-adnexa/ch07_p140_fig7-5.jpg)
+
+**Fig. 7.5 Anterior necrotizing scleritis with inflammation**
+
+![FIGURE 7.6](../../images/03-diseases-of-eye-and-ocular-adnexa/ch07_p140_fig7-6.jpg)
 
 **Fig. 7.6 Anterior necrotizing scleritis without inflammation (Scleromalacia perforans)**
 
@@ -303,6 +315,8 @@ Complications are more common with necrotizing than the non-necrotizing scleriti
 
 [p. 141]
 
+![FIGURE 7.7](../../images/03-diseases-of-eye-and-ocular-adnexa/ch07_p141_fig7-7.jpg)
+
 **Fig. 7.7 Infectious scleritis**
 
 - Retinal and optic nerve complications occur in posterior scleritis and include macular oedema, disc oedema, and exudative retinal detachment
@@ -315,13 +329,15 @@ Complications are more common with necrotizing than the non-necrotizing scleriti
 
 Following laboratory studies may be helpful in identifying associated systemic diseases or in establishing the nature of immunologic reaction:
 
+TLC, DLC and ESR.
+
 - Serum levels of complement (C3), immune complexes, rheumatoid factor, antinuclear antibodies and L.E cells for an immunological survey.
 
 - FTA-ABS, VDRL for syphilis.
 
-- Urine analysis.
-
 - Serum uric acid for gout.
+
+- Urine analysis.
 
 - Mantoux test.
 
@@ -353,9 +369,9 @@ II. Necrotizing scleritis. It is treated by:
 
 Most of the time diagnosis is delayed and patients are put on topical and oral steroids which worsen the infective scleritis.
 
-**Fig. 7.8 Blue sclera**
+![FIGURE 7.8](../../images/03-diseases-of-eye-and-ocular-adnexa/ch07_p141_fig7-8.jpg)
 
-TLC, DLC and ESR.
+**Fig. 7.8 Blue sclera**
 
 Treatment includes:
 

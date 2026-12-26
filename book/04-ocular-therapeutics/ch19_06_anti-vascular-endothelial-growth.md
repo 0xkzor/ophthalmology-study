@@ -70,19 +70,23 @@ Advantages of brolucizumab are its small molecular weight size, prolonged durati
 
 Adverse effects include cataract formation, intraocular inflammation, vitreous hemorrhage.
 
+### Aflibercept
+
 Aflibercept is a fusion protein and act as soluble decoy receptor that binds VEGF-A and VEGF-B and precentral growth factor with a greater affinity than the body's native receptor and thus reduces growth of new blood vessels.
 
 Available under trade name. Eylea and Zaltrap.
 
 Dose. Its intravitreal dose is 2 mg/0.05 mL every 2 months.
 
-### Uses of anti-VEGF agents
+Uses of anti-VEGF agents
 
 Uses of anti-VEGF agents include neovascular age-related macular degeneration (common indication), diabetic retinopathy, retinal vein occlusion, neovascular glaucoma, myopic CNV, inflammatory CNV, choroidal osteoma, juxtafoveal telangiectasia, ROP, idiopathic polypoidal choroidopathy, pseudophakic cystoid oedema and central serous retinopathy.
 
-### Complications of anti-VEGFs
+Complications of anti-VEGFs lens
 
-Complications of anti-VEGFS intravitreal injections include cataract, glaucoma, vitreous haemorrhage, endophthalmitis, retinal detachment, etc.
+Complications of anti-VEGFS intravitreal injections include lenses.
+
+cataract, glaucoma, vitreous haemorrhage, endophthalmitis, retinal detachment, etc.
 
 ## DYES USED IN OPHTHALMOLOGY
 
@@ -94,17 +98,21 @@ Ophthalmic dyes commonly used as a helping tool in the diagnosis and management 
 
 - Indocyanine green
 
+- Rose Bengal
+
 - Lissamine green
 
 Trypan blue
 
-- 
-
-- 
+Verteporfin, and
 
 Methylene blue
 
-### Verteporfin, and
+- 
+
+- 
+
+### Fluorescein sodium
 
 Fluorescein sodium, a water soluble dibasic acid dye, is the most essential and commonly use in ophthalmology. It is orange red in powder form and yellow in solution.
 
@@ -114,17 +122,21 @@ defect of cornea stain bright green in white light and opaque
 
 Vitreous fluorophotometry.
 
-contact lenses lens lenses.
-
-Aflibercept useful for disorders involving choroidal vasculature, e.g. neovascularization (age-related macular degeneration), idiopathic polypoidal choroidal vasculopathy (IPCV), pigmented choroidal melanomas, choroidal haemangioma, central serous chorioretinopathy, and various types of choroiditis.
+contact lenses useful for disorders involving choroidal vasculature, e.g. neovascularization (age-related macular degeneration), idiopathic polypoidal choroidal vasculopathy (IPCV), pigmented choroidal melanomas, choroidal haemangioma, central serous chorioretinopathy, and various types of choroiditis.
 
 useful in childhood cataracts and adulthood cataract with no fundus glow.
 
 is useful in childhood cataracts.
 
-- Rose Bengal
+Labels in a figure: bacteria.
 
-Fluorescein sodium
+Labels in a figure: ulcer.
+
+Labels in a figure: •
+
+Labels in a figure: Uses
+
+Labels in a figure: Uses
 
 Labels in a figure: .
 
@@ -135,8 +147,6 @@ Labels in a figure: Topical formulations include 2% aqueous solution and
 Labels in a figure: fluorescein impregnated strips. Presently, use of strips is
 
 Labels in a figure: preferred as the solution may harbor Pseudomonas pyocyanea
-
-Labels in a figure: bacteria.
 
 Labels in a figure: Uses include:
 
@@ -158,8 +168,6 @@ Labels in a figure: from the anterior chamber in postoperative shallow anterior
 
 Labels in a figure: chamber, perforating trauma and perforation of corneal
 
-Labels in a figure: ulcer.
-
 Labels in a figure: Rigid contact lens fitting is best judged with fluorescein
 
 Labels in a figure: pattern of tear film.
@@ -170,15 +178,11 @@ Labels in a figure: Fundus fluorescein angiography (See Chapter 24)
 
 Labels in a figure: • Iris angiography for evaluation of vasculature
 
-Labels in a figure: •
-
 Labels in a figure: Fluorexone
 
 Labels in a figure: It is a high molecular weight fluorescent solution (N-bis-
 
 Labels in a figure: aminomethyl fluorescein tetrasodium).
-
-Labels in a figure: Uses
 
 Labels in a figure: Fluorexone does not stain most of the soft contact lenses and
 
@@ -202,8 +206,6 @@ Labels in a figure: near infrared fluorescence and peak spectral absorption of
 
 Labels in a figure: 800-810 nm in blood.
 
-Labels in a figure: Uses
-
 Labels in a figure: • ICG fundus angiography (dose 25 mg in 2 mL) is particularly
 
 Labels in a figure: ICG-enhanced anterior capsulorrhexis using 0.5% solution is
@@ -220,9 +222,7 @@ Uses. These dyes stain the devitalized, (degenerated and dead cells of conjuncti
 
 Trypan blue is a commonly used dye to enhance the visualization of the anterior lens capsule before performing anterior capsulotomy/capsulorrhexis during cataract surgery. Special feature of trypan blue is that it stain the anterior lens capsule without affecting the corneal endothelium.
 
-mL vial. Each mL of solution contain 0.6 mg trypan blue. It is used in diluted form in a concentration range of 0.01 to 0%.. Indications. It is specially indicated in mature and hypermature cataracts when red reflex is not visible. However, some surgeons use it routinely.
-
-Administration and doses. It is available as 1 mL
+Administration and doses. It is available as 1 mL mL vial. Each mL of solution contain 0.6 mg trypan blue. It is used in diluted form in a concentration range of 0.01 to 0%.. Indications. It is specially indicated in mature and hypermature cataracts when red reflex is not visible. However, some surgeons use it routinely.
 
 Precaution. By and large trypan blue is very safe without side effect. However, some cases of post-inflammatory reactions and some cases of bullous keratopathy have been reported. Therefore, it should be used cautiously, when needed and effects should be made to avoid contact with endothelium by using air bubble. Further, it should be washed off immediately with viscoelastic and balanced salt solution.
 
@@ -236,9 +236,7 @@ Dosage and mechanism of action. Verteporfin is injected as intravenous infusion 
 
 ## OCULAR SIDE EFFECTS OF DRUGS
 
-1. Vortex keratopathy or cornea verticillata. Quinolones,
-
-Fabry's disease. It presents with golden brown deposits in a whorl like pattern (arborizing horizontal lines) in the inferior corneal epithelium. It occurs due to intralysosomal accumulation of lipids. This configuration occurs due to growth and repair process of corneal epithelium.
+1. Vortex keratopathy or cornea verticillata. Quinolones, Amiodarone, Indomethacin, Tamoxifen, Phenothiazines, Atovaquone and Tilorone.
 
 2. White punctate corneal opacities. Amantadine.
 
@@ -252,7 +250,7 @@ Fabry's disease. It presents with golden brown deposits in a whorl like pattern 
 
 7. Floppy iris syndrome (intraoperative). Tamsulosin.
 
-8. Angle closure glaucoma. Loratidine allergic drugs) and Topiramate (anti-epileptic) cause forward displacement of iris-lens diaphragm due to uveal effusion/ciliary oedema, loading to angle closure glaucoma.
+8. Angle closure glaucoma. Loratidine
 
 9. Uveitis. Latanoprost-(topical), Metipranolol (topical), Pilocarpine (topical), Rifabutin, Terbinafine, Trime-thoprim, Bisphosphonates, Diethylcarbamazine, Oral contraceptive pills, Cidofovir, and Urokinase.
 
@@ -266,35 +264,39 @@ Fabry's disease. It presents with golden brown deposits in a whorl like pattern 
 
 14. Macular crystals. Tamoxifen (fine yellow crystalline deposits), Canthaxanthin, Nitrofurantoin and Methoxyflurane (calcium oxalate crystals).
 
-15. Visual field defects. Vigabatrin, and Ethambutol (two types
+15. Visual field defects. Vigabatrin, and Ethambutol (two types of visual field defects are seen central or centrocaecal scotoma with blue yellow colour blindness and peripheral constriction with red green colour blindness).
 
-16. Diplopia (idiosyncratic and idiopathic). Steroids,
+16. Diplopia (idiosyncratic and idiopathic). Steroids, Topiramate, Fluoroquinolone, Ethambutol and Glitazone.
 
 17. Pseudopemphigoid topical beta blockers.
 
-18. Pseudotumour cerebri hypervitaminosis A (leads to
-
-Short Answer Questions
+18. Pseudotumour cerebri hypervitaminosis A (leads to papilloedema).
 
 Labels in a figure: ampule and 2
 
-Labels in a figure: Amiodarone, Indomethacin, Tamoxifen, Phenothiazines,
-
-Labels in a figure: Atovaquone and Tilorone.
-
 Labels in a figure: Review Questions
+
+Labels in a figure: Short Answer Questions
+
+Labels in a figure: Fabry's disease. It presents with golden brown deposits
+
+Labels in a figure: in a whorl like pattern (arborizing horizontal lines) in the
+
+Labels in a figure: inferior corneal epithelium. It occurs due to intralysosomal
+
+Labels in a figure: accumulation of lipids. This configuration occurs due to
+
+Labels in a figure: growth and repair process of corneal epithelium.
 
 Labels in a figure: and fexofenadine (anti
 
-Labels in a figure: of visual field defects are seen central or centrocaecal
+Labels in a figure: allergic drugs) and Topiramate (anti-epileptic) cause
 
-Labels in a figure: scotoma with blue yellow colour blindness and peripheral
+Labels in a figure: forward displacement of iris-lens diaphragm due to
 
-Labels in a figure: constriction with red green colour blindness).
+Labels in a figure: uveal effusion/ciliary oedema, loading to angle closure
 
-Labels in a figure: Topiramate, Fluoroquinolone, Ethambutol and Glitazone.
-
-Labels in a figure: papilloedema).
+Labels in a figure: glaucoma.
 
 Labels in a figure: 1. Classify antiglaucoma drugs and describe mechanism of action and side-effects of latanoprost.
 

@@ -10,21 +10,9 @@
 
 ## APPLIED ANATOMY
 
-- Parts
-
-- Structure
-
-- Glands
-
 ## INFLAMMATIONS OF CONJUNCTIVA
 
-- Infectious conjunctivitis
-
-- Allergic conjunctivitis
-
-- Cicatricial conjunctivitis
-
-- Toxic conjunctivitis
+Subject Competencies: The student should be able to
 
 ## DEGENERATIVE CONDITIONS
 
@@ -54,8 +42,6 @@
 
 - Tumours of conjunctiva
 
-Subject Competencies: The student should be able to
-
 OP3.1
 
 OP3.2
@@ -74,15 +60,17 @@ Conjunctiva can be divided into three parts (Fig. 5.1):
 
 i. Marginal conjunctiva extends from the lid margin to about
 
-2 mm on the back of lid up to a shallow groove, the sulcus subtarsalis. It is actually a transitional zone between skin and the conjunctiva proper.
-
 Lacrimal gland-
 
 Glands of Krause
 
+-Superior fornix
+
 Glands of Manz
 
-Glands of Wolfring
+Bulbar
+
+Glands of Wolfring conjunctiva
 
 Meibomian gland.
 
@@ -90,33 +78,33 @@ Glands of Zeis
 
 Glands of Moll
 
-Glands of-
-
-Wolfring
-
--Superior fornix
-
-Bulbar conjunctiva
-
 -Tarsal conjunctiva
 
 -Inferior fornix
 
+Glands of-
+
+Wolfring
+
 -Glands of Krause
+
+![FIGURE 5.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p059_fig5-1.jpg)
 
 **Fig. 5.1 Parts of conjunctiva and conjunctival glands**
 
-Labels in the figure: 5 Diseases of Conjunctiva; Bacterial; Chlamydial; Viral; Granulomatous; : Elicit, document and present an appropriate history in a patient presenting with a "red eye" including congestion, discharge, pain.; : Demonstrate, document and present the correct method of examination of a "red eye" including vision assessment, corneal lustre,; pupil abnormality, ciliary tenderness..
+Labels in the figure: 5 Diseases of Conjunctiva; • Parts; • Structure; • Glands; • Infectious conjunctivitis; Bacterial; Chlamydial; Viral; Granulomatous; • Allergic conjunctivitis; • Cicatricial conjunctivitis; ⚫ Toxic conjunctivitis; : Elicit, document and present an appropriate history in a patient presenting with a "red eye" including congestion, discharge, pain.; : Demonstrate, document and present the correct method of examination of a "red eye" including vision assessment, corneal lustre,; pupil abnormality, ciliary tenderness.; 2 mm on the back of lid up to a shallow groove, the sulcus; subtarsalis. It is actually a transitional zone between skin; and the conjunctiva proper..
 
 [p. 60]
 
 - Sulcus subtarsalis is a common site for foreign body lodgment
 
-- Marx line refers to a physiological line of vital dye stainable conjunctival epithelium just posterior to the mucocutaneous junction ii. Tarsal conjunctiva is thin, transparent and highly vascular. It is firmly adherent to the whole tarsal plate in the upper lid. In the lower lid, it is adherent only to half width of the tarsus. The tarsal glands are seen through it as yellow streaks.
+- Marx line refers to a physiological line of vital dye stainable conjunctival epithelium just posterior to the mucocutaneous junction
+
+ii. Tarsal conjunctiva is thin, transparent and highly vascular. It is firmly adherent to the whole tarsal plate in the upper lid. In the lower lid, it is adherent only to half width of the tarsus. The tarsal glands are seen through it as yellow streaks.
 
 Follicular and papillary conjunctional responses-most commonly occur in the tarsal conjunctiva.
 
-iii. Orbital part of palpebral the tarsal plate and fornix. Orbital conjunctiva has shallows and grooves known as Stieda's plateau.
+iii. Orbital part of palpebral
 
 2. Bulbar conjunctiva. It is thin, transparent and lies loose over the underlying structures and thus can be moved easily. It is separated from the anterior sclera by episcleral tissue and Tenon's capsule.
 
@@ -140,9 +128,13 @@ Histologically, conjunctiva consists of three layers namely, epithelium, adenoid
 
 - Epithelium also contains: Melanocytes and Langerhans and Goblet cells, which secrete mucin (which forms the innermost layer of the tear film). They are located most densely inferonasally in the bulbar and tarsal conjunctiva.
 
-**Fig. 5.2 Microscopic structure of conjunctiva showing three layers (A) and arrangement of epithelial cells in different regions of conjunctiva (B). Note. Number of layers of epithelial cells are shown in brackets**
+![FIGURE 5.2](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p060_fig5-2.jpg)
 
-Labels in the figure: conjunctiva lies loose between; A; B; Superior; fornix; Upper tarsal; conjunctiva; Marginal; conjunctiva; Lower tarsal; conjunctiva; Epithelium; Adenoid layer; Fibrous layer; Bulbar conjunctiva; -Limbal conjunctiva; Corneal epithelium; (not drawn).
+**Fig. 5.2 Microscopic structure of conjunctiva showing three layers**
+
+Labels in the figure: conjunctiva lies loose between; the tarsal plate and fornix. Orbital conjunctiva has shallows; and grooves known as Stieda's plateau.; Epithelium; Adenoid layer; Fibrous layer; A; Superior; fornix; Upper tarsal; Bulbar conjunctiva; conjunctiva; -Limbal conjunctiva; Marginal; Corneal epithelium; conjunctiva; (not drawn); Lower tarsal; conjunctiva; B.
+
+(A) and arrangement of epithelial cells in different regions of conjunctiva (B). Note. Number of layers of epithelial cells are shown in brackets
 
 2. Adenoid layer. It is also called lymphoid layer and consists of fine connective tissue reticulum in the meshes of which lie lymphocytes. Mast cells are also present in the layer. This layer is most developed in the fornices. It is not present since birth but develops after 3-4 months of life. For this reason, conjunctival inflammation in an infant does not produce follicular reaction.
 
@@ -198,9 +190,11 @@ Rest of the conjunctiva is supplied by the branches from ophthalmic and maxillar
 
 - Ophthalmic nerve branch, the nasociliary nerve supplies bulbar conjunctivae and the frontal nerve and lacrimal nerves supply superior palpebral and superior forniceal conjunctiva.
 
-Descending branch
+### Subconjunctival plexus
 
-Subconjunctival plexus
+**Fig. 5.3 Blood supply of conjunctiva**
+
+Labels in the figure: 記; Posterior; conjunctival artery; zo; Anterior ciliary; Peripheral arcade; artery; Descending branch; -Circulus major; Circulus minor; Ascending branch-; Marginal arcade; Pharyngoconjunctival fever; rhino-conjunctivitis).
 
 - Maxillary nerve branch, the infraorbital nerve supplies inferior palpebral and inferior forniceal conjunctiva.
 
@@ -226,9 +220,9 @@ Hyperacute bacterial conjunctivitis
 
 Angular bacterial conjunctivitis
 
-Chlamydial conjunctivitis
-
 - 
+
+Chlamydial conjunctivitis
 
 - Trachoma
 
@@ -264,6 +258,8 @@ I. Allergic conjunctivitis
 
 Seasonal allergic conjunctivitis (SAC)
 
+.
+
 - Perennial allergic conjunctivitis (PAC)
 
 2. Vernal keratoconjunctivitis (VKC)
@@ -274,7 +270,9 @@ Seasonal allergic conjunctivitis (SAC)
 
 5. Phlyctenular conjunctivitis (PKC)
 
-6. Contact dermoconjunctivitis (drop conjunctivitis). II. Cicatricial immune-mediated conjunctivitis
+6. Contact dermoconjunctivitis (drop conjunctivitis).
+
+II. Cicatricial immune-mediated conjunctivitis
 
 - Ocular mucous membrane pemphigoid (OMMP),
 
@@ -295,12 +293,6 @@ Molluscum contagiosum related toxic conjunctivitis Floppy eyelid syndrome
 - Contact lens related keratoconjunctivitis
 
 - Superior limbic keratoconjunctivitis
-
-**Fig. 5.3 Blood supply of conjunctiva**
-
-Labels in the figure: 記; zo; Peripheral arcade; Ascending branch-; Marginal arcade; Posterior; conjunctival artery; Anterior ciliary; artery; -Circulus major; Circulus minor; Pharyngoconjunctival fever; rhino-conjunctivitis).
-
-.
 
 [p. 62]
 
@@ -337,17 +329,3 @@ IV. Neoplastic conjunctivitis
 - Pseudomembrane is formed when the coagulated exudates adhere to the inflamed conjunctival epithelium. Therefore, it can be easily peeled off with a wet cotton bud or plain forceps leaving the underlying epithelium intact. Common cause is severe adenoviral conjunctivitis.
 
 - True membrane is formed due to permeation of inflammatory exudates into the superficial layers of conjunctival epithelium. So, attempts to remove the membrane tears off the epithelium and results in bleeding. True membrane is a feature of the conjunctivitis caused by Corynebacterium diphtheriae.
-
-## A. INFECTIOUS CONJUNCTIVITIS
-
-Infectious conjunctivitis, i.e. inflammation of the conjunctiva caused by micro-organisms is the commonest variety. This is in spite of the fact that the conjunctiva has been provided with natural protective mechanisms in the form of:
-
-- Low temperature due to exposure to air,
-
-Physical protection by lids,
-
-- Flushing action of tears,
-
-- Antibacterial activity of tear lysozymes, beta-lysin, lactoferrin, and
-
-- Humoral protection by the tear immunoglobulins (IgA).

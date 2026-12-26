@@ -16,4 +16,4 @@ PDF pages 660–660, printed pages 657–657.
 
 | File | Headings in the file | Printed pages |
 |---|---|---|
-| back_01_back-cover.md | JAYPEE; JAYPEE BROTHERS; OPHTHALMOLOGY; ISBN 978-93-6616-878-4; COMPLETED | 657–657 |
+| back_01_back-cover.md | JAYPEE BROTHERS; OPHTHALMOLOGY; COMPLETED | 657–657 |

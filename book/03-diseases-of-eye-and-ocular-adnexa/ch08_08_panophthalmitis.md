@@ -2,21 +2,19 @@
 
 ## PANOPHTHALMITIS
 
-It is an intense purulent inflammation of the whole eyeball including the Tenon's capsule. The disease usually begins either as purulent anterior or purulent posterior uveitis; and soon a full-fledged picture of panophthalmitis develops, following through a very short stage of endophthalmitis.
-
-- Mode of infection and causative organisms are same as described for infective bacterial endophthalmitis (See page 167).
-
-Note.
-
-Etiology
+It is an intense purulent inflammation of the whole eyeball including the Tenon's capsule. The disease usually begins either as purulent anterior or purulent posterior uveitis; and soon a full-fledged picture of panophthalmitis develops, following through a very short stage of endophthalmitis. Etiology
 
 - Panophthalmitis is an acute bacterial infection.
 
+- Mode of infection and causative organisms are same as described for infective bacterial endophthalmitis (See page 167).
+
 [p. 169]
+
+![FIGURE 8.21](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p169_fig8-21.jpg)
 
 **Fig. 8.21 Panophthalmitis**
 
-Labels in the figure: (See page 300). capsule are similar to enucleation.
+Labels in the figure: Cornea cloudy and oedematous.; (See page 300). capsule are similar to enucleation.
 
 Clinical features
 
@@ -44,8 +42,6 @@ Symptoms include:
 
 5. Anterior chamber is full of pus.
 
-Cornea cloudy and oedematous.
-
 6. Vision is completely lost and perception of light is absent.
 
 7. Intraocular pressure is markedly raised.
@@ -53,10 +49,6 @@ Cornea cloudy and oedematous.
 8. Globe perforation may occur at limbus, pus comes out and intraocular pressure falls.
 
 Complications include:
-
-Removal of sclera. Using curved scissors the sclera is excised leaving behind only a 3 mm frill around the optic nerve.
-
-Closure of Tenon's capsule and conjunctiva and other final steps are similar to enucleation (See page 301).
 
 - Orbital cellulitis,
 
@@ -74,13 +66,15 @@ There is little hope of saving such an eye and the pain and toxaemia lend an urg
 
 3. Evisceration operation should be performed to avoid the risk of intracranial dissemination of infection.
 
+### Evisceration
+
 It is the removal of the contents of the eyeball leaving behind the sclera.
 
 Indications. These include: panophthalmitis, expulsive choroidal haemorrhage and bleeding anterior staphyloma.
 
-**Fig. 8.22 Removal of intraocular contents in evisceration**
+![FIGURE 8.22](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p169_fig8-22.jpg)
 
-Labels in the figure: CHAPTER 8+Diseases of Uveal Tract.
+**Fig. 8.22 Removal of intraocular contents in evisceration**
 
 For panophthalmitis, Frill evisceration is preferred over simple evisceration. In it, only about 3 mm frill of the sclera is left around the optic nerve.
 
@@ -90,7 +84,9 @@ Initial steps up to separation of the conjunctiva and Tenon's
 
 Removal of cornea. A cut at the limbus is made with a razor blade fragment or with a No. 11 scalpel blade and then the cornea is excised with corneoscleral scissors.
 
-Removal of intraocular contents. The uveal tissue is separated from the sclera with the help of an evisceration spatula and the contents are scooped out using the evisceration curette. Separation of extraocular muscles is done as for enucleation.
+Removal of intraocular contents. The uveal tissue is separated from the sclera with the help of an evisceration spatula and the contents are scooped out using the evisceration curette. Separation of extraocular muscles is done as for enucleation. Removal of sclera. Using curved scissors the sclera is excised leaving behind only a 3 mm frill around the optic nerve.
+
+Closure of Tenon's capsule and conjunctiva and other final steps are similar to enucleation (See page 301).
 
 ## DEGENERATIVE CONDITIONS OF UVEAL TRACT
 
@@ -99,8 +95,6 @@ Removal of intraocular contents. The uveal tissue is separated from the sclera w
 1. Simple iris atrophy. It is characterised by depigmentation with thinning of iris stroma. Small patches of depigmentation are usually seen near the pupillary margin. Differential diagnosis of patch of simple iris atrophy may be senile atrophy, post-inflammatory, glaucomatous or neurogenic due to lesions of the ciliary ganglion.
 
 2. Essential iris atrophy. It is a rare idiopathic condition characterised by unilateral progressive atrophy of the iris. The condition typically affects young females 5 times more than the males. Initially there occurs displacement of pupil away from the atrophic zone. Slowly the iris tissue melts away at many places resulting in pseudopolycoria. In advanced cases, intractable glaucoma supervenes due to formation of dense anterior peripheral synechiae.
-
-Evisceration
 
 3. Iridoschisis. It is a rare bilateral atrophy occurring as a senile degeneration in patients over 65 years of age. It may also occur as a later effect of iris trauma. It is characterised by formation of a cleft between the anterior and posterior stroma of the iris.
 
@@ -134,7 +128,7 @@ I. Tumours of choroid
 
 II. Tumours of ciliary body
 
-III. Tumours of iris b. Malignant:
+III. Tumours of iris
 
 ## TUMOURS OF CHOROID
 
@@ -148,9 +142,9 @@ Once diagnosed, it should be followed regularly, since it may undergo malignant 
 
 - Increasing pigmentation or height of the naevus.
 
-Appearance of orange patches of lipofuscin over the surface, and
+Appearance of orange patches of lipofuscin over the surface,
 
-- 
+- and
 
 - Appearance of serous detachment in the area of a naevus.
 
@@ -170,11 +164,11 @@ It occurs in two forms:
 
 1. Localised choroidal haemangioma. It present as a raised, dome-shaped, salmon pink swelling usually situated at the posterior pole of the eye. Overlying retina may show serous detachment, cystoid degeneration and pigment epithelial mottling. Fluorescein angiography is usually
 
+2. Diffuse choroidal haemangioma. It is seen in association with Sturge-Weber syndrome and causes diffuse deep red discoloration of the fundus (Tomato ketchup fundus)
+
 Complications. Choroidal hemangioma may cause:
 
 - Secondary glaucoma (raised intraocular pressure)
-
-2. Diffuse choroidal haemangioma. It is seen in association with Sturge-Weber syndrome and causes diffuse deep red discoloration of the fundus (Tomato ketchup fundus)
 
 - Exudative retinal detachment
 
@@ -186,8 +180,6 @@ Investigations for choroidal hemangioma include:
 
 Treatment consists of laser photocoagulation.
 
-## (ICG)
-
 ## MELANOCYTOMA
 
 It is a rare tumour which presents as a jet black lesion around the optic disc.
@@ -198,8 +190,6 @@ It is a very rare benign tumour which presents as elevated, yellowish-orange les
 
 Labels in a figure: a. Benign:
 
-Labels in a figure: b. Malignant:
-
 Labels in a figure: 1. Naevus
 
 Labels in a figure: 2. Haemangioma
@@ -209,6 +199,8 @@ Labels in a figure: 3. Melanocytoma
 Labels in a figure: 4. Choroidal osteoma
 
 Labels in a figure: 1. Melanoma
+
+Labels in a figure: b. Malignant:
 
 Labels in a figure: a. Benign: 1. Hyperplasia
 
@@ -228,7 +220,11 @@ Labels in a figure: Juvenile xanthogranuloma
 
 Labels in a figure: 1. Melanoma
 
+Labels in a figure: b. Malignant:
+
 Labels in a figure: diagnostic.
+
+Labels in a figure: (ICG)
 
 [p. 171]
 
@@ -256,8 +252,6 @@ Gross pathology. The tumour may arise from a pre-existing naevus or denovo from 
 
 For the purpose of description only the clinical features can be divided into four stages (not always occur in chronological order).
 
-dome-shaped mass and is characterised by a large exudative retinal detachment (Fig. 8.24). At the central summit, the retina is in contact with the tumour. Ribbon-like wide vessels are seen coursing over the tumour surface in the area.
-
 1. Quiescent stage. Symptoms during this stage, depend upon the location and size of tumour:
 
 - Small tumour located in the periphery may not produce any symptom,
@@ -272,15 +266,19 @@ Signs. Fundus examination during quiescent stage may reveal following signs:
 
 - A large tumour which penetrates through the Bruch's membrane and grows in the subretinal space as a
 
+![FIGURE 8.23](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p171_fig8-23.jpg)
+
 **Fig. 8.23 Fundus photograph showing choroidal melanoma as raised pigmented subretinal mass**
+
+dome-shaped mass and is characterised by a large exudative retinal detachment (Fig. 8.24). At the central summit, the retina is in contact with the tumour. Ribbon-like wide vessels are seen coursing over the tumour surface in the area.
+
+![FIGURE 8.24](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p171_fig8-24.jpg)
 
 **Fig. 8.24 Malignant melanoma of the choroid causing exudative retinal detachment: A, Diagrammatic depiction in cut section; B, Fundus photograph**
 
-Labels in the figure: Home A; ges yd bewollo; A; B.
+Labels in the figure: A; B; ges yd bewollo; Home A.
 
 [p. 172]
-
-172 SECTION III+Diseases of Eye and Ocular Adnexa
 
 Other associated features which can be seen occasionally include subretinal or intraretinal haemorrhage, choroidal folds and vitreous haemorrhage. As the tumour grows, the exudative retinal detachment deepens and gradually the tumour fills the whole eye.
 
@@ -312,7 +310,13 @@ Differential diagnosis
 
 1. During quiescent stage differential diagnosis may be considered as below:
 
-i. A small tumour without an overlying exudative retinal detachment should be differentiated from a naevus, ii. A tumour with overlying exudative retinal detachment and other causes of exudative detachment especially choroidal haemangioma and secondary deposits.
+i. A small tumour without an overlying exudative retinal detachment should be differentiated from a naevus, melanocytoma and hyperplasia of the pigment epithelium.
+
+ii. A tumour with overlying exudative retinal detachment should be differentiated from simple retinal detachment
+
+![FIGURE 8.25](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p172_fig8-25.jpg)
+
+**Fig. 8.25 Extensive malignant melanoma of the choroid involving orbit**
 
 2. During glaucomatous stage differentiation is to be made from other causes of acute glaucoma.
 
@@ -326,13 +330,11 @@ Investigations
 
 4. Fundus indocyanine green angiography (ICG) is more useful than fluorescein angiography, in differentiating early flat melanoma from choroid naevus, by detecting presence of prominent blood vessels in the tumour (seen in melanoma).
 
-5. Radioactive tracer. It is based on the fact that the neoplastic tissue has an increased rate of phosphate (32p) uptake. 6
+5. Radioactive tracer. It is based on the fact that the neoplastic tissue has an increased rate of phosphate (32p) uptake. MRI. Choroidal melanomas are hyperintense in T1- 6
 
 . weighted a
 
-MRI. Choroidal melanomas are hyperintense in T1-
-
-Treatment
+### Treatment
 
 Treatment of choroidal melanoma is planned based on following factors:
 
@@ -350,11 +352,11 @@ I. Observation. When the diagnosis is doubtful, observation is indicated especia
 
 II. Conservative treatment to salvage the eyeball should be instituted when there is no doubt of diagnosis and the
 
-**Fig. 8.25 Extensive malignant melanoma of the choroid involving orbit**
+![FIGURE 8.26](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p172_fig8-26.jpg)
 
 **Fig. 8.26 B-scan of a patient with choroidal melanoma showing dome-shaped tumour**
 
-Labels in the figure: melanocytoma and hyperplasia of the pigment epithelium.; should be differentiated from simple retinal detachment; n; d; hypointense; in; n; T; 2 -; weighted images; ..
+Labels in the figure: and other causes of exudative detachment especially; choroidal haemangioma and secondary deposits.; hypointense; weighted images; T; n; in; d; 2 -; n; ..
 
 [p. 173]
 

@@ -44,6 +44,12 @@ focus.
 
 of lens.
 
+Labels in a figure: prescribed in bilateral cases. At a later stage, secondary IOL
+
+Labels in a figure: implantation may be considered.
+
+Labels in a figure: aphakia.
+
 Labels in a figure: • Visual status and refraction of the patient will vary depending
 
 Labels in a figure: Related Questions
@@ -90,8 +96,6 @@ Labels in a figure: 1. Spectacles
 
 Labels in a figure: Advantages: It is cheap, easy and safe method of correcting
 
-Labels in a figure: aphakia.
-
 Labels in a figure: Disadvantages: (i) Image is magnified by 30 per cent, so not
 
 Labels in a figure: useful in unilateral aphakia (produces diplopia), (ii) problems
@@ -133,8 +137,6 @@ Labels in a figure: lenses offer over the spectacles. In addition, the disadvant
 Labels in a figure: of contact lenses are also taken care of.
 
 [p. 544]
-
-544 SECTION VI+Practical Ophthalmology
 
 Disadvantage: It requires more skilled surgeons and costly equipment.
 
@@ -184,9 +186,9 @@ Power of an IOL in air is much more (about +60D) than that in the aqueous humour
 
 What is the difference in the power of an anterior chamber IOL versus posterior chamber IOL?
 
-Surgical management of cataract
-
 Equivalent power of an anterior chamber IOL is less (say about +18D) than that of posterior chamber IOL (+20D).
+
+Surgical management of cataract
 
 For questions related to surgical management of a cataract patient, See pages 610-612.
 
@@ -248,6 +250,8 @@ Acute primary angle-closure. Signs areas follows:
 
 - IOP is markedly elevated, usually between 40 and 70 mm of Hg.
 
+## A CASE OF PHACOMORPHIC GLAUCOMA
+
 - Optic disc is oedematous and hyperaemic.
 
 - Fellow eye shows shallow anterior chamber and a narrow angle.
@@ -260,7 +264,7 @@ Acute primary angle-closure. Signs areas follows:
 
 - Visual field defects appear which are similar to those in
 
-## POAG.
+POAG.
 
 - Optic disc may show glaucomatous cupping.
 
@@ -278,6 +282,12 @@ Palpebral aperture is slightly narrow.
 
 In long-standing cases, few prominent and enlarged vessels are seen in the form of 'caput medusae!
 
+).
+
+.
+
+## A CASE OF PHACOLYTIC GLAUCOMA
+
 - Cornea in early cases is clear but insensitive. Slowly it becomes hazy and may develop epithelial bullae (bullous keratopathy) or filaments (filamentary keratitis).
 
 - Anterior chamber is very shallow.
@@ -292,7 +302,9 @@ Optic disc shows glaucomatous optic atrophy.
 
 ## A CASE OF PRIMARY OPEN-ANGLE GLAUCOMA
 
-### Case Description
+Case Description
+
+## RELATED QUESTIONS
 
 An early case of primary open-angle glaucoma (POAG) is usually not given in undergraduate examinations. However, an advanced or a case of POAG which has been operated for trabeculectomy may be kept as short or long case.
 
@@ -309,16 +321,6 @@ Presenting symptoms. The disease is insidious and usually asymptomatic. Mild sym
 - In late stages patient may complain of delayed dark adaptation.
 
 Ocular examination. Anterior segment is usually normal. In advanced cases, the pupils are sluggishly reacting. Fixed and
-
-## A CASE OF PHACOMORPHIC GLAUCOMA
-
-).
-
-.
-
-## A CASE OF PHACOLYTIC GLAUCOMA
-
-## RELATED QUESTIONS
 
 Labels in a figure: dilated pupils are seen in absolute glaucoma. Diagnosis is
 
@@ -386,6 +388,8 @@ Labels in a figure: chamber is about 0.25 mL and in posterior chamber is
 
 Labels in a figure: 0.06 mL.
 
+Labels in a figure: ⚫ Diffusion
+
 Labels in a figure: What is the normal rate of aqueous production?
 
 Labels in a figure: .2.3 µL/minute.
@@ -398,8 +402,6 @@ Labels in a figure: Name the mechanisms concerned with aqueous
 
 Labels in a figure: production.
 
-Labels in a figure: ⚫ Diffusion
-
 Labels in a figure: Ultrafiltration
 
 Labels in a figure: .Active secretion.
@@ -408,21 +410,13 @@ Labels in a figure: Define glaucoma.
 
 Labels in a figure: Glaucoma is not a single disease but a group of disorders
 
-Labels in a figure: in which intraocular pressure is sufficiently raised (above
-
-[p. 546]
-
-546 SECTION VI+Practical Ophthalmology the tolerance limit of the affected eye) to impair normal functioning of the optic nerve.
+Labels in a figure: in which intraocular pressure is sufficiently raised (above [p. 546] the tolerance limit of the affected eye) to impair normal functioning of the optic nerve.
 
 How do you classify glaucoma?
 
 I. Congenital/developmental
 
 II. Primary glaucomas
-
-2. Primary angle-closure glaucoma (PACG)
-
-3. Primary mixed mechanism glaucoma.
 
 III. Secondary glaucomas.
 
@@ -484,6 +478,10 @@ Name the provocative tests used in primary angle- closure suspect (PACS) and pri
 
 Enumerate the sequelae of an attack of acute primary angle closure (Acute PAC).
 
+- Sectoral iris atrophy
+
+- Spiralling of iris fibres
+
 - Iris hole (pseudopolycoria)
 
 - Large irregular pupil
@@ -498,23 +496,7 @@ How will you treat a case of acute primary angle-closure?
 
 I. Immediate medical treatment to control pain and lower the intraocular pressure
 
-1. Injectable analgesic to relieve the severe pain
-
-2. Acetazolamide 500 mg stat and then 250 mg qid orally.
-
-3. Hyperosmotic agents, e.g. glycerol 1 to 2 g per kg body
-
-4. Pilocarpine eye drops 2 to 4% every 15 minutes for one
-
-5. Timolol maleate eye drops 0.5% bd.
-
-6. Topical steroid 3 to 4 times a day to control the
-
 II. Surgical treatment
-
-1. Peripheral iridectomy/laser iridotomy is sufficient when
-
-2. Filtration surgery (e.g. trabeculectomy) is performed
 
 Name the structures forming angle of the anterior chamber.
 
@@ -562,10 +544,6 @@ High-angle closure risk.
 
 Grade 0 (Closed angle)
 
-- Sectoral iris atrophy
-
-- Spiralling of iris fibres
-
 - Angle width is 0°
 
 None of the angle structures are seen (iridocorneal contact)
@@ -582,19 +560,39 @@ Labels in a figure: anomalies.
 
 Labels in a figure: 1. Primary open-angle glaucoma (POAG)
 
+Labels in a figure: 2. Primary angle-closure glaucoma (PACG)
+
+Labels in a figure: 3. Primary mixed mechanism glaucoma.
+
 Labels in a figure: Acute primary angle-closure
+
+Labels in a figure: 1. Injectable analgesic to relieve the severe pain
+
+Labels in a figure: 2. Acetazolamide 500 mg stat and then 250 mg qid orally.
+
+Labels in a figure: 3. Hyperosmotic agents, e.g. glycerol 1 to 2 g per kg body
 
 Labels in a figure: weight orally in lemon juice and/or mannitol 1 to 2 g per
 
 Labels in a figure: kg body weight (20% solution) IV over 30 minutes.
 
+Labels in a figure: 4. Pilocarpine eye drops 2 to 4% every 15 minutes for one
+
 Labels in a figure: hour and then qid.
 
+Labels in a figure: 5. Timolol maleate eye drops 0.5% bd.
+
+Labels in a figure: 6. Topical steroid 3 to 4 times a day to control the
+
 Labels in a figure: inflammation.
+
+Labels in a figure: 1. Peripheral iridectomy/laser iridotomy is sufficient when
 
 Labels in a figure: peripheral anterior synechiae (PAS) are formed in less
 
 Labels in a figure: than 50% of the angle.
+
+Labels in a figure: 2. Filtration surgery (e.g. trabeculectomy) is performed
 
 Labels in a figure: when PAS are formed in more than 50% of the angle.
 
@@ -620,6 +618,12 @@ What is the incidence of primary developmental glaucoma?
 
 - Male to female ratio is 3:1.
 
+What is the pathogenesis of developmental glaucoma?
+
+Failure in the absorption of mesodermal tissue resulting in failure of development of the angle structures.
+
+What are gonioscopic findings of developmental glaucoma?
+
 Barkan's membrane may be present
 
 Thickening of trabecular meshwork
@@ -630,37 +634,27 @@ Thickening of trabecular meshwork
 
 .
 
+What is buphthalmos?
+
+This term is used when eyeball enlarges (corneal diameter becomes more than 13 mm) in children developing congenital glaucoma at an early age (before the age of 3 years).
+
 What is the treatment of primary congenital glaucoma?
 
 - Goniotomy
 
-2. Axenfeld's anomaly
+Trabeculotomy
 
-3. Rieger's syndrome
+What are the causes of secondary congenital glaucoma?
+
+I. Glaucoma associated with mesodermal dysgenesis of the
+
+II. Glaucoma associated with aniridia (50%).
 
 III. Glaucoma associated with ectopia lentis syndrome
 
-1. Marfan's syndrome
-
-3. Homocystinuria.
-
 IV. Glaucoma associated with phacomatoses:
 
-1. Sturge-Weber syndrome (50% cases)
-
-2. Von Recklinghausen's neurofibromatosis (25% cases).
-
 V. Miscellaneous conditions
-
-1. Lowe's syndrome (50% cases)
-
-2. Naevus of Ota
-
-3. Nanophthalmos
-
-4. Congenital microcornea (60%)
-
-5. Congenital rubella syndrome (10% cases).
 
 What is the incidence of primary open-angle glaucoma?
 
@@ -670,34 +664,6 @@ It affects 1 in 100 population (of either sex) above the age of 40 years.
 
 What are the features of glaucomatous cupping of the disc?
 
-of more than 0.2 is suspicious.
-
-margin.
-
-What is the pathogenesis of developmental glaucoma?
-
-Failure in the absorption of mesodermal tissue resulting in failure of development of the angle structures.
-
-What are gonioscopic findings of developmental glaucoma?
-
-This term is used when eyeball enlarges (corneal diameter becomes more than 13 mm) in children developing congenital glaucoma at an early age (before the age of 3 years).
-
-What is buphthalmos?
-
-I. Glaucoma associated with mesodermal dysgenesis of the anterior ocular segment, e.g.:
-
-1. Posterior embryotoxon
-
-4. Peter's anomaly.
-
-II. Glaucoma associated with aniridia (50%).
-
-2. Weill-Marchesani's syndrome
-
-What are the causes of secondary congenital glaucoma?
-
-Trabeculotomy extending above and below the blind spot up to between 10° and 20° of fixation point)
-
 These include (See Figs. 10.10 and 10.11) the following:
 
 1. Medical treatment: It is still the initial therapy. Topical
@@ -706,7 +672,41 @@ These include (See Figs. 10.10 and 10.11) the following:
 
 Labels in a figure: congenital/
 
+Labels in a figure: ).
+
+Labels in a figure: anterior ocular segment, e.g.:
+
+Labels in a figure: 1. Posterior embryotoxon
+
+Labels in a figure: 2. Axenfeld's anomaly
+
+Labels in a figure: 3. Rieger's syndrome
+
+Labels in a figure: 4. Peter's anomaly.
+
+Labels in a figure: 1. Marfan's syndrome
+
+Labels in a figure: 2. Weill-Marchesani's syndrome
+
+Labels in a figure: 3. Homocystinuria.
+
+Labels in a figure: 1. Sturge-Weber syndrome (50% cases)
+
+Labels in a figure: 2. Von Recklinghausen's neurofibromatosis (25% cases).
+
+Labels in a figure: 1. Lowe's syndrome (50% cases)
+
+Labels in a figure: 2. Naevus of Ota
+
+Labels in a figure: 3. Nanophthalmos
+
+Labels in a figure: 4. Congenital microcornea (60%)
+
+Labels in a figure: 5. Congenital rubella syndrome (10% cases).
+
 Labels in a figure: 1. Cup/disc ratio is increased (normal 0.3 to 0.4), asymmetry
+
+Labels in a figure: of more than 0.2 is suspicious.
 
 Labels in a figure: 2. Notching of the rim.
 
@@ -715,6 +715,8 @@ Labels in a figure: 3. Nasal shift of the vessels at disc.
 Labels in a figure: 4. Pallor area on the disc.
 
 Labels in a figure: 5. Presence of splinter haemorrhages on or near the disc
+
+Labels in a figure: margin.
 
 Labels in a figure: Name the predisposing factors for POAG.
 
@@ -750,8 +752,6 @@ Labels in a figure: with or without visual field changes is associated with an I
 
 Labels in a figure: constantly below 21 mm of Hg.
 
-Labels in a figure: ).
-
 Labels in a figure: What are the other ocular associations of POAG?
 
 Labels in a figure: 1. High myopia
@@ -769,6 +769,10 @@ Labels in a figure: What are glaucomatous field defects?
 Labels in a figure: 1. Baring of the blind spot
 
 Labels in a figure: 2. Paracentral scotoma in Bjerrum's area (an arcuate area
+
+Labels in a figure: extending above and below the blind spot up to between
+
+Labels in a figure: 10° and 20° of fixation point)
 
 Labels in a figure: 3. Seidel scotoma
 
@@ -824,7 +828,7 @@ In secondary glaucomas, intraocular pressure is raised due to some other primary
 
 10. Glaucoma associated with intraocular tumours
 
-11. Glaucomas associated with iridocorneal endothelial
+11. Glaucomas associated with iridocorneal endothelial (ICE) syndromes
 
 12. Ciliary block glaucoma (malignant glaucoma).
 
@@ -832,11 +836,9 @@ What are lens-induced glaucomas?
 
 1. Phacomorphic glaucoma: Here in IOP is raised due to secondary angle closure and/or pupil block by:
 
-i. Intumescent (swollen) cataractous lens (See Fig. 10.21) ii. Anterior subluxated lens iii. Spherophakia.
-
 2. Phacolytic glaucoma: Here in IOP is raised due to clogging of trabecular meshwork by the macrophages laden with the leaked lens proteins, usually in hypermature cataract.
 
-3. Lens particle glaucoma: It occurs due to trabeculae by the lens particles following rupture of the lens or after ECCE.
+3. Lens particle glaucoma: It occurs due to
 
 4. Phacoanaphylactic glaucoma: Sensitization of eye or its fellow to lens proteins. Inflammatory material clogs trabecular meshwork.
 
@@ -852,13 +854,13 @@ What is differential diagnosis of acute congestive glaucoma?
 
 - Acute conjunctivitis
 
+- Acute iridocyclitis
+
 - Secondary acute congestive glaucomas
 
 - Phacomorphic glaucoma
 
 - Phacolytic glaucoma
-
-Glaucomatocyclitic crisis.
 
 What is postinflammatory glaucoma?
 
@@ -897,5 +899,7 @@ Enumerate the causes of glaucoma in aphakia.
 - Steroid-induced glaucoma
 
 Epithelial in growth
+
+- 
 
 - Aphakic malignant glaucoma.

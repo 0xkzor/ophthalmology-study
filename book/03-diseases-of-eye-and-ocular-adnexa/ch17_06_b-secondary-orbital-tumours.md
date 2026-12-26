@@ -4,7 +4,7 @@
 
 These may arise from the following structures:
 
-1. Tumours of eyeball: Retinoblastoma (See Fig. 12.36 and
+1. Tumours of eyeball: Retinoblastoma (See Fig. 12.36 and 12.37) and malignant melanoma (See Fig. 8.24).
 
 2. Tumours of the eyelids: Squamous cell carcinoma and basal cell carcinoma.
 
@@ -20,7 +20,7 @@ These involve the orbit by haematogenous spread from a distant primary focus and
 
 I. Metastatic tumours in children
 
-1. Neuroblastoma-from adrenals and sympathetic chain (most common).
+1. Neuroblastoma-from adrenals and sympathetic chain
 
 2. Nephroblastoma-from kidneys.
 
@@ -32,7 +32,9 @@ I. Metastatic tumours in children
 
 II. Metastatic tumours in adults
 
-1. Carcinoma-from lungs (most common in males), breast (most common in females), prostate, thyroid and rectum.
+1. Carcinoma-from lungs (most common in males), breast
+
+(most common in females), prostate, thyroid and rectum.
 
 2. Malignant melanoma-from skin.
 
@@ -50,7 +52,7 @@ Secondary tumour Retinoblastoma Squamous cell carcinoma Metastatic tumour Neurob
 
 Blow-out fractures are isolated comminuted fractures which occur when the orbital walls are pressed indirectly. These mainly involve orbital floor and medial wall.
 
-### Etiology
+Etiology
 
 Blow-out orbital fractures generally result from trauma to the orbit by a relatively large, often rounded object, such as tennis ball, cricket ball, human fist (Fig. 17.19) or part of an automobile. The force of the blow causes a backward displacement of the eyeball and an increase in the intraorbital pressure; with a resultant fracture at the weakest point of the orbital wall. Usually, this point is the orbital floor, but this may be the medial wall also.
 
@@ -58,9 +60,11 @@ Classification
 
 1. Pure blow-out fractures: These are not associated with involvement of the orbital rim.
 
+![FIGURE 17.19](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p416_fig17-19.jpg)
+
 **Fig. 17.19 Mechanism of blow-out fracture of the orbital floor**
 
-Labels in the figure: 12.37) and malignant melanoma (See Fig. 8.24).; Children; Dermoid cyst; Rhabdomyo-; Adult; Cavernous haemangioma; Lymphoma; sarcoma; and carcinoma lungs (males); 01; b; 5.; si; re; C; be; 1.; 6.; as; 3.; &; It; m; CX; al; 72; 2.; di; bl.
+Labels in the figure: Usually unilateral, but bilateral involvement may occur in; 25% cases.; C; 1.; 01; (most common).; 2.; 3.; re; si; 5.; be; Children; Adult; 6.; Dermoid cyst; Cavernous haemangioma; as; Lymphoma; Rhabdomyo-; al; sarcoma; m; and carcinoma lungs (males); It; di; bl; CX; &; 72; b.
 
 [p. 417]
 
@@ -86,8 +90,6 @@ Clinical features
 
 - Enlargement of the orbital cavity from displacement of fragments.
 
-**Fig. 17.21 Plain X-ray orbit (AP view) showing herniated orbital contents (arrow) with blow-out fracture of the orbital floor**
-
 7. Diplopia also becomes evident after the decrease in oedema. It typically occurs in both up and down gaze (double diplopia) due to entrapment of soft tissue structures in the area of the blowout fracture. The presence of muscle restriction can be confirmed by a positive 'forced duction test.
 
 8. Severe ocular damage, associated with blow-out fracture, is rare. This is because a 'blow-out fracture' is nature's way of protecting the globe from injury. Nevertheless, the eye should be carefully examined to exclude the possibility of intraocular damage.
@@ -95,6 +97,18 @@ Clinical features
 Orbital imaging
 
 1. Plain X-rays. The most useful projection for detecting an orbital floor fracture is a nose-chin (Water's) view. The common Roentgen findings are: fragmentation and irregularity of the orbital floor; depression of bony fragments
+
+![FIGURE 17.20](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p417_fig17-20.jpg)
+
+**Fig. 17.20 Enophthalmos and mechanical ptosis in a patient with blow-out fracture of orbit**
+
+Labels in the figure: herniation of contents into maxillary antrum (hanging drop.
+
+![FIGURE 17.21](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p417_fig17-21.jpg)
+
+**Fig. 17.21 Plain X-ray orbit (AP view) showing herniated orbital contents (arrow) with blow-out fracture of the orbital floor**
+
+![FIGURE 17.22](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p417_fig17-22.jpg)
 
 **Fig. 17.22 CT scan coronal section of orbit showing fracture floor with herniation of orbital contents and 'hanging drop' opacity of the superior maxillary antrum from orbital contents herniating through the floor (Fig. 17.21). 2. Computerised tomography scanning and magnetic resonance imaging (MRI). These are of greater value for detailed visualisation of soft tissues. Coronal sections (Fig. 17.22) are**
 
@@ -112,17 +126,13 @@ I. General measures and medical treatment
 
 4. Cold compresses, immediately following trauma may decrease swelling by causing vasoconstriction.
 
-**Fig. 17.20 Enophthalmos and mechanical ptosis in a patient with blow-out fracture of orbit**
-
-Labels in the figure: herniation of contents into maxillary antrum (hanging drop.
-
 ### II. Surgical management
 
 Surgical repair to restore continuity of the orbital floor may be made with or without implants. It may not be required in [p. 418] many cases. The optimal time for surgery when indicated, is after 10-14 days of injury.
 
 Indications of surgical intervention include:
 
-1. Diplopia not resolving significantly in the early days after
+1. Diplopia not resolving significantly in the early days after trauma.
 
 2. A fracture with a large herniation of tissues into the antrum.
 
@@ -130,7 +140,7 @@ Indications of surgical intervention include:
 
 4. Enophthalmos greater than 3 mm.
 
-Any of these factors, alone or combinedly could indicate that early orbital repair is necessary.
+that early orbital repair is necessary.
 
 ## ORBITAL SURGERY
 
@@ -166,9 +176,17 @@ iv. Lateral approach is performed through a lateral canthotomy incision (Fig. 17
 
 2. Lateral orbitotomy. In this approach, lateral half of the supraorbital margin with the quadrilateral piece of bone forming the lateral orbital wall is temporarily removed. This approach provides an adequate exposure to the orbital contents and is particularly valuable for the retrobulbar lesions.
 
-**Fig. 17.23 Incision site for: Anterior orbitotomy. (A. Superior approach, upper eyelid crease incision; B. Inferior approach, subciliary incision; C. Medial, i.e. frontoethmoidal approach; D. Lateral approach by lateral canthotomy and Lateral orbitotomy; E. S-shaped brow skin incision; F. Upper eyelid crease incision; G. Lateral canthotomy incision)**
+![FIGURE 17.23](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p418_fig17-23.jpg)
 
-Labels in the figure: trauma.; E; G; B.
+**Fig. 17.23 Incision site for: Anterior orbitotomy. (A. Superior approach,**
+
+Labels in the figure: Any of these factors, alone or combinedly could indicate; G; E; B.
+
+upper eyelid crease incision; B. Inferior approach, subciliary incision;
+
+C. Medial, i.e. frontoethmoidal approach; D. Lateral approach by lateral canthotomy and Lateral orbitotomy; E. S-shaped brow skin incision;
+
+F. Upper eyelid crease incision; G. Lateral canthotomy incision)
 
 The classical technique of lateral orbitotomy using S-shaped brow skin incision (Fig. 17.23E) is called Kronlein's operation. This incision allows good exposure but leaves noticeable scar. Therefore, presently the preferred incisions are:
 
@@ -184,13 +202,13 @@ The classical technique of lateral orbitotomy using S-shaped brow skin incision 
 
 It is a mutilating surgery in which all the contents of the orbits along with the periorbita are removed through an incision made along the orbital margins (Fig. 17.24). Exenteration is indicated for malignant tumours arising from the orbital structures or spreading from the eyeball or for fulminant infections such as orbital mucormycosis. Nowadays, debulking of the orbit is preferred over exenteration.
 
+![FIGURE 17.24](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p418_fig17-24.jpg)
+
 **Fig. 17.24 Exenteration of the orbit: A, Skin incision; B, Periosteal reflection; C, Amputation of the orbital contents**
 
-Labels in the figure: B; C; A.
+Labels in the figure: B; A; C.
 
 [p. 419]
-
-Review Questions
 
 Short Answer Questions
 
@@ -205,3 +223,5 @@ Short Answer Questions
 5. Describe etiology, clinical features, and management of cavernous sinus thrombosis.
 
 6. Describe etiology, clinical features, and management of thyroid eye disease.
+
+Labels in a figure: Review Questions

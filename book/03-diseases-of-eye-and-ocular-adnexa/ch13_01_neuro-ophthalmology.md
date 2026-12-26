@@ -4,8 +4,6 @@
 
 [p. 302]
 
-13 Neuro-ophthalmology
-
 ## CHAPTER
 
 ## CHAPTER OUTLINE
@@ -44,6 +42,8 @@ Lesions of visual pathway
 
 ## SYMPTOMATIC DISTURBANCES OF THE VISION
 
+Subject Competencies: The student should be able to
+
 - Colour blindness
 
 - Amaurosis
@@ -56,19 +56,9 @@ Lesions of visual pathway
 
 - Hysterical blindness
 
-Disorders of higher visual functions
-
 ## OCULAR MANIFESTATIONS OF DISEASES OF CENTRAL NERVOUS SYSTEM
 
-Intracranial infections
-
-Intracranial aneurysms
-
-Intracranial haemorrhages
-
 - Intracranial space-occupying lesions (ICSOLS)
-
-Demyelinating diseases
 
 - Ocular signs in head injury
 
@@ -79,8 +69,6 @@ Demyelinating diseases
 - Evaluation
 
 ### Migraine
-
-Subject Competencies: The student should be able to
 
 PY10.18 Describe and discuss the physiological basis of lesion in visual pathway. OP8.5: Describe and discuss the correlative anatomy, etiology, clinical manifestations, diagnostic tests, imaging and management of diseases
 
@@ -104,19 +92,33 @@ Second order neurons. Ganglion cells form the second order neurons. Their axons 
 
 Third order neurons are present in lateral geniculate body. Their axons form the optic radiations and transmit the sensation received from ganglion cells to the neurons of visual (occipital) cortex.
 
+Labels in a figure: 13 Neuro-ophthalmology
+
 Labels in a figure: Pathway of visual sensations versus somatic sensations
 
 Labels in a figure: Night blindness (Nyctalopia)
 
 Labels in a figure: Day blindness (Hemeralopia)
 
+Labels in a figure: Disorders of higher visual functions
+
+Labels in a figure: Intracranial infections
+
+Labels in a figure: Intracranial aneurysms
+
+Labels in a figure: Intracranial haemorrhages
+
+Labels in a figure: Demyelinating diseases
+
 Labels in a figure: of the optic nerve and visual pathway.
 
 [p. 303]
 
+![FIGURE 13.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p303_fig13-1.jpg)
+
 **Fig. 13.1 Pathway of visual sensations (B) versus somatic sensations (A)**
 
-Labels in the figure: Cortex; Cortex; Thalamus; Lateral; geniculate body; Nucleus gracilis; Retinal; Optic nerve; Optic chiasma; Optic tract; Cone; Chiasma; Posterior root; ganglion; geniculate body; Lateral; Optic radiation; Ganglion; cell; Sensory; end organ; B; Visual cortex; 11.
+Labels in the figure: Cortex; Cortex; III; Thalamus; Lateral; geniculate body; Cone; Nucleus gracilis; Chiasma; 11; Posterior root; ganglion; Ganglion; cell; Sensory; end organ; B; Retinal; Optic nerve; Optic chiasma; Optic tract; Lateral; geniculate body; Optic radiation; Visual cortex.
 
 **Table 13.1: Somatic vs visual sensations**
 
@@ -159,19 +161,23 @@ Applied anatomy of retina (See page 254, Figs 12.1 and 12.2) Optic nerve
 
 Each optic nerve (second cranial nerve) starts from the optic disc and extends up to optic chiasma, where the two nerves meet. It is the backward continuation of the nerve fibre layer of the retina, which consists of the axons originating from the ganglion cells (second order neuron). It also contains the afferent fibres of the pupillary light reflex.
 
+![FIGURE 13.2](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p303_fig13-2.jpg)
+
 **Fig. 13.2 Components of the visual pathway**
 
-- Covered by meningeal sheaths like other parts of CNS.
+![FIGURE 13.3](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p303_fig13-3.jpg)
 
 **Fig. 13.3 Anatomical parts of optic nerve**
 
-Labels in the figure: Medial rectus muscle; Extraconal space; (length, 25-30 mm); Intraconal space; Lateral rectus muscle; Intraorbital; Intracranial (length,; Optic nerve; Optic; chiasma; Intracanalicular; (length, 4-10 mm); 3-16 usually 10 mm).
+Labels in the figure: Medial rectus muscle; Extraconal space; Intraconal space; Lateral rectus muscle; Intraorbital; (length, 25-30 mm); Optic nerve; Intracanalicular; (length, 4-10 mm); Intracranial (length,; 3-16 usually 10 mm); Optic; chiasma.
 
 Morphologically and embryologically, the optic nerve is comparable to a sensory tract:
 
 - Not covered by neurilemma unlike peripheral nerves. So, it does not regenerate when cut.
 
 - Fibres of optic nerve, numbering about a million, are very fine (2-10 μm in diameter as compared to 20 μm of sensory nerves).
+
+- Covered by meningeal sheaths like other parts of CNS.
 
 Parts of optic nerve. The optic nerve is about 47-50 mm in length, and can be divided into 4 parts (Fig. 13.3):
 
@@ -185,13 +191,7 @@ Intracanalicular (6-9 mm), and
 
 1. Intraocular part starts from the optic disc (See page 254), pierces the sclera (converting it into a sieve-like structure the lamina cribrosa). At the back of eyeball, it becomes continuous with the intraorbital part.
 
-2. Intraorbital part extends from back of the eyeball to the optic foramina. This part is slightly sinuous to give play for
-
-## III
-
-[p. 304]
-
-the eye movements. Posteriorly, near the optic foramina, it is closely surrounded by the annulus of Zinn and the origin of the four rectus muscles. Some fibres of superior rectus muscle are adherent to its sheath here, and accounts for the painful ocular movements seen in retrobulbar neuritis. Anteriorly, the nerve is separated from the ocular muscles by the orbital fat.
+2. Intraorbital part extends from back of the eyeball to the optic foramina. This part is slightly sinuous to give play for [p. 304] the eye movements. Posteriorly, near the optic foramina, it is closely surrounded by the annulus of Zinn and the origin of the four rectus muscles. Some fibres of superior rectus muscle are adherent to its sheath here, and accounts for the painful ocular movements seen in retrobulbar neuritis. Anteriorly, the nerve is separated from the ocular muscles by the orbital fat.
 
 3. Intracanalicular part is closely related to the ophthalmic artery which lies inferolateral to it and crosses obliquely over it, as it enters the orbit, to lie on its medial side. Sphenoid and posterior ethmoidal sinuses lie medial to it and are separated by a thin bony lamina. This relation accounts for retrobulbar neuritis following infection of the sinuses.
 
@@ -203,7 +203,7 @@ Meningeal sheaths. Pia mater, arachnoid and dura covering the brain are continuo
 
 It is a flattened structure measuring 12 mm (horizontally) and 8 mm (anteroposteriorly). It lies directly above the tuberculum and diaphragma sellae and, therefore, presence of visual field defects in a patient with pituitary tumor indicates suprasellar extension.
 
-Fibres originating from the nasal halves of the retina decussate at the chiasma (Fig. 13.2).
+decussate at the chiasma (Fig. 13.2).
 
 ### Optic tracts
 
@@ -219,13 +219,15 @@ Optic radiations (geniculocalcarine pathway) extend from the lateral geniculate 
 
 ### Visual cortex
 
-It is located on the medial aspect of the occipital lobe, above and below the calcarine fissure. It is subdivided into the visuosensory area (striate area 17) that receives the fibres choroidal artery cerebral artery
+It is located on the medial aspect of the occipital lobe, above and below the calcarine fissure. It is subdivided into the visuosensory area (striate area 17) that receives the fibres choroidal artery
 
 Calcarine artery-
 
+![FIGURE 13.4](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p304_fig13-4.jpg)
+
 **Fig. 13.4 Blood supply of posterior visual pathway**
 
-Labels in the figure: Basilar artery; Anterior; Posterior; Internal; carotid artery; Middle cerebral; artery; Deep optic artery; Middle cerebral; artery; Radiation fibres.
+Labels in the figure: Internal; carotid artery; Middle cerebral; artery; Deep optic artery; Basilar artery; Middle cerebral; Anterior; artery; Posterior; cerebral artery; Radiation fibres.
 
 of the radiations, and the surrounding visuopsychic area (peristriate area 18 and parastriate area 19).
 
@@ -245,9 +247,11 @@ Blood supply of the optic nerve head needs special mention (Fig. 13.5):
 
 Retina
 
+![FIGURE 13.5](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p304_fig13-5.jpg)
+
 **Fig. 13.5 Blood supply of the optic nerve**
 
-Labels in the figure: Sclera; -Circle; of Zinn Pial plexus Dura; Optic; foramen; Choroid; Short posterior; ciliary artery; Central; retinal artery; Central; collateral artery.
+Labels in the figure: Fibres originating from the nasal halves of the retina; Sclera; Optic; -Circle; foramen; of Zinn Pial plexus Dura; Choroid; Central; Short posterior; retinal artery; ciliary artery; Central; collateral artery.
 
 [p. 305]
 
@@ -257,19 +261,43 @@ arteries, circle of Zinn, central retinal artery and ophthalmic artery.
 
 Salient features and important causes of lesions of the visual pathway at different levels (Fig. 13.6) are as follows:
 
+## OPTIC NERVE LESIONS
+
 1. Lesions of distal part of optic nerve
 
 Salient features are:
 
+- Marked loss of vision or complete blindness on the affected
+
+Abolition of the direct light reflex on the ipsilateral side and consensual on the contralateral side.
+
+- Near (accommodation) reflex is present.
+
 Common causes of optic nerve lesions are: optic atrophy, traumatic avulsion of the optic nerve, indirect optic neuropathy, ischemic optic neuropathy and acute optic neuritis.
 
+2. Lesions of proximal part of optic nerve.
+
+Salient features of such lesions are:
+
+- Ipsilateral blindness,
+
+. Contralateral superotemporal quadrantanopia, this is because while decussating in the optic chiasma some inferior nasal fibres loop in the proximal part of opposite optic nerve (See 2 and B in Fig. 13.6).
+
 - Abolition of direct light reflex on the affected side and consensual on the contralateral side, and
+
+## RETROCHIASMAL LESIONS
+
+- Near reflex is intact.
 
 ## CHIASMAL LESIONS
 
 Causes of chiasmal lesions
 
-3. Other causes of chiasmal syndrome include metabolic, toxic, traumatic, and inflammatory conditions (lymphoid hypophysitis and sarcoidosis).
+1. Intrinsic causes, i.e. which produce thickening of chiasma
+
+2. Extrinsic causes include compressive lesions such as pituitary
+
+3. Other causes of chiasmal syndrome include metabolic,
 
 Features of chiasmal lesions
 
@@ -289,39 +317,11 @@ Bitemporal hemianopia (Fig. 13.6D) and
 
 Common causes of bitemporal hemianopia are:
 
-Pituitary adenoma,
-
-## OPTIC NERVE LESIONS
-
-- Marked loss of vision or complete blindness on the affected
-
-Abolition of the direct light reflex on the ipsilateral side and consensual on the contralateral side.
-
-- Near (accommodation) reflex is present.
-
-2. Lesions of proximal part of optic nerve.
-
-Salient features of such lesions are:
-
-- Ipsilateral blindness,
-
-. Contralateral superotemporal quadrantanopia, this is because while decussating in the optic chiasma some inferior nasal fibres loop in the proximal part of opposite optic nerve (See 2 and B in Fig. 13.6).
-
-- Near reflex is intact.
-
-1. Intrinsic causes, i.e. which produce thickening of chiasma itself include gliomas, and multiple sclerosis.
-
-2. Extrinsic causes include compressive lesions such as pituitary adenoma (most common cause), craniopharyngiomas, and meningioma.
-
-## RETROCHIASMAL LESIONS
-
-eyes (left homonymous hemianopia due to lesions of right each optic tract contains fibres from the ipsilateral temporal half of retina and contralateral nasal half of retina.
+Pituitary adenoma, eyes (left homonymous hemianopia due to lesions of right each optic tract contains fibres from the ipsilateral temporal half of retina and contralateral nasal half of retina.
 
 reaction.
 
 type of partial optic atrophy characterized by temporal
-
-Labels in a figure: ) with
 
 Labels in a figure: ⚫ Craniopharyngioma,
 
@@ -343,19 +343,9 @@ Labels in a figure: are damaged in the posterior chiasmal lesions.
 
 Labels in a figure: • Visual acuity and colour vision may be preserved as temporal
 
+Labels in a figure: ) with
+
 Labels in a figure: macular fibres are not, damaged.
-
-Labels in a figure: Salient features of lateral chiasmal lesions (location 5 in Fig.
-
-Labels in a figure: 13.6) are:
-
-Labels in a figure: • Binasal hemianopia (Fig. 13.6E) associated with
-
-Labels in a figure: • Binasal hemianopic paralysis of the pupillary reflexes. These
-
-Labels in a figure: •Distension of third ventricle causing pressure on each side
-
-Labels in a figure: of the chiasma and
 
 Labels in a figure: •Homonymous hemianopia on the contralateral side may
 
@@ -365,9 +355,21 @@ Labels in a figure: (See 6 and F in Fig. 13.6).
 
 Labels in a figure: Lateral chiasmal lesions
 
+Labels in a figure: Salient features of lateral chiasmal lesions (location 5 in Fig.
+
+Labels in a figure: 13.6) are:
+
+Labels in a figure: • Binasal hemianopia (Fig. 13.6E) associated with
+
+Labels in a figure: • Binasal hemianopic paralysis of the pupillary reflexes. These
+
 Labels in a figure: usually lead to partial descending optic atrophy.
 
 Labels in a figure: Common causes of such lesions are:
+
+Labels in a figure: •Distension of third ventricle causing pressure on each side
+
+Labels in a figure: of the chiasma and
 
 Labels in a figure: •Atheroma of the carotids or posterior communicating
 
@@ -385,17 +387,29 @@ Labels in a figure: depending upon the site of lesion is the predominant field
 
 Labels in a figure: defect of all retrochiasmal lesions.
 
+Labels in a figure: itself include gliomas, and multiple sclerosis.
+
 Labels in a figure: Lesions of optic tract
+
+Labels in a figure: adenoma (most common cause), craniopharyngiomas, and
 
 Labels in a figure: Causes of optic tract lesions (location 6 and 7 in Fig. 13.6)
 
+Labels in a figure: meningioma.
+
 Labels in a figure: include:
+
+Labels in a figure: toxic, traumatic, and inflammatory conditions (lymphoid
+
+Labels in a figure: hypophysitis and sarcoidosis).
 
 Labels in a figure: Intrinsic lesions include demyelinating diseases and
 
 Labels in a figure: infarction. Such lesions produce optic tract syndrome type II.
 
 Labels in a figure: • Extrinsic, i.e. compressive lesions include pituitary adenomas
+
+Labels in a figure: •
 
 Labels in a figure: (most common cause), craniopharyngioma (common),
 
@@ -421,17 +435,17 @@ Labels in a figure: optic tract). This is explained anatomically by the fact tha
 
 Labels in a figure: Contralateral hemianopic pupillary responses, i.e. Wernicke's
 
-Labels in a figure: •
-
 Labels in a figure: Optic disc changes. Optic tract lesions produce descending
 
 [p. 306]
 
-**Fig. 13.6 Lesions of the visual pathways at the level of: 1. optic nerve; 2. proximal part of optic nerve; 3. anterior chiasma; 4. central chiasma 5. lateral chiasma (both sides); 6. optic tract; 7. geniculate body; 8. part of optic radiations in temporal lobe; 9. part of optic radiations in parietal lobe; 10. optic radiations; 11. visual cortex sparing the macula; 12. visual cortex, only macula; 13. bilateral visual cortex only macula**
+![FIGURE 13.6](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p306_fig13-6.jpg)
 
-Labels in the figure: A (1); B (2); C (3); D (4); E 5); FL (6,7); 5; G (8); H (9); I (10); J (11); 11; 10; K (12); L (13); DO.
+**Fig. 13.6 Lesions of the visual pathways at the level of: 1. optic nerve; 2. proximal part of optic nerve; 3. anterior chiasma; 4. central chiasma**
 
-pallor on the side of lesion and bow-tie atrophy on the contralateral side.
+Labels in the figure: 5; 11; 10; A (1); B (2); C (3); D (4); DO; E 5); FL (6,7); G (8); H (9); I (10); J (11); K (12); L (13).
+
+5. lateral chiasma (both sides); 6. optic tract; 7. geniculate body; 8. part of optic radiations in temporal lobe; 9. part of optic radiations in parietal lobe; 10. optic radiations; 11. visual cortex sparing the macula; 12. visual cortex, only macula; 13. bilateral visual cortex only macula pallor on the side of lesion and bow-tie atrophy on the contralateral side.
 
 - Visual acuity is usually intact in the intrinsic lesions of optic tract.
 
@@ -493,9 +507,9 @@ II. Other manifestations of occipital lobe lesions include:
 
 - Cortical blindness can occur in bilateral occipital lobe lesions.
 
-- Anton syndrome, also known as visual anosognosia, is
+- Anton syndrome, also known as visual anosognosia, is characterized by denial of blindness by the patients suffering from cortical blindness.
 
-- Riddoch syndrome or phenomenon refers to statokinetic
+- Riddoch syndrome or phenomenon refers to statokinetic dissociation (SKD), i.e., the ability to perceive kinetic targets within the defective visual field in which static targets are not seen. In other words, it is typical that patients with damaged occipital lobes can still appreciate motion in the blind field.
 
 Dyschromatopsia, i.e. acquired colour blindness.
 

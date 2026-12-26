@@ -36,25 +36,21 @@ Name and define the components of visual perception.
 
 Visual perception is a complex integration of following components:
 
-1. The light sense: It is the awareness of light. The minimum brightness required to evoke a sensation of light is called the light minimum.
+1. The light sense: It is the awareness of light. The minimum
 
-3. Sense of contrast: It is the ability of the eye to perceive slight changes in the luminance between regions which are not separated by definite borders.
+2. The form sense: It is the ability to discriminate between the
 
-4. Colour sense: It is the ability of the eye to discriminate between different colours excited by light of different wave lengths.
+3. Sense of contrast: It is the ability of the eye to perceive slight
+
+4. Colour sense: It is the ability of the eye to discriminate
 
 Enumerate the clinical features associated with lesions at various levels in the visual pathway.
 
 1. Lesions of the optic nerve are characterized by:
 
-2. Features of lesions through proximal most part of the optic nerve are:
+2. Features of lesions through proximal most part of the optic
 
 3. Sagittal (central) lesion of the chiasma:
-
-- Binasal hemianopic paralysis of pupillary reflexes
-
-2. The form sense: It is the ability to discriminate between the shapes of the objects. Cones play a major role in this faculty.
-
-Visual acuity recorded by Snellen's test chart is a measure of the form sense.
 
 What are the features of Horner's syndrome?
 
@@ -67,8 +63,6 @@ What are the features of Horner's syndrome?
 5. Adrenaline 1:1000 drops will dilate a postganglionic Horner's pupil but not a normal pupil
 
 What is retrobulbar neuritis?
-
-- Ipsilateral blindness
 
 Retrobulbar neuritis is an inflammation of the optic nerve behind the eyeball. The fundus is normal but there is visual loss and afferent pupillary defect is detected on swinging flashlight test.
 
@@ -88,6 +82,24 @@ Name the drugs which can produce optic neuritis.
 
 - Lead, arsenic and thallium.
 
+Labels in a figure: brightness required to evoke a sensation of light is called
+
+Labels in a figure: the light minimum.
+
+Labels in a figure: shapes of the objects. Cones play a major role in this faculty.
+
+Labels in a figure: Visual acuity recorded by Snellen's test chart is a measure
+
+Labels in a figure: of the form sense.
+
+Labels in a figure: changes in the luminance between regions which are not
+
+Labels in a figure: separated by definite borders.
+
+Labels in a figure: between different colours excited by light of different wave
+
+Labels in a figure: lengths.
+
 Labels in a figure: Marked loss of vision or complete blindness on the
 
 Labels in a figure: affected side.
@@ -96,15 +108,25 @@ Labels in a figure: Abolition of direct light reflex on the affected side and
 
 Labels in a figure: of consensual light reflex on the contralateral side.
 
+Labels in a figure: nerve are:
+
+Labels in a figure: - Ipsilateral blindness
+
 Labels in a figure: Contralateral hemianopia
 
 Labels in a figure: Abolition of direct light reflex towards the affected side
 
 Labels in a figure: and of consensual light reflex on the contralateral side.
 
+Labels in a figure: Bitemporal hemianopia
+
+Labels in a figure: Bitemporal hemianopic paralysis of pupillary reflexes
+
 Labels in a figure: 4. Lateral chiasmal lesions:
 
 Labels in a figure: Binasal hemianopia
+
+Labels in a figure: - Binasal hemianopic paralysis of pupillary reflexes
 
 Labels in a figure: 5. Lesions of optic tract:
 
@@ -128,13 +150,11 @@ Labels in a figure: Normal pupillary reflexes
 
 Labels in a figure: 8. Lesions of the visual cortex:
 
-Labels in a figure: What is Marcus Gunn pupil?
-
-Labels in a figure: Bitemporal hemianopic paralysis of pupillary reflexes
-
 Labels in a figure: Homonymous hemianopia (usually sparing the macula)
 
 Labels in a figure: Pupillary light reflexes are normal
+
+Labels in a figure: What is Marcus Gunn pupil?
 
 Labels in a figure: It is the paradoxical response of a pupil to light in the presence
 
@@ -168,8 +188,6 @@ Labels in a figure: jerk and occurs more often in young women.
 
 Labels in a figure: 2. Mild ptosis
 
-Labels in a figure: Bitemporal hemianopia
-
 [p. 564]
 
 What is anterior ischaemic optic neuropathy?
@@ -180,9 +198,9 @@ What is Foster-Kennedy syndrome?
 
 Foster-Kennedy syndrome refers to pressure optic atrophy on the side of lesion and papilloedema on the other side due to raised intracranial pressure. It is seen in patients with olfactory meningioma and tumours of the orbital surface of frontal lobe. Tumours arising from which part of the brain most commonly cause early papilloedema?
 
-. Parieto-occipital region
-
 - Midbrain
+
+. Parieto-occipital region
 
 . Cerebellum.
 
@@ -306,41 +324,13 @@ Intraocular penetration of topically instilled drug is mainly determined by the 
 
 Solubility both in water and fat
 
-- 
-
-Cytosine arabinoside. Yet not available commercially.
-
-Trifluorothymidine used as 1% drops 4 times a day in HSK.
-
-- Acyclovir used as 3% ointment 5 times a day in HSK and herpes zoster keratitis. Oral dose for herpes zoster ophthalmicus is 800 mg, 5 times a day for 5-7 days.
-
-- Ganciclovir used for cytomegalovirus (CMV) retinitis as 5 mg/kg body weight bd for 2-3 weeks followed by maintenance dose once a day.
-
-- Foscarnet, as effective as ganciclovir in treating CMV retinitis with AIDS.
-
-- Zidovudin, combined with immunoglobulins in treating
-
-## AIDS.
-
-Classify antifungal drugs.
-
-1. Polyene antifungals: Nystatin, amphotericin-B, natamycin.
-
-2. Imidazole antifungals: Miconazole, econazole, clotrimazole, ketoconazole, fluconazole.
-
 - Prodrug forms
-
-3. Pyrimidine group: Flucytosine.
-
-4. Silver compounds: Silver sulphadiazine.
-
-## ANTIGLAUCOMA DRUGS
 
 - Wetting agents increase the drug absorption
 
-Classify antiglaucoma drugs and write their mechanism of action.
+Name the factors on which intraocular penetration of
 
-Name the factors on which intraocular penetration of systemically administered drug depends.
+Class systemically administered drug depends.
 
 The two characteristics of the drugs which affect their passage through the blood-aqueous barrier are:
 
@@ -366,20 +356,6 @@ Name the specific ocular indications of sulphonamides?
 
 Name the common antibiotics being used as eyedrops with their concentration.
 
-Anti-glaucoma agents
-
-Class analogues
-
-Prostaglandins • Latanoprost
-
-Beta-blockers
-
-Adrenergic agonists
-
-Carbonic anhydrase inhibitors
-
-Parasympa- thomimetics agents (miotics) •
-
 Antibiotic
 
 - Neomycin
@@ -398,17 +374,55 @@ Tobramycin
 
 - Polymyxin B
 
-Hyperosmotic ⚫ Mannitol agents
-
-Rho-kinase inhibitors
-
 Name the common antiviral drugs and tell their ocular indications.
 
 - Idoxuridine. It is used as 0.1% eyedrops one hourly during day, 2 hourly at night in herpes simplex keratitis (HSK).
 
-- Adenine arabinoside used as 3% ointment 5 times a day in
+- Adenine arabinoside used as 3% ointment 5 times a day in HSK.
 
-## HSK.
+Cytosine arabinoside. Yet not available commercially.
+
+Trifluorothymidine used as 1% drops 4 times a day in HSK.
+
+- 
+
+- Acyclovir used as 3% ointment 5 times a day in HSK and herpes zoster keratitis. Oral dose for herpes zoster ophthalmicus is 800 mg, 5 times a day for 5-7 days.
+
+- Ganciclovir used for cytomegalovirus (CMV) retinitis as 5 mg/kg body weight bd for 2-3 weeks followed by maintenance dose once a day.
+
+- Foscarnet, as effective as ganciclovir in treating CMV retinitis with AIDS.
+
+- Zidovudin, combined with immunoglobulins in treating AIDS.
+
+Classify antifungal drugs.
+
+1. Polyene antifungals: Nystatin, amphotericin-B, natamycin.
+
+2. Imidazole antifungals: Miconazole, econazole, clotrimazole, ketoconazole, fluconazole.
+
+3. Pyrimidine group: Flucytosine.
+
+4. Silver compounds: Silver sulphadiazine.
+
+## ANTIGLAUCOMA DRUGS
+
+Classify antiglaucoma drugs and write their mechanism of action.
+
+Anti-glaucoma agents
+
+Prostaglandins • Latanoprost analogues
+
+Beta-blockers
+
+Adrenergic agonists
+
+Carbonic anhydrase inhibitors
+
+Parasympa- thomimetics agents (miotics) •
+
+Hyperosmotic ⚫ Mannitol agents
+
+Rho-kinase inhibitors
 
 What is the mechanism of action of miotics as antiglaucoma drugs?
 
@@ -428,70 +442,6 @@ In primary open-angle glaucoma, miotics lower the IOP by enhancing aqueous outfl
 
 Epidemic dropsy glaucoma.
 
-Labels in a figure: Drugs
-
-Labels in a figure: • Travoprost
-
-Labels in a figure: Bimatoprost
-
-Labels in a figure: Tafluprost
-
-Labels in a figure: • Timolol
-
-Labels in a figure: ⚫ Levobunolol
-
-Labels in a figure: • Metipranolol
-
-Labels in a figure: •
-
-Labels in a figure: Brimonidine
-
-Labels in a figure: Apraclonidine
-
-Labels in a figure: Acetazolamide
-
-Labels in a figure: • Dorzolamide
-
-Labels in a figure: .Methazolamide
-
-Labels in a figure: Brinzolamide
-
-Labels in a figure: • Pilocarpine
-
-Labels in a figure: •
-
-Labels in a figure: Physostigmine
-
-Labels in a figure: Echothiophate
-
-Labels in a figure: iodide
-
-Labels in a figure: Mechanism of action
-
-Labels in a figure: Increases uveoscleral
-
-Labels in a figure: outflow
-
-Labels in a figure: • Reduction in episcleral
-
-Labels in a figure: venous pressure
-
-Labels in a figure: • Decreases aqueous
-
-Labels in a figure: humour production
-
-Labels in a figure: • Decreases aqueous
-
-Labels in a figure: humour production
-
-Labels in a figure: • Decreases aqueous
-
-Labels in a figure: humour production
-
-Labels in a figure: Increases trabecular
-
-Labels in a figure: outflow
-
 Labels in a figure: Percentage
 
 Labels in a figure: 0.5
@@ -504,17 +454,77 @@ Labels in a figure: 0.3
 
 Labels in a figure: 5,000 IU
 
-Labels in a figure: • Glycerol
+Labels in a figure: Mechanism of action
 
-Labels in a figure: • Isosorbide
+Labels in a figure: Drugs
 
-Labels in a figure: ⚫ Ripasudil
+Labels in a figure: Increases uveoscleral
 
-Labels in a figure: Netarsudil
+Labels in a figure: • Travoprost
+
+Labels in a figure: outflow
+
+Labels in a figure: Bimatoprost
+
+Labels in a figure: • Reduction in episcleral
+
+Labels in a figure: Tafluprost
+
+Labels in a figure: venous pressure
+
+Labels in a figure: • Timolol
+
+Labels in a figure: • Decreases aqueous
+
+Labels in a figure: ⚫ Levobunolol
+
+Labels in a figure: humour production
+
+Labels in a figure: • Metipranolol
+
+Labels in a figure: Brimonidine
+
+Labels in a figure: • Decreases aqueous
+
+Labels in a figure: Apraclonidine
+
+Labels in a figure: humour production
+
+Labels in a figure: •
+
+Labels in a figure: Acetazolamide
+
+Labels in a figure: • Decreases aqueous
+
+Labels in a figure: • Dorzolamide
+
+Labels in a figure: humour production
+
+Labels in a figure: .Methazolamide
+
+Labels in a figure: Brinzolamide
+
+Labels in a figure: • Pilocarpine
+
+Labels in a figure: Increases trabecular
+
+Labels in a figure: Physostigmine
+
+Labels in a figure: outflow
+
+Labels in a figure: •
+
+Labels in a figure: Echothiophate
+
+Labels in a figure: iodide
 
 Labels in a figure: Increase the plasma
 
+Labels in a figure: • Glycerol
+
 Labels in a figure: tonicity to create
+
+Labels in a figure: • Isosorbide
 
 Labels in a figure: osmotic pressure
 
@@ -522,7 +532,11 @@ Labels in a figure: gradient and
 
 Labels in a figure: dehydrates vitreous
 
+Labels in a figure: ⚫ Ripasudil
+
 Labels in a figure: • Reduction in episcleral
+
+Labels in a figure: Netarsudil
 
 Labels in a figure: venous pressure
 

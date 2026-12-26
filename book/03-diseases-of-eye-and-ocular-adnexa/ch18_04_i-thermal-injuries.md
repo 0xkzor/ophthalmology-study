@@ -64,15 +64,17 @@ Labels in a figure: Epidermal keratosis
 
 Age related cataract. Chronic exposure to UV-B radiations in field workers has been blamed to be the cause of early occurrence of age related cataract (See page 184).
 
-3. Ionizing radiational injuries
-
-These are caused following radiotherapy to the tumours in the vicinity of the eyes. The common ocular lesions include:
-
 2. Infrared radiations
 
 These may cause solar macular burns, i.e. solar retinopathy
 
 (See page 281).
+
+Short Answer Questions
+
+3. Ionizing radiational injuries
+
+These are caused following radiotherapy to the tumours in the vicinity of the eyes. The common ocular lesions include:
 
 - Radiation keratoconjunctivitis,
 
@@ -82,18 +84,16 @@ Radiation cataract, and
 
 - Radiation retinopathy.
 
-Short Answer Questions
-
-1. Describe briefly causes, pathogenesis and lesions of closed globe trauma.
-
-2. Describe causes, clinical features, and treatment of penetrating ocular injury.
-
-3. Describe immediate management and indications of referral in a patient with mechanical ocular injury.
-
-4. Describe immediate management and indications of referral in a patient with chemical ocular injury.
-
-5. Write short note on siderosis bulbi.
-
-6. Write short note on chalcosis.
-
 Labels in a figure: Review Questions
+
+Labels in a figure: 1. Describe briefly causes, pathogenesis and lesions of closed globe trauma.
+
+Labels in a figure: 2. Describe causes, clinical features, and treatment of penetrating ocular injury.
+
+Labels in a figure: 3. Describe immediate management and indications of referral in a patient with mechanical ocular injury.
+
+Labels in a figure: 4. Describe immediate management and indications of referral in a patient with chemical ocular injury.
+
+Labels in a figure: 5. Write short note on siderosis bulbi.
+
+Labels in a figure: 6. Write short note on chalcosis.

@@ -4,39 +4,37 @@
 
 [p. 573]
 
-26
-
 ## CHAPTER
 
 ## CHAPTER OUTLINE
 
-## OBLIQUE ILLUMINATION, GONIOSCOPY
-
 ## INTRODUCTION
 
-## AND TRANSILLUMINATION
+## OBLIQUE ILLUMINATION, GONIOSCOPY AND TRANSILLUMINATION
 
 Oblique illumination
 
 - Gonioscopy
 
-## TECHNIQUES OF FUNDUS EXAMINATION
-
 ## CLINICAL REFRACTION
 
 Objective refraction
 
+- Retinoscopy
+
 - Autorefractometry
 
-- Keratometry
+Subject Competencies: The student should be able to
+
+## TECHNIQUES OF FUNDUS EXAMINATION
 
 Direct ophthalmoscopy
 
 Indirect ophthalmoscopy
 
-- Retinoscopy
+OP1.2
 
-Subject Competencies: The student should be able to
+OP8.3
 
 ## INTRODUCTION
 
@@ -47,10 +45,6 @@ Common darkroom procedures are:
 - Oblique illumination examination
 
 - Slit-lamp biomicroscopy
-
-## OBLIQUE ILLUMINATION, GONIOSCOPY AND TRANSILLUMINATION
-
-## OBLIQUE ILLUMINATION
 
 - Gonioscopy
 
@@ -64,9 +58,11 @@ Methods of evaluating the students for their knowledge in common darkroom proced
 
 1. Identification of darkroom appliance and related viva questions during face to face offline practical examination
 
-OP8.3
+## OBLIQUE ILLUMINATION, GONIOSCOPY AND TRANSILLUMINATION
 
-OP1.2
+## OBLIQUE ILLUMINATION
+
+Labels in a figure: 26
 
 Labels in a figure: Darkroom Procedures
 
@@ -78,13 +74,15 @@ Labels in a figure: • Subjective verification of baseline refraction
 
 Labels in a figure: Loupe and lens examination
 
-Labels in a figure: • Subjective refinement of refraction
+Labels in a figure: elgris
 
 Labels in a figure: Slit-lamp examination
 
-Labels in a figure: elgris
-
 Labels in a figure: Transillumination
+
+Labels in a figure: • Keratometry
+
+Labels in a figure: • Subjective refinement of refraction
 
 Labels in a figure: • Subjective binocular balancing
 
@@ -144,7 +142,19 @@ Prerequisites. (1) Darkroom, (2) Source of light, (3) Condensing lens of +13 D, 
 
 Procedure. (1) Light source is placed about 2 feet away, laterally and slightly in front of the patient's eye; (2) Light is focused on the structure to be examined with the help of +13 D condensing lens, held in one hand; (3) The examination is carried out with the help of corneal loupe. The loupe is held between thumb and forefinger of the second hand, the fourth and fifth fingers are supported on the patient's forehead, while the middle finger is used for elevating the upper lid (Fig. 26.2). The loupe is brought close to the patient's eye till the illuminated area is focused. The observer should also move his or her eyes as close to the loupe as possible to have a better view (4) By changing the position of the condensing lens and loupe, various structures of the anterior segment can be examined one by one.
 
-Use of binocular loupe. The corneal loupe may be replaced by a binocular loupe (Fig. 26.3), which gives the added advantage of stereoscopic view and easy manoeuvring, as normally it is fixed to the examiner's head by a band. However, its disadvantage is that the magnification achieved with binocular loupe is much less than that of uniocular corneal loupe.
+Use of binocular loupe. The corneal loupe may be replaced by a binocular loupe (Fig. 26.3), which gives the added advantage of stereoscopic view and easy manoeuvring, as normally it is fixed to the examiner's head by a band. However, its disadvantage is that the magnification achieved with
+
+![FIGURE 26.1](../../images/06-practical-ophthalmology/ch26_p574_fig26-1.jpg)
+
+**Fig. 26.1 Corneal loupe**
+
+![FIGURE 26.2](../../images/06-practical-ophthalmology/ch26_p574_fig26-2.jpg)
+
+**Fig. 26.2 Technique of loupe and lens examination**
+
+Labels in the figure: sw (0081) vigum; ozge be barou.
+
+binocular loupe is much less than that of uniocular corneal loupe.
 
 ### Slit-Lamp Examination
 
@@ -166,17 +176,15 @@ Optics and slit-lamp
 
 Illuminating system can be adjusted to vary the width, height and angle of incidence of the light beam.
 
+![FIGURE 26.3](../../images/06-practical-ophthalmology/ch26_p574_fig26-3.jpg)
+
 **Fig. 26.3 Binocular loupe**
 
-Labels in the figure: ):; x10.
+Labels in the figure: x10; ):.
 
-**Fig. 26.1 Corneal loupe**
+![FIGURE 26.4](../../images/06-practical-ophthalmology/ch26_p574_fig26-4.jpg)
 
 **Fig. 26.4 The slit-lamp**
-
-**Fig. 26.2 Technique of loupe and lens examination**
-
-Labels in the figure: sw (0081) vigum; ozge be barou.
 
 [p. 575]
 
@@ -192,17 +200,17 @@ The microscope and illumination system should be aligned with the patient's eye 
 
 3. Beginning slit-lamp examination. Some points to be kept in mind are:
 
-i. Examination should be carried out in semi-darkroom so that the examiner's eyes are partially dark adapted to ensure sensitivity to low intensities of light.
+i. Examination should be carried out in semi-darkroom
 
-ii. Diffuse illumination should be used for a short time as necessary.
+ii. Diffuse illumination should be used for a short time as
 
 iii. There should be a minimum exposure of retina to light.
 
-iv. Medications like ointments and anaesthetic eye drops produce corneal surface disturbances which can be mistaken for pathology.
+iv. Medications like ointments and anaesthetic eye drops
 
-v. Low magnification should be first used to locate the pathology and higher magnification should then be used to examine it.
+v. Low magnification should be first used to locate the
 
-vi. Start with diffuse illumination and examine the lid margins, bulbar conjunctiva, limbus, cornea, tear film, aqueous, iris and the lens one by one.
+vi. Start with diffuse illumination and examine the lid margins,
 
 ### Methods of illumination
 
@@ -216,53 +224,31 @@ Changes in the corneal stroma and epithelium are better noted by this technique.
 
 3. Indirect illumination. The slit beam is focused on a position just beside the area to be examined. Corneal microcysts and vacuoles can be best observed by this method.
 
+![FIGURE 26.5](../../images/06-practical-ophthalmology/ch26_p575_fig26-5.jpg)
+
 **Fig. 26.5 Technique of slit-lamp examination**
 
 ## GONIOSCOPY
 
+![FIGURE 26.6](../../images/06-practical-ophthalmology/ch26_p575_fig26-6.jpg)
+
 **Fig. 26.6 Goldmann's goniolens (A) and technique of**
 
-Labels in the figure: 4. Retroillumination. Light is reflected off the iris or fundus,; while the microscope is focused on the cornea. This; technique is especially helpful in detecting corneal oedema,; neovascularization, microcysts and infiltrates.; 5. Specular reflection. Here, the angle between the slit-lamp and; microscope is increased to 60°, i.e. angle of incidence is equal; to the angle of reflection. Changes in the endothelium like; polymegathism, guttate, etc. can be viewed by this method.; 6. Sclerotic scatter. It utilizes the phenomenon of total internal; reflection. The slit beam is focused at the temporal limbus, and; as it passes through the cornea, it outlines any subtle stromal; or epithelial opacities which may lie in its path.; 7. Oscillatory illumination of Koeppe. In this, the beam is given; an oscillatory movement by which it is often possible to see; minute objects or filaments, especially in the aqueous which; would otherwise escape detection.; Owing to lack of transparency of corneoscleral junction; and total internal reflection of light (emitted from angle; structures) at anterior surface of cornea it is not possible to; visualize the angle of anterior chamber directly. Therefore,; a device (goniolens) is used to divert the beam of light and; this technique of biomicroscopic examination of the angle of; anterior chamber is called gonioscopy.; Types of goniolens; i. Indirect goniolens provides a mirror image of the opposite; angle, e.g. Goldmann (Fig. 26.6) and the Zeiss goniolens.; ii. Direct goniolens provides a direct view of the angle. Koeppe; goniolens is the most popular type.; Procedure; The patient is seated upright on the slit-lamp. A drop of 1%; methylcellulose is placed in the concavity of the goniolens and; A; B.
+Labels in the figure: so that the examiner's eyes are partially dark adapted to; ensure sensitivity to low intensities of light.; necessary.; produce corneal surface disturbances which can be; mistaken for pathology.; pathology and higher magnification should then be used; to examine it.; bulbar conjunctiva, limbus, cornea, tear film, aqueous, iris; and the lens one by one.; 4. Retroillumination. Light is reflected off the iris or fundus,; while the microscope is focused on the cornea. This; technique is especially helpful in detecting corneal oedema,; neovascularization, microcysts and infiltrates.; 5. Specular reflection. Here, the angle between the slit-lamp and; microscope is increased to 60°, i.e. angle of incidence is equal; to the angle of reflection. Changes in the endothelium like; polymegathism, guttate, etc. can be viewed by this method.; 6. Sclerotic scatter. It utilizes the phenomenon of total internal; reflection. The slit beam is focused at the temporal limbus, and; as it passes through the cornea, it outlines any subtle stromal; or epithelial opacities which may lie in its path.; 7. Oscillatory illumination of Koeppe. In this, the beam is given; an oscillatory movement by which it is often possible to see; minute objects or filaments, especially in the aqueous which; would otherwise escape detection.; Owing to lack of transparency of corneoscleral junction; and total internal reflection of light (emitted from angle; structures) at anterior surface of cornea it is not possible to; visualize the angle of anterior chamber directly. Therefore,; a device (goniolens) is used to divert the beam of light and; this technique of biomicroscopic examination of the angle of; anterior chamber is called gonioscopy.; Types of goniolens; i. Indirect goniolens provides a mirror image of the opposite; angle, e.g. Goldmann (Fig. 26.6) and the Zeiss goniolens.; ii. Direct goniolens provides a direct view of the angle. Koeppe; goniolens is the most popular type.; Procedure; The patient is seated upright on the slit-lamp. A drop of 1%; methylcellulose is placed in the concavity of the goniolens and; A; B.
 
 gonioscopy (B)
 
 [p. 576]
 
-576 SECTION VI+Practical Ophthalmology
-
-1. Trans-scleral techniques. The beam of light is thrown through the sclera. Normally, the pupil emits a red glow but in the presence of a solid mass (e.g. intraocular tumour) in the path of light, the pupil remains black as the beam is obstructed by the mass.
-
-2. Transpupillary technique. The beam of light is allowed to pass obliquely through the dilated pupil. Normally, the pupil is well illuminated but in detached retina, a greyish reflex is seen.
+![FIGURE 26.7](../../images/06-practical-ophthalmology/ch26_p576_fig26-7.jpg)
 
 **Fig. 26.7 Structures forming angle of the anterior chamber**
 
-Labels in the figure: Schwalbe's line; Trabecular; meshwork; Scleral spur; Ciliary body; Slit-lamp beam; and hence planning of glaucoma surgery.; Root of iris.
-
-+13 Ds.
-
-+41 Ds.
+Labels in the figure: Schwalbe's line; Trabecular; meshwork; Scleral spur; Ciliary body; Slit-lamp beam; Root of iris.
 
 with the patient looking up, one edge of the lens is positioned in the lower fornix. The upper lid is elevated and the patient is instructed to look straight ahead. The lens is rotated into position against the eye. When checking the lateral and medial angles, the slit beam should be horizontal and when checking the superior and inferior angles, the slit beam should be vertical. Angle structures seen from behind forward are (Fig. 26.7):
 
 1. Root of the iris,
-
-1. Classification of glaucoma into open angle and closed angle based on configuration of the angle.
-
-3. Demonstration of peripheral anterior synechiae (PAS) extent
-
-4. Surgical aid direct goniolens is used during goniotomy. Gonioscopic grading of angle width
-
-## TRANSILLUMINATION
-
-See Table 26.1.
-
-Herein an intense beam of light is thrown through the conjunctiva and sclera or pupil and illumination is observed in the pupillary area.
-
-## RELATED QUESTIONS
-
-Who invented the technique of oblique illumination examination?
-
-Karl Himly (1806) was the first to employ the technique of oblique illumination examination.
 
 2. Anteromedial surface of the ciliary body (ciliary band),
 
@@ -274,7 +260,29 @@ Karl Himly (1806) was the first to employ the technique of oblique illumination 
 
 Applications of gonioscopy
 
+1. Classification of glaucoma into open angle and closed angle based on configuration of the angle.
+
 2. Localization of foreign bodies, abnormal blood vessels or tumours in the angle.
+
+3. Demonstration of peripheral anterior synechiae (PAS) extent and hence planning of glaucoma surgery.
+
+4. Surgical aid direct goniolens is used during goniotomy. Gonioscopic grading of angle width
+
+See Table 26.1.
+
+## TRANSILLUMINATION
+
+Herein an intense beam of light is thrown through the conjunctiva and sclera or pupil and illumination is observed in the pupillary area.
+
+1. Trans-scleral techniques. The beam of light is thrown through the sclera. Normally, the pupil emits a red glow but in the presence of a solid mass (e.g. intraocular tumour) in the path of light, the pupil remains black as the beam is obstructed by the mass.
+
+2. Transpupillary technique. The beam of light is allowed to pass obliquely through the dilated pupil. Normally, the pupil is well illuminated but in detached retina, a greyish reflex is seen.
+
+## RELATED QUESTIONS
+
+Who invented the technique of oblique illumination examination?
+
+Karl Himly (1806) was the first to employ the technique of oblique illumination examination.
 
 Who invented the slit-lamp?
 
@@ -282,7 +290,11 @@ Gullstrand.
 
 What is the power of the condensing lens used in loupe and lens examination technique?
 
++13 Ds.
+
 What is the power of a corneal loupe?
+
++41 Ds.
 
 What is the magnification of a corneal loupe?
 
@@ -329,27 +341,17 @@ SL = Schwalbe's line, TM = Trabecular meshwork, SS = Scleral spur, CBB = Ciliary
 
 [p. 577]
 
-- Lid margin
-
-. Cornea
-
-4. Applanation tonometry and gonioscopy can be performed with the slit-lamp.
-
 Where is the source of light placed in oblique illumination examination?
 
 The source of light is placed slightly laterally and 2 feet in front of the patient's eye.
 
 Enumerate the structures which can be examined with a slit-lamp without any additional aid?
 
+- Lid margin
+
 - Conjunctiva
 
-1. Slit-lamp is very costly.
-
-2. It is not handy.
-
-The procedure of determining and correcting refractive errors is termed as clinical refraction. It is an art that can only be mastered by practice. The refraction comprises two complementary methods:
-
-Prerequisites for retinoscopy
+. Cornea
 
 - Sclera
 
@@ -357,9 +359,11 @@ Prerequisites for retinoscopy
 
 - Iris and pupil
 
+- Lens
+
 - Anterior part of vitreous.
 
-What are the advantages and disadvantages of slit- lamp examination over loupe and lens examination?
+What are the advantages and disadvantages of slit- lamp examination over loupe and lens examination? Advantages
 
 1. Magnification can be increased and decreased.
 
@@ -367,11 +371,13 @@ What are the advantages and disadvantages of slit- lamp examination over loupe a
 
 3. Aqueous flare can be better demonstrated.
 
-a. Mirror retinoscopes are cheap and the most commonly employed. A source of light is required when using mirror retinoscope, which is kept above and behind the head of the patient. A mirror retinoscope may consist of a single plane mirror (Fig. 26.10A) or a combination of plane and concave mirrors (Priestley-Smith mirror-Fig. 26.10B).
+4. Applanation tonometry and gonioscopy can be performed with the slit-lamp.
 
-b. Self-illuminated retinoscopes are costly but handy. Two types of self-illuminated retinoscopes available are: a spot retinoscope and a streak retinoscope (Fig. 26.11). The streak retinoscope is more popular. In it the usual circular beam of light is modified to produce a linear streak of light by using a planocylindrical retinoscopy mirror. The streak retinoscopy is more sensitive than spot retinoscopy in detecting astigmatism.
+Disadvantages
 
-### Disadvantages
+1. Slit-lamp is very costly.
+
+2. It is not handy.
 
 Enumerate a few ocular conditions where transillumination test helps in the diagnosis.
 

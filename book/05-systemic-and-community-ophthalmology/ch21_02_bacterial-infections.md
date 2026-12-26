@@ -82,6 +82,8 @@ Retinal vasculitis
 
 Dacryocystitis
 
+- 
+
 - Dacroadenitis
 
 - Orbital periostitis.
@@ -108,9 +110,9 @@ Relative afferent pupillary reflex (RAPD)
 
 Argyll Robertson pupil.
 
-- 
-
 [p. 469]
+
+### Leprosy
 
 Ocular lesions of leprosy include cutaneous nodules on the eyelids, madarosis, interstitial keratitis, exposure keratitis, granulomatous uveitis and dacryocystitis.
 
@@ -123,6 +125,20 @@ Systemic toxoplasmosis occurs in human in three forms: congenital, acquired and 
 Ocular features of congenital toxoplasmosis include:
 
 - Retinochoroiditis
+
+- Bilateral punched out chorioretinal scars
+
+. Microcornea
+
+- Microophthalmos
+
+- Nystagmus
+
+- Strabismus
+
+Also See page 161.
+
+2. Taenia echinococcus infestation may manifest as hydatid cyst of the orbit, vitreous and retina.
 
 3. Cysticercosis is caused by the cysticercosis cellulosae, the larval form of pork tapeworm, taenia solium. Human is the definitive host and intermediate host is pig. Cysticercus cysts are known to involve conjunctiva, vitreous, retina, orbit and extraocular muscles.
 
@@ -142,6 +158,10 @@ Systemic fungal infections may be associated with:
 
 Mucormycosis and other (See page 405)
 
+- Fungal infections of orbit.
+
+## OCULAR MANIFESTATIONS OF COMMON ENDOCRINAL AND METABOLIC DISORDERS
+
 ### Gout
 
 Ocular lesions of gout include:
@@ -152,11 +172,13 @@ Ocular lesions of gout include:
 
 - Uveitis.
 
+### Diabetes mellitus
+
+Ocular involvement in diabetes is very common. Structure-wise ocular lesions are as follows:
+
+1. Lids. Xanthelasma and recurrent stye or internal hordeolum.
+
 2. Conjunctiva. Telangiectasia, sludging of the blood in conjunctival vessels and subconjunctival haemorrhage.
-
-Leprosy
-
-- Microophthalmos
 
 3. Cornea. Pigment dispersal at back of cornea, decreased corneal sensations (due to trigeminal neuropathy), punctate kerotapathy, Descemet's folds, higher incidence of infective corneal ulcers and delayed epithelial healing due to abnormality in epithelial basement membrane.
 
@@ -164,57 +186,39 @@ Leprosy
 
 5. Lens. Snow-storm cataract in patients with IDDM, posterior subcapsular cataract, early onset and early maturation of senile cataract.
 
-- Bilateral punched out chorioretinal scars
-
 6. Vitreous. Vitreous haemorrhage and fibrovascular proliferation secondary to diabetic retinopathy.
 
 7. Retina. Diabetic retinopathy and lipaemia retinalis (See pages 267-272).
 
 8. Intraocular pressure. Increased incidence of POAG, neovascular glaucoma and hypotony in diabetic ketoacidosis (due to increased plasma bicarbonate levels).
 
-Also See page 161.
-
-2. Taenia echinococcus infestation may manifest as hydatid cyst of the orbit, vitreous and retina.
-
-9. Optic nerve. Optic neuritis, diabetic papillopathy neuropathy.
-
-glycemia, myopic shift in hyperglycemia and decreased accommodation
+9. Optic nerve. Optic neuritis, diabetic papillopathy
 
 Pigmentary retinopathy,
 
 Thyroid ophthalmopathy (See pages 409-411),
 
-- Fungal infections of orbit.
-
-## OCULAR MANIFESTATIONS OF COMMON ENDOCRINAL AND METABOLIC DISORDERS
-
 - Fasciculation,
 
 - Cataract, and
 
-- Modulation of pre-existing eye diseases
-
-### Diabetes mellitus
-
-Ocular involvement in diabetes is very common. Structure-wise ocular lesions are as follows:
-
-1. Lids. Xanthelasma and recurrent stye or internal
-
 Sunflower cataract.
-
-. Microcornea
 
 ## OCULAR CHANGES IN PREGNANCY
 
 Physiological changes,
 
-- Strabismus
-
-- Nystagmus
+- Modulation of pre-existing eye diseases
 
 Labels in a figure: 10. Extraocular muscles. Ophthalmoplegia due to diabetic
 
+Labels in a figure: neuropathy.
+
 Labels in a figure: 11. Changes in refraction. Hypermetropic shift in hypo-
+
+Labels in a figure: glycemia, myopic shift in hyperglycemia and decreased
+
+Labels in a figure: accommodation
 
 Labels in a figure: Galactosemia
 
@@ -256,15 +260,11 @@ Labels in a figure: Ocular lesions include:
 
 Labels in a figure: ⚫Kayser-Fleischer ring
 
-Labels in a figure: hordeolum.
-
 Labels in a figure: Ocular changes in pregnancy can be divided in three groups:
 
 Labels in a figure: •Pregnancy specific eye diseases, and
 
 [p. 470]
-
-470 SECTION VSystemic and Community Ophthalmology
 
 ## A. PHYSIOLOGICAL OCULAR CHANGES IN PREGNANCY
 
@@ -354,7 +354,7 @@ These changes may be secondary to amniotic fluid emboli or a hypercoagulative st
 
 4. Epidermolysis bullosa. Ocular complications, when they occur, take the form of cicatrizing conjunctivitis and keratitis.
 
-5. Stevens-Johnson syndrome. Stevens-Johnson syndrome is an acute illness often caused by hypersensitivity to drugs, particularly sulphonamides. It is characterized by acute ulceration of the conjunctiva and other mucous membranes like that of mouth and vagina. Conjunctival ulceration is
+5. Stevens-Johnson syndrome. Stevens-Johnson syndrome is an acute illness often caused by hypersensitivity to drugs, particularly sulphonamides. It is characterized by acute ulceration of the conjunctiva and other mucous membranes like that of mouth and vagina. Conjunctival ulceration is followed by cicatrizing conjunctivitis. The clinical feature at this stage is the same as in ocular pemphigoid.
 
 ## OCULAR MANIFESTATIONS OF HAEMATOLOGICAL DISEASES
 
@@ -382,10 +382,6 @@ Microphthalmos
 
 Labels in a figure: chiasma
 
-Labels in a figure: followed by cicatrizing conjunctivitis. The clinical feature
-
-Labels in a figure: at this stage is the same as in ocular pemphigoid.
-
 [p. 471]
 
 - Retinal dysplasia
@@ -403,6 +399,8 @@ Labels in a figure: at this stage is the same as in ocular pemphigoid.
 Trisomy 18 (E trisomy or Edwards syndrome)
 
 - Blepharophimosis
+
+- Ptosis
 
 - Epicanthal fold
 
@@ -422,6 +420,8 @@ Trisomy 21 (G Trisomy or Down's syndrome)
 
 - Almond-shaped palpebral fissure
 
+- Epicanthus
+
 - Telecanthus
 
 - Narrowed interpupillary distance
@@ -430,37 +430,35 @@ Trisomy 21 (G Trisomy or Down's syndrome)
 
 - High refractive errors
 
-- Epicanthus
+. Cataract
 
-Ocular abnormalities in chromosomal deletion syndromes myopia
+- Iris hypoplasia
+
+- Keratoconus.
+
+Ocular abnormalities in chromosomal deletion syndromes
 
 Cri-du-Chat syndrome (5p.)
 
 - Hypertelorism
 
-Antimongoloid slant
-
-- Iris hypoplasia
-
-Cri-du-Chat syndrome (11p.)
-
 - Epicanthus
 
-- Tricyclic agents: Pupillary dilatation (glaucoma risk), Cycloplegia
-
-- Foveal hypoplasia
+Antimongoloid slant
 
 - Strabismus.
 
-- Keratoconus.
+Cri-du-Chat syndrome (11p.)
 
-- Amphetamines: Widening of palpebral fissure, dilatation of pupil, paralysis of ciliary muscle with loss of accommodation
+- Aniridia
 
-- Monoamine oxidase inhibitors: Nystagmus, extraocular muscle palsies, optic atrophy
+- Glaucoma
 
-- Phenytoin: Nystagmus, Diplopia, Ptosis, Slight blurring of vision (rare)
+- Foveal hypoplasia
 
 - Nystagmus
+
+- Ptosis.
 
 Cri-du-Chat syndrome (13q.)
 
@@ -470,25 +468,33 @@ Cri-du-Chat syndrome (13q.)
 
 Microphthalmos
 
-- Neostigmine: Nystagmus, Miosis
-
 - Epicanthus
-
-- Morphine: Miosis
-
-- Lithium carbonate: Exophthalmos, oculogyric crisis
-
-Diazepam: Nystagmus.
-
-- Coloboma
 
 - Ptosis
 
+- Coloboma
+
 - Cataract.
 
-### De Grouchy syndrome (18q.)
+De Grouchy syndrome (18q.)
+
+- Hypertelorism
+
+- Epicanthus
+
+- Ptosis
+
+- Strabismus
+
+- Myopia
+
+- Glaucoma
+
+- Microphthalmos (with or without cyst)
 
 ## ADVERSE OCULAR EFFECTS OF COMMON SYSTEMIC DRUGS
+
+myopia
 
 ### Amiodarone: Corneal deposits
 
@@ -502,11 +508,23 @@ Oxprenolol: Photophobia, Ocular irritation.
 
 - Phenothiazines: Deposits of pigment in conjunctiva, cornea, lens and retina, oculogyric crisis
 
-- Hypertelorism
+- Amphetamines: Widening of palpebral fissure, dilatation of pupil, paralysis of ciliary muscle with loss of accommodation
 
-- Glaucoma
+- Monoamine oxidase inhibitors: Nystagmus, extraocular muscle palsies, optic atrophy
+
+- Tricyclic agents: Pupillary dilatation (glaucoma risk), Cycloplegia
+
+- Phenytoin: Nystagmus, Diplopia, Ptosis, Slight blurring of vision (rare)
+
+- Neostigmine: Nystagmus, Miosis
+
+- Morphine: Miosis
 
 Haloperidol: Capsular cataract
+
+- Lithium carbonate: Exophthalmos, oculogyric crisis
+
+Diazepam: Nystagmus.
 
 ### Female sex hormones
 
@@ -526,25 +544,9 @@ Retinal vasculitis
 
 - Scotomas
 
-- Epicanthus
+Labels in a figure: • Ptosis
 
-- Microphthalmos (with or without cyst)
-
-- Ptosis
-
-- Strabismus
-
-- Ptosis.
-
-- Aniridia
-
-- Myopia
-
-- Glaucoma
-
-. Cataract
-
-- Ptosis
+Labels in a figure: •
 
 Labels in a figure: • Coloboma
 
@@ -558,19 +560,23 @@ Labels in a figure: •Antimongoloid slant
 
 Labels in a figure: ⚫ Epicanthus
 
-Labels in a figure: • Ptosis
-
 Labels in a figure: • Strabismus
-
-Labels in a figure: . Cataract
 
 Labels in a figure: • Blue sclera
 
 Labels in a figure: • Eccentric pupils
 
+Labels in a figure: . Cataract
+
 Labels in a figure: .Colour blindness
 
 Labels in a figure: ⚫Pigmentary disturbances of fundus.
+
+Labels in a figure: CVS drugs
+
+Labels in a figure: •Digitalis: Disturbance of colour vision, scotomas
+
+Labels in a figure: • Quinidine: Optic neuritis (rare)
 
 Labels in a figure: • Thiazides: Xanthopsia (yellow vision), Myopia
 
@@ -580,21 +586,9 @@ Labels in a figure: GIT drugs
 
 Labels in a figure: CNS drugs
 
-Labels in a figure: CVS drugs
-
-Labels in a figure: •Digitalis: Disturbance of colour vision, scotomas
-
-Labels in a figure: • Quinidine: Optic neuritis (rare)
-
-Labels in a figure: •
-
 [p. 472]
 
-472 SECTION VSystemic and Community Ophthalmology
-
 - Migraine
-
-Heavy metals
 
 - Mydriasis
 
@@ -620,7 +614,13 @@ Chloramphenicol
 
 - Streptomycin: Optic neuritis
 
-- Tetracycline: Pseudotumour cerebri, Transient myopia. Antimalarial
+- Tetracycline: Pseudotumour cerebri, Transient myopia.
+
+- 
+
+Antimalarial
+
+- 
 
 Chloroquine
 
@@ -641,6 +641,18 @@ Chloroquine
 Amoebicides
 
 - Diiodohydroxyquinoline: Subacute myelo-optic neuropathy (SMON), optic atrophy.
+
+Chemotherapeutic agents
+
+- Sulfonamides: Stevens-Johnson syndrome
+
+- Ethambutol: Optic neuritis and atrophy
+
+- Isoniazid: Optic neuritis and optic atrophy
+
+Short Answer Questions
+
+Heavy metals
 
 - Gold salts: Deposits in the cornea and conjunctiva
 
@@ -663,10 +675,6 @@ Vitamin A
 Retinal haemorrhages
 
 - Loss of eyebrows and eyelashes
-
-- 
-
-- 
 
 ### Nystagmus
 
@@ -694,20 +702,10 @@ Keratopathy
 
 - Optic neuropathy.
 
-Chemotherapeutic agents
-
-- Sulfonamides: Stevens-Johnson syndrome
-
-- Ethambutol: Optic neuritis and atrophy
-
-- Isoniazid: Optic neuritis and optic atrophy
-
-Short Answer Questions
-
-1. Briefly describe causes, clinical features, and treatment of xerophthalmia.
-
-2. Describe prevention of xerophthalmia.
-
-3. Briefly describe ocular lesions in acquired immunodeficiency syndrome (AIDS).
-
 Labels in a figure: Review Questions
+
+Labels in a figure: 1. Briefly describe causes, clinical features, and treatment of xerophthalmia.
+
+Labels in a figure: 2. Describe prevention of xerophthalmia.
+
+Labels in a figure: 3. Briefly describe ocular lesions in acquired immunodeficiency syndrome (AIDS).

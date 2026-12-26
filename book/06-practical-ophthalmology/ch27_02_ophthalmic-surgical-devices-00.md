@@ -1,6 +1,18 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 27: Ophthalmic Instruments and Operative Ophthalmology. Part 2 of 3. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 27: Ophthalmic Instruments and Operative Ophthalmology. Part 2 of 4. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## OPHTHALMIC SURGICAL DEVICES 00
+
+blunt edges attached to a handle. Use: To separate out the uveal tissue from the sclera during evisceration operation.
+
+![FIGURE 27.80](../../images/06-practical-ophthalmology/ch27_p607_fig27-80.jpg)
+
+**Fig. 27.80 Evisceration spatula**
+
+3. Evisceration curette (Fig. 27.81). It consists of an oval or rounded shallow cup with blunt margins attached to a stout handle. Use: To curette out the intraocular contents during evisceration operation.
+
+**Fig. 27.81 Evisceration curette**
+
+Labels in the figure: during cataract surgery. Iris hooks are applied by, making four.
 
 During practical examination, the students may be asked to identify, describe and tell uses of the common ophthalmic surgical devices used during various ocular surgeries. These are described briefly:
 
@@ -8,27 +20,37 @@ Surgical devices used in cataract surgery
 
 1. Ocular viscoelastic devices (OVDS), used in intraocular surgery, are available in vials and prefilled syringes (PFS). OVDs in PFS are packed in box (Fig. 27.82), and are preferred over vial packs and so more commonly used.
 
-mechanically dilate the pharmacologically non-dilating pupils
-
-5. Malyugin ring (Fig. 27.86). This is a rectangular device made of 5-0 polypropylene which is used to expand the narrow pupil in phacoemulsification.
+![FIGURE 27.82](../../images/06-practical-ophthalmology/ch27_p607_fig27-82.jpg)
 
 **Fig. 27.82 Ocular viscoelastic devices (OVDs)**
 
 Labels in the figure: bos vib.
 
-**Fig. 27.85 Iris hooks**
-
-Labels in the figure: equidistant paracentesis sites in the peripheral cornea, and; are anchored with the help of the external silicone sleeves.; Methyl Cellulose 2%; Ophthalmic Viscosurgical Device; ate to abon.
-
 2..
 
-**Fig. 27.84 Capsular tension rings (CTRS): A, Morcher's; B, Cionni's**
-
-Labels in the figure: A; B.
+![FIGURE 27.83](../../images/06-practical-ophthalmology/ch27_p607_fig27-83.jpg)
 
 **Fig. 27.83 Intraocular lenses (IOLs)**
 
 3. Capsular Tension Rings (CTRS), made of PMMA, are used in patients with zonular dialysis and subluxated lenses. These work on the principle of traction, expansion and stabilization of the capsular bag. Commonly used are Morcher CTRS (Fig. 27.84A) and Cionni CTRS (Fig. 27.84B).
+
+![FIGURE 27.84](../../images/06-practical-ophthalmology/ch27_p607_fig27-84.jpg)
+
+**Fig. 27.84 Capsular tension rings (CTRS): A, Morcher's; B, Cionni's 4. Iris hooks. (Fig. 27.85), made of nylon, are used to**
+
+Labels in the figure: A; B.
+
+mechanically dilate the pharmacologically non-dilating pupils
+
+![FIGURE 27.85](../../images/06-practical-ophthalmology/ch27_p607_fig27-85.jpg)
+
+**Fig. 27.85 Iris hooks**
+
+Labels in the figure: Methyl Cellulose 2%; Ophthalmic Viscosurgical Device; ate to abon; equidistant paracentesis sites in the peripheral cornea, and; are anchored with the help of the external silicone sleeves..
+
+5. Malyugin ring (Fig. 27.86). This is a rectangular device made of 5-0 polypropylene which is used to expand the narrow pupil in phacoemulsification.
+
+![FIGURE 27.86](../../images/06-practical-ophthalmology/ch27_p607_fig27-86.jpg)
 
 **Fig. 27.86 Malyugin ring**
 
@@ -36,23 +58,23 @@ Labels in the figure: A; B.
 
 [p. 608]
 
-**Fig. 27.87 B-Hex pupil expander**
+![FIGURE 27.87](../../images/06-practical-ophthalmology/ch27_p608_fig27-87.jpg)
 
-Labels in the figure: SECTION VI+Practical Ophthalmology.
+**Fig. 27.87 B-Hex pupil expander**
 
 7. Butterfly cartridge and intraocular lens injector. The commonly used foldable IOL injector comprises a butterfly shaped cartridge (Fig. 27.88A) and an injector hand piece (Fig. 27.88B). The cartridge comprises a loading chamber adapted to hold a foldable intraocular lens, an injection chamber, and a compression chamber. The injector hand piece is connected with the cartridge loaded with IOL. The tip of injection chamber is introduced in the anterior chamber of eye through the corneal incision and the piston of hand piece is pushed which releases the IOL through the aperture of the injection chamber into the eye.
 
+![FIGURE 27.88](../../images/06-practical-ophthalmology/ch27_p608_fig27-88.jpg)
+
 **Fig. 27.88 A, Butterfly cartridge; B, Intraocular lens injector hand piece**
 
-Labels in the figure: A; B.
+Labels in the figure: A; B; Sterilization can be accomplished by physical agents (viz..
 
 ## OPHTHALMIC OPERATION THEATRE
 
 ## OPERATION THEATRE LAYOUT
 
 NPCB has laid down certain specific guidelines for layout of an ophthalmic operation theatre (OT) to reduce the occurrence of postoperative endophthalmitis. The main features include:
-
-- Level III should be fumigated areas where surgeries can be performed.
 
 Separate ophthalmic theatre complex for ophthalmic procedures should be there in a multispeciality hospital.
 
@@ -61,6 +83,8 @@ Operation Theatre (OT) complex to be arranged in four levels as below:
 - Level I: changing room-shoes plus clothes plus record keeping.
 
 - Level II: OT clothes plus caps and masks to be worn both by the patients and the staff plus scrub room.
+
+- Level III should be fumigated areas where surgeries can be performed.
 
 - Level IV should be for disposal plus instruments maintenance.
 
@@ -82,7 +106,7 @@ Mopping of floor with disinfectant.
 
 Sterilization is a process which kills or removes all micro-organisms including bacterial spores from an article, surface or medium (inanimate objects). It must be differentiated from disinfection which destroys pathogenic micro-organisms but does not kill or remove spores.
 
-Sterilization can be accomplished by physical agents (viz. sunlight, heat, filtration and radiation) and chemical agents (such as alcohols, aldehydes, halogens, phenol, surface acting agents and gases).
+sunlight, heat, filtration and radiation) and chemical agents (such as alcohols, aldehydes, halogens, phenol, surface acting agents and gases).
 
 Methods of sterilisation
 
@@ -108,11 +132,11 @@ Moist heat sterilization methods
 
 4. Autoclaving (steam under pressure). It is the most widely used method for sterilization. It is based on the principle that at boiling point of water, the vapour pressure equates the atmospheric pressure. So, if the pressure is increased, boiling point tends to rise, which increases the penetrating power of the steam.
 
-Autoclaving at 134°C at 34 psi preserve for 3 minutes or 121°C under 15 lb/in² pressure for 20 min. or at 116°C under 10 lb/in² pressure for 40 min. kills bacteria, spores and viruses. This method is suitable for sterilizing various instruments, linen, glasswares, rubber goods, gowns, towels, gloves dressings and eye drops.
+121°C under 15 lb/in² pressure for 20 min. or at 116°C under 10 lb/in² pressure for 40 min. kills bacteria, spores and viruses. This method is suitable for sterilizing various instruments, linen, glasswares, rubber goods, gowns, towels, gloves dressings and eye drops.
 
-In autoclaving, sterilization occurs due to the latent heat which is given out when steam condenses to water. Therefore, to sterilize effectively the steam must come into direct contact with the surface to be sterilized.
+which is given out when steam condenses to water. Therefore, to sterilize effectively the steam must come into direct contact with the surface to be sterilized.
 
-Autoclave is a machine available in varying sizes and types and uses steam and high pressure to kill microbe and spores. Time needed for sterilization depends on the temperature and pressure achieved by the machine. Table top autoclaves are compact machines used to autoclave instruments in short time.
+and uses steam and high pressure to kill microbe and spores. Time needed for sterilization depends on the temperature and pressure achieved by the machine. Table top autoclaves are compact machines used to autoclave instruments in short time.
 
 B. Chemical sterilization
 
@@ -128,9 +152,9 @@ Oxidizing agents
 
 - Peracetic acid
 
-- Ozone
-
 Hydrogen peroxide
+
+- Ozone
 
 - Chlorine dioxide.
 
@@ -140,7 +164,9 @@ Hydrogen peroxide
 
 3. Methylated spirit. It is 70% isopropyl alcohol. Schiotz tonometer can be sterilized by it.
 
-4. Formaldehyde i. Formalin chamber. About 10% solution of formalin in has a marked bactericidal, sporicidal and some viricidal activity. It is suitable for cryoextractor probes and ophthalmoscopy lenses and heat sensitive instruments.
+4. Formaldehyde
+
+i. Formalin chamber. About 10% solution of formalin in has a marked bactericidal, sporicidal and some viricidal activity. It is suitable for cryoextractor probes and ophthalmoscopy lenses and heat sensitive instruments.
 
 ii. Formaldehyde gas. It may be used for fumigating wards, sick rooms and laboratories. But this gas is irritant and toxic when inhaled.
 
@@ -165,6 +191,12 @@ D. Radiation sterilization
 1. Ionising radiations: These include X-rays, gamma-rays, cosmic rays. They are highly lethal to DNA and thus kill all types of micro-organisms. They can penetrate solids and liquids without raising the temperature appreciably (cold sterilisation). They are used for sterilising plastic syringes, swabs, catheters, tubings, etc.
 
 2. Non-ionising radiation: They act as a form of hot air sterilization since they are absorbed as heat. They include
+
+Labels in a figure: Autoclaving at 134°C at 34 psi preserve for 3 minutes or
+
+Labels in a figure: In autoclaving, sterilization occurs due to the latent heat
+
+Labels in a figure: Autoclave is a machine available in varying sizes and types
 
 Labels in a figure: :
 
@@ -211,63 +243,3 @@ Method of fumigation involves following steps:
 3. Bacillocid is a combination of multiple disinfectants, is formaldehyde free and thus does not irritate the mucosal surfaces of the operating staff the next day.
 
 4. Bacillol useful for instant disinfection, is used as a spray. However, it does not act on the spores.
-
-## RELATED QUESTIONS
-
-## ANAESTHESIA FOR OCULAR SURGERY
-
-How topical ocular anaesthesia is achieved? What are its indications?
-
-Topical ocular anaesthesia is achieved by instillation of 2 to 4% xylocaine or 1% amethocaine, 4 times every 4 minutes or 0.5% proparacaine, 3 to 5 times, every 5 minutes.
-
-- For minor procedures like removal of corneal foreign body, removal of stitches, etc.
-
-- Along with retrobulbar block.
-
-Recently, phacoemulsification operation is being done under topical anaesthesia.
-
-What are various techniques of facial block anaesthesia?
-
-Van Lint's block: Terminal branches of facial nerve are blocked by injecting 2.5 mL of anaesthetic solution in deeper tissues just above the eyebrows and just below the inferior orbital margin.
-
-- O'Brien's block: Facial nerve is blocked at the neck of mandible.
-
-Nadbath block: Facial nerve is blocked near the stylomastoid foramen.
-
-- Atkinson's block: Only superior branches of facial nerve are blocked by an injection at the inferior margin of zygomatic bone.
-
-Where injection is made for retrobulbar block?
-
-For a retrobulbar block, 2 mL of 2% xylocaine is injected into the muscle cone.
-
-What are the effects of retrobulbar block?
-
-- Ciliary nerve and ciliary ganglion block
-
-- Ocular akinesia
-
-- Ocular anaesthesia and analgesia
-
-Dilatation of the pupil
-
-- Ocular hypotony.
-
-Enumerate complications of retrobulbar block.
-
-Retrobulbar haemorrhage
-
-- Globe perforation
-
-- Optic nerve injury
-
-- Extraocular muscle palsies.
-
-What is the technique of peribulbar block?
-
-An anaesthetic solution, 6 to 9 mL (a mixture of 2% xylocaine and 0.5-0.75% bupivacaine) in a ratio of 2:1 with hyaluronidase 5 IU/mL with or without adrenaline 1:1 lac is injected into the peripheral orbital space.
-
-What are the advantages of peribulbar block?
-
-- No separate facial block is required.
-
-. Complications associated with retrobulbar block are almost eliminated.

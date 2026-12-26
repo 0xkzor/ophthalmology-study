@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 12: Diseases of Retina. Part 6 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 12: Diseases of Retina. Part 6 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## PRIMARY RETINAL TELANGIECTASIA
 
@@ -33,6 +33,18 @@ Characteristic features of Coats' disease are:
 - Condition usually progresses to produce exudative retinal detachment and a retrolental mass. In late stages complicated
 
 Labels in a figure: or,
+
+Labels in a figure: or more risk factors such as: Cardiorespiratory support,
+
+Labels in a figure: Prolonged oxygen therapy, Respiratory distress syndrome,
+
+Labels in a figure: Chronic lung disease, Fetal hemorrhage, Blood transfusion,
+
+Labels in a figure: Neonatal sepsis, Exchange transfusion, Intraventricular
+
+Labels in a figure: hemorrhage, Apneas, and Poor postnatal weight gain.
+
+Labels in a figure: (as determined by the neonatologist or pediatrician).
 
 Labels in a figure: 2. Role of intravitreal anti-VEGF agents. After the BEAT ROP
 
@@ -76,11 +88,7 @@ Labels in a figure: Histologically, not a true telangiectasia, rather consists o
 
 Labels in a figure: structural vessel abnormalities like loss of pericytes and
 
-Labels in a figure: deposits of excess basement membrane. This condition has
-
-[p. 276]
-
-276 SECTION III+Diseases of Eye and Ocular Adnexa cataract, uveitis and secondary glaucoma occur, which eventually end in phthisis bulbi.
+Labels in a figure: deposits of excess basement membrane. This condition has [p. 276] cataract, uveitis and secondary glaucoma occur, which eventually end in phthisis bulbi.
 
 FFA highlights abnormal vessels, leakage and areas of capillary drop out.
 
@@ -213,9 +221,7 @@ These primarily involve the macular area and a few common macular dystrophies ar
 
 - Vitelliform dystrophy.
 
-### C. Vitreoretinal dystrophies
-
-Clinico-investigative features
+C. Vitreoretinal dystrophies
 
 - Stickler syndrome
 
@@ -226,6 +232,8 @@ Note. Only the most important retinal dystrophy, the retinitis pigmentosa and it
 ## RETINITIS PIGMENTOSA
 
 Retnitis pigmentosa (RP) is most common hereditary fundus dystrophy. It predominantly affects the rod cells with subsequent cone degeneration (Rod-cone-dystrophy).
+
+### Inheritance
 
 Retinitis pigmentosa (RP) may occur as:
 
@@ -243,17 +251,11 @@ X-linked recessive (XLR), least common, most severe. X-linked inheritance is fur
 
 Prevalence and demography
 
-1. Retinal pigmentary changes. These are typically perivascular
-
-2. Retinal arterioles are attenuated (narrowed) and may
-
-3. Thinning and atrophy of retinal pigment epithelium (RPE)
-
-4. Optic disc becomes pale and waxy in later stages and
-
 - Prevalence. It occurs in 1 person per 5,000 of the world population.
 
 - Age. It appears in the childhood and progresses slowly, often resulting in blindness in advanced middle age.
+
+- Race. No
 
 - Sex. Males are more commonly affected than females in a ratio of 3:2.
 
@@ -262,6 +264,8 @@ Laterality. Disease is almost invariably bilateral and both eyes are equally aff
 ### Pathogenesis
 
 As a group, majority of retinitis pigmentosa conditions are characterized by death of rod photoreceptors. The molecular mechanism by which the genetic mutation eventually causes rod cell death are unclear, although ample evidence indicates that apoptosis is involved in the final pathway of cell death. That the cone photoreceptors ultimately die from a disease that begins with rod-cell disease remains a puzzle.
+
+### Clinico-investigative features
 
 Typical retinitis pigmentosa, i.e. rod-cone dystrophy, in which rods are degenerated early and cones are involved late. Depending on the relative involvement of rods and cones photoreceptors there are two types of retinitis pigmentosa.
 
@@ -281,21 +285,27 @@ A. Visual symptoms
 
 5. Central vision is also lost ultimately after many years.
 
-### B. Fundus changes (Fig. 12.18)
+B. Fundus changes (Fig. 12.18)
+
+1. Retinal pigmentary changes. These are typically perivascular (around veins) and jet black spots resembling bone corpuscles in shape. Initially, these changes are found in the equatorial region only and later spread both anteriorly and posteriorly.
+
+2. Retinal arterioles are attenuated (narrowed) and may become thread-like in late stages.
+
+3. Thinning and atrophy of retinal pigment epithelium (RPE) is seen in mid and far peripheral retina with relative sparing of RPE at the macula.
+
+4. Optic disc becomes pale and waxy in later stages and ultimately consecutive optic atrophy occurs (Fig. 12.18).
+
+![FIGURE 12.18](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p277_fig12-18.jpg)
 
 **Fig. 12.18 Fundus picture of retinitis pigmentosa with consecutive optic atrophy**
 
-Labels in the figure: (around veins) and jet black spots resembling bone; corpuscles in shape. Initially, these changes are found in the; equatorial region only and later spread both anteriorly and; posteriorly.; become thread-like in late stages.; very rare.; is seen in mid and far peripheral retina with relative sparing; of RPE at the macula.; ultimately consecutive optic atrophy occurs (Fig. 12.18).; race is known to be exempt or prone to it..
-
-Inheritance
-
-- Race. No
+Labels in the figure: very rare.; race is known to be exempt or prone to it..
 
 [p. 278]
 
-5. Golden metallic (tapetal) sheen is seen in female carriers
+5. Golden metallic (tapetal) sheen is seen in female carriers of XLR RP.
 
-6. Other associated changes which may be seen are colloid
+6. Other associated changes which may be seen are colloid bodies, choroidal sclerosis, cystoid macular oedema, atrophic or cellophane maculopathy.
 
 ### C. Visual field changes
 
@@ -307,7 +317,7 @@ Annular or ring-shaped scotoma (Fig. 12.19) is a typical feature which correspon
 
 Typical electrophysiological changes appear early in the disease before the subjective symptoms or the objective signs (fundus changes) appear.
 
-1. Electroretinogram (ERG), investigation of choice, is initially subnormal (scotopic affected before photopic; b-wave
+1. Electroretinogram (ERG), investigation of choice, is initially subnormal (scotopic affected before photopic; b-wave affected before a wave) and eventually extinguished.
 
 2. Electro-oculogram (EOG) is subnormal with an absence of light peak.
 
@@ -319,9 +329,9 @@ II. Systemic associations. Most cases of retinitis pigmentosa (RP) are isolated,
 
 1. Laurence-Moon-Biedl syndrome. It is characterised by retinitis pigmentosa, obesity, hypogenitalism, polydactyly and mental deficiency.
 
-**Fig. 12.19 Field changes in retinitis pigmentosa**
+![FIGURE 12.19](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p278_fig12-19.jpg)
 
-Labels in the figure: of XLR RP.; bodies, choroidal sclerosis, cystoid macular oedema,; atrophic or cellophane maculopathy.; affected before a wave) and eventually extinguished..
+**Fig. 12.19 Field changes in retinitis pigmentosa**
 
 2. Cockayne's syndrome. It comprises retinitis pigmentosa, progressive infantile deafness, dwarfism, mental retardation, nystagmus and, ataxia.
 
@@ -369,7 +379,9 @@ Isotretinoin, sildenafil and high dose vitamin E are medications with potential 
 
 3. Systemic acetazolamide (500 mg po) for associated cystoid macular oedema.
 
-4. Stem cell therapy for retinitis pigmentosa, still under trial, is as below:
+4. Stem cell therapy for retinitis pigmentosa, still under trial, here.
+
+is as below:
 
 - Bone marrow derived mononuclear stem cells are injected intravitreally and their role as rescue therapy is being evaluated.
 
@@ -380,6 +392,8 @@ Isotretinoin, sildenafil and high dose vitamin E are medications with potential 
 - Voretigene Neparvovec - rzyl (Luxturna). It is an adeno-associated virus vector-based gene therapy indicated for the treatment of patients with confirmed biallelic (RPE65) mutation-associated retinal dystrophy.
 
 - Mechanism of action-a normal copy of the RPE65 gene is delivered into the subretinal space, thus helping in phototransduction.
+
+6. Retinal prosthesis may be of help for blind patients with retinitis pigmentosa:
 
 Argus II retinal prosthesis system: It is the first retinal implant, approved by USFDA. It replaces the function of degenerated cells in retina and restores central 20° of visual field. It is meant to be used for adults aged 25 years or more.
 
@@ -405,7 +419,7 @@ Oguchi disease
 
 - Fundus has a golden yellow color in light adapted state which disappears after dark adaption (Mizuo-Nakamura phenomenon)
 
-- ERG normal
+- ERG normal below:
 
 Enhanced S-cone syndrome
 

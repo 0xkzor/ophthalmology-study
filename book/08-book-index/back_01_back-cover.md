@@ -26,29 +26,31 @@ These unique salient features of this book make it an authentic text for theory,
 
 AK Khurana MS FAICO CTO (London) worked as Professor and Head, Department of Ophthalmology, SGT Medical College, Hospital and Research Institute, Gurugram, Haryana, India. He was Former Senior Professor and Head, Regional Institute of Ophthalmology, Postgraduate Institute of Medical Sciences (PGIMS), University of Health Sciences, Rohtak, Haryana. He had been teaching ophthalmology for the last more than four decades. In addition to this book, he had authored other books namely Anatomy and Physiology of Eye, Theory and Practice of Squint and Orthoptics, Ophthalmic Nursing and Modern System of Ophthalmology (MSO) Series, which have also been well received.
 
-Dr Khurana had published more than 250 scientific papers in national and international journals of repute. He had also contributed several chapters for postgraduate reference books published in India and abroad. He had also been Editor of Haryana Journal of Ophthalmology, Indian Journal of Strabismus and Pediatric Ophthalmology (IJSPO), and North Zone Journal of Ophthalmology. He was awarded WHO Fellowship for higher studies at Moorfields Eye Hospital, London. He was also selected for a course and awarded Certificate in Tropical Ophthalmology at International Centre for Eye Health, Institute of Ophthalmology, University of London, UK. He was honored with Distinguished Author Award by the Federation of Educational Publishers of India, HOS Award for Excellence in Ophthalmology, Excellence Award by Strabismological Society of India, Gold Medal by Intraocular Implant, Refractive Society of India, Lifetime Achievement Award by HOS, Uttarakhand State Ophthalmological Society (UKSOS), North Zone Ophthalmological Society, and International Society for Manual Small Incision Cataract Surgery. He had also been honoured with PN Sinha Oration Award by Bihar Ophthalmological Society (BOS) and Fellowship of All India Collegium of Ophthalmology (FAICO).
+several chapters for postgraduate reference books published in India and abroad. He had also been Editor of Haryana Journal of Ophthalmology, Indian Journal of Strabismus and Pediatric Ophthalmology (IJSPO), and North Zone Journal of Ophthalmology. He was awarded WHO Fellowship for higher studies at Moorfields Eye Hospital, London. He was also selected for a course and awarded Certificate in Tropical Ophthalmology at International Centre for Eye Health, Institute of Ophthalmology, University of London, UK. He was honored with Distinguished Author Award by the Federation of Educational Publishers of India, HOS Award for Excellence in Ophthalmology, Excellence Award by Strabismological Society of India, Gold Medal by Intraocular Implant, Refractive Society of India, Lifetime Achievement Award by HOS, Uttarakhand State Ophthalmological Society (UKSOS), North Zone Ophthalmological Society, and International Society for Manual Small Incision Cataract Surgery. He had also been honoured with PN Sinha Oration Award by Bihar Ophthalmological Society (BOS) and Fellowship of All India Collegium of Ophthalmology (FAICO).
 
 Printed in India
 
-## JAYPEE
-
 ## JAYPEE BROTHERS
 
-Shelving Recommendation
-
-## OPHTHALMOLOGY
+JAYPEE
 
 ### Join us on f facebook.com/JaypeeMedicalPublishers
 
 Follow us on instagram.com/JaypeeMedicalPublishers
 
-## ISBN 978-93-6616-878-4
+Shelving Recommendation
 
-9789366 168784'
+## OPHTHALMOLOGY
+
+ISBN 978-93-6616-878-4
 
 ## COMPLETED
 
+9789366 168784'
+
 Labels in a figure: Comprehensive OPHTHALMOLOGY
+
+Labels in a figure: Dr Khurana had published more than 250 scientific papers in national and international journals of repute. He had also contributed
 
 Labels in a figure: Available at all medical bookstores
 

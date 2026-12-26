@@ -6,25 +6,19 @@
 
 ## CHAPTER
 
-## MODES OF ADMINISTRATION CHAPTER OUTLINE
+## CHAPTER OUTLINE
 
-- Topical instillation into the conjunctival sac
+## MODES OF ADMINISTRATION
 
-- Systemic administration
+## COMMON PHARMACOLOGICAL AGENTS USED IN OPHTHALMOLOGY
 
-## COMMON PHARMACOLOGICAL
+Subject Competencies: The student should be able to
 
 - Cycloplegic drugs
-
-## AGENTS USED IN OPHTHALMOLOGY
 
 - Anti-inflammatory and immunosuppressive agent
 
 Anti-allergic and vasoconstrictors drugs
-
-- Anti-infective agents
-
-- Anti-glaucoma drugs
 
 - Lubricating agent and artificial tear
 
@@ -37,8 +31,6 @@ Anti-VEGFS agents
 - Dyes used in ophthalmology
 
 ## OCULAR SIDE EFFECTS OF DRUGS
-
-Subject Competencies: The student should be able to
 
 OP3.9: Demonstrate the correct technique of instillation of eye drops in a simulated environment. PH1.58 Describe drugs used in ocular disorders.
 
@@ -74,9 +66,17 @@ Labels in a figure: 19
 
 Labels in a figure: Ocular Pharmacology
 
+Labels in a figure: ⚫ Topical instillation into the conjunctival sac
+
 Labels in a figure: Periocular injections
 
 Labels in a figure: Intraocular injections and implants
+
+Labels in a figure: • Systemic administration
+
+Labels in a figure: • Anti-infective agents
+
+Labels in a figure: • Anti-glaucoma drugs
 
 [p. 438]
 
@@ -136,7 +136,7 @@ These are not infrequently employed to deliver drugs. These include subconjuncti
 
 3. Retrobulbar injections. Nowadays, these are sparingly used to deliver drugs for optic neuritis, papillitis, posterior uveitis, orbital mucormycosis and also for administering retrobulbar block anaesthesia.
 
-4. Peribulbar injections. These are now frequently used has almost replaced the retrobulbar and facial block for injecting anaesthetic agents. Peribulbar anaesthesia anaesthesia.
+4. Peribulbar injections. These are now frequently used for injecting anaesthetic agents. Peribulbar anaesthesia has almost replaced the retrobulbar and facial block anaesthesia.
 
 Limitations
 
@@ -192,15 +192,13 @@ Labels in a figure: Only low molecular weight drugs can cross this blood-
 
 [p. 439]
 
+2. Mydriatics and cycloplegics agents (See Practical
+
+3. Anti-glaucoma drugs
+
 4. Anti-inflammatory and immunosuppressive agents
 
 - Corticosteroid
-
-2. Mydriatics and cycloplegics agents (See Practical
-
-Ophthalmology, Section 4)
-
-3. Anti-glaucoma drugs
 
 - Nonsteroidal anti-inflammatory drugs
 
@@ -226,13 +224,21 @@ Antimicrobial drugs are the greatest contribution to therapeutics. As there are 
 
 Depending on the type of action, these can be either bacteriostatic or bactericidal. A few common antimicrobials described here are grouped on the basis of their chemical structure.
 
-In ophthalmic practice, these are used topically and systemically in the treatment of chlamydial infections, viz., trachoma and inclusion conjunctivitis. They are also helpful as an adjunct to pyrimethamine in the treatment of toxoplasmosis.
+### Sulphonamides
+
+These are bacteriostatic agents that act by competing with
+
+PABA (para-aminobenzoic acid) which is essential for the bacterial cell nutrition. Thus, they prevent susceptible microorganisms from synthesizing folic acid.
+
+systemically in the treatment of chlamydial infections, viz., trachoma and inclusion conjunctivitis. They are also helpful as an adjunct to pyrimethamine in the treatment of toxoplasmosis.
+
+### Beta-lactam antibiotics
 
 These antibiotics have a beta-lactam ring. The two important groups are penicillins, and cephalosporins. All beta-lactam antibiotics act by interfering with the synthesis of bacterial cell wall. They are bactericidal in nature.
 
 A. Penicillins. These are produced by growing one of the penicillium moulds in deep tanks. These may be categorised as: natural penicillins and semisynthetic penicillins.
 
-In deep-seated inflammations of the orbit or lids, penicillin is given parenterally. In superficial inflammations of the conjunctiva and cornea it is administered locally as drops or ointments. In intraocular infections, it is given as subconjunctival injections. Commonly used preparations are as follows:
+is given parenterally. In superficial inflammations of the conjunctiva and cornea it is administered locally as drops or ointments. In intraocular infections, it is given as subconjunctival injections. Commonly used preparations are as follows:
 
 1. Benzyl penicillin. A dose of 500,000 units twice daily is sufficient for sensitive infections and produces high levels in all tissues except CNS and eye.
 
@@ -242,13 +248,13 @@ In deep-seated inflammations of the orbit or lids, penicillin is given parentera
 
 Its dosage is 0.25-2 g oral/IM/IV depending upon the
 
-These are bacteriostatic agents that act by competing with
+Labels in a figure: Ophthalmology, Section 4)
 
-PABA (para-aminobenzoic acid) which is essential for the bacterial cell nutrition. Thus, they prevent susceptible microorganisms from synthesizing folic acid.
+Labels in a figure: orally.
 
-Sulphonamides
+Labels in a figure: In ophthalmic practice, these are used topically and
 
-Beta-lactam antibiotics
+Labels in a figure: In deep-seated inflammations of the orbit or lids, penicillin
 
 Labels in a figure: 4. Carbenicillin. It is resistant to the penicillinase produced
 
@@ -273,8 +279,6 @@ Labels in a figure: absorption is better than ampicillin and thus higher and mor
 Labels in a figure: sustained blood levels are produced. Incidence of diarrhoea
 
 Labels in a figure: is less with it than with ampicillin and is thus better tolerated
-
-Labels in a figure: orally.
 
 Labels in a figure: B. Cephalosporins. These drugs have a similar structure and
 
@@ -374,7 +378,7 @@ These are broad-spectrum bacteriostatic agents with a considerable action agains
 
 It is also a broad-spectrum antibiotic, primarily bacteriostatic, effective against Gram-positive as well as Gram-negative bacteria, Rickettsiae, Chlamydiae and Mycoplasma.
 
-Its molecule is relatively small and lipid soluble. Therefore, on systemic administration, it enters the eye in therapeutic concentration. Topically, it is used as 0.5% eye drops.
+on systemic administration, it enters the eye in therapeutic concentration. Topically, it is used as 0.5% eye drops.
 
 ### Polypeptides
 

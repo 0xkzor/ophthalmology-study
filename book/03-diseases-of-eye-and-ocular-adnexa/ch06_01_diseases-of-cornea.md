@@ -1,10 +1,12 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 1 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 1 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 # Chapter 6 Diseases of Cornea
 
 [p. 93]
 
 ## CHAPTER
+
+## CHAPTER OUTLINE
 
 ## ANATOMY AND PHYSIOLOGY
 
@@ -32,8 +34,6 @@ Trophic Keratitis
 
 Peripheral ulcerative keratopathies
 
-## CHAPTER OUTLINE
-
 - Mooren's ulcer
 
 - Rosacea keratitis
@@ -43,6 +43,8 @@ Non-ulcerative keratitis
 - Superficial
 
 - Deep
+
+Subject Competencies: The student should be able to
 
 ## CORNEAL DEGENERATIONS
 
@@ -80,13 +82,9 @@ Non-ulcerative keratitis
 
 - Keratoplasty
 
-Refractive corneal surgery
-
 - Phototherapeutic keratectomy
 
 - Keratoprosthesis
-
-Subject Competencies: The student should be able to
 
 OP4.1
 
@@ -128,6 +126,8 @@ Labels in a figure: Peripheral ulcerative keratitis associated with connective
 
 Labels in a figure: tissue diseases
 
+Labels in a figure: Refractive corneal surgery
+
 Labels in a figure: Enumerate, describe and discuss the types and causes of corneal ulceration.
 
 Labels in a figure: : Enumerate and discuss the differential diagnosis of infective keratitis.
@@ -138,9 +138,11 @@ Labels in a figure: : Enumerate the indications and the types of keratoplasty.
 
 [p. 94]
 
-- and posterior radii of curvature of this central part of cornea are 7.8 mm and 6.5 mm, respectively.
+and posterior radii of curvature of this central part of cornea are 7.8 mm and 6.5 mm, respectively.
 
 Refractive index of the cornea is 1.376.
+
+- 
 
 - Refractive power of the cornea is about 43 dioptres, which is roughly three-fourth of the total refractive power of the eye (60 dioptres). Cornea is steep at birth (+53 D) and becomes flatter with age (+43 D by 2 years). It is worth noting that refractive power of anterior surface of cornea is about +48 D; but due to negative power (-5.80 D) of the posterior corneal surface, the overall corneal power is less, i.e. + 43-44 D. Most of the refraction in eye occurs at anterior surface of cornea (air-tear interface). Thus, anterior surface of cornea is the most important refractive structure of eye.
 
@@ -168,15 +170,15 @@ Descemet's membrane and
 
 Tight junctions between superficial epithelial cells prevent penetration of tear fluid into the stroma. The anterior cell wall of most superficial cells has many microvilli which contain glycocalyx. This helps in adsorption of mucus layer of tear film
 
-## OOOOO
+![FIGURE 6.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p094_fig6-1.jpg)
+
+**Fig. 6.1 Microscopic structure of the cornea**
+
+Labels in the figure: ),; Microvilli; Epithelium; Bowman's membrane; Stroma; Dua's layer; Descemet's membrane; Endothelium; OOOOO.
 
 on to cornea and thus convert hydrophobic corneal surface into hydrophilic.
 
 Complete turnover occurs in 6-8 days-replaced by growth from the basal cells.
-
-**Fig. 6.1 Microscopic structure of the cornea**
-
-Labels in the figure: ),; Microvilli; Epithelium; Bowman's membrane; Stroma; Dua's layer; Descemet's membrane; Endothelium.
 
 Limbal epithelium. The basal epithelial cells of the limbal area constitute the limbal stem cells which amplify, proliferate, and differentiate into corneal epithelium. Damage to this area results in the invasion of conjunctival epithelium on to the cornea. Langrerhans cells (antigen processing cells) are usually found in the peripheral corneal epithelium near the limbus. They may be seen in central corneal epithelium in corneal graft rejection.
 
@@ -276,13 +278,11 @@ This is a rare anomaly in which bilaterally cornea is comparatively flat since b
 
 Normal cornea is a transparent structure. A few congenital conditions in which corneal transparency is disturbed are as given below:
 
-1. Anterior embryotoxon. It is characterized by congenitally
+1. Anterior embryotoxon. It is characterized by congenitally broad limbus superiorly.
 
 2. Posterior embryotoxon. It refers to thickening and anterior displacement of Schwalbe's line.
 
-3. Congenital corneal opacity. Corneal opacity, i.e. scarring of corneal stroma, is often an acquired condition but has
-
-Rieger's syndrome and Peter's anomaly. Causes of neonatal corneal opacification are mucopolysaccharidoses, CHED I, II, rubella and birth trauma.
+3. Congenital corneal opacity. Corneal opacity, i.e. scarring of corneal stroma, is often an acquired condition but has been reported to occur congenitally in isolation and also in association with Lowe's syndrome, Axenfeld's anomaly, Rieger's syndrome and Peter's anomaly. Causes of neonatal corneal opacification are mucopolysaccharidoses, CHED I, II, rubella and birth trauma.
 
 4. Sclerocornea refers to sclera like cloudy cornea, which may be peripheral or diffuse.
 

@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 9 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 9 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## II. BOWMAN LAYER DYSTROPHIES
 
@@ -52,6 +52,8 @@ Onset, symptoms and course. It appears at the age of 2 years and the condition i
 
 Signs. The disease is characterised by branching spider-like amyloid deposits (stained by Congo Red) forming an irregular
 
+![FIGURE 6.24](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p124_fig6-24.jpg)
+
 **Fig. 6.24 Lattice corneal dystrophy**
 
 Labels in the figure: and the gene involved is Gelsolin GSN..
@@ -92,6 +94,8 @@ Signs. The condition is characterised by (Fig. 6.25) milky granular hyaline depo
 
 [p. 125]
 
+![FIGURE 6.25](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p125_fig6-25.jpg)
+
 **Fig. 6.25 Granular corneal dystrophy type 1**
 
 superficial to Bowman layer. In later life, granules may extend into the deeper stroma down to Descemet membrane.
@@ -102,7 +106,9 @@ Symptoms include:
 
 - Recurrent erosions occur frequently causing ocular discomfort, pain and watering.
 
-- Visual acuity decreases as opacification progresses with age. ii. Granular corneal dystrophy, Type 2 (Granular-Lattice) (GCD2) Onset and course. Granular corneal dystrophy, Type 2 (Granular- Lattice) (GCD2) also known as combined granular-lattice corneal dystrophy or Avellino corneal dystrophy, occurs in first decade, may be as early as 3 years of age and the condition is generally progressive. Occurs due to combined hyaline and amyloid deposits.
+- Visual acuity decreases as opacification progresses with age.
+
+ii. Granular corneal dystrophy, Type 2 (Granular-Lattice) (GCD2) Onset and course. Granular corneal dystrophy, Type 2 (Granular- Lattice) (GCD2) also known as combined granular-lattice corneal dystrophy or Avellino corneal dystrophy, occurs in first decade, may be as early as 3 years of age and the condition is generally progressive. Occurs due to combined hyaline and amyloid deposits.
 
 Genetic locus is 5q31 and gene involved is TGFB1.
 
@@ -126,17 +132,19 @@ Symptoms include:
 
 Onset and course. Macular corneal dystrophy (MCD), also known as Groenouw corneal dystrophy type II or Fehr spotted dystrophy, occurs in childhood and is slowly progressive. It is the least common corneal dystrophy.
 
+Genetic locus is 16q22 and gene involved is carbohydrate sulfotransferase 6 gene-CHST6.
+
+![FIGURE 6.26](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p125_fig6-26.jpg)
+
+**Fig. 6.26 Macular corneal dystrophy**
+
 Inheritance is autosomal recessive (AR).
 
 Signs include:
 
-- Macules, i.e. superficial, central, elevated, irregular whitish opacities develop later and give the condition its name (Fig. 6.26).
-
-Genetic locus is 16q22 and gene involved is carbohydrate sulfotransferase 6 gene-CHST6.
-
-**Fig. 6.26 Macular corneal dystrophy**
-
 - Diffuse stromal haze extending to the limbus is the initial lesion.
+
+- Macules, i.e. superficial, central, elevated, irregular whitish opacities develop later and give the condition its name (Fig. 6.26).
 
 - Posterior peripheral white lesions are also seen.
 
@@ -212,6 +220,8 @@ Genetic locus is 13p. No gene has been associated. Clinical features can be divi
 
 3. Stage of bullous keratopathy. This stage follows long-standing stromal oedema and is characterised by marked epithelial
 
+![FIGURE 6.27](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p126_fig6-27.jpg)
+
 **Fig. 6.27 Fuchs endothelial corneal dystrophy**
 
 oedema with formation of bullae, when rupture cause pain, discomfort and irritation with associated decreased visual acuity.
@@ -232,9 +242,7 @@ Treatment is as follows:
 
 5. Lamellar keratoplasty (DSEK or DMEK) is the treatment of choice. Penetrating keratoplasty may be required in a few cases.
 
-2. Posterior Polymorphous Corneal Dystrophy
-
-## (PPCD)
+2. Posterior Polymorphous Corneal Dystrophy (PPCD)
 
 Onset and course. Posterior polymorphous corneal dystrophy (PPCD) also known as Schlichting dystrophy occurs in early childhood and is very slowly progressive.
 
@@ -250,7 +258,13 @@ Signs and symptoms. The condition is often asymptomatic. The signs include:
 
 [p. 127]
 
-Onset and course. X-linked endothelial corneal dystrophy males and non-progressive in females.
+iii. X-linked Endothelial Corneal Dystrophy
+
+Onset and course. X-linked endothelial corneal dystrophy
+
+- 
+
+![FIGURE 6.28](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p127_fig6-28.jpg)
 
 **Fig. 6.28 Posterior polymorphous corneal dystrophy**
 
@@ -262,11 +276,7 @@ Labels in the figure: ✓ (XECD) occurs congenitally and is a progressive condit
 
 3. Congenital Hereditary Endothelial Dystrophy It is of three types:
 
-- Subepithelial band keratopathy may be seen occasionally.
-
-- IOP may be elevated rarely.
-
-- Subepithelial band keratopathy combined with moon crater-like endothelial changes.
+slowly.
 
 i. Congenital Hereditary Endothelial Dystrophy 1
 
@@ -284,7 +294,9 @@ Signs and symptoms include:
 
 - Thickening of the cornea, can be 2-3 times of normal thickness.
 
-Female patients are asymptomatic having only moon crater-like endothelial changes.
+- Subepithelial band keratopathy may be seen occasionally.
+
+- IOP may be elevated rarely.
 
 ii. Congenital Hereditary Endothelial Dystrophy 2
 
@@ -300,7 +312,7 @@ Signs and symptoms are similar to CHED 1 except:
 
 - Nystagmus is often associated.
 
-iii. X-linked Endothelial Corneal Dystrophy
+males and non-progressive in females.
 
 Genetic locus is Xq25 and the gene involved is unknown.
 
@@ -314,4 +326,8 @@ Male patients have blurring of vision associated with:
 
 - Moon crater-like endothelial changes.
 
+- Subepithelial band keratopathy combined with moon crater-like endothelial changes.
+
 Nystagmus may be associated.
+
+Female patients are asymptomatic having only moon crater-like endothelial changes.

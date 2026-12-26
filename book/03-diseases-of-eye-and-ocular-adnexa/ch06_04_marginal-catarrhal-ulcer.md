@@ -1,10 +1,14 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 4 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 4 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## MARGINAL CATARRHAL ULCER
 
 These superficial ulcers situated near the limbus are frequently seen especially in old people.
 
+### Etiology
+
 Marginal catarrhal ulcer is thought to be caused by a hypersensitivity reaction to Staphylococcal toxins. It occurs in association with chronic Staphylococcal blepharoconjunctivitis.
+
+![FIGURE 6.7](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p103_fig6-7.jpg)
 
 **Fig. 6.7 Marginal corneal ulcer in a patient with acute conjunctivitis**
 
@@ -44,17 +48,13 @@ I. Predisposing factors
 
 5. Topical antibiotics and topical steroids, when used injudiciously, may be complicated by fungal infections.
 
-Etiology
-
 [p. 104]
-
-104 SECTION III+Diseases of Eye and Ocular Adnexa
 
 ### II. Causative fungi
 
 The fungi can be classified as below:
 
-1. Filamentous fungi, e.g. Aspergillus, Fusarium, Alternaria, multicellular fungi. Mucor and rhizopus are non-septate organisms.
+1. Filamentous fungi, e.g. Aspergillus, Fusarium, Alternaria, Cephalosporium, Curvularia and Penicillium are septate multicellular fungi. Mucor and rhizopus are non-septate organisms.
 
 2. Yeasts, e.g. Candida and Cryptococcus are unicellular fungi that reproduce by budding.
 
@@ -78,15 +78,21 @@ Signs are more prominent than symptoms. A typical fungal corneal ulcer caused by
 
 - Corneal ulcer is greyish white, dry-looking with elevated rolled out margins. Fungal keratitis begins as elevated greyish white infiltrates following the organism adherence.
 
+![FIGURE 6.8](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p104_fig6-8.jpg)
+
+**Fig. 6.8 Fungal corneal ulcer**
+
+Labels in the figure: Antibiotics disturb the symbiosis between bacteria and; fungi; and the steroids make the fungi facultative pathogens; which are otherwise symbiotic saprophytes. Therefore,; excessive use of these drugs predisposes the patients to; fungal infections..
+
 - Pigmented ulcer (brownish) may be caused by some species of fungi, e.g. dematiaceous fungi.
 
 - Delicate feathery finger-like extensions are present into the surrounding stroma under the intact epithelium due to invasion of corneal lamellae.
 
 - Sterile immune ring, also known as Wessely ring, i.e. a yellow line of demarcation, may be present where fungal antigen and host antibodies meet. It occurs due to deposition of immune complexes.
 
-- 
+Multiple, small satellite lesions may be present around the ulcer. Hypopyon, usually a big one, is present even if the ulcer is
 
-Multiple, small satellite lesions may be present around the ulcer. Hypopyon, usually a big one, is present even if the ulcer is very small. Penetration of intact Descemet's membrane by the filamentous fungi produces violent reaction in the anterior chamber and a thick immobile hypopyon with upper convex border is formed. Thus, unlike bacterial ulcer, the hypopyon in fungal ulcer is not sterile.
+- very small. Penetration of intact Descemet's membrane by the filamentous fungi produces violent reaction in the anterior chamber and a thick immobile hypopyon with upper convex border is formed. Thus, unlike bacterial ulcer, the hypopyon in fungal ulcer is not sterile.
 
 - Endothelial plaque, composed of fibrin and leucocytes, may be located under the stromal lesion. It may be present even in the absence of hypopyon.
 
@@ -122,10 +128,6 @@ Note. Material for microbiological investigations may also be collected from:
 
 - Anterior chamber paracentesis may be carried out in cases with intraocular extension.
 
-**Fig. 6.8 Fungal corneal ulcer**
-
-Labels in the figure: Antibiotics disturb the symbiosis between bacteria and; fungi; and the steroids make the fungi facultative pathogens; which are otherwise symbiotic saprophytes. Therefore,; excessive use of these drugs predisposes the patients to; fungal infections.; Cephalosporium, Curvularia and Penicillium are septate.
-
 - Corneal biopsy is indicated in cases with deep stromal abscess or in cases where repeated cultures from scrapings are negative.
 
 [p. 105]
@@ -136,9 +138,9 @@ A. Definitive treatment includes antifungal drugs:
 
 1. Topical antifungal eye drops should be used for a long period (6 to 8 weeks). These include:
 
-i. For filamentous fungi (Aspergillus and Fusarium)
+i. For filamentous fungi (Aspergillus and Fusarium) Natamycin (5%) eye drops (drug of choice) or Amphotericin B (0.1 to 0.3%), or Fluconazole (0.2%), or miconazole (10 mg/mL) or voriconazole (10%) eye drops to be instilled initially one hourly around the clock, then taper slowly over 6 to 8 weeks.
 
-ii. For yeasts (Candida) amphotericin B (drug of choice) or
+ii. For yeasts (Candida) amphotericin B (drug of choice) or Fluconazole (0.3%) or Nystatin (3.5%) eye ointment, five times a day is effective. (For details See page 442).
 
 2. Intracameral and intracorneal/intrastromal administration of voriconazole may be considered in cases with intraocular extension or anterior chamber involvement.
 
@@ -166,7 +168,7 @@ Herpes simplex virus (HSV). It is a DNA virus, only natural host is human being.
 
 Modes of infection are as below:
 
-- HSV-I infection. It is acquired by kissing or coming in close
+- HSV-I infection. It is acquired by kissing or coming in close contact with
 
 - HSV-II infection. It is transmitted to eyes of neonates through infected genitalia of the mother.
 
@@ -254,27 +256,11 @@ Iridocyclitis and iris atrophy
 
 Primary infection (first attack) involves a nonimmune person. Up to 6 months of life, child is protected by antibodies passed from the mother so, it typically occurs in children of 6 months till 5 years of age and in teenagers. Initial infection occurs by direct contact of mucous membranes with infected secretions. Clinical features
 
-1. Systemic features include mild fever, malaise and non-suppurative lymphadenopathy. Rarely, severe morbidity can contact with
-
-Labels in a figure: Natamycin (5%) eye drops (drug of choice) or Amphotericin
-
-Labels in a figure: B (0.1 to 0.3%), or Fluconazole (0.2%), or miconazole (10
-
-Labels in a figure: mg/mL) or voriconazole (10%) eye drops to be instilled
-
-Labels in a figure: initially one hourly around the clock, then taper slowly over
-
-Labels in a figure: 6 to 8 weeks.
-
-Labels in a figure: Fluconazole (0.3%) or Nystatin (3.5%) eye ointment, five
-
-Labels in a figure: times a day is effective. (For details See page 442).
+1. Systemic features include mild fever, malaise and non-suppurative lymphadenopathy. Rarely, severe morbidity can
 
 Labels in a figure: a patient suffering from herpes labialis.
 
 [p. 106]
-
-result from multisystem failure. Disease may be fatal when encephalitis develops.
 
 2. Skin lesions. Vesicular lesions may occur involving skin of face, lips, lids, periorbital region and the lid margin.
 
@@ -326,9 +312,13 @@ Hallmark of HSV keratitis is reduced corneal sensations.
 
 - The branches are generally knobbed at the ends.
 
-**Fig. 6.9 Lesions of recurrent herpes simplex keratitis; diagrammatic depiction and Clinical photograph: A and B, Punctate epithelial keratitis; C and D, Dendritic ulcer; E and F, Geographical ulcer; G and H, Disciform keratitis**
+![FIGURE 6.9](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p106_fig6-9.jpg)
 
-Labels in the figure: A; C; B; D; E; F; G; H.
+**Fig. 6.9 Lesions of recurrent herpes simplex keratitis; diagrammatic**
+
+Labels in the figure: result from multisystem failure. Disease may be fatal when; encephalitis develops.; B; A; C; D; E; F; G; H.
+
+depiction and Clinical photograph: A and B, Punctate epithelial keratitis; C and D, Dendritic ulcer; E and F, Geographical ulcer; G and H, Disciform keratitis
 
 - Floor of the ulcer stains with fluorescein and the virus-laden cells at the margin take up rose bengal.
 

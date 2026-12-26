@@ -104,7 +104,9 @@ Chloroquine:
 
 What are ocular side-effects associated with use of amoebicides?
 
-Diodohydroxy quinoline: Subacute myelo-optic neuropathy (SMON), optic atrophy.
+Diodohydroxy quinoline: Subacute myelo-optic neuropathy
+
+(SMON), optic atrophy.
 
 What are ocular side-effects associated with use of chemotherapeutic agents?
 
@@ -150,11 +152,11 @@ What are ocular side-effects associated with use of antirheumatic agents?
 
 - Phenylbutazone: Retinal haemorrhages.
 
-Labels in a figure: P
+Labels in a figure: W
 
 Labels in a figure: И
 
-Labels in a figure: W
+Labels in a figure: P
 
 [p. 571]
 
@@ -200,11 +202,9 @@ Control of Blindness?
 
 National Programme for Control of Blindness (NPCB) was formulated and launched as a centrally sponsored scheme in 1976-77 with the following objectives:
 
-1. To provide comprehensive eye care services at primary, secondary and tertiary levels of healthcare system.
+1. To provide comprehensive eye care services at primary,
 
 2. To reduce prevalence of blindness from 1.49% to 0.3% by
-
-2000 AD.
 
 Present objectives of the NPCB include:
 
@@ -221,12 +221,6 @@ Present objectives of the NPCB include:
 - Enhancement in community awareness on eye care.
 
 feedback between organizations dedicated to prevention, treatment and rehabilitation.
-
-intermediate and central level.
-
-visually handicapped can have useful vision.
-
-should be assured and made to feel that they are equally useful and not inferior than the sighted persons. Their training should include:
 
 3. Educational rehabilitation: It includes provision of educational avenues in blind schools with facility for Braille system of education.
 
@@ -260,15 +254,19 @@ Superstitions and ignorance
 
 Labels in a figure: World
 
-Labels in a figure: 43 million
-
-Labels in a figure: 0.67%
-
 Labels in a figure: India
+
+Labels in a figure: 43 million
 
 Labels in a figure: 4.95 million
 
+Labels in a figure: 0.67%
+
 Labels in a figure: 0.3%
+
+Labels in a figure: secondary and tertiary levels of healthcare system.
+
+Labels in a figure: 2000 AD.
 
 Labels in a figure: ?
 
@@ -284,13 +282,23 @@ Labels in a figure: 2. Extension of eye care services through 'eye camps.
 
 Labels in a figure: 3. Establishment of permanent infrastructure at peripheral,
 
+Labels in a figure: intermediate and central level.
+
 Labels in a figure: How will you rehabilitate a blind person?
 
 Labels in a figure: A blind person needs the following types of rehabilitation:
 
 Labels in a figure: 1. Medical rehabilitation: By low vision aids (LVA), many
 
+Labels in a figure: visually handicapped can have useful vision.
+
 Labels in a figure: 2. Training and psychological rehabilitation: The blinds
+
+Labels in a figure: should be assured and made to feel that they are equally
+
+Labels in a figure: useful and not inferior than the sighted persons. Their
+
+Labels in a figure: training should include:
 
 Labels in a figure: Mobility training with the help of a slide.
 
@@ -304,19 +312,17 @@ Labels in a figure: What is District Blindness Control Society?
 
 What is the present-day scenario of cataract blindness in India?
 
-Today, in India, there is a backlog of 10 million cataract cases and 2 million new cases are being added each year. India currently requires 49 lakh surgeries to clear the backlog of blindness due to cataract and 53.63 lakh surgeries are needed to clear the backlog of severe visual impairment due to cataract. Over the next three years, an addition of 61.58 lakh surgeries are expected to be added to both these groups. A total of the three categories would be 164.22 lakh in three years. Cataract surgeries would be now done under a special campaign to clear the backlog
+Today, in India, there is a backlog of 10 million cataract cases and 2 million new cases are being added each year. India currently requires 49 lakh surgeries to clear the backlog of blindness due to cataract and 53.63 lakh surgeries are needed to clear the backlog of severe visual impairment due to cataract. Over the next three years, an addition of 61.58 lakh surgeries are expected to be added to both these groups. A total of the three categories would be 164.22 lakh in three years. Cataract surgeries would be now done under a special campaign to clear the backlog number of cataract surgeries to be carried out progressively in the financial year 2022-23 (75 lakh), 2023-24 (90 lakh) and 2024-25 (105 lakh).
 
-The government of India has proposed to increase the number of cataract surgeries to be carried out progressively in the financial year 2022-23 (75 lakh), 2023-24 (90 lakh) and 2024-25 (105 lakh).
-
-Ninety-three lakh cataract surgeries were performed between 2020-22.
+between 2020-22.
 
 What are the common causes of corneal blindness in India?
 
 - Infective corneal ulcers
 
-- Ocular injuries
-
 - Trachoma
+
+- Ocular injuries
 
 - Keratomalacia.
 
@@ -342,9 +348,7 @@ Objective 1: Universal eye health coverage, with following key points:
 
 - Integrated people centred eye care (IPEC). It implies that all eye problems in a given population need to be addressed region-wise in continuum.
 
-- School eye health services for screening of eye diseases, refraction and spectacle distribution. School health services to be aligned with Rashtriya Swasthya Karyakram
-
-## (RSKK).
+- School eye health services for screening of eye diseases, refraction and spectacle distribution. School health services to be aligned with Rashtriya Swasthya Karyakram (RSKK).
 
 - Addressing equity and vulnerability. By identifying communities or areas that are unreached.
 
@@ -367,3 +371,7 @@ Objective 3: Systematization of eye care services, by designing and demonstratin
 Objective 4: Coordinate, i.e. intra-organizational coordination to bring together the diverse members of the Vision 2020. India network.
 
 Objective 5: To undertake policy advocacy, at the level of central and state governments.
+
+Labels in a figure: The government of India has proposed to increase the
+
+Labels in a figure: Ninety-three lakh cataract surgeries were performed

@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 3 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 3 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## CLINICAL FEATURES
 
@@ -14,21 +14,23 @@ Hypopyon corneal ulcer.
 
 Symptoms
 
-1. Pain and foreign body sensation occurs due to mechanical
+1. Pain and foreign body sensation occurs due to mechanical effects of lids and chemical effects of toxins on the exposed nerve endings.
 
 2. Watering from the eye occurs due to reflex hyperlacrimation.
 
-3. Photophobia, i.e. intolerance to light results from
+3. Photophobia, i.e. intolerance to light results from stimulation of nerve endings.
 
 4. Blurred vision results from corneal haze.
 
 [p. 100]
 
+![FIGURE 6.5](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p100_fig6-5.jpg)
+
 **Fig. 6.5 Bacterial corneal ulcer: A, Oval ulcer; B, Ring-shaped ulcer**
 
-Labels in the figure: A; B; conjunctival vessels..
+Labels in the figure: B; A.
 
-5. Redness of eyes occurs due to congestion of circumcorneal
+5. Redness of eyes occurs due to congestion of circumcorneal conjunctival vessels.
 
 Signs
 
@@ -84,9 +86,11 @@ Violent iridocyclitis is commonly associated with a definite hypopyon.
 
 [p. 101]
 
+![FIGURE 6.6](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p101_fig6-6.jpg)
+
 **Fig. 6.6 Hypopyon corneal ulcer: A, Diagrammatic depiction; B, Clinical photograph**
 
-Labels in the figure: B; A.
+Labels in the figure: A; B; ULCER.
 
 Nocardia causes wreath pattern appearance/cracked wind shield appearance, characterized by pin size infiltrates, brushfield border and satellite lesions. Nocardia can resemble fungal keratitis clinically.
 
@@ -124,7 +128,7 @@ Sequelae of corneal perforation include:
 
 5. Corneal scarring. It is the usual end result of healed corneal ulcer. Corneal scarring leads to permanent visual impairment ranging from slight blurring to total blindness. Depending upon the clinical course of ulcer, corneal scar noted may be nebula, macula, leucoma, ectatic cicatrix or keratectasia, adherent leucoma or anterior staphyloma (for details See page 127).
 
-## MANAGEMENT OF A CASE OF CORNEAL ULCER
+## MANAGEMENT OF A CASE OF CORNEAL
 
 Since corneal ulcer is sight threatening, it needs urgent treatment by identification and eradication of causative bacteria. Preferably such patients should be hospitalized. The management includes:
 
@@ -164,9 +168,9 @@ B. Laboratory investigations
 
 - Culture on blood agar medium for aerobic organisms.
 
-anaerobic bacteria, Neisseria haemophilus and Moraxella. Thioglycolate broth for aerobic bacteria and anaerobic bacteria.
+anaerobic bacteria, Neisseria haemophilus and Moraxella. Thioglycolate broth for aerobic bacteria and anaerobic
 
-- 
+- bacteria.
 
 - Culture on Sabouraud's dextrose agar with antibiotics medium for fungi.
 
@@ -186,7 +190,9 @@ Treatment of corneal ulcer can be discussed under three lesions:
 
 Note. Topical steroids are contraindicated in bacterial corneal ulcer. Patching/bandaging is also contraindicated.
 
-1. Definitive treatment a. Topical antibiotics forms the mainstay of treatment
+1. Definitive treatment
+
+a. Topical antibiotics forms the mainstay of treatment
 
 Initial therapy (before results of culture and sensitivity are available) should be with combination therapy to cover both gram-negative and gram-positive organisms. To begin with any of the following two drugs may be instilled:
 
@@ -216,7 +222,9 @@ b. Systemic antibiotics are usually not required. However, a cephalosporine and 
 
 - N. gonorrhoeae and N. meningitides infection should be treated with IM ceftriaxone or IV penicillin G along with topical fluoroquinolones.
 
-2. Adjunctive/non-specific supportive therapy a. Cycloplegic drugs. Preferably 1% atropine eye drops (ointment in small children) should be used:
+2. Adjunctive/non-specific supportive therapy
+
+a. Cycloplegic drugs. Preferably 1% atropine eye drops (ointment in small children) should be used:
 
 - To reduce pain from ciliary spasm and
 
@@ -238,7 +246,9 @@ c. Vitamins (A, B-complex and C) help in early healing of ulcer.
 
 - Dark goggles may be used to prevent photophobia.
 
-- Rest, good diet and fresh air may have a soothing effect. II. Treatment of non-healing corneal ulcer
+- Rest, good diet and fresh air may have a soothing effect.
+
+II. Treatment of non-healing corneal ulcer
 
 If the ulcer progresses despite the above therapy the following additional measures should be taken:
 

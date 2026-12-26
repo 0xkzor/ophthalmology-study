@@ -4,7 +4,7 @@
 
 [p. 57]
 
-## III
+III
 
 ## SECTION
 

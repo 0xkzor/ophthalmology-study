@@ -4,27 +4,35 @@
 
 ## CLASSIFICATION
 
-A. Prostaglandin analogs
-
-3. Topical dose: 1% solution
+### A. Prostaglandin analogs
 
 B. Sympathomimetic drugs (Adrenergic agonists)
 
 ### C. Beta-blockers
 
-Commonly used antiglaucoma drugs are described below in brief and summarised in Table 19.3.
+D. Carbonic anhydrase inhibitors
+
+E. Parasympathomimetic drugs (Miotics)
+
+### F. Rho kinase inhibitors
+
+### G. Hyperosmotic agents
+
+H. Calcium channel blockers.
+
+in brief and summarised in Table 19.3.
+
+## A. PROSTAGLANDIN DERIVATIVES
 
 Prostaglandin (PG) derivatives presently form the drug of first choice in the management of POAG. These include:
 
 - Latanoprost (0.005%). It is a synthetic drug which is an ester analogue of prostaglandin F-α. It acts by increasing uveoscleral outflow and by causing reduction in episcleral venous pressure. It is as effective as timolol. It has additive effect with pilocarpine and timolol. Its duration of action is 24 hours and is, thus, administered once daily.
 
-- Bimatoprost (0.03%). It is a prostamide which decreases IOP by decreasing ocular outflow resistance. It is used once a day (OD).
+- Bimatoprost (0.03%). It is a prostamide which decreases IOP by decreasing ocular outflow resistance. It is used once a day
 
 - Travoprost (0.004%). It is a synthetic prostaglandin F₂ analogue and decreases IOP by increasing uveoscleral outflow of aqueous.
 
-- Unoprostone isopropyl (0.12%). It is a docosanoid related in structure to prostaglandin F2-α. It lowers IOP by increasing uveoscleral outflow of aqueous. It also increases retinal blood flow.
-
-III. Pyridine
+- Unoprostone isopropyl (0.12%). It is a docosanoid related in structure to prostaglandin F2-α. It lowers IOP by increasing uveoscleral outflow of aqueous. It also increases retinal blood
 
 - Tafluprost (0.0015%) is a newer prostaglandin derivative, and was the first available in preservative free form. Its IOP lowering efficacy may be slightly less than other PG agents, but it is well tolerated and causes less disruption of ocular surface. Side effects of prostaglandin derivatives include conjunctival hyperaemia, foreign body sensation, excessive eyelash growth and increased pigmentation of the iris.
 
@@ -48,25 +56,13 @@ Mechanisms of action
 
 1. Increased aqueous outflow results by virtue of both alpha and beta-receptor stimulation.
 
-2. Decreased aqueous humour production occurs due to
+2. Decreased aqueous humour production occurs due to stimulation of alpha receptors in the ciliary body.
 
-### Side-effects
+Side-effects
 
-D. Carbonic anhydrase inhibitors
+1. Systemic side-effects include hypertension, tachycardia, headache, palpitation, tremors, nervousness and anxiety.
 
-1. Systemic side-effects include hypertension, tachycardia,
-
-E. Parasympathomimetic drugs (Miotics)
-
-### F. Rho kinase inhibitors
-
-### G. Hyperosmotic agents
-
-H. Calcium channel blockers.
-
-## A. PROSTAGLANDIN DERIVATIVES
-
-2. Local side-effects are burning sensation, reactive
+2. Local side-effects are burning sensation, reactive hyperaemia of conjunctiva, conjunctival pigmentation, allergic blepharoconjunctivitis, mydriasis and cystoid macular oedema (in aphakics).
 
 ### Preparations
 
@@ -76,15 +72,9 @@ Non-selective adrenergic agonist are not preferred nowadays. These include:
 
 - Epinephrine. This direct-acting sympathomimetic drug stimulates both alpha and beta-adrenergic receptors. Preparations: It is available as 0.5%, 1% and 2% eye drops. Dosage: The action starts within 1 hour and lasts up to 12-24 hours. Therefore, it is instilled twice daily.
 
-Labels in a figure: stimulation of alpha receptors in the ciliary body.
+Labels in a figure: Recommended dose for both oral and IV administration
 
-Labels in a figure: headache, palpitation, tremors, nervousness and anxiety.
-
-Labels in a figure: hyperaemia of conjunctiva, conjunctival pigmentation,
-
-Labels in a figure: allergic blepharoconjunctivitis, mydriasis and cystoid
-
-Labels in a figure: macular oedema (in aphakics).
+Labels in a figure: Commonly used antiglaucoma drugs are described below
 
 [p. 444]
 
@@ -104,11 +94,9 @@ Labels in a figure: macular oedema (in aphakics).
 
 - Dipivefrine (Propine or phenylepinephrine). It is a prodrug which is converted into epinephrine after its absorption into the eye. It is more lipophilic than epinephrine and thus its corneal penetration is increased by 17 times. Preparations: It is available as 0.1% eye drops. Dosage: Action and efficacy is similar to 1% epinephrine. It is instilled twice daily.
 
-production and enhancing uveoscleral outflow. It has an additive effect to beta-blockers. Dosage: It has a peak effect of 2 hours and action lasts for 12 hours; so it is administered twice daily.
-
 Selective alpha 2 agonist
 
-- Brimonidine (0.2%). Mechanism of action. It is a selective alpha- 2 adrenergic agonist and lowers IOP by decreasing aqueous
+- Brimonidine (0.2%). Mechanism of action. It is a selective alpha- 2 adrenergic agonist and lowers IOP by decreasing aqueous production and enhancing uveoscleral outflow. It has an additive effect to beta-blockers. Dosage: It has a peak effect of 2 hours and action lasts for 12 hours; so it is administered twice daily.
 
 - Apraclonidine (0.5%, 1%). It is also alpha-2 adrenergic agonist like brimonidine. It is an extremely potent ocular hypotensive drug and is commonly used prophylactically for prevention of IOP elevation following laser trabeculoplasty, YAG laser iridotomy and posterior capsulotomy. It is of limited use for [p. 445] long-term administration because of the high rate of ocular side-effects.
 
@@ -116,19 +104,23 @@ Selective alpha 2 agonist
 
 These are, presently, the most frequently used antiglaucoma drugs. The commonly used preparations are timolol and betaxolol. Other available preparations include levobunolol, carteolol and metipranolol.
 
-### Mechanism of action
+Mechanism of action
 
 Timolol and levobunolol are nonselective beta-1 (cardiac)
 
 and beta-2 (smooth muscle, pulmonary) receptor blocking agents. Betaxolol has 10 times more affinity for beta-1 than beta-2 receptors.
 
-The drugs timolol and levobunolol lower IOP by blockade of beta-2 receptors in the ciliary processes, resulting in decreased aqueous production. The exact mechanism of action of betaxolol (cardioselective beta-blocker) is unknown.
+of beta-2 receptors in the ciliary processes, resulting in decreased aqueous production. The exact mechanism of action of betaxolol (cardioselective beta-blocker) is unknown.
 
 Additive effects. Beta-blockers have very good synergistic effect when combined with miotics; and are thus often used in combination in patients with POAG, unresponsive to the single drug.
 
 ### Indication and contraindication
 
-Indications. Beta adrenergic blockers are useful in all types of glaucomas, viz., developmental, primary and secondary;
+Indications. Beta adrenergic blockers are useful in all types
+
+D. CARBONIC ANHYDRASE INHIBITORS (CAIs)
+
+of glaucomas, viz., developmental, primary and secondary;
 
 narrow as well as open angle. Unless contraindicated due to systemic diseases, beta-blockers are frequently used as the first choice drug in POAG and all secondary glaucomas.
 
@@ -141,10 +133,6 @@ Side-effects
 2. Systemic side-effects are also unusually low. However, these are reported more often than ocular side-effects. These include (i) Cardiovascular effects which result from blockade of beta-1 receptors. These are bradycardia, arrhythmias, heart failure and syncope. (ii) Respiratory reactions: These include bronchospasm and airway obstruction, especially in asthmatics. These occur due to blockade of beta-2 receptors;
 
 and thus are not known with betaxolol. (iii) Central nervous system effects. These include depression, anxiety, confusion, drowsiness, disorientation, hallucinations, emotional lability, dysarthria and so on. (iv) Miscellaneous effects are nausea, diarrhoea, decreased libido, skin rashes, alopecia and exacerbation of myasthenia gravis.
-
-## IOP.
-
-D. CARBONIC ANHYDRASE INHIBITORS (CAIs)
 
 ### Preparations
 
@@ -160,11 +148,11 @@ Labels in a figure: well known. 'Short-term escape' implies marked initial fall 
 
 Labels in a figure: IOP, followed by a transient rise with continued moderate
 
+Labels in a figure: therapy.
+
 Labels in a figure: fall in IOP. The 'long-term drift' implies a slow rise in IOP
 
 Labels in a figure: in patients who were well controlled with many months of
-
-Labels in a figure: therapy.
 
 Labels in a figure: ■Betaxolol. It is a cardioselective beta-blocker and thus can be
 
@@ -177,6 +165,10 @@ Labels in a figure: and 0.25% suspension, and is used twice daily. Its action st
 Labels in a figure: within 30 minutes, reaches peak in 2 hours and lasts for 12
 
 Labels in a figure: hours. It is slightly less effective than timolol in lowering the
+
+Labels in a figure: IOP.
+
+Labels in a figure: The drugs timolol and levobunolol lower IOP by blockade
 
 Labels in a figure: ■Levobunolol. It is available as 0.5% solution and its salient
 
@@ -222,9 +214,9 @@ Labels in a figure: Their long-term use is reserved for patients with high risk 
 
 Labels in a figure: visual loss, where all other treatments fail.
 
-Labels in a figure: Topical CAIS are used as second line of drug and also as adjunct
-
 Labels in a figure: therapy.
+
+Labels in a figure: Topical CAIS are used as second line of drug and also as adjunct
 
 Labels in a figure: Side-effects. Unfortunately, 40-50% of patients are unable to
 

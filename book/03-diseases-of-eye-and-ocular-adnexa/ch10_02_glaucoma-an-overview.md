@@ -6,11 +6,7 @@
 
 ### Definition
 
-Glaucoma is not a single disease process but a group of disorders characterized by a progressive optic neuropathy resulting in a characteristic appearance of the optic disc and a specific pattern of irreversible visual field defects that are associated frequently but not invariably with raised intraocular pressure (IOP). Thus, IOP is the most common
-
-[p. 220]
-
-220 SECTION III+Diseases of Eye and Ocular Adnexa risk factor but not the only risk factor for development of glaucoma. Consequently, the term 'ocular hypertension' is used for cases having constantly raised IOP without any associated glaucomatous damage. Conversely, the term normal or low tension glaucoma (NTG/LTG) is suggested for the typical cupping of the disc and/or visual field defects associated with a normal or low IOP.
+Glaucoma is not a single disease process but a group of disorders characterized by a progressive optic neuropathy resulting in a characteristic appearance of the optic disc and a specific pattern of irreversible visual field defects that are associated frequently but not invariably with raised intraocular pressure (IOP). Thus, IOP is the most common [p. 220] risk factor but not the only risk factor for development of glaucoma. Consequently, the term 'ocular hypertension' is used for cases having constantly raised IOP without any associated glaucomatous damage. Conversely, the term normal or low tension glaucoma (NTG/LTG) is suggested for the typical cupping of the disc and/or visual field defects associated with a normal or low IOP.
 
 ### Classification
 
@@ -18,9 +14,9 @@ Clinico-etiologically glaucoma may be classified as follows:
 
 A. Congenital/developmental glaucomas
 
-1. Primary congenital/developmental/childhood glaucoma
+1. Primary congenital/developmental/childhood glaucoma (without associated anomalies).
 
-2. Secondary congenital/developmental/childhood
+2. Secondary congenital/developmental/childhood glaucoma (with associated anomalies).
 
 B. Primary adult glaucomas
 
@@ -122,19 +118,13 @@ Incidence is 12,000-18,000 birth among Caucasians. Incidence is 5 to 10 times hi
 
 ### Pathogenesis
 
-Maldevelopment, from neural crest derived cells, of trabeculum including the iridotrabecular junction (trabeculodysgenesis) is responsible for impaired aqueous outflow resulting in raised
-
-## IOP.
+Maldevelopment, from neural crest derived cells, of trabeculum including the iridotrabecular junction (trabeculodysgenesis) is responsible for impaired aqueous outflow resulting in raised IOP.
 
 - In primary congenital glaucoma, the trabeculodysgenesis is not associated with any other major ocular anomalies.
 
 Clinically, trabeculodysgenesis is characterized by absence of the angle recess with iris having a flat or concave direct insertion into the surface of trabeculum as follows:
 
 - Flat iris insertion is more common than the concave iris insertion. In it the iris inserts flatly and abruptly into the thickened trabeculum either at or anterior to scleral spur (more often) or posterior to scleral spur. It is often possible to visualize a portion of ciliary body and scleral spur.
-
-Labels in a figure: (without associated anomalies).
-
-Labels in a figure: glaucoma (with associated anomalies).
 
 Labels in a figure: POAG: PACG Ethnic group
 
@@ -170,6 +160,8 @@ Clinical features
 
 6. Lens becomes antero-posteriorly flat due to stretching of zonules and may even subluxate backward.
 
+Fig.
+
 7. Optic disc may show variable cupping and atrophy especially after third year.
 
 8. IOP is raised which is neither marked nor acute.
@@ -192,9 +184,7 @@ A complete examination under general anaesthesia (EUA) should be performed on ea
 
 4. Ophthalmoscopy to evaluate optic disc.
 
-Differential diagnosis
-
-5. Gonioscopic examination of angle of anterior chamber reveals trabeculodysgenesis with either flat or concave iris insertion and Barkan membrane (translucent angle structure), and Loch Ness Monster phenomenon (loops of vessels seen in the angle above root of iris) as described in pathogenesis. Gonioscopy is performed under general anaesthesia using Koeppe's lens for direct visualisation of the angle structures.
+5. Gonioscopic examination of angle of anterior chamber reveals trabeculodysgenesis with either flat or concave iris insertion and Barkan membrane (translucent angle structure), and Loch Ness Monster phenomenon (loops of vessels seen in the angle above root of iris) as described in pathogenesis. Gonioscopy is performed under general anaesthesia using Koeppe's lens for direct visualisation of the angle structures. Differential diagnosis
 
 It is to be considered for different presenting signs as follows:
 
@@ -216,8 +206,6 @@ Treatment
 
 Medications are not very effective and so treatment of congenital glaucoma is primarily surgical. However, IOP must be lowered
 
-Fig.
-
 Labels in a figure: 10.6 Corneal enlargement in a child with
 
 Labels in a figure: congenital glaucoma [p. 222] by medical treatment with hyperosmotic agents, carbonic anhydrase inhibitors and beta-blockers (timolol 0.5% is the first drug of choice) till surgery is taken up.
@@ -236,9 +224,15 @@ I. Incisional angle surgery, which can be performed by the internal approach (go
 
 A P
 
-**Fig. 10.7 Technique of goniotomy: A, Showing position of goniotomy knife in the angle under direct visualization; B, Showing procedure of sweeping the knife in the angle**
+![FIGURE 10.7](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p222_fig10-7.jpg)
 
-Labels in the figure: Line of sight; to ataonasib; los; seld; B.
+**Fig. 10.7 Technique of goniotomy: A, Showing position of goniotomy**
+
+Labels in the figure: Line of sight; to ataonasib; los; seld; B; It usually occurs between 10 to 35 years of age. About 35%.
+
+knife in the angle under direct visualization; B, Showing procedure of sweeping the knife in the angle
+
+![FIGURE 10.8](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p222_fig10-8.jpg)
 
 **Fig. 10.8 Technique of trabeculotomy**
 
@@ -260,9 +254,7 @@ As per CGRN, the term juvenile open angle glaucoma (JAOG) is labelled when IOP r
 
 - No congenital ocular anomalies or syndromes
 
-- No ocular enlargement
-
-It usually occurs between 10 to 35 years of age. About 35% of patients with juvenile POAG are myopes. The disease has a strong autosomal dominant inheritance. Some of the families suffering from juvenile POAG have a genetic anomaly on the long arm of chromosome 21.
+- No ocular enlargement of patients with juvenile POAG are myopes. The disease has a strong autosomal dominant inheritance. Some of the families suffering from juvenile POAG have a genetic anomaly on the long arm of chromosome 21.
 
 ## SECONDARY CHILDHOOD GLAUCOMAS
 
@@ -322,7 +314,13 @@ Weber syndrome (50% cases) and Von Recklinghausen's neurofibromatosis (25% cases
 
 4. Glaucoma associated with metabolic syndromes such as: Lowe's syndrome (oculocerebrorenal syndrome), Hurler's syndrome
 
-(mucopolysaccharidosis) and Zellweger syndrome (hepato- cerebral renal syndrome).
+(mucopolysaccharidosis) and Zellweger syndrome (hepato-
+
+.
+
+cerebral renal syndrome).
+
+- 
 
 III. Glaucoma Associated with Acquired Conditions
 

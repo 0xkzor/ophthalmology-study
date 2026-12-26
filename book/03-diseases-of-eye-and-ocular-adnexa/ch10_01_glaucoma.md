@@ -6,83 +6,67 @@
 
 ## CHAPTER
 
-## ANATOMY AND PHYSIOLOGY CHAPTER OUTLINE
+## CHAPTER OUTLINE
+
+## ANATOMY AND PHYSIOLOGY
 
 - Applied physiology
 
 ## GLAUCOMA: AN OVERVIEW
 
-- Ocular hypertension
-
-- Definition and classification of glaucoma
-
-Normal tension glaucoma
-
-. Epidemiology
-
-## PRIMARY ANGLE-CLOSURE DISEASE
-
 ## CONGENITAL/DEVELOPMENTAL GLAUCOMAS
 
-- Primary congenital/developmental glaucoma
-
-- Epidemiology
-
-- Terminology
-
-- Developmental glaucomas with associated anomalies
+°
 
 ## PRIMARY OPEN-ANGLE GLAUCOMA AND RELATED CONDITIONS
 
-Etiopathogenesis
+Subject Competencies: The student should be able to
 
-## APPLIED ANATOMY
+- Ocular hypertension
+
+## PRIMARY ANGLE-CLOSURE DISEASE
+
+- Epidemiology
 
 . Classification
 
-Clinical profile and management
-
-It is the site of aqueous production. Applied aspects of its anatomy have been described on page 144.
-
-Angle of anterior chamber plays an important role in the process of aqueous drainage.
-
 ° Primary angle-closure suspect
 
-Primary angle-closure
-
-Primary angle-closure glaucoma
-
 ## SECONDARY GLAUCOMAS SURGICAL PROCEDURES FOR GLAUCOMA
-
-Subject Competencies: The student should be able to
 
 AN41.2 Describe the anatomical aspects of cataract, glaucoma and central retinal artery occlusion.
 
 OP6.5
 
+OP6.6
+
 OP6.7: Enumerate and discuss the etiology, the clinical distinguishing features of various glaucomas associated with shallow and deep anterior
 
 OP6.10: Counsel patients with conditions of the iris and anterior chamber about their diagnosis, therapy and prognosis in an empathetic
 
-OP6.6
-
 ## ANATOMY AND PHYSIOLOGY
+
+## APPLIED ANATOMY
 
 Pathophysiology of glaucoma revolves around the aqueous humour dynamics. The principal ocular structures concerned with it are ciliary body, angle of anterior chamber and the aqueous outflow system.
 
-Schwalbe's line (SL) (prominent end of Descemet's membrane of cornea) (Fig. 10.1).
+### Ciliary body
 
-Ciliary body
+It is the site of aqueous production. Applied aspects of its anatomy have been described on page 144.
 
 ### Angle of anterior chamber
 
+Angle of anterior chamber plays an important role in the process of aqueous drainage.
+
 Structures forming angle of anterior chamber from posterior to anterior are: root of iris, anterior-most part of ciliary body band (CB), scleral spur (SS), trabecular meshwork (TM) and
+
+Schwalbe's line (SL) (prominent end of Descemet's membrane of cornea) (Fig. 10.1).
+
+![FIGURE 10.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p215_fig10-1.jpg)
 
 **Fig. 10.1 Section of the anterior ocular structures showing region of the anterior chamber**
 
-Labels in the figure: 10; Glaucoma; Applied anatomy; nley imolosig3; silio chainA; Primary open-angle glaucoma; Describe and discuss the angle of the anterior chamber and its clinical correlates.; Identify and demonstrate the clinical features and distinguish and diagnose common clinical conditions affecting the anterior chamber.; chamber. Choose appropriate investigations and treatment for patients with above conditions.; manner in a simulated environment.; Scleral spur.; Trabecular meshwork; Schlemm's canal; Cornea; Anterior chamber; Iris; Sclera; Posterior; chamber; Lens; Ciliary process.
-
-°
+Labels in the figure: 10; Glaucoma; nley imolosig3; Applied anatomy; silio chainA; • Definition and classification of glaucoma; . Epidemiology; • Terminology; • Primary congenital/developmental glaucoma; • Developmental glaucomas with associated anomalies; Primary open-angle glaucoma; Normal tension glaucoma; Etiopathogenesis; Clinical profile and management; Primary angle-closure; Primary angle-closure glaucoma; Describe and discuss the angle of the anterior chamber and its clinical correlates.; Identify and demonstrate the clinical features and distinguish and diagnose common clinical conditions affecting the anterior chamber.; chamber. Choose appropriate investigations and treatment for patients with above conditions.; manner in a simulated environment.; Trabecular meshwork; Schlemm's canal; Cornea; Scleral spur.; Anterior chamber; Iris; Sclera; Posterior; chamber; Lens; Ciliary process.
 
 [p. 216]
 
@@ -101,23 +85,13 @@ Labels in the figure: 10; Glaucoma; Applied anatomy; nley imolosig3; silio chain
 
 SL = Schwalbe's line, TM = Trabecular meshwork, SS = Scleral spur, CBB = Ciliary body band
 
-Trabecular meshwork
+![FIGURE 10.2](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p216_fig10-2.jpg)
 
-Schlemm's canal-
+**Fig. 10.2 Diagrammatic depiction of various angle structures (SL,**
 
-## CBB ROI
+Labels in the figure: Grade IV Grade III Grade II Grade I Grade 0; SL; TM; SS; CBB; ROI; A; SL; 0; TM; SS; CBB; ROI; B; Schlemm's canal-; Cornea; Aqueous vein-; Intrascleral plexus; Episcleral vein; Anterior; chamber; Iris; Lens; Sclera; О Fig. 10.3 Aqueous outflow system.
 
-Intrascleral plexus
-
-Anterior ciliary vein
-
-Ciliary efferent vein-
-
-## CBB ROI
-
-**Fig. 10.2 Diagrammatic depiction of various angle structures (SL, Schwalbe's line; TM, trabecular meshwork; SS, scleral spur; CBB, ciliary body band: ROI root of iris) as seen in different grades of angle width (Schaffer's grading system): A, Gonioscopic view; B, Configuration of the angle in cross section of the anterior chamber**
-
-Labels in the figure: Grade IV Grade III Grade II Grade I Grade 0; TM; SL; Cornea; Aqueous vein-; Episcleral vein; Anterior; chamber; Iris; Lens; 0; TM; SL; SS; Sclera; SS; A; B.
+Schwalbe's line; TM, trabecular meshwork; SS, scleral spur; CBB, ciliary body band: ROI root of iris) as seen in different grades of angle width (Schaffer's grading system): A, Gonioscopic view; B, Configuration of the angle in cross section of the anterior chamber
 
 Angle width varies in different individuals and plays a vital role in the pathomechanism of different types of glaucoma. Clinically, the angle structures can be visualised by gonioscopic examination (See Chapter 26).
 
@@ -125,13 +99,17 @@ Gonioscopic grading of the angle width. Various systems have been suggested to g
 
 Van Herick method of grading angle width, as ratio of peripheral anterior chamber depth (PACD) to corneal thickness (CT) is fairly accurate (See page 235).
 
+### Aqueous outflow system
+
 It includes the trabecular meshwork, Schlemm's canal, collector channels, aqueous veins and the episcleral veins (Fig. 10.3).
 
 1. Trabecular meshwork. It is the circular sponge work of connective tissue lined by trabeculocysts. It behaves as a sieve-like structure through which aqueous humour leaves the
 
-Aqueous outflow system
+Trabecular meshwork
 
-О Fig. 10.3 Aqueous outflow system
+Anterior ciliary vein
+
+Ciliary efferent vein-
 
 ## UM, CSM, JCM
 
@@ -167,25 +145,27 @@ Functions of aqueous humour are:
 
 Metabolic and nutritional role. It plays an important metabolic role by providing substrates (nutrition) and by removing metabolites from the avascular cornea and lens, Optical function. It maintains optical transparency.
 
-- to clear blood, macrophages, remnants of lens matter and products of inflammation from anterior chamber. Thus, it takes the place of lymph that is absent within the
-
 Clearing function. Aqueous humour serves as a mechanism
 
-Refractive index of aqueous humour is 1.336
+- to clear blood, macrophages, remnants of lens matter and products of inflammation from anterior chamber. Thus, it takes the place of lymph that is absent within the
 
-Proteins (colloid content). Because of
+Refractive index of aqueous humour is 1.336
 
 Composition. Constituents of normal aqueous humour are:
 
 - Water 99.9% and solids 0.1% (given below).
 
-the less than that of plasma (6-7 g%). However, in inflammation of uvea (iridocyclitis) the blood-aqueous barrier is broken and the protein content of aqueous is increased (plasmoid aqueous).
+Proteins (colloid content). Because of the less than that of plasma (6-7 g%). However, in inflammation of uvea (iridocyclitis) the blood-aqueous barrier is broken and the protein content of aqueous is increased (plasmoid aqueous).
 
 - Amino acid constituent of aqueous humour is about 5 mg/ kg water.
 
 Noncolloid constituents in millimols/kg water are glucose (6.0), urea (7), ascorbate (0.9), lactic acid (7.4), inositol (0.1), Na (144), K+ (4.5), Cl- (10), and HCO3- (34).
 
-Oxygen is present in the aqueous humour in dissolved state. Note. Thus, composition of aqueous is similar to plasma except that it has:
+Oxygen is present in the aqueous humour in dissolved state.
+
+- 
+
+Note. Thus, composition of aqueous is similar to plasma except that it has:
 
 - High concentrations of bicarbonate, chloride ascorbate, pyruvate and lactate; and
 
@@ -223,31 +203,25 @@ The diurnal variation in intraocular pressure certainly indicates that some endo
 
 - Ultrafiltration and diffusion, which primarily operate against concentration gradient, the passive mechanisms of aqueous formation, are dependent on the level of blood pressure in
 
-- 
-
 Labels in a figure: the eyeball.
 
 Labels in a figure: blood aqueous barrier
 
-Labels in a figure: h
-
-Labels in a figure: e
+Labels in a figure: aqueous humour (5-16 m
 
 Labels in a figure: protein content
 
+Labels in a figure: much
+
 Labels in a figure: of
-
-Labels in a figure: f
-
-Labels in a figure: aqueous humour (5-16 m
 
 Labels in a figure: g %) is s
 
-Labels in a figure: much
+Labels in a figure: h
 
-[p. 218]
+Labels in a figure: f
 
-218 SECTION III+Diseases of Eye and Ocular Adnexa the ciliary capillaries, the plasma osmotic pressure and the level of intraocular pressure.
+Labels in a figure: e [p. 218] the ciliary capillaries, the plasma osmotic pressure and the level of intraocular pressure.
 
 - Aqueous secretion is increased by adrenaline, a2 receptor stimulation; and decreased by acetylcholine, ẞ2 receptor stimulation.
 
@@ -265,7 +239,11 @@ Schlemm's canal.
 
 Various mechanisms have been put forward to explain the flow of aqueous across the inner wall of Schlemm's canal.
 
-I. The earlier passive filter mechanisms, supposed to be working against the pressure grading, were discarded long back. And it was believed that from the juxtacanalicular space, the aqueous humor enters the Schlemm's canal against slight resistance. II. Active transport mechanism i. Vacuolation theory was one of the most accepted view till recent past. According to it, transcellular spaces exist in the endothelial cells forming inner wall of Schlemm's canal These open as a system of vacuoles and pores, primarily in response to pressure, and transport the aqueous from the juxtacanalicular connective tissue to Schlemm's canal.
+I. The earlier passive filter mechanisms, supposed to be working against the pressure grading, were discarded long back. And it was believed that from the juxtacanalicular space, the aqueous humor enters the Schlemm's canal against slight resistance.
+
+II. Active transport mechanism
+
+i. Vacuolation theory was one of the most accepted view till recent past. According to it, transcellular spaces exist in the endothelial cells forming inner wall of Schlemm's canal These open as a system of vacuoles and pores, primarily in response to pressure, and transport the aqueous from the juxtacanalicular connective tissue to Schlemm's canal.
 
 ii. Aqueous outflow active pump mechanism. Recently it has been reported that aqueous outflow system acts as a biomechanical pump. It has been proposed that:
 
@@ -277,9 +255,11 @@ ii. Aqueous outflow active pump mechanism. Recently it has been reported that aq
 
 - Flow of aqueous humour from juxtacanalicular space to inside the Schlemm's canal. During cardiac diastole, the IOP is slightly decreased due to less blood flow to the choroidal vasculature. As a consequence, the trabecular meshwork is retracted inward leading to a negative pressure inside the Schlemm's canal and opening of the aqueous valves. This is followed by flow of aqueous inside the SC (Fig. 10.4A).
 
+![FIGURE 10.4](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p218_fig10-4.jpg)
+
 **Fig. 10.4 Aqueous outflow active pump mechanism (a part of vascular circulatory loop): A, During diastole; B, During systole. For explanation see text**
 
-Labels in the figure: Free flow of aqueous occurs from the porous trabecular; Diastole; -Left; ventricle Opening up of valves; Retraction of TM; Movement of AH in SC; svitio sm; Choroid; Systole; Pushing of TM against SC; Closure of valves; Movement of AH from SC to; collector channel aqueous vein; B; A.
+Labels in the figure: Free flow of aqueous occurs from the porous trabecular; svitio sm; Retraction of TM; -Left; Diastole; ventricle Opening up of valves; Movement of AH in SC; A; Choroid; Pushing of TM against SC; Systole; Closure of valves; Movement of AH from SC to; collector channel aqueous vein; B.
 
 [p. 219]
 
@@ -289,7 +269,7 @@ Labels in the figure: Free flow of aqueous occurs from the porous trabecular; Di
 
 It is responsible for about 05-30% of the total aqueous outflow. The aqueous enters the ciliary body through the iris root, ciliary body face and uveal trabecular meshwork. Aqueous passes across the ciliary body between the bundles of ciliary muscles into the suprachoroidal space and is drained by the venous circulation of the ciliary body, choroid and sclera (Fig. 10.3).
 
-The drainage of aqueous humour is summarized in the flowchart (Fig. 10.5).
+flowchart (Fig. 10.5).
 
 Maintenance of Intraocular Pressure
 
@@ -299,11 +279,11 @@ A. Local factors
 
 1. Rate of aqueous formation influences IOP levels. The aqueous formation in turn depends upon many factors
 
+![FIGURE 10.5](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p219_fig10-5.jpg)
+
 **Fig. 10.5 Flowchart depicting drainage of aqueous humour**
 
-Labels in the figure: Ciliary processes; 1; Aqueous in the posterior chamber; (through pupil); Trabecular; meshwork; Schlemm's; canal; Collector; channels; Episcleral vein; Anterior chamber; Trabecular; (conventional); outflow=70-95%; Ciliary; body; Suprachoroidal; space; 1; Venous circulation; of ciliary body,; choroid and sclera; Uveoscleral; (unconventional); outflow 5-30%; 2. Age. The mean IOP increases after the age of 40 years,; 3. Sex. IOP is equal between the sexes in ages 20-40 years. In; 4. Diurnal variation of IOP. Usually, there is a tendency of.
-
-such as permeability of ciliary capillaries and osmotic pressure of the blood.
+Labels in the figure: The drainage of aqueous humour is summarized in the; Ciliary processes; 1; Aqueous in the posterior chamber; (through pupil); Anterior chamber; Trabecular; Ciliary; meshwork; body; Schlemm's; Suprachoroidal; canal; space; 1; Collector; Venous circulation; channels; of ciliary body,; choroid and sclera; Episcleral vein; Uveoscleral; Trabecular; (unconventional); (conventional); outflow 5-30%; outflow=70-95%; such as permeability of ciliary capillaries and osmotic; pressure of the blood.; 2. Age. The mean IOP increases after the age of 40 years,; possibly due to reduced facility of aqueous outflow.; 3. Sex. IOP is equal between the sexes in ages 20-40 years. In; older age groups increase in mean IOP with age is greater; in females.; 4. Diurnal variation of IOP. Usually, there is a tendency of; higher IOP in the morning and lower in the late evening; (See Fig. 10.9). This has been related to diurnal variation in; the levels of plasma cortisol. Normal eyes have a smaller; fluctuation (<5 mm of Hg) than glaucomatous eyes (>8 mm; of Hg)..
 
 2. Resistance to aqueous outflow (drainage). From clinical point of view, this is the most important factor. Most of the resistance to aqueous outflow is at the level of juxtacanalicular tissue and trabecular meshwork.
 
@@ -316,12 +296,6 @@ such as permeability of ciliary capillaries and osmotic pressure of the blood.
 B. General factors
 
 1. Heredity. It influences IOP, possibly by multifactorial modes.
-
-possibly due to reduced facility of aqueous outflow.
-
-older age groups increase in mean IOP with age is greater in females.
-
-higher IOP in the morning and lower in the late evening (See Fig. 10.9). This has been related to diurnal variation in the levels of plasma cortisol. Normal eyes have a smaller fluctuation (<5 mm of Hg) than glaucomatous eyes (>8 mm of Hg).
 
 5. Postural variations. IOP increases when changing from the sitting to the supine position.
 

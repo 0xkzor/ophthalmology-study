@@ -40,6 +40,8 @@ During 12th Five Year Plan (2012-2017), from the financial year 2013-14, it has 
 
 Various programme activities implemented at central, state and district levels are as follows:14
 
+1. Central level
+
 At the central level, programme organization is the responsibility of the 'National Programme Management Cell' located in the office of Director General Health Services
 
 (DGHS), Department of Health, Government of India (GOI).
@@ -62,8 +64,6 @@ Central level activities include formulation of policies and guidelines for all 
 
 - Procurement of goods (major equipment, bulk consumables, vehicles, etc.)
 
-1. Central level
-
 - Nonrecurring grant-in-aid to NGOs.
 
 - Organizing central level training courses.
@@ -77,6 +77,8 @@ Central level activities include formulation of policies and guidelines for all 
 - Procurement of services and consultancy.
 
 - Salaries of additional staff at the central level.
+
+2. State level
 
 The NPCB is implemented through the State Government
 
@@ -110,7 +112,7 @@ Composition. The District Health Society has a maximum of 15 members, consisting
 
 - Technical Advisor: Chief Ophthalmic Surgeon of District Hospital. In districts where Medical Colleges are located,
 
-2. State level
+Labels in a figure: Functions
 
 Labels in a figure: control shall be routed through State Programme Officer/Joint
 
@@ -149,8 +151,6 @@ Labels in a figure: .
 Labels in a figure: • Vice-Chairman: Director Health Services
 
 Labels in a figure: •Member Secretary: Joint/Dy. Director (from the state cadre)
-
-Labels in a figure: Functions
 
 Labels in a figure: To coordinate and monitor with all the District Health
 
@@ -192,9 +192,9 @@ Important functions are;
 
 The basic plan of action and activities of NPCB & VI:14
 
-- Through eye camps and mobile eye units.
-
 I. Extension of eye care services
+
+- Through eye camps and mobile eye units.
 
 - Development of multipurpose district mobile ophthalmic units (MDMOU) has been introduced with an objective to further expand eye-care coverage in remote and underserved areas. Four-hundred multipurpose district mobile ophthalmic units have been approved for district hospitals in a phased manner. Preference will be given to remote/hilly areas including NE states and underprivileged regions to expand eye-care services.
 
@@ -214,7 +214,9 @@ Secondary eye care, at intermediate level,
 
 Tertiary eye care, at central level, and
 
-Center of excellence, at apex level for high quality tertiary eye care, and to provide guidance and leadership for technical matters. III. Intensification of eye health education
+Center of excellence, at apex level for high quality tertiary eye care, and to provide guidance and leadership for technical matters.
+
+III. Intensification of eye health education
 
 Government of India adopted 'Vision 2020: Right to Sight' under 'National Programme for Control of Blindness' at a meeting held in Goa on October 10-13, 2001 and constituted a working group to plan the action and activities implemented as per Vision 2020: Right to Sight India. It has been extended up to March 2026.
 
@@ -228,7 +230,11 @@ Objective 1: Universal eye health coverage, with following key points:
 
 a. Primary eye care, through vision centres and community outreach services.
 
-b. Integrated people centred eye care (IPEC). It implies that all c. School eye health services for screening of eye diseases, d. Addressing equity and vulnerability. By identifying
+b. Integrated people centred eye care (IPEC). It implies that all eye problems in a given population need to be addressed region wise in continuum.
+
+c. School eye health services for screening of eye diseases, refraction and spectacle distribution. School health services to be aligned with Rashtriya Swasthya Karyakram (RSKK).
+
+d. Addressing equity and vulnerability. By identifying communities or areas that are unreached.
 
 Objective 2: Consolidation of resources for effective policy implementation of eye care, with following key points:
 
@@ -254,16 +260,6 @@ Objective 5: To undertake policy advocacy, at the level of central and state gov
 
 The activities of "National Programme for Control of Blindness and Vision Impairment being implemented through Vision
 
-Labels in a figure: eye problems in a given population need to be addressed
-
-Labels in a figure: region wise in continuum.
-
-Labels in a figure: refraction and spectacle distribution. School health services
-
-Labels in a figure: to be aligned with Rashtriya Swasthya Karyakram (RSKK).
-
-Labels in a figure: communities or areas that are unreached.
-
 [p. 479]
 
 2020: The Right to Sight launched in October 2001, 13 will now be guided for next five years as per objectives of" Strategic Plan
@@ -278,7 +274,7 @@ Human resource development, and
 
 - Eye-care infrastructure development.
 
-I. Strengthening advocacy
+### I. Strengthening advocacy
 
 To strengthen advocacy and generate public awareness various activities are proposed at national, state, and district level.
 
@@ -290,6 +286,8 @@ National and state level
 
 - Increased frequency of broadcast and telecast of messages on eye care, and
 
+Introduction of topics on eye care in school
+
 - Involvement of professional organisations such as All India
 
 ### Ophthalmological Society (AIOS), Eye Bank Association of
@@ -298,9 +296,9 @@ India (EBAI) and Indian Medical Association (IMA) in the
 
 National Programme for Control of Blindness.
 
-Introduction of topics on eye care in school
-
 - Publishing quarterly newsletters, articles in scientific journals and developments of prototype print materials.
+
+District level
 
 - To strengthen the functioning of District Blindness Control
 
@@ -330,11 +328,11 @@ Childhood blindness,
 
 - Corneal blindness,
 
-- Diabetic retinopathy, and standards set by WHO (i.e. 80% to have visual outcome 6/18 or >6/18 after surgery).
-
-District level
+- Diabetic retinopathy, and
 
 - Glaucoma.
+
+1. Cataract
 
 Cataract continues to be the single largest cause of blindness.
 
@@ -342,9 +340,11 @@ According to latest National Survey in India (2015-2019),"
 
 66.2% of blindness in 50+ population of India was found to be cataract related.
 
-1. Cataract
+Objective. To improve the quantity and quality of cataract surgery.
 
-Objective. To improve the quantity and quality of cataract persons with visual impairment (finger counting <6 m in any eye).
+standards set by WHO (i.e. 80% to have visual outcome 6/18 or >6/18 after surgery).
+
+persons with visual impairment (finger counting <6 m in any eye).
 
 base level (district hospital).
 
@@ -352,29 +352,13 @@ of cost for bilateral cases and underserved poor people, especially women.
 
 economic and gender based.
 
-Refractive errors are the commonest cause of visual for those with defects.
-
-surgery.
+for those with defects.
 
 Labels in a figure: Targets
 
 Labels in a figure: curricula.
 
-Labels in a figure: Extent and causes of problem. Prevalence of childhood blindness in
-
-Labels in a figure: India has been projected to be 0.8/1000 children by using the
-
-Labels in a figure: correlation between under five mortality rate and prevalence.
-
-Labels in a figure: Currently, there are about 270,000 blind children in India.
-
-Labels in a figure: Common causes of childhood blindness are vitamin A deficiency,
-
-Labels in a figure: measles, conjunctivitis, ophthalmia neonatorum, injuries,
-
-Labels in a figure: congenital cataract, retinopathy of prematurity (ROP), and
-
-Labels in a figure: childhood glaucoma.
+Labels in a figure: Abhiyan)
 
 Labels in a figure: ⚫Target for cataract surgery rate (CSR) at present is 6000.
 
@@ -382,11 +366,11 @@ Labels in a figure: • To improve the visual outcome of surgery to match the
 
 Labels in a figure: .IOL surgery for all.
 
-Labels in a figure: • Primary screening by community health worker to identify
-
 Labels in a figure: ⚫YAG capsulotomy services at all district hospitals.
 
 Labels in a figure: Strategic activities to clear backlog of cataract include:
+
+Labels in a figure: • Primary screening by community health worker to identify
 
 Labels in a figure: •Case selections by eye surgeons at screening camps and at
 
@@ -395,8 +379,6 @@ Labels in a figure: • Cataract extraction with IOL implantation to be done fre
 Labels in a figure: •Reduction in disparities based on geographical, socio-
 
 Labels in a figure: Mission Mode Cataract Surgery campaign (Netra Jyoti
-
-Labels in a figure: Abhiyan)
 
 Labels in a figure: Under National Programme for Control of Blindness and
 
@@ -430,6 +412,24 @@ Labels in a figure: significance due to large number of disability years of ever
 
 Labels in a figure: child remaining blind.
 
+Labels in a figure: Extent and causes of problem. Prevalence of childhood blindness in
+
+Labels in a figure: India has been projected to be 0.8/1000 children by using the
+
+Labels in a figure: correlation between under five mortality rate and prevalence.
+
+Labels in a figure: Currently, there are about 270,000 blind children in India.
+
+Labels in a figure: Common causes of childhood blindness are vitamin A deficiency,
+
+Labels in a figure: measles, conjunctivitis, ophthalmia neonatorum, injuries,
+
+Labels in a figure: congenital cataract, retinopathy of prematurity (ROP), and
+
+Labels in a figure: childhood glaucoma.
+
+Labels in a figure: Refractive errors are the commonest cause of visual
+
 Labels in a figure: impairment in children.
 
 Labels in a figure: Aim is to eliminate avoidable causes of childhood blindness.
@@ -448,7 +448,11 @@ Labels in a figure: •At the time of primary immunization,
 
 Labels in a figure: At school entry, and
 
-Labels in a figure: • Periodic check up every 3 years for normal and every year [p. 480] ii. Preventable childhood blindness to be taken care of through cost effective measures:
+Labels in a figure: • Periodic check up every 3 years for normal and every year
+
+[p. 480]
+
+ii. Preventable childhood blindness to be taken care of through cost effective measures:
 
 - Prevention of xerophthalmia is of utmost value in preventing childhood blindness (See page 479).
 
@@ -534,13 +538,11 @@ Labels in a figure: .
 
 [p. 481]
 
-4. Prevention of xerophthalmia will make a strong dent in the number of corneal blinds. The three major known intervention strategies for the prevention and control of vitamin A deficiency are described on page 451.
+4. Prevention of xerophthalmia will make a strong dent in
 
-5. A total ban should be placed on the ophthalmic practice by quacks and sale of harmful eye medicines especially various 'surmas.
+5. A total ban should be placed on the ophthalmic practice
 
-6. Protective measures for the eyes of industrial workers and agriculturists should include use of goggles and eye shades.
-
-ul. Keratoplasty and eye banking. There is a need of around
+6. Protective measures for the eyes of industrial workers and ul. Keratoplasty and eye banking. There is a need of around
 
 2 lakh corneas per year for transplantation to clear the backlog of corneal blindness. Currently, we are collecting around
 
@@ -558,9 +560,9 @@ For 'Vision 2020' initiative in India, the human resource needs identified to co
 
 Mid-level ophthalmic personnel (MLOP). The term MLOP has been introduced to include all categories of paramedics who work full time in eye care. Broadly two streams of such personnels are envisaged:
 
-1. Hospital-based MLOP. These include ophthalmic nurses, ophthalmic technicians, optometrists, and orthoptists, etc.
+1. Hospital-based MLOP. These include ophthalmic nurses,
 
-2. Community-based MLOP include those with outreach/ field functions such as primary eye-care workers and ophthalmic assistants.
+2. Community-based MLOP include those with outreach/
 
 ### IV. Eye-care infrastructure development
 
@@ -574,6 +576,8 @@ Based on the recommendations of WHO, there is a need to develop the infrastructu
 
 2,000 service centres at secondary level-each with two
 
+![FIGURE 22.3](../../images/05-systemic-and-community-ophthalmology/ch22_p481_fig22-3.jpg)
+
 **Fig. 22.3 The infrastructure pyramid, based on the recommendations of WHO**
 
-Labels in the figure: 20; Centres of; Excellence; 200; Training Centres; 1 for 5 million; 2,000; Service Centres; to be 1 for 5 lakhs; 20,000; Vision Centres; 1 for 50 thousand; ophthalmologists and 8 paramedics (Hospital-based MLOP),; covering a population of 5,00,000. One eye-care manager will; be required at each service centre.; 3. Tertiary level: Training centres. There is a need to develop 200; 'Training centres' for the training of ophthalmologists. Each; tertiary level training centre will cater to a population of 5; million.; 4. Centre of excellence (COE). There is need to develop 20 COE; with well-developed all sub-specialities of ophthalmology.; Each advanced tertiary level centre of excellence will cater to; a population of 50 millions.; •Setting up of more PHC/Vision Centres to broaden access of; • To extend financial support to NGOs for treatment of.
+Labels in the figure: the number of corneal blinds. The three major known; intervention strategies for the prevention and control of; vitamin A deficiency are described on page 451.; by quacks and sale of harmful eye medicines especially; various 'surmas.; agriculturists should include use of goggles and eye shades.; million.; ophthalmic technicians, optometrists, and orthoptists, etc.; field functions such as primary eye-care workers and; ophthalmic assistants.; 20; Centres of; Excellence; 200; Training Centres; 1 for 5 million; 2,000; Service Centres; to be 1 for 5 lakhs; 20,000; Vision Centres; 1 for 50 thousand; ophthalmologists and 8 paramedics (Hospital-based MLOP),; covering a population of 5,00,000. One eye-care manager will; be required at each service centre.; 3. Tertiary level: Training centres. There is a need to develop 200; 'Training centres' for the training of ophthalmologists. Each; tertiary level training centre will cater to a population of 5; 4. Centre of excellence (COE). There is need to develop 20 COE; with well-developed all sub-specialities of ophthalmology.; Each advanced tertiary level centre of excellence will cater to; a population of 50 millions.; •Setting up of more PHC/Vision Centres to broaden access of; • To extend financial support to NGOs for treatment of.

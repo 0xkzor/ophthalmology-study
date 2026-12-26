@@ -52,6 +52,10 @@ Enumerate ocular indications of systemic corticosteroids.
 
 - Vogt-Koyanagi Harada's (VKH) syndrome
 
+- Papillitis, retrobulbar neuritis
+
+- Scleritis
+
 - Malignant exophthalmos
 
 - Orbital pseudotumors
@@ -78,9 +82,9 @@ Enumerate complications arising from use of systemic steroids.
 
 Ocular complications:
 
-- Glaucoma
-
 - Cataract
+
+- Glaucoma
 
 - Activation of infection
 
@@ -106,7 +110,7 @@ Aggravation of diabetes mellitus
 
 Reactivation of tuberculosis and other infections.
 
-## NON-STEROIDAL ANTI-INFLAMMATORY DRUGS
+## NON-STEROIDAL ANTI-INFLAMMATORY
 
 What is the mechanism of action of non-steroidal anti-inflammatory drugs?
 
@@ -134,13 +138,11 @@ Cystoid macular oedema (CME)
 
 - Preoperative to maintain dilatation of the pupil during cataract surgery
 
-- Papillitis, retrobulbar neuritis
-
 - Spring catarrh.
 
-- Scleritis
-
 Labels in a figure: .
+
+Labels in a figure: DRUGS
 
 [p. 567]
 
@@ -192,9 +194,19 @@ What is WHO classification of xerophthalmia?
 
 World Health Organization's classification of xerophthalmia is as follows:
 
+XN
+
+XIA
+
+XIB
+
+### X2
+
 X3A Corneal ulceration/keratomalacia affecting less than
 
 X3B Corneal ulceration/keratomalacia affecting more
+
+XS
 
 XF: Xerophthalmic fundus.
 
@@ -202,31 +214,21 @@ How can you diagnose subclinical cases of xerophthalmia?
 
 Subclinical cases of xerophthalmia can be diagnosed by estimating serum retinol levels. Values less than 10 μg/mL are diagnostic of subclinical xerophthalmia.
 
-Describe Bitot's spot reproductive age): Three doses of 2 lac IU of vitamin A orally or 1 lac IU of vitamin A by intramuscular injection should be given. First dose is given immediately on diagnosis, second on the following day and the third after 4 weeks.
+### Describe Bitot's spot
+
+Bitot spot occurs in vitamin A deficiency. It is characterized by a raised, silvery white, foamy, triangular patch of keratinized epithelium situated on the bulbar conjunctiva in the inter palpebral area.
+
+reproductive age): Three doses of 2 lac IU of vitamin A orally or 1 lac IU of vitamin A by intramuscular injection should be given. First dose is given immediately on diagnosis, second on the following day and the third after 4 weeks.
 
 weigh less than 8 kg should be treated with half the dose for patients of more than 1 year of age.
 
-For night blindness (XN), conjunctival xerosis (XIA) and Bitot's spots (XIB) should be treated with a daily dose of 10,000 IU of vitamin A orally for 2 weeks.
-
-For corneal xerophthalmia, full dosage schedule (prescribed for patients above one year of age) is recommended.
-
 universal distribution schedule of vitamin A which is as follows:
-
-Children between 1-6 years: 2 lac IU orally at 6 monthly intervals
-
-Infant 6-12 months: 1 lac IU orally
-
-Lactating mothers: 2 lac IU orally once at delivery or during the next 2 months
-
-Infants less than 6 months old, not being breast-fed: 50,000 IU should be given orally before they attain the age of 6 months.
 
 vitamin A.
 
 promotion of adequate intake of vitamin A rich foods such as green leafy vegetables, papaya, drumsticks, etc.
 
 Haemorrhages in the lids
-
-Bitot spot occurs in vitamin A deficiency. It is characterized by a raised, silvery white, foamy, triangular patch of keratinized epithelium situated on the bulbar conjunctiva in the inter palpebral area.
 
 - Superficial retinal haemorrhage
 
@@ -237,14 +239,6 @@ What are ocular manifestations of vitamin D deficiency? Zonular cataract
 - Papilloedema
 
 - Increased lacrimation.
-
-XS
-
-## XIB XIA
-
-X2
-
-XN
 
 Labels in a figure: : Night blindness
 
@@ -270,9 +264,37 @@ Labels in a figure: 2. Children under 1 year of age and children of any age who
 
 Labels in a figure: 3. Women of reproductive age, pregnant or otherwise:
 
+Labels in a figure: For night blindness (XN), conjunctival xerosis (XIA) and
+
+Labels in a figure: Bitot's spots (XIB) should be treated with a daily dose of
+
+Labels in a figure: 10,000 IU of vitamin A orally for 2 weeks.
+
+Labels in a figure: For corneal xerophthalmia, full dosage schedule
+
+Labels in a figure: (prescribed for patients above one year of age) is
+
+Labels in a figure: recommended.
+
 Labels in a figure: Describe the measures to prevent xerophthalmia.
 
 Labels in a figure: 1. Short-term approach: It comprises WHO recommended
+
+Labels in a figure: Children between 1-6 years: 2 lac IU orally at 6 monthly
+
+Labels in a figure: intervals
+
+Labels in a figure: Infant 6-12 months: 1 lac IU orally
+
+Labels in a figure: Lactating mothers: 2 lac IU orally once at delivery or
+
+Labels in a figure: during the next 2 months
+
+Labels in a figure: Infants less than 6 months old, not being breast-fed:
+
+Labels in a figure: 50,000 IU should be given orally before they attain the
+
+Labels in a figure: age of 6 months.
 
 Labels in a figure: 2. Medium-term approach: It includes food fortification with
 
@@ -305,8 +327,6 @@ Labels in a figure: •Haemorrhages in the conjunctiva
 Labels in a figure: • Hyphaema
 
 [p. 568]
-
-568 SECTION VI+Practical Ophthalmology
 
 ## SYSTEMIC INFECTIONS
 
@@ -373,8 +393,6 @@ What are the ocular lesions of syphilis?
 1. Lesions of congenital syphilis are: Interstitial keratitis, iridocyclitis and chorioretinitis.
 
 2. Lesions of acquired syphilis:
-
-- In secondary stage there may occur iridocyclitis.
 
 Name the ocular lesions of leprosy.
 
@@ -476,6 +494,8 @@ Labels in a figure: Primary stage lesions are: Conjunctivitis and chancre of
 
 Labels in a figure: conjunctiva.
 
+Labels in a figure: - In secondary stage there may occur iridocyclitis.
+
 Labels in a figure: Tertiary stage lesions include chorioretinitis and
 
 Labels in a figure: gummata in the orbit.
@@ -485,6 +505,8 @@ Labels in a figure: Neurosyphilis is associated with optic atrophy and
 Labels in a figure: pupillary abnormalities.
 
 [p. 569]
+
+- Subarachnoid haemorrhage may produce retinal haemorr- hages (especially subhyaloid haemorrhage), papilloedema, and ocular palsies.
 
 Name the ocular manifestations of intracranial space occupying lesions.
 
@@ -574,6 +596,8 @@ Enumerate ocular manifestations of trisomy-18
 
 - Epicanthal fold
 
+- Ptosis
+
 - Hypertelorism
 
 - Microphthalmos
@@ -600,13 +624,17 @@ Hypertelorism
 
 - Epicanthus
 
-- Ptosis
-
 - Strabismus
 
 - Blue sclera
 
-- Subarachnoid haemorrhage may produce retinal haemorr- hages (especially subhyaloid haemorrhage), papilloedema, and ocular palsies.
+Labels in a figure: • Ptosis.
+
+Labels in a figure: • Ptosis
+
+Labels in a figure: • Ptosis
+
+Labels in a figure: • Myopia
 
 Labels in a figure: Congenital glaucoma
 
@@ -648,8 +676,6 @@ Labels in a figure: • Aniridia
 
 Labels in a figure: • Glaucoma
 
-Labels in a figure: • Ptosis.
-
 Labels in a figure: Enumerate ocular abnormalities associated with cri-du-
 
 Labels in a figure: chat syndrome (13q).
@@ -659,8 +685,6 @@ Labels in a figure: .Retinoblastoma
 Labels in a figure: ⚫ Hypertelorism
 
 Labels in a figure: ⚫ Epicanthus
-
-Labels in a figure: • Ptosis
 
 Labels in a figure: • Coloboma
 
@@ -672,11 +696,7 @@ Labels in a figure: Granchy syndrome (18q).
 
 Labels in a figure: ⚫ Epicanthus
 
-Labels in a figure: • Ptosis
-
 Labels in a figure: • Strabismus
-
-Labels in a figure: • Myopia
 
 Labels in a figure: • Glaucoma
 
@@ -694,12 +714,10 @@ Labels in a figure: syndrome (XO).
 
 [p. 570]
 
-570 SECTION VI+Practical Ophthalmology
-
 - Eccentric pupils
 
-- Colour blindness
-
 - Cataract
+
+- Colour blindness
 
 - Pigmentary disturbances of fundus.

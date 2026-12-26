@@ -1,10 +1,8 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 6 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 6 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## PROTOZOAL KERATITIS ACANTHAMOEBA KERATITIS
 
 Acanthamoeba keratitis has gained importance because of its increasing incidence, difficulty in diagnosis and unsatisfactory treatment.
-
-Labels in a figure: dolorosa.
 
 [p. 111]
 
@@ -24,6 +22,10 @@ Mode of infection. Corneal infection with acanthamoeba results from direct corne
 
 2. Trauma associated with contaminated matter such as vegetable matter, salt water diving, windblown contaminant and hot tub use forms the non-contact lens-related situations. Trauma with organic matter and exposure to muddy water are the major (90% cases) predisposing factors in developing countries.
 
+A
+
+C
+
 3. Opportunistic infection. Acanthamoeba keratitis can also occur as opportunistic infection in patients with herpetic keratitis, bacterial keratitis, bullous keratopathy and neuroparalytic keratitis.
 
 Clinical features
@@ -32,23 +34,11 @@ Clinical features
 
 Symptoms are more than signs. These vary from asymptomatic to foreign body sensation, mild pain to severe pain (out of proportion to the degree of inflammation), watering, photophobia, blepharospasm and blurred vision.
 
-### Signs
-
-Acanthamoeba keratitis evolves over several months as a gradual worsening keratitis with periods of temporary remission. Presentation is markedly variable, making the diagnosis difficult. Reported lesions of acanthamoeba keratitis are as below:
-
-1. Epithelial lesions occur initially and include:
-
-Epithelial roughening and irregularities, often mistaken for punctate epitheliopathy,
-
-- Epithelial ridges, i.e. raised epithelial lines, initially, typical reticular pattern is seen due to underlying radial keratoneuritis.
-
-- Pseudodendrites formation, occurs and at this stage, it is commonly mistaken for herpes simplex keratitis (Fig. 6.12A).
-
 ![FIGURE 6.12](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p111_fig6-12.jpg)
 
 **Fig. 6.12 Acanthamoeba keratitis: A, Acanthamoeba pseudodendrites; B, Radial keratoneuritis; C, Ring infiltrate; D, Ring abscess**
 
-Labels in the figure: A; C; B; D.
+Labels in the figure: Signs; Acanthamoeba keratitis evolves over several months as; a gradual worsening keratitis with periods of temporary; remission. Presentation is markedly variable, making the; diagnosis difficult. Reported lesions of acanthamoeba keratitis; are as below:; 1. Epithelial lesions occur initially and include:; Epithelial roughening and irregularities, often mistaken for; punctate epitheliopathy,; •Epithelial ridges, i.e. raised epithelial lines, initially,; typical reticular pattern is seen due to underlying radial; keratoneuritis.; •Pseudodendrites formation, occurs and at this stage, it is; commonly mistaken for herpes simplex keratitis (Fig. 6.12A).; B; D.
 
 [p. 112]
 
@@ -110,7 +100,7 @@ It is usually unsatisfactory.
 
 a. Topical antiamoebic agents (cysticidal) include:
 
-- Aromatic include: Propamidine isethionate (0.1%), and hexamidine (0.1%).
+- Aromatic diamidines, which act by inhibiting DNA synthesis, include: Propamidine isethionate (0.1%), and hexamidine (0.1%).
 
 - Biguanides, the cationic antiseptics, act by inhibiting the membrane function. These include: Polyhexamethylene biguanide (PHMB), 0.02% and chlorhexidine, 0.02%.
 
@@ -157,8 +147,6 @@ Causes
 A. Congenital
 
 1. Familial dysautonomia (Riley-Day syndrome).
-
-Labels in a figure: diamidines, which act by inhibiting DNA synthesis,
 
 [p. 113]
 
@@ -280,11 +268,11 @@ Treatment
 
 [p. 114]
 
+### B
+
 ![FIGURE 6.13](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p114_fig6-13.jpg)
 
 **Fig. 6.13 Trophic corneal ulcers: A, Neurotrophic; B, Exposure keratitis (Note punctate epithelial defects in the lower third of cornea)**
-
-Labels in the figure: B.
 
 ## PERIPHERAL ULCERATIVE KERATOPATHIES
 

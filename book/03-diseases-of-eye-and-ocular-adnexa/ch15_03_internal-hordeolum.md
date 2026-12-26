@@ -1,89 +1,5 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 15: Disorders of Eyelids. Part 3 of 5. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
-## CHALAZION
-
-Chalazion, also called a tarsal or meibomian cyst, is a chronic non-infective (non-suppurative) lipogranulomatous inflammation of the meibomian gland. This is the commonest of all lid lumps.
-
-Etiology
-
-1. Predisposing factors are similar to hordeolum externum.
-
-2. Pathogenesis. Usually, first there occurs mild grade infection of the meibomian gland by organisms of very low virulence. As a result, there occurs proliferation of the epithelium and infiltration of the walls of the ducts, which are blocked. Consequently, there occurs retention of secretions (sebum) in the gland, causing its enlargement. The pent-up and extravasated secretions (fatty in nature) act like an irritant and excite non-infective lipogranulomatous inflammation of the blocked meibomian glands and surrounding tissue.
-
-Clinical features
-
-Symptoms include:
-
-- Painless swelling in the eyelid, gradually increasing in size is the main presenting symptom.
-
-- Mild heaviness in the lid may be felt with moderately large chalazion.
-
-- Blurred vision may occur occasionally due to induced astigmatism by a very large chalazion pressing on the cornea.
-
-- Watering (epiphora) may occur sometimes due to eversion of lower punctum caused by a large chalazion of the lower eyelid.
-
-Signs include:
-
-- Nodule is noted slightly away from the lid margin (Fig. 15.13) which is firm to hard and non-tender on palpation. Upper lid is involved more commonly than the lower lid probably because of the fact that upper lid contains more meibomian glands than the lower lid. Frequently multiple chalazia may be seen.
-
-- Reddish purple area, where the chalazion usually points, is seen on the palpebral conjunctiva after eversion of the lid.
-
-- Projection of the main bulk of the swelling on the skin side may be seen rarely instead of conjunctival side.
-
-- Marginal chalazion, occurring occasionally, may present as small reddish grey nodule on the lid margin.
-
-![FIGURE 15.13](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p363_fig15-13.jpg)
-
-**Fig. 15.13 Chalazion upper eyelid**
-
-Clinical course and complications
-
-Complete spontaneous resolution may occur rarely.
-
-- Slow increase in size is often seen and eventually it may become very large.
-
-- Fungating mass of granulation tissue, known as pyogenic granuloma, may be formed occasionally when the lesion bursts on the conjunctival side.
-
-- Secondary infection may lead to formation of hordeolum internum.
-
-Calcification may occur, though very rarely.
-
-- Malignant change into meibomian gland adenocarcinoma (sebaceous cell carcinoma) may be seen occasionally in elderly people.
-
-Treatment
-
-1. Conservative treatment. In a small, soft and recent chalazion, self-resolution may be helped by conservative treatment in the form of hot fomentation, topical antibiotic eye ointment and oral anti-inflammatory drugs.
-
-2. Intralesional injection of long-acting steroid (triamcinolone) is reported to cause resolution in about 50% cases, especially in small and soft chalazia of recent onset, located near the puncta, where incision and curettage may cause damage.
-
-3. Incision and curettage (Fig. 15.14) is the conventional and effective treatment for chalazion.
-
-- Surface anaesthesia is obtained by instillation of xylocaine drops in the eye and the lid in the region of the chalazion is infiltrated with 2% xylocaine solution.
-
-- Incision is made with a sharp blade, which should be vertical on the conjunctival side (to avoid injury to other meibomian ducts) and horizontal on skin side (to have an invisible scar).
-
-- Contents are curetted out with the help of a chalazion scoop.
-
-- Carbolic acid cautery followed by neutralization with methylated spirit should be preformed in the cavity to avoid recurrence.
-
-- Patching of eye should be done, after instilling antibiotic eye ointment, for about 6 to 12 hours.
-
-- Postoperative treatment, to decrease discomfort and prevent infection, should be given in the form of hot fomentation,
-
-[p. 364]
-
-![FIGURE 15.14](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p364_fig15-14.jpg)
-
-**Fig. 15.14 Incision and curettage of chalazion from the conjunctival side**
-
-antibiotic eye drops, oral anti-inflammatory, analgesics and oral antibiotics for 4-5 days.
-
-4. Diathermy. A marginal chalazion is better treated by diathermy.
-
-5. Oral tetracycline should be given as prophylaxis in recurrent chalazia, especially if associated with acne rosacea or seborrhoeic dermatitis.
-
-Note. In recurrent chalazion, malignancy (sebaceous cell carcinoma) should be ruled out.
-
 ## INTERNAL HORDEOLUM
 
 It is a suppurative inflammation of the meibomian gland associated with blockage of the duct.
@@ -149,7 +65,7 @@ It refers to inward misdirection of cilia (which rub against the eyeball) with n
 
 **Fig. 15.16 Molluscum contagiosum**
 
-Labels in the figure: A; B; 15.17 Trichiasis; A, Diagrammatic depiction B , Clinical photograph.
+Labels in the figure: A.
 
 Pseudotrichiasis. The inward turning of lashes along with the lid margin (seen in entropion) is called pseudotrichiasis. Etiology
 
@@ -170,6 +86,8 @@ Common causes of trichiasis are:
 - Operative scar on the lid margin
 
 - Herpes zoster ophthalmicus
+
+B
 
 - Steven-Johnson syndrome
 
@@ -217,7 +135,7 @@ A few misdirected cilia may be treated by any of the following methods:
 
 Fig.;
 
-given to the lid and a current of 2 mA is passed for 10 seconds through a fine needle inserted into the lash root. The loosened cilia with destroyed follicles are then removed with epilation forceps.
+15.17 Trichiasis; A, Diagrammatic depiction B, Clinical photograph given to the lid and a current of 2 mA is passed for 10 seconds through a fine needle inserted into the lash root. The loosened cilia with destroyed follicles are then removed with epilation forceps.
 
 3. Cryoepilation. It is also an effective method of treating trichiasis. After infiltration anaesthesia, the cryoprobe (-20°C) is applied for 20-25 seconds to the external lid margin by double freeze-thaw technique. Its main disadvantage is depigmentation of the skin.
 
@@ -287,9 +205,7 @@ Types of entropion
 
 - Congenital entropion
 
-- Cicatricial entropion
-
-Involutional entropion
+- Cicatricial entropion Involutional entropion
 
 - Mechanical entropion
 
@@ -407,7 +323,11 @@ Involutional entropion is common occurrence and affects only the lower lid in el
 
 - Laxity of orbital septum along with prolapse of orbital fat into the lower lid also contribute to inward rolling of lid margin. Treatment. Surgical techniques are as below:
 
-i. Transverse suture and everting suture. Transverse suture offer temporary cure (up to 18 months) and are thus indicated in very old patients. The transverse sutures are applied through full thickness of the lids (Figs 15.24A and B) to prevent over riding of the preseptal muscles.
+i. Transverse suture and everting suture. Transverse suture offer temporary cure (up to 18 months) and are thus indicated in very old patients. The transverse sutures are applied through
+
+C
+
+D full thickness of the lids (Figs 15.24A and B) to prevent over riding of the preseptal muscles.
 
 Everting sutures tighten the lower lid retractors. These are similar to transverse sutures except that these are passed at lower level in the inferior fornix and emerge out from the skin near the lash line (Fig. 15.24C and D).
 
@@ -421,7 +341,7 @@ iv. Quickert procedure. This is indicated in patients having associated marked h
 
 **Fig. 15.24 Transverse sutures: (A, Diagrammatic section; B, Frontal view to show the position of sutures) and Everting sutures: (C, D)**
 
-Labels in the figure: C; A; 44; D; B.
+Labels in the figure: A; 44; B.
 
 [p. 369]
 
@@ -433,9 +353,11 @@ Labels in the figure: A.
 
 ![FIGURE 15.26](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p369_fig15-26.jpg)
 
-**Fig. 15.26 Plication of lower lid retractors: A, Front view; B, Cut section**
+**Fig. 15.26 Plication of lower lid retractors:**
 
-Labels in the figure: B; Lateral orbital margin; Lateral; canthal; incision.
+Labels in the figure: B; of the sutures; Lateral orbital margin; Lateral; canthal; incision.
+
+A, Front view; B, Cut section
 
 v. Modified Wheeler's operation. It is a combination of tarsectomy with orbicularis myectomy and plication of lower lid retractors.
 
@@ -449,7 +371,7 @@ vii. Lateral tarsal strip (LTS), is basically a lateral canthal tightening proce
 
 Labels in the figure: A; B; C.
 
-lid shortening and horizontal split incision; B, Passage of lid everting suture after completion of horizontal lid resection; C, Final position of the sutures
+lid shortening and horizontal split incision; B, Passage of lid everting suture after completion of horizontal lid resection; C, Final position
 
 ![FIGURE 15.28](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p369_fig15-28.jpg)
 

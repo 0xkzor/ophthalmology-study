@@ -1,49 +1,5 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 8: Diseases of Uveal Tract. Part 6 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
-## III. PARASITIC UVEITIS
-
-## TOXOPLASMOSIS
-
-It is a protozoan infestation caused by Toxoplasma gondii, derived from cats (definitive host). Humans and other animals (cattle, sheep and pigs) are intermediate hosts. The disease primarily affects central nervous system (brain and retina). Systemic lesions are more marked in immunocompromised patients (e.g. HIV+ patients) as compared to immunocompetent patients. Toxoplasmosis is the most common cause of posterior uveitis and accounts for approximately 90% of focal necrotizing retinitis.
-
-### Clinical presentation
-
-Systemic toxoplasmosis (most common cause of retinochoroiditis) occurs in humans in three forms: congenital, acquired and recurrent.
-
-1. Congenital toxoplasmosis
-
-It is much more common than the acquired form, and the infestation is acquired by the foetus through transplacental route from the mother contracting acute infestation during pregnancy. When pregnant females catch disease, about
-
-![FIGURE 8.18](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p161_fig8-18.jpg)
-
-**Fig. 8.18 Head light in fog-appearance due to severe vitritis**
-
-49% infants are born with the disease which may be active or inactive at birth.
-
-Active disease is characterized by:
-
-- 'Head light in fog-appearance' due to severe vitritis (Fig. 8.18),
-
-- Kyrieleis arteriolitis-perivasculitis with venous sheathing, and
-
-- Visual loss due to direct macular lesion-mostly unilateral. Inactive disease. Most of the infants are born with inactive disease, characterised by bilateral healed punched out heavily pigmented chorioretinal scars in the macular area (See Fig. 8.16), which is usually discovered when the child is brought for defective vision or squint check-up.
-
-2. Acquired toxoplasmosis
-
-In the past, acquired toxoplasmosis was considered of doubtful existence and most toxoplasmosis was thought to be congenital but acquired disease is increasingly recognized. The infestation is acquired by eating the under-cooked meat of intermediate host containing cyst form of the parasite. Most of the patients are subclinical (asymptomatic); and the typical chorioretinal lesion similar to congenital toxoplasmosis is discovered by chance. Other lesions include punctate outer retinal toxoplasmosis (PORT). More common in HIV+ patients.
-
-3. Recurrent toxoplasmic retinochoroiditis
-
-Pathogenesis. The parasites reaching the foetus through placenta involve its brain and retina, and also excite antibodies formation. After healing of the active retinal lesion (with which the infant is born), the parasites remain encysted there in inactive form. After about 10-40 years (average 25 years), the retinal cysts rupture and release hundreds of parasites, which by direct invasion cause a fresh lesion of focal necrotizing retinochoroiditis, adjacent to the edge of old inactive pigmented scar. In addition to this lesion, an inflammation in the iris, choroid and retinal vessels is excited due to antigen-antibody reaction.
-
-Characteristic features. Recurrent toxoplasmic retinochoroiditis is a very common disease. It is characterised by a whitish-yellow, slightly raised area of infiltration located near the [p. 162] margin of old punched out scarred lesion in the macular region associated with severe vitritis. There may be associated non-granulomatous type of mild anterior uveitis.
-
-### Diagnosis and treatment
-
-Diagnosis. The clinically suspected lesion is confirmed by 'Indirect fluorescein antibody test, haemagglutination test or ELISA test. The old methylene blue dye test is obsolete.
-
-Treatment. The active lesion of toxoplasmosis is treated by topical and systemic steroids along with a course of a antitoxoplasmic drug either spiramycin, clindamycin, sulfadiazine or pyrimethamine.
-
 ## TOXOCARIASIS
 
 It is an infestation caused by an intestinal roundworm of dogs (Toxocara canis) and cats (Toxocara catis). The children (>5 years) who play with dogs and cats or eat dirt are infested by ova of these worms. These ova develop into larva in the human gut, and then produce the condition visceral larva migrans (VLM).
@@ -211,3 +167,63 @@ Treatment consists of intravenous injection of ganciclovir or foscarnet combined
 ## B. NON-INFECTIOUS UVEITIS
 
 ## I. UVEITIS ASSOCIATED WITH NON-INFECTIOUS SYSTEMIC DISEASES
+
+## UVEITIS IN SARCOIDOSIS
+
+Sarcoidosis is a granulomatous multi-system disease of unknown etiology, characterised by formation of noncaseating epithelioid cell granuloma in the affected tissue. The disease typically affects young adults (20-50 years), being more common in females than males, and more common in those of African heritage than Caucasians. Systemically, it frequently presents with bilateral hilar lymphadenopathy, pulmonary infiltration, skin and ocular lesions.
+
+Pathology: T helper cell CD4+ mediated process, with peripheral anergy due to type IV hypersensitivity response. Basic lesion is a noncaseating granuloma.
+
+### Ocular lesions
+
+Ocular lesions, occur in 20-50% patients with sarcoidosis and include sarcoid uveitis, conjunctival lesions and lacrimal gland involvement.
+
+1. Sarcoid uveitis
+
+Sarcoid uveitis accounts for 2% cases and may be anterior, intermediate, posterior or panuveitis.
+
+1. Anterior uveitis. Typically presents as granulomatous iridocyclitis characterized by iris nodules, large mutton fat KPs (in a triangular distribution), anterior chamber cells and flare, and posterior synechiae. Lofgren syndrome refers to erythema nodosum, bilateral hilar lymphadenopathy and acute iritis.
+
+2. Intermediate uveitis is characterized by vitreous cells, snowball opacities and snowbanking.
+
+3. Posterior uveitis lesions include choroidal and retinal granulomas, cystoid macular oedema, periphlebitis retinae with sheathing, appearing as candle wax droppings. Peripheral multifocal chorioretinitis characterised by small, punched out atrophic spots, are highly suggestive of sarcoidosis.
+
+4. Panuveitis. Bilateral, and granulomatous
+
+Uveoparotid fever (Heerfordt's syndrome). It is characterised by bilateral granulomatous pan-uveitis, painful enlargement of parotid glands, cranial nerve palsies, skin rashes, fever and malaise.
+
+Complications of sarcoid uveitis include complicated cataract, inflammatory glaucoma and cystoid macular oedema.
+
+II. Other ocular lesions of sarcoidosis
+
+1. Conjunctival lesions include sarcoid nodules, and keratoconjunctivitis sicca.
+
+2. Lacrimal glands may be enlarged. When associated with diffuse swelling of salivary glands, constitute the so called Mickulicz's syndrome.
+
+### Diagnosis and treatment
+
+Diagnosis. Once suspected clinically, it is supported by positive Kveim test, abnormal X-ray chest (in 90% cases) and raised levels of serum angiotensin converting enzyme (ACE). Confirmation of the disease is made by histological proof from biopsy of the conjunctival nodule, skin lesions or enlarged lymph node. Treatment of sarcoid uveitis is on general lines (See page 164). In short, topical, periocular and systemic steroids constitute the treatment of sarcoid uveitis, depending upon the severity.
+
+## BEHCET'S DISEASE
+
+It is an idiopathic multisystem disease characterised by recurrent, non-granulomatous uveitis, aphthous ulceration, genital ulcerations and erythema multiforme.
+
+Etiology. It is still unknown; the basic lesion is an obliterative vasculitis probably caused by circulating immune complexes. The disease typically affects the young men who are positive for HLA-B51.
+
+Clinical features. Uveitis seen in Behcet's disease is typically bilateral, acute recurrent iridocyclitis associated with a transient mobile 'Cold' hypopyon. It may also be associated with posterior uveitis, vitritis, periphlebitis retinae and retinitis in the form of white necrotic infiltrates.
+
+Diagnostic criteria for Behset's disease (International study group). Recurrent painful oral aphthous ulcers (at least 3 or more times per year), plus 2 of the following:
+
+- Recurrent genital ulceration
+
+- Ocular inflammation
+
+- Skin lesions-erythema nodosum, folliculitis, acneiform nodules
+
+- Positive cutaneous Pathergy test
+
+Treatment. No satisfactory treatment is available, and thus the disease has got comparatively poor visual prognosis.
+
+- Corticosteroids may be helpful initially but ultimate response is poor.
+
+- Immunosuppressive drugs such as methotrexate, azathioprine and cyclosporine are needed in resistant cases and for an acute flare.

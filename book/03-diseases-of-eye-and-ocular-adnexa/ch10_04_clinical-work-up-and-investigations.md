@@ -12,31 +12,29 @@ B. Specific evaluation techniques for glaucoma include:
 
 Applanation tonometry should be preferred over Schiotz tonometry (See Chapter 24).
 
-2. Central corneal thickness (CCT) measurement is essential in the workup for glaucoma since a thinner cornea underestimates and a thicker cornea overestimates the IOP on applanation tonometry. A low CCT (<545 microns) is an independent risk factor for conversion of ocular hypertension to POAG. It has been suggested that a correction factor should
+2. Central corneal thickness (CCT) measurement is essential in the workup for glaucoma since a thinner cornea underestimates and a thicker cornea overestimates the IOP on applanation tonometry. A low CCT (<545 microns) is an independent risk factor for conversion of ocular hypertension to POAG. It has been suggested that a correction factor should be applied to the IOP readings in patients with CCT less than 545 microns and more than 600 microns.
 
-## DIAGNOSIS
+3. Diurnal variation test is especially useful in detection of early cases (See page 225).
 
-IOP >21 mm Hg
+4. Gonioscopy i.e. visualisation of the angle of anterior chamber. It reveals a wide open angle of anterior chamber. Its primary importance in POAG is to rule out other forms of glaucoma (For details, See pages 215 and See Chapter 26).
 
-Ocular hypertension
+5. Optic nerve head evaluation including imaging techniques to look for characteristic glaucomatous optic neuropathy. Documentation of optic disc changes is of utmost importance (See page 225).
 
-C B
+6. Perimetry by automated field analyzer to detect the visual field defects.
 
-Glaucoma
+7. Nerve fibre layer analyzer (NFLA) is a recently introduced device which helps in detecting the glaucomatous damage to the retinal nerve fibres before the appearance of actual visual field changes and/or optic disc changes.
 
-Glaucoma
+- Retinal nerve layer (RNFL) analysis is also done by OCT.
 
-Established glaucoma
+8. Provocative tests are required in border-line cases. The test commonly performed is water drinking test. Other provocative tests not frequently performed include combined water drinking and tonography, bulbar pressure test, prescoline test and caffeine test.
 
-Low tension glaucoma
+Water drinking test. It is based on the theory that glaucomatous eyes have a greater response to water drinking. In it after an 8 hours fast, baseline IOP is noted and the patient is asked to drink one litre of water, following which IOP is noted every 15 minutes for 1 hour. The maximum rise in IOP occurs in 15-30 minutes and returns to baseline level after 60 minutes in both normal and the glaucomatous eyes. A rise of 8 mm of Hg or more is said to be diagnostic of POAG.
 
-Typical disc changes
-
-Typical field changes
+Depending upon the level of intraocular pressure (IOP), glaucomatous cupping of the optic disc and the visual field changes (Fig. 10.15) the patients are assigned to one of the following diagnostic entities:
 
 **Fig. 10.15 Triad of abnormalities in disc, field and intraocular**
 
-Labels in the figure: be applied to the IOP readings in patients with CCT less than; 545 microns and more than 600 microns.; 3. Diurnal variation test is especially useful in detection of early; cases (See page 225).; 4. Gonioscopy i.e. visualisation of the angle of anterior chamber.; It reveals a wide open angle of anterior chamber. Its primary; importance in POAG is to rule out other forms of glaucoma; (For details, See pages 215 and See Chapter 26).; 5. Optic nerve head evaluation including imaging techniques to; look for characteristic glaucomatous optic neuropathy.; Documentation of optic disc changes is of utmost importance; (See page 225).; 6. Perimetry by automated field analyzer to detect the visual; field defects.; 7. Nerve fibre layer analyzer (NFLA) is a recently introduced; device which helps in detecting the glaucomatous damage to; the retinal nerve fibres before the appearance of actual visual; field changes and/or optic disc changes.; •Retinal nerve layer (RNFL) analysis is also done by OCT.; 8. Provocative tests are required in border-line cases. The test; commonly performed is water drinking test. Other provocative; tests not frequently performed include combined water; drinking and tonography, bulbar pressure test, prescoline; test and caffeine test.; Water drinking test. It is based on the theory that glaucomatous; eyes have a greater response to water drinking. In it after an; 8 hours fast, baseline IOP is noted and the patient is asked to; drink one litre of water, following which IOP is noted every; 15 minutes for 1 hour. The maximum rise in IOP occurs in; 15-30 minutes and returns to baseline level after 60 minutes; in both normal and the glaucomatous eyes. A rise of 8 mm of; Hg or more is said to be diagnostic of POAG.; Depending upon the level of intraocular pressure (IOP),; glaucomatous cupping of the optic disc and the visual field; changes (Fig. 10.15) the patients are assigned to one of the; following diagnostic entities:; D; A; E.
+Labels in the figure: DIAGNOSIS; IOP >21 mm Hg; D; Ocular hypertension; C B; Glaucoma; Glaucoma; A; Established; glaucoma; E; Low tension; glaucoma; Typical disc changes; Typical field changes.
 
 pressure (IOP) for the diagnosis of glaucoma
 
@@ -162,6 +160,18 @@ In ocular hypertension: 20%, and
 
 - In normal tension glaucoma: 30%
 
+3. Initiation of medical therapy is done as below:
+
+**Table 10.2: Severity of glaucoma damage**
+
+![picture of TABLE 10.2](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p231_table10-2.jpg)
+
+| Degree | Description |
+|---|---|
+| Mild | Characteristic optic-nerve head abnormalities are consistent with glaucoma but with normal visual field |
+| Moderate | Visual-field abnormalities in one hemifield but not within 5 degrees of fixation |
+| Severe | Visual-field abnormalities in both hemifields and within 5 degrees of fixation |
+
 I. Monotherapy. Should be initiated with topical prostaglandins (latanoprost, bimatoprost or travoprost) or topical beta blocker (0.5% timolol or betaxolol).
 
 - IOP should be checked after 15 days. If the drug chosen is ineffective or intolerable it should be replaced by drug of second choice.
@@ -192,18 +202,6 @@ Complications include:
 
 Selective laser trabeculoplasty (SLT), based on the principle of selective photothermolysis, targets selectively pigmented trabecular meshwork (TM) cells without causing thermal or collateral damage to non-pigmented cells or structures unlike ALT or DLT. SLT is performed using Q-switched frequency doubled 532 nm Nd:YAG laser. In SLT, 50 burns (50 micron spot size) are applied over 180° of trabecular meshwork. Pressure lowering effect of SLT is similar to ALT with the advantage of not causing scarring and damage to TM. Further, SLT can be used in patients treated with ALT. Effect of SLT usually lasts for 3-5 years, after which it need to be repeated.
 
-Labels in a figure: 3. Initiation of medical therapy is done as below:
-
-**Table 10.2: Severity of glaucoma damage**
-
-![picture of TABLE 10.2](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p231_table10-2.jpg)
-
-| Degree | Description |
-|---|---|
-| Mild | Characteristic optic-nerve head abnormalities are consistent with glaucoma but with normal visual field |
-| Moderate | Visual-field abnormalities in one hemifield but not within 5 degrees of fixation |
-| Severe | Visual-field abnormalities in both hemifields and within 5 degrees of fixation |
-
 [p. 232]
 
 C. Surgical therapy
@@ -222,6 +220,6 @@ Indications
 
 Surgical treatment of POAG primarily consists of a fistulizing (filtration) surgery which provides a new channel for aqueous outflow and successfully controls the IOP (below 21 mm of Hg).
 
-surgery nowadays.
+Trabeculectomy is the most frequently performed filtration surgery nowadays.
 
 - Details of filtration operations are described on page 244.

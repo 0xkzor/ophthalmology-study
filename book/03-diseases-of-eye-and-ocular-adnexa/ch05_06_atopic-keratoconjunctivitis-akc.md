@@ -50,6 +50,8 @@ iii. Corneal signs
 
 - Filamentary keratitis may also occur.
 
+VKC.
+
 - Plaque formation may occur similar to
 
 - Peripheral vascularization and stromal scarring are more common than VKC.
@@ -82,8 +84,6 @@ Differential diagnosis of AKC need to be made from VKC in many patients (Table 5
 | Conjunctival vascularisation | Rare | Common |
 | Eyelid involvement | Absent | Always present |
 
-Labels in a figure: VKC.
-
 [p. 81]
 
 Treatment
@@ -108,11 +108,13 @@ Treatment
 
 1. Offending cause should be removed. After discontinuation of contact lens or artificial eye or removal of nylon sutures, the papillae resolve over a period of one month.
 
-2. Mast cell stabilizer such as sodium cromoglycate and nedocromil are known to relieve the symptoms and enhance the rate of resolution.
+2. Mast cell stabilizer such as sodium cromoglycate and
 
 ![FIGURE 5.27](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p081_fig5-27.jpg)
 
 **Fig. 5.27 Giant papillary conjunctivitis (GPC)**
+
+Labels in the figure: nedocromil are known to relieve the symptoms and; enhance the rate of resolution..
 
 3. Combined antihistamines and mast cell stabilizers like azelastine and olopatadine are very effective.
 
@@ -202,9 +204,11 @@ ii. Parasitic infestation should be ruled out by repeated stool examination for 
 
 ![FIGURE 5.29](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p082_fig5-29.jpg)
 
-**Fig. 5.29 Fascicular corneal ulcer: A, Diagrammatic; B, Clinical photograph**
+**Fig. 5.29 Fascicular corneal ulcer: A, Diagrammatic;**
 
 Labels in the figure: A; B.
+
+B, Clinical photograph
 
 Treatment
 
@@ -292,17 +296,13 @@ Symptoms include insidious onset of bilateral redness, foreign body sensation, w
 
 Cicatrization signs as per Foster's staging system:
 
-- Stage 1: Subconjunctival scarring and fibrosis leading to loss of plica semilunaris
-
--Stage 4: Ankyloblepharon formation
-
-Cicatrization ultimately ends in severe dry eye syndrome.
+- Stage 1: Subconjunctival scarring and fibrosis leading to loss of plica semilunaris Stage 2: Forniceal foreshortening Stage 3: Symblepharon formation (usually inferior), and -Stage 4: Ankyloblepharon formation Cicatrization ultimately ends in severe dry eye syndrome.
 
 ![FIGURE 5.30](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p083_fig5-30.jpg)
 
 **Fig. 5.30 Ocular mucous membrane pemphigoid with inferior symblepharon formation**
 
-Labels in the figure: Stage 2: Forniceal foreshortening; Stage 3: Symblepharon formation (usually inferior), and; sembly.
+Labels in the figure: sembly.
 
 - Corneal involvement occurs as superficial punctate keratitis, secondary microbial keratitis, corneal neovascularization and even perforation.
 

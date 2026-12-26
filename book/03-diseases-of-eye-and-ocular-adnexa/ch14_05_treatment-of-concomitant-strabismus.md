@@ -18,13 +18,11 @@ However, many time it is not possible to achieve all the goals in every case.
 
 **Fig. 14.24 Two pencil test for gross stereopsis**
 
-Labels in the figure: 3. Preoperative orthoptic exercises. These are given after the; correction of amblyopia to overcome suppression..
-
 ![FIGURE 14.25](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p347_fig14-25.jpg)
 
 **Fig. 14.25 Titmus fly stereo test**
 
-Labels in the figure: A32; 844249; squint..
+Labels in the figure: A32; 844249.
 
 Treatment modalities
 
@@ -37,6 +35,8 @@ Treatment modalities
 **Fig. 14.26 Random Dot Stereogram test**
 
 Labels in the figure: Hidden image; Hidden image.
+
+3. Preoperative orthoptic exercises. These are given after the correction of amblyopia to overcome suppression.
 
 4. Squint surgery. It is required in most of the cases to correct the deviation. However, it should always be instituted after the correction of refractive error, treatment of amblyopia and orthoptic exercises.
 
@@ -54,7 +54,7 @@ It is a type of heterotropia (manifest squint) in which the amount of deviation 
 
 2. 'A' and 'V' pattern heterotropias, and
 
-3. Restrictive
+3. Restrictive squint.
 
 ## PARALYTIC STRABISMUS
 
@@ -120,11 +120,13 @@ Signs
 
 1. Primary deviation. It is deviation of the affected eye and is away from the action of paralysed muscle, e.g. if lateral rectus is paralysed the eye is converged. Angle of deviation varies in different directions of gaze (incomitant).
 
-2. Secondary deviation. It is deviation of the normal eye seen under cover, when the patient is made to fix with the squinting eye. It is greater than the primary deviation. This is due to the fact that the strong impulse of innervation required to enable the eye with paralysed muscle to fix is also transmitted to the yoke muscle of the sound eye resulting in a greater amount of deviation. This is based on Hering's law of equal innervation of yoke muscles.
+2. Secondary deviation. It is deviation of the normal eye seen under cover, when the patient is made to fix with the squinting eye. It is greater than the primary deviation. This is due to the fact that the strong impulse of innervation required to enable the eye with paralysed muscle to fix is also transmitted to the yoke muscle of the sound eye resulting in a greater amount of deviation. This is based on Hering's law of equal innervation
 
 ![FIGURE 14.27](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p348_fig14-27.jpg)
 
 **Fig. 14.27 Diplopia**
+
+Labels in the figure: of yoke muscles..
 
 [p. 349]
 
@@ -132,13 +134,17 @@ Signs
 
 4. Compensatory head posture. It is adopted to avoid diplopia and confusion. Head is turned towards the direction of action of the paralysed muscle, e.g. if the right lateral rectus is paralysed, patient will keep the head turned towards right. Ocular torticollis refers to tilting of head occurring to compensate for the vertical diplopia. It needs to be differentiated from the true torticollis occurring due to undue contracture of sternocleidomastoid muscle.
 
-5. False projection or orientation. It is due to increased innervational impulse conveyed to the paralysed muscle. It can be demonstrated by asking the patient to close the sound eye and then to fix an object placed on the side of paralysed muscle. Patient will locate it further away in the same direction. For example, a patient with paralysis of right lateral rectus will point towards right more than the object actually is. Note. Visual acuity is normal and there is no amblyopia as usually the paralytic squint develops in adults when visual acuity has already developed. However, if it occurs in children below 6 years then amblyopia can occur.
+5. False projection or orientation. It is due to increased innervational impulse conveyed to the paralysed muscle. It can be demonstrated by asking the patient to close the sound eye and then to fix an object placed on the side of paralysed
+
+A muscle. Patient will locate it further away in the same direction. For example, a patient with paralysis of right lateral rectus will point towards right more than the object actually is. Note. Visual acuity is normal and there is no amblyopia as usually the paralytic squint develops in adults when visual acuity has already developed. However, if it occurs in children below 6 years then amblyopia can occur.
 
 Pathological sequelae of an extraocular muscle palsy In all cases of extraocular muscle palsy, certain sequelae take place after some time. These occur more in paralysis due to lesions of the nerves than the lesions of muscles. These include:
 
 1. Overaction of the contralateral synergistic muscle.
 
 2. Contracture of the direct antagonist muscle.
+
+B
 
 3. Secondary inhibitional palsy of the contralateral antagonist muscle.
 
@@ -158,21 +164,19 @@ Lateral rectus and superior oblique are the most common muscles to be paralysed 
 
 Paralysis of the third cranial nerve
 
-It is of common occurrence. It may be congenital or acquired of third nerve palsy (Fig. 14.29):
-
-Secondary palsy lateral rectus
+It is of common occurrence. It may be congenital or acquired
 
 ![FIGURE 14.28](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p349_fig14-28.jpg)
 
-**Fig. 14.28 Pathological sequelae of the right lateral rectus muscle paralysis**
+**Fig. 14.28 Pathological sequelae of the right lateral**
 
-Labels in the figure: Overaction; Primary paresis; medial rectus; lateral rectus; R; Contracture; medial rectus.
+Labels in the figure: of third nerve palsy (Fig. 14.29):; Overaction; Primary paresis; medial rectus; lateral rectus; R; Secondary palsy; Contracture; lateral rectus; medial rectus.
+
+rectus muscle paralysis
 
 ![FIGURE 14.29](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p349_fig14-29.jpg)
 
 **Fig. 14.29 A patient with third cranial nerve paralysis showing: A, Ptosis; B, Divergent squint**
-
-Labels in the figure: A; B.
 
 Clinical features
 
@@ -220,7 +224,7 @@ Every case of squint should be evaluated utilising the tests described on pages 
 
 **Fig. 14.30 shows diplopia charting in a patient with right lateral**
 
-Labels in the figure: 10 10; SR; MR LR; SO; SO IR; IR.
+Labels in the figure: 10 10; SR; LR; MR LR; SO; SO IR; IR.
 
 rectus palsy.
 
@@ -235,8 +239,6 @@ Labels in the figure: ||; Right eye; Binocular; Left eye; image; image; image.
 ![FIGURE 14.31](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p350_fig14-31.jpg)
 
 **Fig. 14.31 Hess screen SR**
-
-LR
 
 ![FIGURE 14.32](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p350_fig14-32.jpg)
 

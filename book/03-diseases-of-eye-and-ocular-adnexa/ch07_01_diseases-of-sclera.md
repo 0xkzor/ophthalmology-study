@@ -4,31 +4,41 @@
 
 [p. 137]
 
+7 Diseases of Sclera
+
 ## CHAPTER
 
 ## CHAPTER OUTLINE
 
 ## APPLIED ANATOMY
 
+- Thickness
+
+- Apertures
+
+- Microscopic structure
+
 ## INFLAMMATIONS OF SCLERA
 
-Subject Competencies: The student should be able to
+- Episcleritis
 
-OP5.1
+- Scleritis
+
+- Blue sclera
+
+Subject Competencies: The student should be able to OP5.1 new vess
 
 ## STAPHYLOMAS
 
 Anterior staphyloma
 
-- Intercalary staphyloma
+- Intercalary staphyloma Ciliary staphyloma
 
-Ciliary staphyloma
+- Equatorial staphyloma Posterior staphyloma
 
-- Equatorial staphyloma
+: Define, enumerate and describe the etiology, associated systemic conditions, clinical features, complications, indications for referral and management of episcleritis.
 
-Posterior staphyloma
-
-OP5.2
+OP5.2: Define, enumerate and describe the etiology, associated systemic conditions, clinical features, complications, indications for referral and management of scleritis.
 
 ## APPLIED ANATOMY
 
@@ -64,39 +74,7 @@ Microscopic structure. Histologically, sclera consists of following three layers
 
 Nerve supply. Sclera is supplied by branches from the long ciliary nerves which pierce it 2-4 mm from the limbus to form a plexus.
 
-Labels in a figure: 7
-
-Labels in a figure: Diseases of Sclera
-
-Labels in a figure: • Thickness
-
-Labels in a figure: • Apertures
-
-Labels in a figure: ⚫ Microscopic structure
-
-Labels in a figure: ⚫ Episcleritis
-
-Labels in a figure: • Scleritis
-
-Labels in a figure: ⚫ Blue sclera
-
-Labels in a figure: new vess
-
-Labels in a figure: : Define, enumerate and describe the etiology, associated systemic conditions, clinical features, complications, indications for referral
-
-Labels in a figure: and management of episcleritis.
-
-Labels in a figure: : Define, enumerate and describe the etiology, associated systemic conditions, clinical features, complications, indications for referral
-
-Labels in a figure: and management of scleritis.
-
 [p. 138]
-
-## VC LPCA
-
-and ciliary vein
-
-## LPCA MR
 
 ![FIGURE 7.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch07_p138_fig7-1.jpg)
 
@@ -130,7 +108,7 @@ Histologically, there occurs localised lymphocytic infiltration of episcleral ti
 
 **Fig. 7.2 Episcleritis: A, Diffuse; B, Nodular**
 
-Labels in the figure: Anterior; Middle apertures; apertures; at equator; SPCA; Optic Posterior; apertures and; nerve; structures; passing them; Anterior; ciliary artery; LCN; SCN; A; SR; SO; VC VC; SCN; SPCA; LPCA; LR; 10; VC VC; A.
+Labels in the figure: Anterior; Middle apertures; apertures; at equator; SPCA; Optic Posterior; apertures and; nerve; structures; passing them; Anterior; VC LPCA; ciliary artery; LCN; and ciliary vein; SCN; A; SR; SO; VC VC; SCN; SPCA; LPCA; LPCA MR; LR; 10; VC VC; A.
 
 ### Clinical features
 
@@ -217,7 +195,15 @@ I. Anterior scleritis (98%)
 
 a. Non-necrotizing scleritis (85%)
 
+1. Diffuse
+
+2. Nodular
+
 b. Necrotizing scleritis (13%)
+
+1. With inflammation Vaso-occlusive Granulomatous Surgically induced
+
+2. Without inflammation (scleromalacia perforans).
 
 II. Posterior scleritis (2%)
 
@@ -246,20 +232,6 @@ Salient features of different clinical types of non-infectious scleritis are as 
 1. Non-necrotizing anterior diffuse scleritis. It is the commonest variety, characterised by widespread inflammation involving a quadrant or more of the anterior sclera. The involved area is raised and salmon pink to purple in colour (Fig. 7.3).
 
 2. Non-necrotizing anterior nodular scleritis. It is characterised by one or two hard, purplish elevated immovable scleral nodules, usually situated near the limbus (Fig. 7.4). Sometimes, the nodules are arranged in a ring around the limbus (annular scleritis).
-
-Labels in a figure: 1. Diffuse
-
-Labels in a figure: 2. Nodular
-
-Labels in a figure: 1. With inflammation
-
-Labels in a figure: Vaso-occlusive
-
-Labels in a figure: Granulomatous
-
-Labels in a figure: Surgically induced
-
-Labels in a figure: 2. Without inflammation (scleromalacia perforans).
 
 [p. 140]
 

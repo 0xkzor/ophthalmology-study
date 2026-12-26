@@ -4,6 +4,8 @@
 
 [p. 175]
 
+9 Diseases of Lens
+
 ## CHAPTER
 
 ## CHAPTER OUTLINE
@@ -20,7 +22,7 @@ Congenital and developmental cataracts
 
 Acquired cataract
 
-- Common varieties of acquired cataracts
+- Common varieties of acquired cataracts Management of cataract in adults
 
 - 
 
@@ -28,15 +30,17 @@ Acquired cataract
 
 ### Brief history and overview of cataract surgery
 
-Surgical techniques for cataract extraction
+Surgical techniques for cataract extraction Intracapsular cataract extraction
 
-- Conventional extracapsular cataract extraction
+- Conventional extracapsular cataract extraction Manual small incision cataract surgery Phacoemulsification.
 
 Subject Competencies: The student should be able to
 
 OP7.1: Describe the surgical anatomy and the metabolism of the lens.
 
-childhood cataract
+- Surgical techniques of extracapsular cataract extraction for childhood cataract
+
+- Intraocular lens implantation
 
 - Postoperative management following cataract operation
 
@@ -60,13 +64,7 @@ Topographical types
 
 - Microspherophakia
 
-AN41.2
-
-OP7.2
-
-OP7.3
-
-OP7.4
+Describe the anatomical aspects of cataract, glaucoma and central retinal artery occlusion. AN41.2: Describe and discuss the etiopathogenesis, stages of maturation and complications of cataract. OP7.2: Demonstrate the correct technique of ocular examination in a patient with a cataract. OP7.3: Enumerate the types of cataract surgery and describe the steps, intraoperative and postoperative complications of extracapsular OP7.4 cataract extraction surgery.
 
 OP7.5: To participate in the team for cataract surgery.
 
@@ -98,37 +96,7 @@ Attachments of the lens
 
 - Peripherally, i.e., all 360° at the equator, the lens is attached to the ciliary body through the zonules of Zinn.
 
-- Posteriorly, there are circular adhesions (about 8-9 mm in diameter) between the posterior capsule and anterior hyaloid surface of the vitreous. These are known as hyaloideocapsular ligament of Weiger or retrolental ligament. This circular attachment is termed as Egglet's line. The potential space between the anterior hyaloid face and
-
-Labels in a figure: 9
-
-Labels in a figure: Diseases of Lens
-
-Labels in a figure: Management of cataract in adults
-
-Labels in a figure: Intracapsular cataract extraction
-
-Labels in a figure: Manual small incision cataract surgery
-
-Labels in a figure: Phacoemulsification.
-
-Labels in a figure: • Surgical techniques of extracapsular cataract extraction for
-
-Labels in a figure: • Intraocular lens implantation
-
-Labels in a figure: Describe the anatomical aspects of cataract, glaucoma and central retinal artery occlusion.
-
-Labels in a figure: : Describe and discuss the etiopathogenesis, stages of maturation and complications of cataract.
-
-Labels in a figure: : Demonstrate the correct technique of ocular examination in a patient with a cataract.
-
-Labels in a figure: : Enumerate the types of cataract surgery and describe the steps, intraoperative and postoperative complications of extracapsular
-
-Labels in a figure: cataract extraction surgery.
-
-[p. 176]
-
-posterior lens capsule within the circular attachment is called Space of Berger or Egglet's space.
+- Posteriorly, there are circular adhesions (about 8-9 mm in diameter) between the posterior capsule and anterior hyaloid surface of the vitreous. These are known as hyaloideocapsular ligament of Weiger or retrolental ligament. This circular attachment is termed as Egglet's line. The potential space between the anterior hyaloid face and [p. 176] posterior lens capsule within the circular attachment is called Space of Berger or Egglet's space.
 
 Refractive index and power
 
@@ -146,21 +114,13 @@ Lens consists of (Fig. 9.1):
 
 3. Lens substance comprises lens fibres. The epithelial cells elongate to form lens fibres which have a complicated structural form. Mature lens fibres are cells which have lost their nuclei. Lens fibres make up the most of lens volume and are laid horizontally, front to back, and concentrically like layers of an onion (Fig. 9.2). As the lens fibres are formed throughout the life, these are arranged compactly as nucleus and cortex of the lens (Fig. 9.1).
 
-i. Nucleus. It is the central part containing the oldest fibres. It consists of different zones, which are laid down successively as the development proceeds. In the beam of slit-lamp these are seen as zones of discontinuity. Depending upon the period of development, the different zones of the lens nucleus include (Fig. 9.1):
-
-Refractive index
-
-1.38
-
-1.41 Nucleus
-
-1.39 (Mean)
+i. Nucleus. It is the central part containing the oldest fibres. It consists of different zones, which are laid down successively as the development proceeds. In the beam of slit-lamp these are seen as zones of discontinuity. Depending upon the period of development, the different zones of the lens nucleus include
 
 ![FIGURE 9.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p176_fig9-1.jpg)
 
 **Fig. 9.1 Structure of the crystalline lens**
 
-Labels in the figure: Equator; (Area of active mitosis); É cells columnar,; A cells; actively dividing; (epithelial cells); and elongating to; Capsule; form new lens; Anterior epithelium; fibres; Cortex; Adult; Infantile; Fetal; 4 μm; Embryonic; (Posterior; pole); 21 μm (Anterior; 23 μm (Posterior; pre-equatorial; pre-equatorial; zone); zone); 17 μm (Equator).
+Labels in the figure: (Fig. 9.1):; Equator; (Area of active mitosis); É cells columnar,; A cells; actively dividing; (epithelial cells); and elongating to; Capsule; form new lens; Anterior epithelium; fibres; Refractive index; 1.38; Cortex; Adult; Infantile; 1.41 Nucleus; Fetal; 4 μm; Embryonic; (Posterior; pole); 1.39 (Mean); 21 μm (Anterior; 23 μm (Posterior; pre-equatorial; pre-equatorial; zone); zone); 17 μm (Equator).
 
 ![FIGURE 9.2](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p176_fig9-2.jpg)
 
@@ -202,7 +162,7 @@ According to new concept the zonular fibres run a more or less complex but conti
 
 **Fig. 9.3 Arrangement of main zonular fibres (New concept)**
 
-Labels in the figure: 1; 1. Pars orbicularis 4. Anterior zonular limb; 2. Zonular plexus 5. Equatorial zonular limb; 3. Zonular fork 6. Posterior zonular limb; Aqueous humour; 66%; Na+ 144; 20; Na-K ATPase; K+; 4.5; 125; сг 110; 18; 1; Glucose 6; Lactic acid 7.4 14; Glutathione 0 S 12; Inositol 0.1; 5-9; Amino acids 5; + 25; S 33%; Proteins 0.04%; Active transport (pump) Diffusion (leak) S Synthesis.
+Labels in the figure: 1; 1. Pars orbicularis 4. Anterior zonular limb; 2. Zonular plexus 5. Equatorial zonular limb; 3. Zonular fork 6. Posterior zonular limb; Aqueous humour; Water 99%; 66%; Na+ 144; 20; Na-K ATPase; K+; 4.5; 125; сг 110; 18; 1; Glucose 6; Lactic acid 7.4 14; Glutathione 0 S 12; Inositol 0.1; 5-9; Amino acids 5; + 25; S 33%; Proteins 0.04%; Active transport (pump) Diffusion (leak) S Synthesis.
 
 - Posterior zonular limb fibres are inserted on the posterior lens capsule about 1 to 1.5 mm from the equator.
 
@@ -212,7 +172,7 @@ Labels in the figure: 1; 1. Pars orbicularis 4. Anterior zonular limb; 2. Zonula
 
 The crystalline lens is a transparent structure playing main role in the focussing mechanism for vision by performing following functions:
 
-- Transmits and refracts the light entering
+- Transmits and refracts the light entering the eye.
 
 - Contribute about 35% of refractive power of the eye, about 16-19D out of the total 60D.
 
@@ -246,13 +206,9 @@ Energy needs of lens and source of nutrients
 
 Lens requires a continuous supply of energy (ATP) for active transport of ions and amino acids, maintenance of lens
 
-Water 99%
-
 ![FIGURE 9.4](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p177_fig9-4.jpg)
 
 **Fig. 9.4 Chemical composition of the lens vis-a-vis aqueous humour**
-
-Labels in the figure: the eye..
 
 and the chemical exchange (pump-leak mechanism) between them. Values are in mmol/kg of lens water unless otherwise stated dehydration, and for a continuous protein and GSH synthesis. Most of the energy produced is utilized in the epithelium which is the major site of all active transport processes. Only about 10-20% of the ATP generated is used for protein synthesis.
 
@@ -314,9 +270,7 @@ Factors that play significant role in maintaining outstanding clarity and transp
 
 - Characteristic of lens fibre:
 
-- Narrow lens fibre membranes,
-
-- Loss of organelles
+Tightly-packed nature of lens cells, - Narrow lens fibre membranes, - Loss of organelles
 
 - Role of lens proteins. Major intrinsic proteins of the lens belong to superfamily of aquaporines and is classified as aquaporine MIP26 or aquaporin 0. It serves two major functions to maintain the transparency of lens i.e. it controls transport of water (through the water channels) and glycerol (through the glycerol channels). Aquaporin 0 or MIP mutations have been postulated to result in loss of transparency of lens (i.e. cataract formation).
 
@@ -336,7 +290,7 @@ Enzymatic defence mechanism, which includes:
 
 - Glutathione peroxidase and glutathione reductase act as major free radical scavenger in lens and are thus most important.
 
-The auto-oxidation and high concentration of reduced glutathione in the lens maintains the lens proteins in a reduced state and ensures the integrity of the cell membrane pump. Non-enzymatic defence mechanism and possibly carotenoids and low oxygen level around the lens (which is lost after vitrectomy, leading to increased incidence of nuclear cataract formation).
+The auto-oxidation and high concentration of reduced glutathione in the lens maintains the lens proteins in a reduced state and ensures the integrity of the cell membrane pump. Non-enzymatic defence mechanism includes vitamin C, vitamin E and possibly carotenoids and low oxygen level around the lens (which is lost after vitrectomy, leading to increased incidence of nuclear cataract formation).
 
 Note. Oxidation of lens proteins and lipids due to deficient preventive anti-oxidant mechanisms, leads to formation of age related cataract.
 

@@ -1,8 +1,10 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 1 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 1 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 # Chapter 6 Diseases of Cornea
 
 [p. 93]
+
+6 Diseases of Cornea
 
 ## CHAPTER
 
@@ -10,7 +12,7 @@
 
 ## ANATOMY AND PHYSIOLOGY
 
-- Applied anatomy
+- Applied anatomy Applied physiology
 
 ## CONGENITAL ANOMALIES INFLAMMATIONS OF CORNEA
 
@@ -22,23 +24,15 @@ Infectious keratitis
 
 - Viral keratitis
 
-- Protozoal keratitis
+- Protozoal keratitis Non-infectious keratitis.
 
-Non-infectious keratitis.
+Allergic keratitis Trophic Keratitis Neurotrophic keratitis
 
-Allergic keratitis
-
-Trophic Keratitis
-
-- Exposure keratitis
-
-Peripheral ulcerative keratopathies
+- Exposure keratitis Peripheral ulcerative keratopathies Peripheral ulcerative keratitis associated with connective tissue diseases
 
 - Mooren's ulcer
 
-- Rosacea keratitis
-
-Non-ulcerative keratitis
+- Rosacea keratitis Non-ulcerative keratitis
 
 - Superficial
 
@@ -80,19 +74,17 @@ Subject Competencies: The student should be able to
 
 ## CORNEAL SURGERY
 
-- Keratoplasty
+- Keratoplasty Refractive corneal surgery
 
 - Phototherapeutic keratectomy
 
 - Keratoprosthesis
 
-OP4.1
+Enumerate, describe and discuss the types and causes of corneal ulceration. OP4.1: Enumerate and discuss the differential diagnosis of infective keratitis. OP4.2
 
-OP4.2
+OP4.3: Enumerate the causes of corneal oedema.
 
-OP4.3
-
-OP4.6
+OP4.6: Enumerate the indications and the types of keratoplasty.
 
 ## ANATOMY AND PHYSIOLOGY
 
@@ -104,41 +96,13 @@ It forms anterior one-sixth of the outer fibrous coat of the eyeball.
 
 Dimensions
 
-- Anterior surface of cornea is elliptical with an average horizontal diameter of 11.7 mm and vertical diameter of
-
-11 mm.
+- Anterior surface of cornea is elliptical with an average horizontal diameter of 11.7 mm and vertical diameter of 11 mm.
 
 - Posterior surface of cornea is circular with an average diameter of 11.5 mm.
 
 - Thickness of cornea in the centre varies from 0.5 to 0.6 mm while at the periphery it varies from 1 to 1.2 mm. Average corneal thickness is 540 micrometer and it is measured with the help of corneal pachymeter. Corneal thickness follows a diurnal variation, tends to be thicker in the morning upon waking up due to decreased evaporation of tears caused by constant eyelid closure during sleep.
 
-- Radius of curvature. The central 5 mm area of the cornea forms the powerful refracting surface of the eye. The anterior
-
-Labels in a figure: 6
-
-Labels in a figure: Diseases of Cornea
-
-Labels in a figure: Applied physiology
-
-Labels in a figure: Neurotrophic keratitis
-
-Labels in a figure: Peripheral ulcerative keratitis associated with connective
-
-Labels in a figure: tissue diseases
-
-Labels in a figure: Refractive corneal surgery
-
-Labels in a figure: Enumerate, describe and discuss the types and causes of corneal ulceration.
-
-Labels in a figure: : Enumerate and discuss the differential diagnosis of infective keratitis.
-
-Labels in a figure: : Enumerate the causes of corneal oedema.
-
-Labels in a figure: : Enumerate the indications and the types of keratoplasty.
-
-[p. 94]
-
-and posterior radii of curvature of this central part of cornea are 7.8 mm and 6.5 mm, respectively.
+- Radius of curvature. The central 5 mm area of the cornea forms the powerful refracting surface of the eye. The anterior [p. 94] and posterior radii of curvature of this central part of cornea are 7.8 mm and 6.5 mm, respectively.
 
 Refractive index of the cornea is 1.376.
 
@@ -154,7 +118,7 @@ Histologically, the cornea consists of six layers. From anterior to posterior th
 
 - Bowman's membrane,
 
-- Substantia propria (corneal stroma),
+- Substantia propria (corneal stroma),),
 
 Descemet's membrane and
 
@@ -174,7 +138,7 @@ Tight junctions between superficial epithelial cells prevent penetration of tear
 
 **Fig. 6.1 Microscopic structure of the cornea**
 
-Labels in the figure: ),; Microvilli; Epithelium; Bowman's membrane; Stroma; Dua's layer; Descemet's membrane; Endothelium; OOOOO.
+Labels in the figure: Microvilli; Epithelium; Bowman's membrane; Stroma; Dua's layer; Descemet's membrane; Endothelium; OOOOO.
 
 on to cornea and thus convert hydrophobic corneal surface into hydrophilic.
 

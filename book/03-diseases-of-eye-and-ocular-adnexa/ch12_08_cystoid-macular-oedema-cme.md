@@ -72,7 +72,7 @@ Treatment
 
 **Fig. 12.24 Cystoid macular oedema: A, Fundus fluorescein**
 
-Labels in the figure: A; B; intermediate stage of ARMD.
+Labels in the figure: A; B.
 
 angiogram showing flower petal appearance; B, OCT picture showing cystoid spaces
 
@@ -116,7 +116,7 @@ Gradual/progressive diminution of vision occurs in geographic/atrophic or dry AR
 
 - Common visual complaints are distorted vision, seeing straight lines as-wavy, bent or fuzzy. These are shadowed areas in the central visual field (positive scotoma) causing difficulty in reading.
 
-- Sudden painless loss of vision may occur in neovascular AMD. Signs of ARMD
+- Sudden painless loss of vision may occur in neovascular AMD. Signs of ARMD intermediate stage of ARMD
 
 Signs of early and
 
@@ -164,7 +164,9 @@ RPE space (type 1) is seen as greyish green or pinkish yellow raised lesion (Fig
 
 - Disciform sub-retinal scarring in the macular region may
 
-Diagnosis result from gradual organization of blood with further fibrovascular ingrowth.
+Diagnosis
+
+B result from gradual organization of blood with further fibrovascular ingrowth.
 
 Clinical diagnosis is made from the typical signs described above, which are best elucidated on examination of the macula by slit-lamp biomicroscopy with a +90D/+78D non-contact lens or Mainster contact lens.
 
@@ -172,7 +174,7 @@ Fundus fluorescein angiography (FFA) in ARMD
 
 Drusen, during the early phase of FFA show punctuate hyperfluorescence, corresponding to window defects due to overlying RPE atrophy. In the late phase, the hyperfluorescence may decrease in smaller drusen and increase in larger drusen.
 
-Geographic atrophy, in early phase of FFA is seen as a well-demarcated window defect with a mild increase of hyper- fluorescence in late phase. On ICGA, there may be moderate loss of choriocapillaris with preservation of medium and large choroidal vessels.
+Geographic atrophy, in early phase of FFA is seen as a well-demarcated window defect with a mild increase of hyper- C fluorescence in late phase. On ICGA, there may be moderate loss of choriocapillaris with preservation of medium and large choroidal vessels.
 
 Choroidal neovascularization (CNV) in relation to foveal avascular zone is best detected by fundus fluorescein angiography and on indocyanine green angiography (gold standard investigation) CNV may be classical or occult:
 
@@ -182,7 +184,7 @@ Classical CNV is seen as lacy hyperfluorescence with progressive leakage (Fig. 1
 
 **Fig. 12.25 Age-related macular degeneration: A, Non-exudative; B,**
 
-Labels in the figure: B; C; D.
+Labels in the figure: D.
 
 Exudative; C, FFA showing leakage and lacy pattern in CNV; D, OCT picture of CNV
 

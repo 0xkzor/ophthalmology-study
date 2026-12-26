@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 25: Clinical Ophthalmic Cases, OSCE and Viva Questions. Part 5 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 25: Clinical Ophthalmic Cases, OSCE and Viva Questions. Part 5 of 10. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## DISEASES OF EYELIDS
 
@@ -7,26 +7,6 @@
 ### Case Description
 
 Age and sex. Though more common in children, blepharitis may occur at any age equally in both sexes.
-
-Labels in a figure: Pigmentary glaucoma
-
-Labels in a figure: Neovascular glaucoma
-
-Labels in a figure: i. Intumescent (swollen) cataractous lens (See Fig. 10.21)
-
-Labels in a figure: ii. Anterior subluxated lens
-
-Labels in a figure: iii. Spherophakia.
-
-Labels in a figure: blockage of
-
-Labels in a figure: trabeculae by the lens particles following rupture of the
-
-Labels in a figure: lens or after ECCE.
-
-Labels in a figure: It is characterized by a markedly raised intraocular
-
-Labels in a figure: Glaucomatocyclitic crisis.
 
 [p. 549]
 
@@ -122,13 +102,15 @@ What is hordeolum externum (stye)?
 
 Hordeolum externum is an acute suppurative inflammation of one of the Zeis' glands.
 
-at the lid margin. In advanced stage, a pus point is visible at the lid margin.
+It is characterized by a localized, hard, red, tender swelling at the lid margin. In advanced stage, a pus point is visible at the lid margin.
 
 What is hordeolum internum? How will you differentiate it from hordeolum externum?
 
 Hordeolum internum is a suppurative inflammation of the meibomian gland associated with blockage of the duct. It may occur as primary staphylococcal infection of the meibomian gland or due to secondary infection in a chalazion (infected chalazion).
 
-Labels in a figure: It is characterized by a localized, hard, red, tender swelling [p. 550] that pain is more intense due to the swelling being deeply embedded in the dense fibrous tissue. On examination it can be differentiated from hordeolum externum by the facts that in it, the point of maximum tenderness and swelling is away from the lid margin and that pus usually points on the tarsal conjunctiva (seen as a yellowish area on everting the lid) and not on the root of cilia.
+[p. 550]
+
+Its symptoms are similar to hordeolum externum except that pain is more intense due to the swelling being deeply embedded in the dense fibrous tissue. On examination it can be differentiated from hordeolum externum by the facts that in it, the point of maximum tenderness and swelling is away from the lid margin and that pus usually points on the tarsal conjunctiva (seen as a yellowish area on everting the lid) and not on the root of cilia.
 
 When not treated, what complications can occur in a case of chalazion?
 
@@ -154,7 +136,7 @@ How do you treat a case of chalazion?
 
 Describe the steps of incision and curettage of a chalazion.
 
-anaesthesia is obtained by topical instillation of 4% Xylocaine drops in the conjunctival sac by topical 4 Xylocaine drops in the conjunctival sac and infiltration
+% anaesthesia is obtained by topical instillation of 4% Xylocaine drops in the conjunctival sac by topical 4 Xylocaine drops in the conjunctival sac and infiltration of the lid in the region of chalazion with 2% Xylocaine.
 
 2. A chalazion clamp is applied with its fenestrated side on the conjunctival side and the lid is everted.
 
@@ -176,7 +158,7 @@ Presenting symptoms. Patients may present with a foreign body sensation, photoph
 
 Past history of the disease causative of trichiasis such as cicatrizing trachoma, ulcerative blepharitis, membranous conjunctivitis, mechanical injuries, burns and operation of the lid margin may be explored.
 
-Ocular examination reveals one or more misdirected cilia touching the eyeball (See Fig. 15.17). There may or may not be signs of the causative disease.
+Ocular examination reveals one or more misdirected cilia 1 touching the eyeball (See Fig. 15.17). There may or may not be signs of the causative disease.
 
 Description of a Case of Entropion
 
@@ -184,7 +166,7 @@ Presenting symptoms and past history exploration are similar to a case of trichi
 
 Ocular examination reveals inturned lid margin (See Figs. 15.19 and 15.20). Depending upon the degree of inturning the entropion can be divided into three grades. In grade I entopion, only the posterior lid border is inrolled. Grade II entropion includes inturning up to the intermarginal strip, while in grade III, the whole lid margin including the anterior lid border is inturned.
 
-Related Questions
+Examination may also reveal signs of the causative disease. Related Questions
 
 ### Define trichiasis
 
@@ -236,21 +218,9 @@ Depending upon the cause, entropion may be of the following types:
 
 1. Congenital entropion
 
-Labels in a figure: Its symptoms are similar to hordeolum externum except
-
-Labels in a figure: %
-
-Labels in a figure: of
-
-Labels in a figure: the lid in the region of chalazion with 2% Xylocaine.
-
-Labels in a figure: 1
-
-Labels in a figure: Examination may also reveal signs of the causative disease.
-
 [p. 551]
 
-2. Cicatricial entropion
+2. Cicatricial entropion What is a
 
 3. Spastic entropion
 
@@ -290,7 +260,7 @@ Name the surgical techniques used to correct a senile
 
 3. Weiss operation
 
-4. Tucking of inferior lid retractors (Jones, Reeh and Wobig
+4. Tucking of inferior lid retractors (Jones, Reeh and Wobig operation)
 
 5. Lateral tarsal strip.
 
@@ -304,7 +274,7 @@ Ocular examination. The lid margin is outrolled (See Fig.
 
 15.27). Depending upon the degree of outrolling, ectropion can be divided into three grades. In grade I ectropion, only the punctum is everted. In grade II ectropion lid margin is everted and palpebral conjunctiva is visible while in grade III the fornix is also visible.
 
-such as scar in cicatricial ectropion (See Fig. 15.27B) and seventh nerve palsy in paralytic ectropion.
+Examination may also reveal signs of etiological condition such as scar in cicatricial ectropion (See Fig. 15.27B) and seventh nerve palsy in paralytic ectropion.
 
 ## RELATED QUESTIONS
 
@@ -330,9 +300,59 @@ Depending upon the severity of the ectropion, following three operations are com
 
 2. Horizontal shortening
 
-3. Byron-Smith's modified Kuhnt-Szymanowski operation
+3. Byron-Smith's modified Kuhnt-Szymanowski operation.
+
+symblepharon?
+
+Symblepharon is a condition in which lids become adherent with the eyeball. It results from healing of the kissing raw surfaces of the palpebral and bulbar conjunctiva.
+
+What are the common causes of symblepharon?
+
+1. Chemical burns.
+
+2. Thermal burns
+
+3. Membranous conjunctivitis
+
+4. Conjunctival injuries
+
+5. Ocular pemphigus
+
+6. Stevens-Johnson syndrome.
+
+What do you mean by ankyloblepharon?
+
+Ankyloblepharon refers to the adhesions between margins of the upper and lower lids. It may be congenital or may result after healing of chemical or thermal burns.
+
+What is blepharophimosis?
+
+In blepharophimosis vertical as well as horizontal extent of the palpebral fissure is decreased.
+
+What is lagophthalmos? Enumerate its common causes. Lagophthalmos refers to the inability to voluntarily close the eyelids. Its common causes are:
+
+1. Paralysis of seventh nerve
+
+2. Marked proptosis
+
+3. Cicatricial contraction of the lids
+
+4. Following over-resection of the levator palpebrae superioris
+
+5. Symblepharon
+
+6. Comatosed patient.
+
+What is blepharospasm?
+
+Blepharospasm refers to the involuntary, sustained and forceful closure of the eyelids. It is of two types: essential blepharospasm and reflex blepharospasm.
 
 ## A CASE OF PTOSIS
+
+Case Description Age and sex. Ptosis may be congenital or acquired. Acquired ptosis may occur at any age in either sex.
+
+History. It should include age of onset, family history, history of trauma, eye surgery, and variability in degree of ptosis. Examination should include:
+
+1. Inspection to note:
 
 True ptosis or pseudoptosis
 
@@ -340,105 +360,17 @@ Unilateral or bilateral ptosis
 
 Eyelid crease and function of orbicularis Presence of Jaw winking phenomenon Associated weakness of extraocular muscles Bell's phenomenon
 
+2. Measurement of degree of ptosis
+
+3. Assessment of levator function
+
+.
+
 ## RELATED QUESTIONS
 
-Labels in a figure: What is a
+What is ptosis?
 
-Labels in a figure: operation)
-
-Labels in a figure: Examination may also reveal signs of etiological condition
-
-Labels in a figure: .
-
-Labels in a figure: symblepharon?
-
-Labels in a figure: Symblepharon is a condition in which lids become adherent
-
-Labels in a figure: with the eyeball. It results from healing of the kissing raw
-
-Labels in a figure: surfaces of the palpebral and bulbar conjunctiva.
-
-Labels in a figure: What are the common causes of symblepharon?
-
-Labels in a figure: 1. Chemical burns.
-
-Labels in a figure: 2. Thermal burns
-
-Labels in a figure: 3. Membranous conjunctivitis
-
-Labels in a figure: 4. Conjunctival injuries
-
-Labels in a figure: 5. Ocular pemphigus
-
-Labels in a figure: 6. Stevens-Johnson syndrome.
-
-Labels in a figure: What do you mean by ankyloblepharon?
-
-Labels in a figure: Ankyloblepharon refers to the adhesions between margins of
-
-Labels in a figure: the upper and lower lids. It may be congenital or may result
-
-Labels in a figure: after healing of chemical or thermal burns.
-
-Labels in a figure: What is blepharophimosis?
-
-Labels in a figure: In blepharophimosis vertical as well as horizontal extent of
-
-Labels in a figure: the palpebral fissure is decreased.
-
-Labels in a figure: What is lagophthalmos? Enumerate its common causes.
-
-Labels in a figure: Lagophthalmos refers to the inability to voluntarily close the
-
-Labels in a figure: eyelids. Its common causes are:
-
-Labels in a figure: 1. Paralysis of seventh nerve
-
-Labels in a figure: 2. Marked proptosis
-
-Labels in a figure: 3. Cicatricial contraction of the lids
-
-Labels in a figure: 4. Following over-resection of the levator palpebrae superioris
-
-Labels in a figure: 5. Symblepharon
-
-Labels in a figure: 6. Comatosed patient.
-
-Labels in a figure: What is blepharospasm?
-
-Labels in a figure: Blepharospasm refers to the involuntary, sustained and
-
-Labels in a figure: forceful closure of the eyelids. It is of two types: essential
-
-Labels in a figure: blepharospasm and reflex blepharospasm.
-
-Labels in a figure: Case Description
-
-Labels in a figure: Age and sex. Ptosis may be congenital or acquired. Acquired
-
-Labels in a figure: ptosis may occur at any age in either sex.
-
-Labels in a figure: History. It should include age of onset, family history, history
-
-Labels in a figure: of trauma, eye surgery, and variability in degree of ptosis.
-
-Labels in a figure: Examination should include:
-
-Labels in a figure: 1. Inspection to note:
-
-Labels in a figure: 2. Measurement of degree of ptosis
-
-Labels in a figure: 3. Assessment of levator function
-
-Labels in a figure: .
-
-Labels in a figure: What is ptosis?
-
-Labels in a figure: Abnormal drooping of the upper eyelids is called ptosis.
-
-Labels in a figure: Normally, upper lid covers about upper one sixth (2 mm) of
-
-Labels in a figure: the cornea. Therefore, in ptosis it covers more than 2 mm.
+Abnormal drooping of the upper eyelids is called ptosis. Normally, upper lid covers about upper one sixth (2 mm) of the cornea. Therefore, in ptosis it covers more than 2 mm.
 
 [p. 552]
 
@@ -446,7 +378,23 @@ What are the types of ptosis?
 
 I. Congenital ptosis which may be:
 
+1. Simple congenital ptosis (not associated with any other anomaly) (See Fig. 15.38A).
+
+2. Congenital ptosis with associated weakness of the superior rectus muscle.
+
+3. As a part of blepharophimosis syndrome (See Fig. 15.38B).
+
+4. Congenital synkinetic ptosis (Marcus Gunn jaw winking ptosis).
+
 II. Acquired ptosis includes:
+
+1. Neurogenic ptosis
+
+2. Myogenic ptosis
+
+3. Aponeurotic ptosis
+
+4. Mechanical ptosis.
 
 How do you grade ptosis?
 
@@ -460,11 +408,11 @@ Depending upon the amount of ptosis in mm, it is graded as follows:
 
 How do you grade levator function?
 
-Depending upon the amount of lid excursion caused by levator muscle (Burke's method), its function is graded as follows: Normal
+Depending upon the amount of lid excursion caused by levator muscle (Burke's method), its function is graded as follows: Normal 15 mm
 
-Good
+Good 8 mm or more:
 
-Fair
+Fair 5-7 mm 4 mm or less
 
 ### Poor
 
@@ -490,9 +438,31 @@ Name the common lid tumours.
 
 I. Benign tumours
 
+1. Simple papilloma
+
+2. Naevus
+
+3. Haemangioma
+
+4. Neurofibroma.
+
 II. Precancerous conditions
 
+1. Solar keratosis
+
+2. Carcinoma in-situ
+
+3. Xeroderma pigmentosa.
+
 III. Malignant tumours
+
+1. Squamous-cell carcinoma
+
+2. Basal-cell carcinoma
+
+3. Malignant melanoma
+
+4. Sebaceous gland carcinoma.
 
 Which is the most common malignant tumour of the lids? Basal-cell carcinoma.
 

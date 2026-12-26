@@ -4,19 +4,43 @@
 
 [p. 330]
 
+14 Ocular Motility and Strabismus
+
 ## CHAPTER
 
 ## CHAPTER OUTLINE
 
 ## ANATOMY AND PHYSIOLOGY OF OCULAR MOTILITY SYSTEM
 
+- Extraocular muscles
+
+- Ocular motility
+
+- Supranuclear control of eye movements
+
 ## BINOCULAR SINGLE VISION
+
+- Definition
+
+- Advantages of binocular single vision
+
+- Development of binocular single vision
+
+- Grades of binocular single vision
+
+- Anomalies of binocular vision
 
 ## STRABISMUS
 
+. Definition and classification
+
+- Pseudostrabismus
+
 Subject Competencies: The student should be able to
 
-- Comitant strabismus
+Heterophoria
+
+- Comitant strabismus Incomitant strabismus
 
 - Strabismus surgery
 
@@ -32,13 +56,7 @@ Subject Competencies: The student should be able to
 
 - Nystagmus like movements
 
-AN31.5: Explain the anatomical basis of oculomotor, trochlear and abducent nerve palsies along with strabismus.
-
-OP9.1
-
-OP1.5
-
-OP9.2
+AN31.5: Explain the anatomical basis of oculomotor, trochlear and abducent nerve palsies along with strabismus.: Demonstrate the correct technique to examine extraocular movements (uniocular and binocular). OP9.1: Define, enumerate the types and the mechanism by which strabismus leads to amblyopia. OP1.5: Classify, enumerate the types, methods of diagnosis and indications for referral in a patient with heterotropia/strabismus. OP9.2
 
 ## ANATOMY AND PHYSIOLOGY OF OCULAR MOTILITY SYSTEM
 
@@ -62,21 +80,13 @@ Origin rectus muscles originate from a common tendinous ring
 
 - Inferior rectus from the inferior part and
 
-- Lateral rectus from the lateral part by two heads which join in a 'V' form.
-
-Trochlea-
-
-Superior
-
-Superior oblique
-
-Inferior oblique
+- Lateral rectus from the lateral part by two heads which join
 
 ![FIGURE 14.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p330_fig14-1.jpg)
 
 **Fig. 14.1 Extraocular muscles**
 
-Labels in the figure: 14 Ocular Motility; and Strabismus; • Extraocular muscles; • Ocular motility; • Supranuclear control of eye movements; ⚫ Definition; • Advantages of binocular single vision; • Development of binocular single vision; • Grades of binocular single vision; • Anomalies of binocular vision; . Definition and classification; • Pseudostrabismus; Heterophoria; Incomitant strabismus; : Demonstrate the correct technique to examine extraocular movements (uniocular and binocular).; : Define, enumerate the types and the mechanism by which strabismus leads to amblyopia.; : Classify, enumerate the types, methods of diagnosis and indications for referral in a patient with heterotropia/strabismus.; Optic nerve; Medial rectus; rectus; Lateral; rectus; Inferior; rectus.
+Labels in the figure: in a 'V' form.; Optic nerve; Trochlea-; Medial rectus; Superior; rectus; Superior; oblique; Lateral; rectus; Inferior; Inferior; rectus; oblique.
 
 [p. 331]
 
@@ -84,7 +94,7 @@ Labels in the figure: 14 Ocular Motility; and Strabismus; • Extraocular muscle
 
 **Fig. 14.2 Origin of the rectus muscles**
 
-Labels in the figure: Trochlear nerve; Frontal nerve; Lacrimal nerve; Superior ophthalmic vein; Lateral rectus; Oculomotor nerve; Nasociliary nerve; Abducens nerve; Oculomotor nerve; Inferior ophthalmic vein; Superior rectus; Levator palpebrae superioris; Superior oblique; Media! rectus; Optic nerve; Ophthalmic artery; Annulus of Zinn; Inferior rectus; Superior orbital fissure.
+Labels in the figure: Trochlear nerve; Frontal nerve; Lacrimal nerve; Superior ophthalmic vein; Lateral rectus; Oculomotor nerve; Nasociliary nerve; Abducens nerve; Oculomotor nerve; Inferior ophthalmic vein; Optic nerve; Ophthalmic artery; Annulus of Zinn; Inferior rectus; Superior orbital fissure; and the superior oblique muscle.
 
 Insertion all the four recti run forward around the eyeball and are inserted into the sclera, by flat tendons (about 10 mm broad) at different distances from the limbus in front of the equator as under (Fig. 14.3):
 
@@ -114,19 +124,19 @@ The extraocular muscles are supplied by third, fourth and sixth cranial nerves:
 
 The extraocular muscles rotate the eyeball around vertical, horizontal and anteroposterior axes.
 
-and the superior oblique muscle
+Superior rectus
 
-Tendon of superior-
+Levator palpebrae superioris
 
-Superior vortex vein.
+Superior oblique
 
-Inferior vortex vein
+Media! rectus
 
 ![FIGURE 14.3](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p331_fig14-3.jpg)
 
 **Fig. 14.3 Insertion lines of the extraocular muscles on the sclera as**
 
-Labels in the figure: SR; 10.6; 7.7 mm; MR; LR; 6.5 mm; 2.3; A IR; Insertion line of; superior rectus; muscle; oblique muscle; 3-4.5 mm; m; m; Medial; -; 7; .; rectus muscle; 1; 8; Lateral rectus; muscle; B; Superior oblique; Superior rectus; Insertion line of; 4-15 mm; lateral rectus; 10 mm; Inferior oblique; C.
+Labels in the figure: SR; 10.6; 7.7 mm; MR; LR; 6.5 mm; 2.3; A IR; Insertion line of; superior rectus; muscle; Tendon of superior-; oblique muscle; 3-4.5 mm; m; m; Medial; -; 7; .; rectus muscle; 1; 8; Lateral rectus; muscle; B; Superior oblique; Superior rectus; Superior vortex vein.; Insertion line of; 4-15 mm; lateral rectus; 10 mm; Inferior oblique; Inferior vortex vein; C.
 
 seen from: A, Front; B, Above; C, Behind. (SR, superior rectus; MR, medial rectus; IR, inferior rectus; LR, lateral rectus; SO. superior oblique; 10, inferior oblique)
 
@@ -136,13 +146,11 @@ seen from: A, Front; B, Above; C, Behind. (SR, superior rectus; MR, medial rectu
 
 **Fig. 14.4 Relation of the superior and inferior rectus muscles with the optical axis in primary position**
 
-Labels in the figure: 23°; Optical axis; Superior rectus; ELE; ELE; EXT; INT; Elevation; ABD; ADD; LR; MR; Depression; SO; IR; ADD; ABD.
+Labels in the figure: 23°; Optical axis; Superior rectus; Elevation; ABD; ADD; LR; MR; Depression; SO; IR; ADD; ABD.
 
 ![FIGURE 14.5](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p332_fig14-5.jpg)
 
 **Fig. 14.5 Relation of the superior and inferior oblique muscles with the optical axis in primary position**
-
-Labels in the figure: shown in Table 14.1..
 
 - Medial and lateral rectus muscles are almost parallel to the optical axis of the eyeball; so they have got only the main action
 
@@ -152,6 +160,8 @@ Labels in the figure: shown in Table 14.1..
 
 - Superior oblique (SO) depresses, and inferior oblique (IO) elevates best when the eyeball is fully adducted.
 
+shown in Table 14.1.
+
 - Actions of each muscle (Fig. 14.6) are
 
 ## OCULAR MOTILITY
@@ -159,6 +169,8 @@ Labels in the figure: shown in Table 14.1..
 ### Types of ocular movements
 
 A. Unilateral movements are called 'ductions' and include the following:
+
+ELE ELE EXT INT
 
 ## SR ADD ABD 10
 
@@ -201,7 +213,7 @@ B. Binocular movements. These are of two types: versions and vergences.
 
 **Fig. 14.7 Diagnostic positions of gaze: primary position (E); Secondary positions (B, D, F, H); Tertiary positions (A, C, G, I); Cardinal positions (A, C, D, F, G, I)**
 
-Labels in the figure: A; D; 98; acro; G; B C; E F; H I; right inferior rectus and left superior oblique.; 9. Dextrocycloversion. It is rotational movement around the; anteroposterior axis, in which superior pole of cornea of; both the eyes tilts towards the right. It occurs when the; head is tilted towards left shoulder..
+Labels in the figure: A; D; 98; acro; G; B C; E F; H I.
 
 a. Versions, also known as conjugate movements, are synchronous (simultaneous) symmetric movements of both eyes in the same direction. These include:
 
@@ -219,9 +231,13 @@ a. Versions, also known as conjugate movements, are synchronous (simultaneous) s
 
 14.2).
 
+right inferior rectus and left superior oblique.
+
 7. Levoelevation. It is movement to the left and up side (Fig. 14.7C). It is caused by simultaneous action of left superior rectus and right inferior oblique.
 
 8. Levodepression. It is movement to the left and down side (Fig. 14.71). It is caused by simultaneous action of left inferior rectus and right superior oblique.
+
+9. Dextrocycloversion. It is rotational movement around the anteroposterior axis, in which superior pole of cornea of both the eyes tilts towards the right. It occurs when the head is tilted towards left shoulder.
 
 10. Levocycloversion. It is just the reverse of dextrocycloversion. In this superior pole of cornea of both the eyes tilts towards the left. It occurs when the head is tilted towards right shoulder.
 
@@ -279,7 +295,9 @@ i. During dextroversion: right lateral rectus and left medial rectus muscles rec
 
 ii. During convergence, both medial recti get equal innervation.
 
-iii. During dextroelevation, right superior rectus and left inferior
+iii. During dextroelevation, right superior rectus and left inferior innervation.
+
+oblique receive equal and simultaneous
 
 2. Sherrington's law of reciprocal innervation. According to it, during ocular motility increased flow of innervation to the contracting muscle is accompanied by decreased flow of innervation to the relaxing antagonist muscle. For example, during dextroversion, an increased innervation flow to the right LR and left MR is accompanied by decreased flow to the right MR and left LR muscles.
 

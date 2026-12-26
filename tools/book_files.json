@@ -12,6 +12,7 @@
    "pdf 4",
    "pdf 6",
    "pdf 8",
+   "pdf 9",
    "pdf 10"
   ],
   "heads": [
@@ -44,24 +45,8 @@
   "heads": [
    "K/S/A/C KH/SH/P (Y/N)",
    "K/S/A/C KH/SH/P (Y/N)",
-   "K/S/A/C KH/SH/P (Y/N)",
    "OP9.4 K KH Y",
-   "K/S/A/C KH/SH/P (Y/N)"
-  ],
-  "pdf": [
-   1,
-   14
-  ],
-  "sec": "0"
- },
- {
-  "unit": "front",
-  "num": 0,
-  "title": "Front matter and CBME competency contents",
-  "dir": "00-front-matter",
-  "file": "front_03_section.md",
-  "pages": [],
-  "heads": [
+   "K/S/A/C KH/SH/P (Y/N)",
    "SECTION",
    "ANATOMY AND",
    "PHYSIOLOGY OF EYE",
@@ -246,7 +231,6 @@
    "PHYSIOLOGICAL OPTICS (OPTICS OF THE EYE)",
    "EYE AS AN OPTICAL INSTRUMENT",
    "SCHEMATIC EYE",
-   "REDUCED EYE",
    "AXES AND VISUAL ANGLES OF THE EYE",
    "OPTICAL ABERRATIONS OF THE NORMAL EYE",
    "PURKINJE IMAGES/CATOPTRIC IMAGES"
@@ -501,14 +485,17 @@
   "pages": [
    "73",
    "74",
-   "75"
+   "75",
+   "76",
+   "77"
   ],
   "heads": [
    "ADULT INCLUSION CONJUNCTIVITIS",
    "VIRAL CONJUNCTIVITIS",
    "ADENOVIRAL CONJUNCTIVITIS",
    "ACUTE HAEMORRHAGIC CONJUNCTIVITIS",
-   "ACUTE HERPETIC CONJUNCTIVITIS"
+   "ACUTE HERPETIC CONJUNCTIVITIS",
+   "OPHTHALMIA NEONATORUM"
   ],
   "pdf": [
    67,
@@ -521,15 +508,12 @@
   "num": 5,
   "title": "Diseases of Conjunctiva",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch05_05_ophthalmia-neonatorum.md",
+  "file": "ch05_05_granulomatous-conjunctival-inflammations.md",
   "pages": [
-   "76",
-   "77",
    "78",
    "79"
   ],
   "heads": [
-   "OPHTHALMIA NEONATORUM",
    "GRANULOMATOUS CONJUNCTIVAL INFLAMMATIONS",
    "PARINAUD'S OCULOGLANDULAR SYNDROME",
    "OPHTHALMIA NODOSA (CATERPILLAR HAIR CONJUNCTIVITIS)",
@@ -631,7 +615,6 @@
   "file": "ch06_01_diseases-of-cornea.md",
   "pages": [
    "93",
-   "94",
    "96"
   ],
   "heads": [
@@ -706,7 +689,6 @@
   "pages": [
    "104",
    "105",
-   "106",
    "107"
   ],
   "heads": [
@@ -787,10 +769,10 @@
    "ROSACEA KERATITIS",
    "|NON-ULCERATIVE KERATITIS",
    "SUPERFICIAL PUNCTATE KERATITIS (SPK)",
-   "SECTION",
    "PHOTO-OPHTHALMIA",
    "SUPERIOR LIMBIC KERATOCONJUNCTIVITIS",
-   "THYGESON'S SUPERFICIAL PUNCTATE KERATITIS"
+   "THYGESON'S SUPERFICIAL PUNCTATE KERATITIS",
+   "FILAMENTARY KERATITIS"
   ],
   "pdf": [
    101,
@@ -861,8 +843,6 @@
   "heads": [
    "ECTATIC CONDITIONS OF CORNEA",
    "KERATOCONUS",
-   "KERATOGLOBUS",
-   "KERATOCONUS POSTERIOR",
    "ABNORMALITIES OF CORNEAL TRANSPARENCY",
    "CORNEAL OEDEMA",
    "CORNEAL OPACITY"
@@ -878,39 +858,22 @@
   "num": 6,
   "title": "Diseases of Cornea",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch06_11_yteajrotar.md",
+  "file": "ch06_11_corneal-verticillata.md",
   "pages": [
    "132",
    "133",
    "134",
-   "135"
+   "135",
+   "136"
   ],
   "heads": [
-   "YTEAJROTAR",
    "CORNEAL VERTICILLATA",
    "CORNEAL VASCULARIZATION",
    "CORNEAL SURGERY",
    "KERATOPLASTY",
    "DONOR TISSUE: EVALUATION AND PRESERVATION",
    "REFRACTIVE CORNEAL SURGERY",
-   "PHOTOTHERAPEUTIC KERATECTOMY"
-  ],
-  "pdf": [
-   101,
-   144
-  ],
-  "sec": "III"
- },
- {
-  "unit": "ch06",
-  "num": 6,
-  "title": "Diseases of Cornea",
-  "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch06_12_keratoprosthesis.md",
-  "pages": [
-   "136"
-  ],
-  "heads": [
+   "PHOTOTHERAPEUTIC KERATECTOMY",
    "KERATOPROSTHESIS"
   ],
   "pdf": [
@@ -939,8 +902,8 @@
    "INFLAMMATIONS OF SCLERA",
    "STAPHYLOMAS",
    "APPLIED ANATOMY",
-   "VC LPCA",
-   "LPCA MR"
+   "INFLAMMATIONS OF SCLERA",
+   "☐ EPISCLERITIS"
   ],
   "pdf": [
    145,
@@ -1000,7 +963,7 @@
   "num": 8,
   "title": "Diseases of Uveal Tract",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch08_02_congenital-anomalies-of-uveal-tract.md",
+  "file": "ch08_02_corectopia.md",
   "pages": [
    "147",
    "148",
@@ -1008,14 +971,14 @@
    "150"
   ],
   "heads": [
-   "CONGENITAL ANOMALIES OF UVEAL TRACT",
-   "HETEROCHROMIA OF IRIS",
    "CORECTOPIA",
    "POLYCORIA",
    "CONGENITAL ANIRIDIA (IRIDEMIA)",
    "PERSISTENT PUPILLARY MEMBRANE",
    "CONGENITAL COLOBOMA OF UVEAL TRACT",
-   "UVEITIS GENERAL CONSIDERATIONS"
+   "UVEITIS GENERAL CONSIDERATIONS",
+   "DEFINITION",
+   "CLASSIFICATION"
   ],
   "pdf": [
    151,
@@ -1104,19 +1067,19 @@
   "num": 8,
   "title": "Diseases of Uveal Tract",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch08_06_iii-parasitic-uveitis.md",
+  "file": "ch08_06_toxocariasis.md",
   "pages": [
    "163"
   ],
   "heads": [
-   "III. PARASITIC UVEITIS",
-   "TOXOPLASMOSIS",
    "TOXOCARIASIS",
    "IV. FUNGAL UVEITIS",
    "PRESUMED OCULAR HISTOPLASMOSIS SYNDROME (POHS)",
    "CANDIDIASIS",
    "V. VIRAL UVEITIS",
-   "UVEITIS IN HERPES ZOSTER OPHTHALMICUS"
+   "UVEITIS IN HERPES ZOSTER OPHTHALMICUS",
+   "HERPES SIMPLEX UVEITIS",
+   "CYTOMEGALOVIRUS RETINITIS"
   ],
   "pdf": [
    151,
@@ -1129,7 +1092,7 @@
   "num": 8,
   "title": "Diseases of Uveal Tract",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch08_07_uveitis-in-sarcoidosis.md",
+  "file": "ch08_07_ii-uveitis-associated-with-arthritis-uveitis-wit.md",
   "pages": [
    "165",
    "166",
@@ -1137,14 +1100,14 @@
    "168"
   ],
   "heads": [
-   "UVEITIS IN SARCOIDOSIS",
-   "BEHCET'S DISEASE",
    "II. UVEITIS ASSOCIATED WITH ARTHRITIS UVEITIS WITH ANKYLOSING SPONDYLITIS",
    "REITER'S SYNDROME",
    "JUVENILE IDIOPATHIC ARTHRITIS",
    "III. LENS-INDUCED UVEITIS",
    "PHACOANAPHYLACTIC UVEITIS",
-   "IV. TRAUMATIC UVEITIS"
+   "IV. TRAUMATIC UVEITIS",
+   "V. IDIOPATHIC SPECIFIC UVEITIS SYNDROMES",
+   "FUCHS' UVEITIS SYNDROME (FUS)"
   ],
   "pdf": [
    151,
@@ -1162,8 +1125,7 @@
    "169",
    "170",
    "171",
-   "172",
-   "173"
+   "172"
   ],
   "heads": [
    "PANOPHTHALMITIS",
@@ -1208,7 +1170,6 @@
   "file": "ch09_01_diseases-of-lens.md",
   "pages": [
    "175",
-   "176",
    "177",
    "178"
   ],
@@ -1236,7 +1197,6 @@
   "file": "ch09_02_cataract.md",
   "pages": [
    "179",
-   "180",
    "181",
    "182"
   ],
@@ -1315,14 +1275,16 @@
   "file": "ch09_05_management-of-cataract-in-adults.md",
   "pages": [
    "193",
-   "194"
+   "194",
+   "195"
   ],
   "heads": [
    "MANAGEMENT OF CATARACT IN ADULTS",
    "A. NON-SURGICAL MEASURES",
    "B. SURGICAL MANAGEMENT",
    "CATARACT SURGERY",
-   "BRIEF HISTORY AND OVERVIEW OF CATARACT SURGERY"
+   "BRIEF HISTORY AND OVERVIEW OF CATARACT SURGERY",
+   "EXTRACAPSULAR CATARACT EXTRACTION TECHNIQUES: AN OVERVIEW"
   ],
   "pdf": [
    183,
@@ -1335,43 +1297,21 @@
   "num": 9,
   "title": "Diseases of Lens",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch09_06_extracapsular-cataract-extraction-techniques-an.md",
+  "file": "ch09_06_surgical-techniques-for-cataract-extraction.md",
   "pages": [
-   "195",
-   "196"
-  ],
-  "heads": [
-   "EXTRACAPSULAR CATARACT EXTRACTION TECHNIQUES: AN OVERVIEW",
-   "SURGICAL TECHNIQUES FOR CATARACT EXTRACTION",
-   "INTRACAPSULAR CATARACT EXTRACTION",
-   "SURGICAL TECHNIQUES OF EXTRACAPSULAR CATARACT EXTRACTION FOR ADULTHOOD CATARACTS",
-   "CONVENTIONAL EXTRACAPSULAR CATARACT EXTRACTION"
-  ],
-  "pdf": [
-   183,
-   222
-  ],
-  "sec": "III"
- },
- {
-  "unit": "ch09",
-  "num": 9,
-  "title": "Diseases of Lens",
-  "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch09_07_manual-small-incision-cataract-surgery.md",
-  "pages": [
+   "196",
    "198",
    "199",
    "200",
-   "201",
-   "202"
+   "201"
   ],
   "heads": [
+   "SURGICAL TECHNIQUES FOR CATARACT EXTRACTION",
+   "INTRACAPSULAR CATARACT EXTRACTION",
+   "SURGICAL TECHNIQUES OF EXTRACAPSULAR CATARACT EXTRACTION FOR ADULTHOOD CATARACTS",
+   "CONVENTIONAL EXTRACAPSULAR CATARACT EXTRACTION",
    "MANUAL SMALL INCISION CATARACT SURGERY",
-   "PHACOEMULSIFICATION",
-   "SURGICAL TECHNIQUES OF EXTRACAPSULAR CATARACT EXTRACTION FOR CHILDHOOD CATARACT",
-   "1. LENS ASPIRATION",
-   "2. LENSECTOMY"
+   "PHACOEMULSIFICATION"
   ],
   "pdf": [
    183,
@@ -1384,21 +1324,40 @@
   "num": 9,
   "title": "Diseases of Lens",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch09_08_intraocular-lens-implantation.md",
+  "file": "ch09_07_surgical-techniques-of-extracapsular-cataract-ex.md",
   "pages": [
+   "202",
    "203",
    "204",
    "205",
-   "206",
+   "206"
+  ],
+  "heads": [
+   "SURGICAL TECHNIQUES OF EXTRACAPSULAR CATARACT EXTRACTION FOR CHILDHOOD CATARACT",
+   "1. LENS ASPIRATION",
+   "2. LENSECTOMY",
+   "INTRAOCULAR LENS IMPLANTATION",
+   "TYPES OF INTRAOCULAR LENSES",
+   "BIOMETRY (CALCULATION OF IOL POWER)",
+   "TECHNIQUES OF IOL IMPLANTATION"
+  ],
+  "pdf": [
+   183,
+   222
+  ],
+  "sec": "III"
+ },
+ {
+  "unit": "ch09",
+  "num": 9,
+  "title": "Diseases of Lens",
+  "dir": "03-diseases-of-eye-and-ocular-adnexa",
+  "file": "ch09_08_postoperative-management-following-cataract-surg.md",
+  "pages": [
    "207",
    "210"
   ],
   "heads": [
-   "INTRAOCULAR LENS IMPLANTATION",
-   "TYPES OF INTRAOCULAR LENSES",
-   "MOITAJI",
-   "BIOMETRY (CALCULATION OF IOL POWER)",
-   "TECHNIQUES OF IOL IMPLANTATION",
    "POSTOPERATIVE MANAGEMENT FOLLOWING CATARACT SURGERY",
    "COMPLICATIONS OF CATARACT SURGERY AND THEIR MANAGEMENT"
   ],
@@ -1491,8 +1450,6 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch10_03_primary-open-angle-glaucoma-and-related-conditio.md",
   "pages": [
-   "224",
-   "225",
    "226",
    "227",
    "228",
@@ -1524,7 +1481,6 @@
   ],
   "heads": [
    "CLINICAL WORK UP AND INVESTIGATIONS",
-   "DIAGNOSIS",
    "MANAGEMENT"
   ],
   "pdf": [
@@ -1588,8 +1544,7 @@
   "file": "ch10_07_secondary-glaucomas.md",
   "pages": [
    "240",
-   "241",
-   "242"
+   "241"
   ],
   "heads": [
    "SECONDARY GLAUCOMAS",
@@ -1598,7 +1553,8 @@
    "PIGMENTARY GLAUCOMA",
    "NEOVASCULAR GLAUCOMA (NVG)",
    "GLAUCOMA ASSOCIATED WITH INTRAOCULAR TUMOURS",
-   "PSEUDOEXFOLIATIVE GLAUCOMA (GLAUCOMA CAPSULARE)"
+   "PSEUDOEXFOLIATIVE GLAUCOMA (GLAUCOMA CAPSULARE)",
+   "GLAUCOMAS-IN-APHAKIA/PSEUDOPHAKIA"
   ],
   "pdf": [
    223,
@@ -1611,15 +1567,13 @@
   "num": 10,
   "title": "Glaucoma",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch10_08_glaucomas-in-aphakia-pseudophakia.md",
+  "file": "ch10_08_i-traumatic-glaucoma.md",
   "pages": [
    "244",
    "245",
    "246"
   ],
   "heads": [
-   "GLAUCOMAS-IN-APHAKIA/PSEUDOPHAKIA",
-   "STEROID-INDUCED GLAUCOMA",
    "I TRAUMATIC GLAUCOMA",
    "CILIARY BLOCK GLAUCOMA",
    "GLAUCOMAS ASSOCIATED WITH INTRAOCULAR HAEMORRHAGES",
@@ -1686,7 +1640,6 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch11_02_vitreous-haemorrhage.md",
   "pages": [
-   "252",
    "253"
   ],
   "heads": [
@@ -2026,7 +1979,6 @@
    "308",
    "309",
    "310",
-   "311",
    "312"
   ],
   "heads": [
@@ -2126,7 +2078,6 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch13_06_malingering.md",
   "pages": [
-   "326",
    "327"
   ],
   "heads": [
@@ -2150,9 +2101,10 @@
   "num": 13,
   "title": "Neuro-ophthalmology",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch13_07_headache.md",
+  "file": "ch13_07_ocular-signs-in-head-injury.md",
   "pages": [],
   "heads": [
+   "OCULAR SIGNS IN HEAD INJURY",
    "HEADACHE",
    "MIGRAINE"
   ],
@@ -2225,7 +2177,6 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch14_03_strabismus.md",
   "pages": [
-   "339",
    "340",
    "341",
    "342"
@@ -2297,7 +2248,6 @@
   "pages": [
    "352",
    "353",
-   "354",
    "355"
   ],
   "heads": [
@@ -2343,7 +2293,8 @@
    "356",
    "357",
    "358",
-   "359"
+   "359",
+   "360"
   ],
   "heads": [
    "CHAPTER",
@@ -2366,20 +2317,20 @@
   "num": 15,
   "title": "Disorders of Eyelids",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch15_02_blepharochalasis.md",
+  "file": "ch15_02_inflammatory-disorders-of-eyelids.md",
   "pages": [
-   "360",
    "361",
    "362",
-   "363"
+   "363",
+   "364"
   ],
   "heads": [
-   "BLEPHAROCHALASIS",
    "INFLAMMATORY DISORDERS OF EYELIDS",
    "INFLAMMATIONS OF LID MARGIN",
    "BLEPHARITIS",
    "INFLAMMATIONS OF EYELID GLANDS",
-   "EXTERNAL HORDEOLUM (STYE)"
+   "EXTERNAL HORDEOLUM (STYE)",
+   "CHALAZION"
   ],
   "pdf": [
    364,
@@ -2392,9 +2343,8 @@
   "num": 15,
   "title": "Disorders of Eyelids",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch15_03_chalazion.md",
+  "file": "ch15_03_internal-hordeolum.md",
   "pages": [
-   "364",
    "365",
    "366",
    "367",
@@ -2403,14 +2353,14 @@
    "370"
   ],
   "heads": [
-   "CHALAZION",
    "INTERNAL HORDEOLUM",
    "MOLLUSCUM CONTAGIOSUM",
    "EYELASH DEFORMITIES",
    "TRICHIASIS",
    "DISTICHIASIS",
    "MADAROSIS",
-   "TRICHOMEGALY"
+   "TRICHOMEGALY",
+   "POLIOSIS"
   ],
   "pdf": [
    364,
@@ -2758,7 +2708,6 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch18_02_open-globe-injuries.md",
   "pages": [
-   "426",
    "427",
    "428",
    "429",
@@ -2999,8 +2948,7 @@
   ],
   "heads": [
    "LASER SAFETY",
-   "CRYOTHERAPY IN OPHTHALMOLOGY",
-   "COTO SUPER DELUZE AAS"
+   "CRYOTHERAPY IN OPHTHALMOLOGY"
   ],
   "pdf": [
    463,
@@ -3235,7 +3183,7 @@
   "num": 24,
   "title": "Clinical Methods and Skill Exercises in Ophthalmology",
   "dir": "06-practical-ophthalmology",
-  "file": "ch24_02_general-physical-and-systemic-examination.md",
+  "file": "ch24_02_ocular-examination.md",
   "pages": [
    "498",
    "499",
@@ -3243,14 +3191,12 @@
    "502",
    "503",
    "504",
-   "505",
    "506",
    "507",
    "508",
    "511"
   ],
   "heads": [
-   "GENERAL PHYSICAL AND SYSTEMIC EXAMINATION",
    "OCULAR EXAMINATION",
    "X A U M T",
    "V H A I X UY -0.10",
@@ -3270,16 +3216,16 @@
   "num": 24,
   "title": "Clinical Methods and Skill Exercises in Ophthalmology",
   "dir": "06-practical-ophthalmology",
-  "file": "ch24_03_xxxxxxx.md",
+  "file": "ch24_03_record-of-an-ophthalmic-case.md",
   "pages": [
    "512",
    "513",
    "514",
    "515",
-   "516"
+   "516",
+   "517"
   ],
   "heads": [
-   "XXXXXXX",
    "RECORD OF AN OPHTHALMIC CASE",
    "TECHNIQUES OF OCULAR EXAMINATION AND DIAGNOSTIC TESTS",
    "OBLIQUE ILLUMINATION",
@@ -3298,18 +3244,17 @@
   "num": 24,
   "title": "Clinical Methods and Skill Exercises in Ophthalmology",
   "dir": "06-practical-ophthalmology",
-  "file": "ch24_04_ristian-medical-college-hospital.md",
+  "file": "ch24_04_fundus-fluorescein-angiography.md",
   "pages": [
-   "517",
    "519",
-   "520"
+   "520",
+   "521"
   ],
   "heads": [
-   "RISTIAN MEDICAL COLLEGE HOSPITAL",
-   "ELLORE 632 001",
    "FUNDUS FLUORESCEIN ANGIOGRAPHY",
    "INDOCYANINE GREEN ANGIOGRAPHY",
-   "ELECTRORETINOGRAPHY AND ELECTRO- OCULOGRAPHY"
+   "ELECTRORETINOGRAPHY AND ELECTRO- OCULOGRAPHY",
+   "VISUALLY EVOKED RESPONSE (VER)"
   ],
   "pdf": [
    498,
@@ -3322,9 +3267,8 @@
   "num": 24,
   "title": "Clinical Methods and Skill Exercises in Ophthalmology",
   "dir": "06-practical-ophthalmology",
-  "file": "ch24_05_visually-evoked-response-ver.md",
+  "file": "ch24_05_amplifier.md",
   "pages": [
-   "521",
    "522",
    "523",
    "524",
@@ -3333,7 +3277,6 @@
    "527"
   ],
   "heads": [
-   "VISUALLY EVOKED RESPONSE (VER)",
    "AMPLIFIER",
    "OCULAR ULTRASONOGRAPHY",
    "OPTICAL COHERENCE TOMOGRAPHY",
@@ -3412,13 +3355,14 @@
   "pages": [
    "541",
    "542",
-   "543"
+   "544"
   ],
   "heads": [
    "DISEASES OF LENS",
    "A CASE OF SENILE CATARACT",
    "A CASE OF CONGENITAL/DEVELOPMENTAL CATARACT",
-   "A CASE OF APHAKIA"
+   "A CASE OF APHAKIA",
+   "A CASE OF PSEUDOPHAKIA"
   ],
   "pdf": [
    532,
@@ -3431,15 +3375,13 @@
   "num": 25,
   "title": "Clinical Ophthalmic Cases, OSCE and Viva Questions",
   "dir": "06-practical-ophthalmology",
-  "file": "ch25_04_a-case-of-pseudophakia.md",
+  "file": "ch25_04_glaucoma.md",
   "pages": [
-   "544",
    "545",
    "547",
    "548"
   ],
   "heads": [
-   "A CASE OF PSEUDOPHAKIA",
    "GLAUCOMA",
    "A CASE OF PRIMARY ANGLE-CLOSURE GLAUCOMA",
    "A CASE OF PHACOMORPHIC GLAUCOMA",
@@ -3461,6 +3403,7 @@
   "file": "ch25_05_diseases-of-eyelids.md",
   "pages": [
    "549",
+   "550",
    "551",
    "552"
   ],
@@ -3489,8 +3432,7 @@
   "pages": [
    "553",
    "554",
-   "555",
-   "556"
+   "555"
   ],
   "heads": [
    "DISEASES OF LACRIMAL APPARATUS",
@@ -3513,12 +3455,15 @@
   "file": "ch25_07_disorders-of-ocular-motility.md",
   "pages": [
    "557",
-   "558"
+   "558",
+   "559",
+   "560"
   ],
   "heads": [
    "DISORDERS OF OCULAR MOTILITY",
    "A CASE OF SQUINT",
-   "OCULAR INJURIES"
+   "OCULAR INJURIES",
+   "A CASE OF BLUNT OCULAR TRAUMA"
   ],
   "pdf": [
    532,
@@ -3531,18 +3476,17 @@
   "num": 25,
   "title": "Clinical Ophthalmic Cases, OSCE and Viva Questions",
   "dir": "06-practical-ophthalmology",
-  "file": "ch25_08_a-case-of-blunt-ocular-trauma.md",
+  "file": "ch25_08_diseases-of-vitreous.md",
   "pages": [
-   "559",
-   "560",
    "561",
    "562",
-   "563"
+   "563",
+   "564"
   ],
   "heads": [
-   "A CASE OF BLUNT OCULAR TRAUMA",
    "DISEASES OF VITREOUS",
-   "DISEASES OF RETINA"
+   "DISEASES OF RETINA",
+   "VISION AND NEURO-OPHTHALMOLOGY"
   ],
   "pdf": [
    532,
@@ -3555,46 +3499,22 @@
   "num": 25,
   "title": "Clinical Ophthalmic Cases, OSCE and Viva Questions",
   "dir": "06-practical-ophthalmology",
-  "file": "ch25_09_vision-and-neuro-ophthalmology.md",
+  "file": "ch25_09_ocular-therapeutics.md",
   "pages": [
-   "564",
    "565",
-   "566"
+   "566",
+   "567",
+   "568"
   ],
   "heads": [
-   "VISION AND NEURO-OPHTHALMOLOGY",
    "OCULAR THERAPEUTICS",
    "MODES OF ADMINISTRATION",
    "ANTIMICROBIAL AGENTS",
-   "ANTIGLAUCOMA DRUGS"
-  ],
-  "pdf": [
-   532,
-   576
-  ],
-  "sec": "VI"
- },
- {
-  "unit": "ch25",
-  "num": 25,
-  "title": "Clinical Ophthalmic Cases, OSCE and Viva Questions",
-  "dir": "06-practical-ophthalmology",
-  "file": "ch25_10_corticosteroids.md",
-  "pages": [
-   "567",
-   "568",
-   "569",
-   "570"
-  ],
-  "heads": [
+   "ANTIGLAUCOMA DRUGS",
    "CORTICOSTEROIDS",
    "NON-STEROIDAL ANTI-INFLAMMATORY",
    "VISCOELASTIC SUBSTANCES",
-   "SYSTEMIC OPHTHALMOLOGY",
-   "NUTRITIONAL DEFICIENCIES",
-   "SYSTEMIC INFECTIONS",
-   "COMMON DISORDERS OF SKIN AND MUCOUS MEMBRANES",
-   "DISEASES OF CENTRAL NERVOUS SYSTEM"
+   "SYSTEMIC OPHTHALMOLOGY"
   ],
   "pdf": [
    532,
@@ -3607,12 +3527,17 @@
   "num": 25,
   "title": "Clinical Ophthalmic Cases, OSCE and Viva Questions",
   "dir": "06-practical-ophthalmology",
-  "file": "ch25_11_adverse-ocular-effects-of-common-systemic-drugs.md",
+  "file": "ch25_10_common-disorders-of-skin-and-mucous-membranes.md",
   "pages": [
+   "569",
+   "570",
    "571",
    "572"
   ],
   "heads": [
+   "COMMON DISORDERS OF SKIN AND MUCOUS MEMBRANES",
+   "DISEASES OF CENTRAL NERVOUS SYSTEM",
+   "I COMMON SYNDROMES",
    "ADVERSE OCULAR EFFECTS OF COMMON SYSTEMIC DRUGS",
    "COMMUNITY OPHTHALMOLOGY",
    "(NPCBVI, 2020)"
@@ -3681,18 +3606,20 @@
   "num": 26,
   "title": "Darkroom Procedures",
   "dir": "06-practical-ophthalmology",
-  "file": "ch26_03_iii-iv.md",
+  "file": "ch26_03_keratometry.md",
   "pages": [
    "582",
    "584",
-   "585"
+   "585",
+   "586"
   ],
   "heads": [
-   "(III) (IV)",
    "KERATOMETRY",
    "SUBJECTIVE REFRACTION",
    "RELATED QUESTIONS",
-   "LIGHT AND GEOMETRICAL OPTICS"
+   "LIGHT AND GEOMETRICAL OPTICS",
+   "(VIBGYOR).",
+   "OPTICS OF THE EYE"
   ],
   "pdf": [
    577,
@@ -3705,16 +3632,16 @@
   "num": 26,
   "title": "Darkroom Procedures",
   "dir": "06-practical-ophthalmology",
-  "file": "ch26_04_vibgyor.md",
+  "file": "ch26_04_refractive-errors.md",
   "pages": [
-   "586",
    "587",
-   "588"
+   "588",
+   "589"
   ],
   "heads": [
-   "(VIBGYOR).",
-   "OPTICS OF THE EYE",
-   "REFRACTIVE ERRORS"
+   "REFRACTIVE ERRORS",
+   "I ACCOMMODATION AND ITS ANOMALIES",
+   "DETERMINATION AND CORRECTION OF REFRACTIVE ERRORS"
   ],
   "pdf": [
    577,
@@ -3727,20 +3654,17 @@
   "num": 26,
   "title": "Darkroom Procedures",
   "dir": "06-practical-ophthalmology",
-  "file": "ch26_05_i-accommodation-and-its-anomalies.md",
+  "file": "ch26_05_darkroom-appliances.md",
   "pages": [
-   "589",
    "590",
-   "591",
    "592",
    "593"
   ],
   "heads": [
-   "I ACCOMMODATION AND ITS ANOMALIES",
-   "DETERMINATION AND CORRECTION OF REFRACTIVE ERRORS",
    "DARKROOM APPLIANCES",
    "TECHNIQUES OF FUNDUS EXAMINATION",
-   "A. OPHTHALMOSCOPY"
+   "A. OPHTHALMOSCOPY",
+   "B. SLIT-LAMP BIOMICROSCOPIC EXAMINATION OF THE FUNDUS"
   ],
   "pdf": [
    577,
@@ -3753,12 +3677,11 @@
   "num": 26,
   "title": "Darkroom Procedures",
   "dir": "06-practical-ophthalmology",
-  "file": "ch26_06_b-slit-lamp-biomicroscopic-examination-of-the-fu.md",
+  "file": "ch26_06_related-questions.md",
   "pages": [
    "594"
   ],
   "heads": [
-   "B. SLIT-LAMP BIOMICROSCOPIC EXAMINATION OF THE FUNDUS",
    "RELATED QUESTIONS"
   ],
   "pdf": [
@@ -3781,7 +3704,6 @@
    "601",
    "602",
    "603",
-   "605",
    "606",
    "607"
   ],
@@ -3833,31 +3755,15 @@
   "file": "ch27_03_related-questions.md",
   "pages": [
    "612",
-   "613"
+   "613",
+   "614"
   ],
   "heads": [
    "RELATED QUESTIONS",
    "ANAESTHESIA FOR OCULAR SURGERY",
    "OPHTHALMIC INSTRUMENTS AND EYE OPERATIONS",
    "IRIDECTOMY OPERATION",
-   "ENUCLEATION AND EVISCERATION OPERATIONS"
-  ],
-  "pdf": [
-   599,
-   618
-  ],
-  "sec": "VI"
- },
- {
-  "unit": "ch27",
-  "num": 27,
-  "title": "Ophthalmic Instruments and Operative Ophthalmology",
-  "dir": "06-practical-ophthalmology",
-  "file": "ch27_04_lasers-and-cryotherapy-in-ophthalmology.md",
-  "pages": [
-   "614"
-  ],
-  "heads": [
+   "ENUCLEATION AND EVISCERATION OPERATIONS",
    "LASERS AND CRYOTHERAPY IN OPHTHALMOLOGY"
   ],
   "pdf": [
@@ -3878,7 +3784,8 @@
    "617",
    "618",
    "619",
-   "620"
+   "620",
+   "621"
   ],
   "heads": [
    "CHAPTER",
@@ -3889,31 +3796,6 @@
    "INTRODUCTION",
    "ADVANTAGES OF MAINTAINING LOGBOOK",
    "PITFALLS OF MAINTAINING LOGBOOK"
-  ],
-  "pdf": [
-   619,
-   625
-  ],
-  "sec": "VI"
- },
- {
-  "unit": "ch28",
-  "num": 28,
-  "title": "Ophthalmology Logbook: Concepts and Templates",
-  "dir": "06-practical-ophthalmology",
-  "file": "ch28_02_shape-position.md",
-  "pages": [
-   "621"
-  ],
-  "heads": [
-   ". SHAPE. POSITION",
-   ". PUPILLARY MARGIN PUPILLARY REACTIONS - DIRECT LIGHT REFLEX - CONSENSUAL LIGHT REFLEX - SWINGING FLASHLIGHT TEST NEAR REFLEX",
-   "POSITION - APHAKIA - PSEUDOPHAKIA - SUBLUXATION - DISLOCATION",
-   "TRANSPARENCY",
-   "DEPOSITS ON THE ANTERIOR SURFACE PURKINJE-SAMSON IMAGES",
-   "LEFT EYE",
-   "INTRAOCULAR PRESSURE. DIGITAL SCHIOTZ TONOMETER. APPLANATION TONOMETER FUNDUS EXAMINATION",
-   ". BLOOD VESSELS. MACULAR AREA. GENERAL BACKGROUND PROVISIONAL DIAGNOSIS: OCULAR DIAGNOSTIC TESTS AND INVESTIGATIONS: FINAL DIAGNOSIS: TREATMENT:"
   ],
   "pdf": [
    619,
@@ -4064,8 +3946,7 @@
    "629",
    "630",
    "631",
-   "632",
-   "633"
+   "632"
   ],
   "heads": [],
   "pdf": [
@@ -4089,7 +3970,6 @@
    "639",
    "640",
    "642",
-   "643",
    "644",
    "645",
    "646",

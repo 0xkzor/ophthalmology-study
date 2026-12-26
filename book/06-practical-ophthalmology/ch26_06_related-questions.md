@@ -1,23 +1,5 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 26: Darkroom Procedures. Part 6 of 6. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
-## B. SLIT-LAMP BIOMICROSCOPIC EXAMINATION OF THE FUNDUS
-
-Biomicroscopic examination of the fundus can be performed after full mydriasis using a slit-lamp and anyone of the following lenses:
-
-1. Fundus biomicroscopy. Using +78D or +90D small diameter lens (Fig. 26.33A) is presently the most commonly employed technique for biomicroscopic examination of the posterior pole of fundus. Similar to binocular indirect ophthalmoscopy, the image formed is inverted, real and magnified. This technique (Fig. 26.34) is being considered a better alternative to all the below discussed techniques for slit-lamp biomicroscopy of the fundus.
-
-2. Hruby lens biomicroscopy. Hruby lens is a planoconcave lens with dioptric power 58.6D (Fig. 26.33B). This lens provides a small field with low magnification and cannot visualize the fundus beyond equator.
-
-3. Contant lens biomicroscopy can be performed by following lenses:
-
-- Posterior fundus contact lens is a modified Koeppe's lens (Fig. 26.33C). The image produced by it is virtual and erect.. Goldmann's three-mirror contact lens consists of a central contact lens and three mirrors placed in the cone, each with different angles of inclination (Fig. 26.33D). With this the central as well as peripheral parts of the fundus can be visualized with 3 mirrors as below:
-
-- At 73° to visualize angle of anterior chamber
-
-- At 67° to visualize retina anterior to equator
-
-- At 59° to visualize retina posterior to equator
-
 ## RELATED QUESTIONS
 
 Define ophthalmoscopy.
@@ -34,7 +16,9 @@ of fundus: A, +78D or + 90D, small diameter lens; B, Hruby lens; C, Posterior fu
 
 ![FIGURE 26.34](../../images/06-practical-ophthalmology/ch26_p593_fig26-34.jpg)
 
-**Fig. 26.34 Technique of +78D or +90D slit-lamp fundus biomicroscopy**
+**Fig. 26.34 Technique of +78D or +90D slit-lamp fundus**
+
+biomicroscopy
 
 What are the types of ophthalmoscopy?
 

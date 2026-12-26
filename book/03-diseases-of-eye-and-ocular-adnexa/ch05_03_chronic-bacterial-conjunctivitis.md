@@ -164,15 +164,19 @@ Trachoma (previously known as Egyptian ophthalmia) is a chronic keratoconjunctiv
 
 ### Etiology
 
-A. Causative organism. Trachoma is caused by the bacterium Chlamydia trachomatis, biovar TRIC. The organism is epitheliotropic and produces intracytoplasmic inclusion bodies called HP bodies (Halberstaedter Prowazek bodies).
+A. Causative organism. Trachoma is caused by the bacterium Chlamydia trachomatis, biovar TRIC. The organism is epitheliotropic and produces intracytoplasmic inclusion bodies called HP bodies (Halberstaedter Prowazek bodies). B
 
-18 hours
+C Attachment and ingestion of EB
+
+EB in vesicle 9 hours D 18 hours
+
+RB in vesicle E
 
 ![FIGURE 5.8](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p067_fig5-8.jpg)
 
 **Fig. 5.8 Life cycle of Chlamydia**
 
-Labels in the figure: Extracellular; infectious EBs; 40-70 hours; Release of EBs; Inclusion body; 24 hours; B; C; Attachment and; ingestion of EB; EB in vesicle; 9 hours; D; Development of EBs; F; Development; of EBs; RB in vesicle; E; Binary fission of RBs.
+Labels in the figure: Extracellular; infectious EBs; 40-70 hours; Release of EBs; Inclusion body; 24 hours; Development of EBs; F; Development; of EBs; Binary fission of RBs.
 
 **Table 5.2: Summary of ocular infections caused by Chlamydia**
 
@@ -194,6 +198,8 @@ Presently, 12 serovars of Chlamydia trachomatis biovar TRIC (A, B, Ba, C, D, E, 
 - Serovars A, B, Ba and C are associated with hyperendemic (blinding) trachoma.
 
 - Serovars D to K are associated with inclusion conjunctivitis (oculogenital chlamydial disease).
+
+factors include:
 
 B. Predisposing
 
@@ -267,7 +273,7 @@ A. Conjunctival signs
 
 **Fig. 5.9 Signs of active trachoma: A, Diagrammatic; B, Clinical photograph of trachomatous inflammation follicular (TF)**
 
-Labels in the figure: factors include:; Papilla; Follicle; Congestion; Pannus; Herbert's; follicle; A; B.
+Labels in the figure: Papilla; Follicle; Congestion; Pannus; Herbert's; follicle; A; B.
 
 [p. 69]
 
@@ -329,7 +335,9 @@ iii. Corneal opacity (Fig. 5.15) may be present in the upper part. It may even e
 
 ![FIGURE 5.14](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p070_fig5-14.jpg)
 
-**Fig. 5.14 Trachomatous Herbert's pits ectasia, corneal**
+**Fig. 5.14 Trachomatous Herbert's pits**
+
+ectasia, corneal
 
 iv. Other corneal sequelae may be corneal xerosis and total corneal pannus (blinding sequelae).
 
@@ -487,11 +495,9 @@ Refuse dumps,
 
 [p. 72]
 
-Animal pets away from human household, and
+Animal pets away from human household, and environmental Health education improve personal a
 
-Health education
-
-- 
+- n to d o
 
 - hygiene.
 
@@ -519,4 +525,4 @@ C. Elimination of trachoma
 
 On October 8 2024, India received recognition from WHO for elimination of trachoma.
 
-2024, surveys confirmed that India had met it's elimination targets.
+India was declared free of infective trachoma in 2017. In 2024, surveys confirmed that India had met it's elimination targets.

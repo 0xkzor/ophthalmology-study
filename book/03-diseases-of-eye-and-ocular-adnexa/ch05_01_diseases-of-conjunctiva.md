@@ -4,13 +4,29 @@
 
 [p. 59]
 
+5 Diseases of Conjunctiva
+
 ## CHAPTER
 
 ## CHAPTER OUTLINE
 
 ## APPLIED ANATOMY
 
+- Parts
+
+- Structure
+
+- Glands
+
 ## INFLAMMATIONS OF CONJUNCTIVA
+
+- Infectious conjunctivitis Bacterial Chlamydial Viral Granulomatous
+
+- Allergic conjunctivitis
+
+- Cicatricial conjunctivitis
+
+- Toxic conjunctivitis
 
 Subject Competencies: The student should be able to
 
@@ -42,9 +58,7 @@ Subject Competencies: The student should be able to
 
 - Tumours of conjunctiva
 
-OP3.1
-
-OP3.2
+: Elicit, document and present an appropriate history in a patient presenting with a "red eye" including congestion, discharge, pain. OP3.1: Demonstrate, document and present the correct method of examination of a "red eye" including vision assessment, corneal lustre, OP3.2 pupil abnormality, ciliary tenderness.
 
 OP3.4: Describe the etiology, pathophysiology, ocular features, differential diagnosis, complications and management of trachoma. OP3.5: Describe the etiology, pathophysiology, ocular features, differential diagnosis, complications and management of vernal catarrh. OP3.6: Describe the etiology, pathophysiology, ocular features, differential diagnosis, complications and management of pterygium.
 
@@ -58,41 +72,11 @@ Conjunctiva can be divided into three parts (Fig. 5.1):
 
 1. Palpebral conjunctiva. It lines the lids and can be subdivided into marginal, tarsal and orbital conjunctiva.
 
-i. Marginal conjunctiva extends from the lid margin to about
-
-Lacrimal gland-
-
-Glands of Krause
-
--Superior fornix
-
-Glands of Manz
-
-Bulbar
-
-Glands of Wolfring conjunctiva
-
-Meibomian gland.
-
-Glands of Zeis
-
-Glands of Moll
-
--Tarsal conjunctiva
-
--Inferior fornix
-
-Glands of-
-
-Wolfring
-
--Glands of Krause
-
-![FIGURE 5.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p059_fig5-1.jpg)
+i. Marginal conjunctiva extends from the lid margin to about 2 mm on the back of lid up to a shallow groove, the sulcus subtarsalis. It is actually a transitional zone between skin and the conjunctiva proper.
 
 **Fig. 5.1 Parts of conjunctiva and conjunctival glands**
 
-Labels in the figure: 5 Diseases of Conjunctiva; • Parts; • Structure; • Glands; • Infectious conjunctivitis; Bacterial; Chlamydial; Viral; Granulomatous; • Allergic conjunctivitis; • Cicatricial conjunctivitis; ⚫ Toxic conjunctivitis; : Elicit, document and present an appropriate history in a patient presenting with a "red eye" including congestion, discharge, pain.; : Demonstrate, document and present the correct method of examination of a "red eye" including vision assessment, corneal lustre,; pupil abnormality, ciliary tenderness.; 2 mm on the back of lid up to a shallow groove, the sulcus; subtarsalis. It is actually a transitional zone between skin; and the conjunctiva proper..
+Labels in the figure: Lacrimal gland-; Glands of Krause; -Superior fornix; Glands of Manz; Bulbar; Glands of Wolfring; conjunctiva; Meibomian gland.; Glands of Zeis; Glands of Moll; -Tarsal; conjunctiva; -Inferior fornix; Glands of-; Wolfring; -Glands; of Krause.
 
 [p. 60]
 
@@ -104,7 +88,9 @@ ii. Tarsal conjunctiva is thin, transparent and highly vascular. It is firmly ad
 
 Follicular and papillary conjunctional responses-most commonly occur in the tarsal conjunctiva.
 
-iii. Orbital part of palpebral
+conjunctiva lies loose between
+
+iii. Orbital part of palpebral the tarsal plate and fornix. Orbital conjunctiva has shallows and grooves known as Stieda's plateau.
 
 2. Bulbar conjunctiva. It is thin, transparent and lies loose over the underlying structures and thus can be moved easily. It is separated from the anterior sclera by episcleral tissue and Tenon's capsule.
 
@@ -132,7 +118,7 @@ Histologically, conjunctiva consists of three layers namely, epithelium, adenoid
 
 **Fig. 5.2 Microscopic structure of conjunctiva showing three layers**
 
-Labels in the figure: conjunctiva lies loose between; the tarsal plate and fornix. Orbital conjunctiva has shallows; and grooves known as Stieda's plateau.; Epithelium; Adenoid layer; Fibrous layer; A; Superior; fornix; Upper tarsal; Bulbar conjunctiva; conjunctiva; -Limbal conjunctiva; Marginal; Corneal epithelium; conjunctiva; (not drawn); Lower tarsal; conjunctiva; B.
+Labels in the figure: Epithelium; Adenoid layer; Fibrous layer; A; Superior; fornix; Upper tarsal; Bulbar conjunctiva; conjunctiva; -Limbal conjunctiva; Marginal; Corneal epithelium; conjunctiva; (not drawn); Lower tarsal; conjunctiva; B.
 
 (A) and arrangement of epithelial cells in different regions of conjunctiva (B). Note. Number of layers of epithelial cells are shown in brackets
 
@@ -188,13 +174,13 @@ A circumcorneal zone of conjunctiva is supplied by the branches from long ciliar
 
 Rest of the conjunctiva is supplied by the branches from ophthalmic and maxillary nerves as below:
 
-- Ophthalmic nerve branch, the nasociliary nerve supplies bulbar conjunctivae and the frontal nerve and lacrimal nerves supply superior palpebral and superior forniceal conjunctiva.
+- Ophthalmic nerve branch, the nasociliary nerve supplies bulbar conjunctivae and the frontal nerve and lacrimal nerves supply superior palpebral and superior forniceal
 
-### Subconjunctival plexus
+![FIGURE 5.3](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p061_fig5-3.jpg)
 
 **Fig. 5.3 Blood supply of conjunctiva**
 
-Labels in the figure: 記; Posterior; conjunctival artery; zo; Anterior ciliary; Peripheral arcade; artery; Descending branch; -Circulus major; Circulus minor; Ascending branch-; Marginal arcade; Pharyngoconjunctival fever; rhino-conjunctivitis).
+Labels in the figure: conjunctiva.; 記; Posterior; conjunctival artery; zo; Anterior ciliary; Peripheral arcade; artery; Descending branch; -Circulus major; Circulus minor; Ascending branch-; Marginal arcade; Subconjunctival plexus.
 
 - Maxillary nerve branch, the infraorbital nerve supplies inferior palpebral and inferior forniceal conjunctiva.
 
@@ -212,9 +198,7 @@ A. Infectious conjunctivitis
 
 1. Bacterial conjunctivitis
 
-- Acute bacterial conjunctivitis
-
-Hyperacute bacterial conjunctivitis
+- Acute bacterial conjunctivitis Hyperacute bacterial conjunctivitis
 
 - Chronic bacterial conjunctivitis
 
@@ -232,9 +216,7 @@ Chlamydial conjunctivitis
 
 2. Viral conjunctivitis
 
-- Adenovirus conjunctivitis
-
-- Epidemic keratoconjunctivitis
+- Adenovirus conjunctivitis - Epidemic keratoconjunctivitis Pharyngoconjunctival fever
 
 - Enterovirus conjunctivitis
 
@@ -252,11 +234,9 @@ B. Non-infectious conjunctivitis
 
 I. Allergic conjunctivitis
 
-1. Simple allergic conjunctivitis
+1. Simple allergic conjunctivitis rhino-conjunctivitis)
 
-- 
-
-Seasonal allergic conjunctivitis (SAC)
+- Seasonal allergic conjunctivitis (SAC)
 
 .
 
@@ -276,17 +256,13 @@ II. Cicatricial immune-mediated conjunctivitis
 
 - Ocular mucous membrane pemphigoid (OMMP),
 
-- Stevens Johnson syndrome (SJS),
-
-Toxic epidermal necrolysis (TEN), and
+- Stevens Johnson syndrome (SJS), Toxic epidermal necrolysis (TEN), and
 
 - Secondary cicatricial conjunctivitis.
 
 III. Mechanical/irritative/toxic conjunctivitis
 
-- Medication induced keratoconjunctivits
-
-Molluscum contagiosum related toxic conjunctivitis Floppy eyelid syndrome
+- Medication induced keratoconjunctivits Molluscum contagiosum related toxic conjunctivitis Floppy eyelid syndrome
 
 - Giant fornix syndrome
 

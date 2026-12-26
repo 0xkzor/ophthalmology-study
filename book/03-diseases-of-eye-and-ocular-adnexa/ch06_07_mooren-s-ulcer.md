@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 7 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 7 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## MOOREN'S ULCER
 
@@ -24,11 +24,13 @@ Signs. Features of Mooren's ulcer are shown in Fig. 6.14.
 
 [p. 115]
 
+### B
+
 ![FIGURE 6.14](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p115_fig6-14.jpg)
 
 **Fig. 6.14 Mooren's ulcer: A, Diagrammatic depiction; B, Clinical photograph**
 
-Labels in the figure: A; B; tetracycline (250 mg QID x 3 weeks, TDS × 3 weeks, BID ×; 3 weeks, and once a day for 3 months)..
+Labels in the figure: A.
 
 - Peripheral ulcer is associated with undermining of the epithelium and superficial stromal lamellae at the advancing border which forms a characteristic whitish overhanging edge. Base of the ulcer soon becomes vascularized. The spread may be self-limiting or progressive.
 
@@ -64,7 +66,7 @@ Rosacea keratitis occurs as yellowish white marginal infiltrates, and small ulce
 
 1. Local treatment. Rosacea keratitis responds to topical steroids, and lubricants but recurrences are very common.
 
-2. Systemic treatment. The essential and most effective treatment of rosacea keratitis is a long course of systemic
+2. Systemic treatment. The essential and most effective treatment of rosacea keratitis is a long course of systemic tetracycline (250 mg QID x 3 weeks, TDS × 3 weeks, BID × 3 weeks, and once a day for 3 months).
 
 ## |NON-ULCERATIVE KERATITIS
 
@@ -110,13 +112,11 @@ Morphological types
 
 [p. 116]
 
-## SECTION
-
 ![FIGURE 6.15](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p116_fig6-15.jpg)
 
 **Fig. 6.15 Morphological types of superficial punctate keratitis.**
 
-Labels in the figure: III + Diseases of Eye and Ocular Adnexa; A B; C; E; F; G; H.
+Labels in the figure: III + Diseases of Eye and Ocular Adnexa; SECTION; A B; C; E; F; G; H.
 
 diagrammatic depictions and clinical photographs of: A and B, Punctate epithelial; C and D, Punctate sub-epithelial keratitis; E and F, Punctate combined epithelial and subepithelial keratitis; G and H, Filamentary keratitis
 
@@ -202,9 +202,11 @@ Signs include (Fig. 6.16):
 
 ![FIGURE 6.16](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p117_fig6-16.jpg)
 
-**Fig. 6.16 Superior limbic keratoconjunctivitis: A, Diagrammatic depiction; B, Clinical photograph**
+**Fig. 6.16 Superior limbic keratoconjunctivitis:**
 
 Labels in the figure: A; B.
+
+A, Diagrammatic depiction; B, Clinical photograph
 
 - Punctate keratitis which stains with fluorescein and rose bengal stain is seen in superior part of cornea.
 
@@ -332,7 +334,7 @@ Causes of interstitial keratitis are:
 
 - Others. Sarcoidosis, onchocerciasis, Cogan syndrome, rheumatoid arthritis, malaria.
 
-briefly.
+A few important types of interstitial keratitis are described briefly.
 
 Syphilitic (Luetic) Interstitial Keratitis
 
@@ -346,8 +348,6 @@ It is now generally accepted that the disease is a manifestation of local antige
 
 **Fig. 6.17 Interstitial keratitis: Salmon patch appearance**
 
-Labels in the figure: A few important types of interstitial keratitis are described; The clinical features of interstitial keratitis can be divided.
-
 ### Clinical features
 
 Interstitial keratitis characteristically forms one of the late manifestations of congenital syphilis. Many times it may be a part of Hutchinson's triad, which includes:
@@ -358,7 +358,7 @@ Interstitial keratitis characteristically forms one of the late manifestations o
 
 - Vestibular deafness.
 
-into three stages: initial progressive stage, florid stage and stage of regression.
+The clinical features of interstitial keratitis can be divided into three stages: initial progressive stage, florid stage and stage of regression.
 
 1. Initial progressive stage. The disease begins with oedema of the endothelium and deeper stroma, secondary to anterior uveitis, as evidenced by the presence of keratic precipitates (KPS). There is associated pain, lacrimation, photophobia, blepharospasm and circumcorneal injection followed by a diffuse corneal haze giving it a ground glass appearance. This stage lasts for about 2 weeks.
 
@@ -379,6 +379,8 @@ The treatment should include topical treatment for keratitis and systemic treatm
 1. Local treatment includes:
 
 - Topical corticosteroid drops, e.g. dexamethasone 0.1% drops every 2-3 hours. As the condition is allergic in origin, corneal clearing occurs with steroids if started well in time and a useful vision is obtained.
+
+.
 
 - Dark goggles to be used for photophobia.
 

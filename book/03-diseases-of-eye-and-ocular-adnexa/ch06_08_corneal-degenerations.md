@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 8 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 8 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## CORNEAL DEGENERATIONS
 
@@ -32,7 +32,7 @@ II. Peripheral degenerations
 
 5. Mooren's ulcer
 
-6. Pellucid marginal degeneration
+6. Pellucid marginal degeneration).
 
 ### B. Depending upon etiology
 
@@ -89,8 +89,6 @@ It is also an age-related change seen frequently in elderly people. It appears a
 ![FIGURE 6.18](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p119_fig6-18.jpg)
 
 **Fig. 6.18 Arcus senilis**
-
-Labels in the figure: .; )..
 
 [p. 120]
 
@@ -200,6 +198,8 @@ Clinical features. In this condition, amber-coloured spheroidal granules (small 
 
 **Fig. 6.20 Salzmann's nodular degeneration**
 
+Labels in the figure: graft may be required..
+
 The droplets appear oily but are not made of lipids. These are made up of protein material with elastic features.
 
 In due course of time the droplets enlarge to form large corneal nodules with raised corneal epithelium (Fig. 6.21).
@@ -234,7 +234,7 @@ Clinical features are as follows:
 
 Complications such as perforation (due to mild trauma) and pseudopterygia may develop.
 
-Treatment is non-specific. In severe thinning, a patch of corneal graft may be required.
+Treatment is non-specific. In severe thinning, a patch of corneal
 
 ![FIGURE 6.21](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p121_fig6-21.jpg)
 
@@ -254,21 +254,63 @@ Corneal dystrophy refers to a group of disorders characterized by the non-inflam
 
 The International Committee for Classification of Corneal Dystrophies (IC3D) in 2008 has proposed a new classification of corneal dystrophies, which in addition to the anatomic basis (site primarily involved) also incorporates the current clinical, pathological and genetic basis.
 
-classification is used as given below:
+However, in this book a simplified modification of this classification is used as given below:
 
-I. Epithelial and subepithelial dystrophies
+I. Epithelial and subepithelial dystrophies).
+
+1. Epithelial basement membrane dystrophy (EBMD 2. Meesmann corneal dystrophy (MECD)
+
+.
+
+3. Epithelial recurrent erosion dystrophy (ERED).
+
+).
+
+5. Lisch epithelial corneal dystrophy (LECD).
+
+6. Gelatinous drop-like corneal dystrophy (GDLD).
 
 II. Bowman layer dystrophies
 
+1. Reis-Bucklers corneal dystrophy (RBCD) granular corneal dystrophy type 3.
+
+2. Thiel-Behnke corneal dystrophy (TBCD).
+
+3. Grayson-Wilbrandt corneal dystrophy (GWCD).
+
 III. Stromal dystrophies
+
+1. Lattice corneal dystrophy
+
+2. Granular corneal dystrophy
+
+i. Granular corneal dystrophy, type 1 (classic) (GCD 1)
+
+ii. Granular corneal dystrophy, type 2 (granular lattice) (GCD 2)
+
+iii. Granular corneal dystrophy, type 3 (GCD 3)
 
 ![FIGURE 6.23](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p122_fig6-23.jpg)
 
-**Fig. 6.23 Epithelial basement membrane dystrophy 3. Macular corneal dystrophy (MCD). 4. Schnyder corneal dystrophy (SCD). 5. Congenital stromal corneal dystrophy (CSCD). 6. Fleck corneal dystrophy (FCD). 7. Central cloudy dystrophy of Francois (CCDF).**
+**Fig. 6.23 Epithelial basement membrane dystrophy**
 
-Labels in the figure: However, in this book a simplified modification of this; ).; 1. Epithelial basement membrane dystrophy ( EBMD 2. Meesmann corneal dystrophy ( MECD ); .; 3. Epithelial recurrent erosion dystrophy (ERED).; ).; 5. Lisch epithelial corneal dystrophy (LECD).; 6. Gelatinous drop-like corneal dystrophy (GDLD).; 1. Reis-Bucklers corneal dystrophy (RBCD) granular; corneal dystrophy type 3.; 2. Thiel-Behnke corneal dystrophy (TBCD).; 3. Grayson-Wilbrandt corneal dystrophy (GWCD).; 1. Lattice corneal dystrophy; 2. Granular corneal dystrophy; i. Granular corneal dystrophy, type 1 (classic) (GCD 1); ii. Granular corneal dystrophy, type 2 (granular lattice); (GCD 2); iii. Granular corneal dystrophy, type 3 (GCD 3); 1. Fuchs endothelial corneal dystrophy (FECD).; 2. Posterior polymorphous corneal dystrophy (PPCD).; 3. Congenital hereditary endothelial dystrophy.; inheritance documented..
+3. Macular corneal dystrophy (MCD).
+
+4. Schnyder corneal dystrophy (SCD).
+
+5. Congenital stromal corneal dystrophy (CSCD).
+
+6. Fleck corneal dystrophy (FCD).
+
+7. Central cloudy dystrophy of Francois (CCDF).
 
 IV. Descemet membrane and endothelial dystrophies
+
+1. Fuchs endothelial corneal dystrophy (FECD).
+
+2. Posterior polymorphous corneal dystrophy (PPCD).
+
+3. Congenital hereditary endothelial dystrophy.
 
 Note.
 
@@ -286,7 +328,7 @@ Epithelial basement membrane dystrophy is the most common anterior corneal dystr
 
 Epithelial basement membrane dystrophy (EBMD) is also known as map-dot-fingerprint dystrophy or Cogan microcystic epithelial dystrophy or anterior basement membrane dystrophy. It is the most common corneal dystrophy.
 
-Inheritance. Most cases have no
+inheritance documented. Inheritance. Most cases have no
 
 Genetic locus and gene are 5q31 and TGFB1, respectively.
 

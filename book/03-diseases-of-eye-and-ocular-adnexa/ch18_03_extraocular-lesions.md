@@ -40,15 +40,9 @@ These include:
 
 Sympathetic ophthalmitis is a serious bilateral granulomatous panuveitis which follows a penetrating ocular trauma. The injured eye is called exciting eye and the fellow eye which also develops uveitis is called sympathizing eye. Very rarely, sympathetic ophthalmitis can also occur following an intraocular surgery.
 
-Incidence
+Incidence 11 Incidence of sympathetic ophthalmitis has markedly decreased in the recent years due to meticulous repair of the A injured eye utilizing microsurgical techniques and use of the It potent steroids.
 
-Incidence of sympathetic ophthalmitis has markedly decreased in the recent years due to meticulous repair of the injured eye utilizing microsurgical techniques and use of the potent steroids.
-
-Etiology
-
-Etiology of sympathetic ophthalmitis is still not known exactly.
-
-However, the facts related with its occurrence are as follows:
+Etiology sl Etiology of sympathetic ophthalmitis is still not known exactly. 1 However, the facts related with its occurrence are as follows:
 
 A. Predisposing factors
 
@@ -56,7 +50,7 @@ A. Predisposing factors
 
 2. Wounds in the ciliary region (the so-called dangerous zone) are more prone to it.
 
-3. Wounds with incarceration of the iris, ciliary body or lens
+3. Wounds with incarceration of the iris, ciliary body or lens 3 capsule are more vulnerable.
 
 4. It is more common in children than in adults.
 
@@ -126,8 +120,6 @@ Chemical injuries (Fig. 18.19) are by no means uncommon. These vary in severity 
 
 **Fig. 18.19 A patient with chemical injury face including eye**
 
-Labels in the figure: The above effects result in an increased deep penetration.
-
 ### Modes of chemical injury
 
 These usually occur due to external contact with chemicals under following circumstances:
@@ -152,9 +144,7 @@ In general, the serious chemical burns mainly comprise alkali and acid burns.
 
 Alkali burns are among the most severe chemical injuries known to the ophthalmologists. Common alkalies responsible for burns are:
 
-- Lime, usually fresh mortar or white wash, Ca(OH)2
-
-Caustic potash (KOH),
+- Lime, usually fresh mortar or white wash, Ca(OH)2 Caustic potash (KOH),
 
 . Caustic soda (NaOH), and
 
@@ -166,7 +156,7 @@ Caustic potash (KOH),
 
 - They combine with lipids of cells to form soluble compounds, which produce a condition of softening and gelatinisation.
 
-of the alkalies into the tissues. Alkali burns, therefore, spread widely, their action continues for some days and their effects are difficult to circumscribe. Hence, prognosis in such cases must always be guarded.
+The above effects result in an increased deep penetration of the alkalies into the tissues. Alkali burns, therefore, spread widely, their action continues for some days and their effects are difficult to circumscribe. Hence, prognosis in such cases must always be guarded.
 
 [p. 432]
 

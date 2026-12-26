@@ -110,121 +110,49 @@ Search for local source of infection should be made by ruling out conjunctival i
 
 operation should be performed, before the cataract surgery.
 
-6. Dilated fundus examination, wherever possible, should be carried out with special attention on macula, to rule out other
+6. Dilated fundus examination, wherever possible, should be carried out with special attention on macula, to rule out other causes of decreased vision, such as age-related macular degeneration (ARMD), which is a common cause of decreased vision in elderly. Indirect ophthalmoscopy may be useful in hazy media.
 
-Hypertension gums, urinary tract infection, etc.
+7. Retinal/Macular function tests are important to predict the visual potential in patients with very dense cataracts where fundus examination is not possible a few simple macular functions tests are as below:
 
-surgery.
+- Two-light discrimination test. The patient is asked to look through an opaque disc perforated with two pin-holes behind which a light is held. The holes are 2 inches apart and kept about 2 feet away from the eye. If the patient can perceive two lights, it indicates normal macular function.
 
-cardiac problems.
+- Maddox rod test. The patient is asked to look at a distant bright light through a Maddox rod. An accurate perception of red line indicates normal function.
 
-Labels in a figure: causes of decreased vision, such as age-related macular
+- Colour perception. It indicates that some macular function is present and optic nerve is relatively normal.
 
-Labels in a figure: degeneration (ARMD), which is a common cause of decreased
+- Entoptic visualisation. It is evaluated by rubbing a point source of light (such as bare lighted bulb of torch) against the closed eyelids. If the patient perceives the retinal vascular pattern in black outline, it is favourable indication of retinal function. Being subjective in nature, the importance of negative test can be considered if the patient can perceive the pattern with the opposite eye.
 
-Labels in a figure: vision in elderly. Indirect ophthalmoscopy may be useful in
+8. B-scan ultrasonography, especially in the presence of dense cataracts which does not allow fundus examination, is very important to detect any associated vitreous haemorrhage, retinal detachment, intraocular tumour and posterior staphyloma.
 
-Labels in a figure: hazy media.
+9. Electrophysiological evaluation, electro-retinography (ERG), and visually evoked response (VER), though not required routinely, may be useful to detect retinal and optic nerve affections in suspected cases.
 
-Labels in a figure: 7. Retinal/Macular function tests are important to predict the
+10. Keratometry, corneal topography and biometry to calculate power of intraocular lens (IOL) to be implanted are performed in each case to be taken up for cataract surgery (For details See page 205).
 
-Labels in a figure: visual potential in patients with very dense cataracts where
+II. General medical examination of the patient, i.e., preanaesthetic check-up (PAC) is essential to exclude the presence of systemic diseases especially:
 
-Labels in a figure: fundus examination is not possible a few simple macular
+- Diabetes mellitus
 
-Labels in a figure: functions tests are as below:
+Hypertension
 
-Labels in a figure: ■Two-light discrimination test. The patient is asked to look
+- Cardiac problems
 
-Labels in a figure: through an opaque disc perforated with two pin-holes behind
+- Obstructive lung disorders and Any potential source of infection in the body such as septic gums, urinary tract infection, etc.
 
-Labels in a figure: which a light is held. The holes are 2 inches apart and kept
+History of current medication is important, for example:
 
-Labels in a figure: about 2 feet away from the eye. If the patient can perceive two
+- Tamsulosin may be associated with floppy iris syndrome.
 
-Labels in a figure: lights, it indicates normal macular function.
+- Anticoagulants may need to be stopped these days prior to surgery.
 
-Labels in a figure: ■ Maddox rod test. The patient is asked to look at a distant
+- Drug allergy, to avoid, if any.
 
-Labels in a figure: bright light through a Maddox rod. An accurate perception
+Investigations, usually ordered as a part of preanaesthetic evaluation, include:
 
-Labels in a figure: of red line indicates normal function.
+ECG, to rule out silent coronary artery disease and other cardiac problems.
 
-Labels in a figure: ■ Colour perception. It indicates that some macular function
+- Random blood sugar (RBS) to screen for diabetes.
 
-Labels in a figure: is present and optic nerve is relatively normal.
-
-Labels in a figure: ■ Entoptic visualisation. It is evaluated by rubbing a point
-
-Labels in a figure: source of light (such as bare lighted bulb of torch) against the
-
-Labels in a figure: closed eyelids. If the patient perceives the retinal vascular
-
-Labels in a figure: pattern in black outline, it is favourable indication of retinal
-
-Labels in a figure: function. Being subjective in nature, the importance of
-
-Labels in a figure: negative test can be considered if the patient can perceive the
-
-Labels in a figure: pattern with the opposite eye.
-
-Labels in a figure: 8. B-scan ultrasonography, especially in the presence of dense
-
-Labels in a figure: cataracts which does not allow fundus examination, is very
-
-Labels in a figure: important to detect any associated vitreous haemorrhage,
-
-Labels in a figure: retinal detachment, intraocular tumour and posterior
-
-Labels in a figure: staphyloma.
-
-Labels in a figure: 9. Electrophysiological evaluation, electro-retinography (ERG),
-
-Labels in a figure: and visually evoked response (VER), though not required
-
-Labels in a figure: routinely, may be useful to detect retinal and optic nerve
-
-Labels in a figure: affections in suspected cases.
-
-Labels in a figure: 10. Keratometry, corneal topography and biometry to calculate
-
-Labels in a figure: power of intraocular lens (IOL) to be implanted are performed
-
-Labels in a figure: in each case to be taken up for cataract surgery (For details
-
-Labels in a figure: See page 205).
-
-Labels in a figure: II. General medical examination of the patient, i.e., preanaesthetic
-
-Labels in a figure: check-up (PAC) is essential to exclude the presence of systemic
-
-Labels in a figure: diseases especially:
-
-Labels in a figure: •Diabetes mellitus
-
-Labels in a figure: •Cardiac problems
-
-Labels in a figure: ⚫ Obstructive lung disorders and
-
-Labels in a figure: Any potential source of infection in the body such as septic
-
-Labels in a figure: History of current medication is important, for example:
-
-Labels in a figure: • Tamsulosin may be associated with floppy iris syndrome.
-
-Labels in a figure: ⚫Anticoagulants may need to be stopped these days prior to
-
-Labels in a figure: •Drug allergy, to avoid, if any.
-
-Labels in a figure: Investigations, usually ordered as a part of preanaesthetic
-
-Labels in a figure: evaluation, include:
-
-Labels in a figure: ECG, to rule out silent coronary artery disease and other
-
-Labels in a figure: •Random blood sugar (RBS) to screen for diabetes.
-
-Labels in a figure: •Other investigations, as per specific indications.
+- Other investigations, as per specific indications.
 
 [p. 194]
 
@@ -265,3 +193,113 @@ Cataract extraction can be performed under general or local anaesthesia. Local a
 At present the technique of ICCE is obsolete. The only indication of ICCE at present, is markedly subluxated and anteriorly dislocated lens.
 
 - Modern extracapsular cataract extraction (ECCE), introduced in 19th century, has evolved in many forms and has almost entirely replaced the ICCE.
+
+## EXTRACAPSULAR CATARACT EXTRACTION TECHNIQUES: AN OVERVIEW
+
+In these techniques, major portion of anterior capsule with epithelium, nucleus and cortex are removed; leaving behind the intact posterior capsule.
+
+Indications. Presently, extracapsular cataract extraction techniques are the surgery of choice for almost all types of adulthood as well as childhood cataracts unless contraindicated. Contraindications. The only absolute contraindication for ECCE is markedly subluxated or dislocated lens.
+
+Advantages of ECCE techniques over ICCE include:
+
+1. ECCE is a universal operation and can be performed at all ages, except when zonules are not intact; whereas ICCE cannot be performed below 40 years of age.
+
+2. Posterior chamber IOL can be implanted after ECCE, while it cannot be implanted after ICCE.
+
+3. Postoperative vitreous related problems (such as herniation in anterior chamber, pupillary block and vitreous touch syndrome) associated with ICCE are not seen after ECCE.
+
+4. Incidence of postoperative complications such as endophthalmitis, cystoid macular oedema and retinal detachment are much less after ECCE as compared to that after ICCE.
+
+5. Postoperative astigmatism is less with ECCE techniques, as the incision is smaller.
+
+6. Prognosis for subsequent glaucoma filtering or corneal transplantation (if required) is much improved with ECCE
+
+7. Incidence of secondary rubeosis in diabetics is reduced after ECCE.
+
+Different techniques of extracapsular cataract extraction The surgical techniques of ECCE presently in vogue are:
+
+- Conventional extracapsular cataract extraction (ECCE),
+
+- Manual small incision cataract surgery (SICS),
+
+- Phacoemulsification.
+
+- Femtosecond laser assisted cataract surgery (FLACS).
+
+Conventional ECCE versus SICS
+
+Conventional large incision ECCE, though still being performed by a few surgeons, has been largely replaced by manual small incision cataract surgery (SICS) and phacoemulsification techniques.
+
+:
+
+Long incision (10 to 12 mm).
+
+- Multiple sutures are required.
+
+[p. 195]
+
+- Open chamber surgery with high risk of vitreous prolapse, intraoperative hard eye and expulsive choroidal haemorrhage. High incidence of postoperative astigmatism.
+
+.
+
+- Postoperative suture-related problems like irritation and suture abscess, etc.
+
+- Postoperative wound-related problems such as wound leak, shallowing of anterior chamber and iris prolapse.
+
+- Needs suture removal, during which infection may occur. Note. All demerits of conventional ECCE are taken care of in SICS
+
+SICS versus phacoemulsification
+
+Merits of manual SICS over phacoemulsification
+
+1. Universal applicability, i.e. all types of cataracts including hard cataracts (grade IV and V) can be operated by this technique.
+
+2. Learning curve. This procedure is much easier to learn as compared to phacoemulsification.
+
+3. Not machine dependent. The biggest advantage of manual SICS is that it is not machine dependent and thus can be practised anywhere.
+
+4. Less surgical complications. Disastrous complication like nuclear drop into vitreous cavity is much less than in phacoemulsification technique.
+
+5. Cost effective. With manual SICS, the expenses are vastly reduced as compared to considerable expenses in acquiring and maintaining phaco machine. There is no need to spend on consumable items like the phaco tip, sleeves, tubing and probe. Further, in SICS nonfoldable (PMMA) IOLs are used which are much cheaper than the foldable IOLs.
+
+Demerits of manual SICS over phacoemulsification
+
+1. Conjunctival congestion persists for 5-7 days at the site of conjunctival flap.
+
+2. Mild tenderness sometime may be present owing to scleral incision.
+
+3. Postoperative hyphema may be noted sometimes.
+
+4. Surgical induced astigmatism is more as the incision in SICS is large (about 6 mm) as compared to phacoemulsification (about 3.2 mm).
+
+5. Delayed visual rehabilitation as compared to phacoemulsification.
+
+Merits of phacoemulsification over manual SICS
+
+1. Topical anaesthesia may be sufficient for phacoemulsification in expert hands.
+
+2. Postoperative congestion is minimal after phacoemulsification, as phaco is usually performed through a clear corneal incision.
+
+3. Small incision. The chief advantage of phacoemulsification over manual SICS is that it can be performed through a smaller (1.8-3.2 mm) incision.
+
+4. Less corneal complications. Phacoemulsification can be performed in the posterior chamber without prolapsing the nucleus into the anterior chamber, thereby minimising the risk of corneal complications.
+
+5. Visual rehabilitation is comparatively quicker in phacoemulsification as compared to manual SICS.
+
+6. Postoperative astigmatism is comparatively less when foldable IOLs are implanted through a smaller incision (3.2 mm).
+
+Demerits of phacoemulsification vis-a-vis manual SICS
+
+1. Learning curve for phacoemulsification is more painful both for the surgeons and patients.
+
+2. Complications encountered during phacoemulsification like nuclear drop are unforgiving.
+
+3. Machine dependent. This procedure is solely machine dependent and in the event of an unfortunate machine failure in the middle of surgery one has to shift to conventional ECCE.
+
+4. High cost. Cost of this technique is very high because of expensive machine, accessories and maintenance.
+
+5. Limitations. It is very difficult to deal with hard cataracts (grade IV and V) with this technique, and also there is high-risk of serious corneal complications due to more use of phaco energy in such cases.
+
+Conclusion. Presently, the phacoemulsification has become the preferred method of cataract extraction worldwide because the complication rate in the expert hands is minimal and the technique provides an almost quiet eye early postoperatively and an early visual rehabilitation.
+
+However, for the masses, especially in developing countries, the manual SICS offers the advantages of sutureless cataract surgery as a low cost alternative to phacoemulsification with the added advantages of having wider applicability and an easier learning curve.

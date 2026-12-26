@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 2 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 2 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## INFLAMMATIONS OF CORNEA
 
@@ -192,6 +192,8 @@ Predisposing factors for development of bacterial keratitis are:
 
 - Corneal abrasion due to small foreign body, misdirected cilia, concretions and trivial trauma in contact lens wearers or otherwise.
 
+.
+
 - 
 
 - Necrosis of epithelium as in keratomalacia.
@@ -250,8 +252,6 @@ Most common bacteria associated with corneal ulceration include:
 
 - In contact lens wearers-Pseudomonas.
 
-Labels in a figure: .
-
 [p. 98]
 
 Sources of infection:
@@ -280,7 +280,7 @@ Stage of active ulceration,
 
 - Spread fast to involve the whole cornea as sloughing corneal ulcer.
 
-below:
+The salient pathological features of these are described below:
 
 A. Pathology of localised corneal ulcer
 
@@ -298,7 +298,7 @@ During this stage of active progressive ulceration, there occurs:
 
 **Fig. 6.2 Pathology of corneal ulcer: A, Stage of progressive infiltration;**
 
-Labels in the figure: The salient pathological features of these are described; A; B; C; The degree of scarring from healing varies. If the ulcer is.
+Labels in the figure: A; B; C.
 
 B, Stage of active ulceration; C, Stage of regression; D, Stage of cicatrization
 
@@ -308,17 +308,15 @@ B, Stage of active ulceration; C, Stage of regression; D, Stage of cicatrization
 
 4. Stage of cicatrization (Fig. 6.2D). In this stage, healing continues by progressive epithelization which forms a permanent covering. Beneath the epithelium, fibrous tissue is laid down partly by the corneal fibroblasts and partly by the endothelial cells of the new vessels. The stroma thus thickens and fills in under the epithelium, pushing the epithelial surface anteriorly.
 
-very superficial and involves epithelium only, it heals without leaving any opacity behind. When ulcer involves Bowman's membrane and few superficial stromal lamellae, the resultant
+The degree of scarring from healing varies. If the ulcer is very superficial and involves epithelium only, it heals without leaving any opacity behind. When ulcer involves Bowman's membrane and few superficial stromal lamellae, the resultant
 
 [p. 99]
 
 ![FIGURE 6.3](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p099_fig6-3.jpg)
 
-**Fig. 6.3 Descemetocele: A, Diagrammatic depiction; B, Clinical photograph**
+**Fig. 6.3 Descemetocele: A, Diagrammatic depiction;**
 
-Labels in the figure: In general, following symptoms and signs may be present:.
-
-scar is called a 'nebula. Macula and leucoma result after healing of ulcers involving up to one-third and more than that of corneal stroma, respectively.
+B, Clinical photograph scar is called a 'nebula. Macula and leucoma result after healing of ulcers involving up to one-third and more than that of corneal stroma, respectively.
 
 B. Pathology of perforated corneal ulcer
 
@@ -330,8 +328,8 @@ When the infecting agent is highly virulent and/or body resistance is very low, 
 
 ![FIGURE 6.4](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p099_fig6-4.jpg)
 
-**Fig. 6.4 Perforated corneal ulcer with prolapse of iris: A, Diagrammatic depiction; B, Clinical photograph**
+**Fig. 6.4 Perforated corneal ulcer with prolapse of iris:**
 
 Labels in the figure: A; B; O; A; B.
 
-rapidly grows and thus a pseudocornea is formed. Since, the pseudocornea is thin and cannot withstand the intraocular pressure, so it usually bulges forward along with the plastered iris tissue. This ectatic cicatrix is called anterior staphyloma which, depending upon its extent, may be either partial or total. The bands of scar tissue on the staphyloma vary in breadth and thickness, producing a lobulated surface often blackened with iris tissue which resembles a bunch of black grapes (hence the name staphyloma).
+A, Diagrammatic depiction; B, Clinical photograph rapidly grows and thus a pseudocornea is formed. Since, the pseudocornea is thin and cannot withstand the intraocular pressure, so it usually bulges forward along with the plastered iris tissue. This ectatic cicatrix is called anterior staphyloma which, depending upon its extent, may be either partial or total. The bands of scar tissue on the staphyloma vary in breadth and thickness, producing a lobulated surface often blackened with iris tissue which resembles a bunch of black grapes (hence the name staphyloma).

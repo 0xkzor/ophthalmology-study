@@ -4,6 +4,8 @@
 
 [p. 254]
 
+12 Diseases of Retina
+
 ## CHAPTER
 
 ## CHAPTER OUTLINE
@@ -26,7 +28,7 @@
 
 - Diabetic retinopathy
 
-- Sickle-cell retinopathy
+- Sickle-cell retinopathy Retinopathy of prematurity
 
 - Retinopathies of blood disorders
 
@@ -35,6 +37,8 @@
 - Ocular ischaemic syndrome
 
 ## HEREDITARY FUNDUS DYSTROPHIES
+
+Retinal dystrophies Hereditary macular dystrophy
 
 - 
 
@@ -66,9 +70,7 @@ Rhegmatogenous
 
 ## TUMOURS OF RETINA
 
-- Neuroretinal tumours
-
-Retinal vascular tumours
+- Neuroretinal tumours Retinal vascular tumours
 
 - Primary vitreoretinal lymphoma
 
@@ -80,9 +82,7 @@ Angiomatosis retinae
 
 - Tuberous sclerosis
 
-- Neurofibromatosis
-
-Encephalofacial angiomatosis
+- Neurofibromatosis Encephalofacial angiomatosis
 
 ## ENUCLEATION
 
@@ -90,19 +90,15 @@ Encephalofacial angiomatosis
 
 - Surgical steps
 
-OP8.1
+: Discuss the etiology, pathology, clinical features and management of vascular occlusions of the retina. OP8.1: Enumerate the indications for laser therapy in the treatment of retinal diseases (including retinal detachment, retinal degenerations, OP8.2 diabetic retinopathy and hypertensive retinopathy).
 
-OP8.2
-
-OP8.4
-
-AN41.2
+: Enumerate and discuss treatment modalities in management of diseases of the retina. OP8.4 Describe the anatomical aspects of cataract, glaucoma and central retinal artery occlusion. AN41.2
 
 PA36.1 Describe the etiology, genetics, pathogenesis, pathology, presentation, sequelae and complications of retinoblastoma.
 
 ## APPLIED ANATOMY
 
-Retina, the innermost tunic of the eyeball, is a thin, delicate and transparent membrane, which is the most highly- developed tissue of the eye. It appears purplish-red due to the visual purple of the rods and underlying vascular choroid.
+Retina, the innermost tunic of the eyeball, is a thin, delicate and transparent membrane, which is the most highly-developed tissue of the eye. It appears purplish-red due to the visual purple of the rods and underlying vascular choroid.
 
 ### Gross Anatomy
 
@@ -114,81 +110,39 @@ Grossly, retina can be divided into three distinct regions: optic disc, macula a
 
 1. Optic disc also known as optic nerve head, is a pale pink coloured, well-defined vertically oval area with average
 
-Labels in a figure: 12
-
-Labels in a figure: Diseases of Retina
-
-Labels in a figure: Retinopathy of prematurity
-
-Labels in a figure: Retinal dystrophies
-
-Labels in a figure: Hereditary macular dystrophy
-
-Labels in a figure: : Discuss the etiology, pathology, clinical features and management of vascular occlusions of the retina.
-
-Labels in a figure: : Enumerate the indications for laser therapy in the treatment of retinal diseases (including retinal detachment, retinal degenerations,
-
-Labels in a figure: diabetic retinopathy and hypertensive retinopathy).
-
-Labels in a figure: : Enumerate and discuss treatment modalities in management of diseases of the retina.
-
-Labels in a figure: Describe the anatomical aspects of cataract, glaucoma and central retinal artery occlusion.
-
 [p. 255]
 
-C D
+![FIGURE 12.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p255_fig12-1.jpg)
 
-Optic disc-
+**Fig. 12.1 Gross anatomy of the retina: A, Parts of retina in horizontal section at the level of fovea;**
 
-Ora serrata-
+Labels in the figure: Peripheral; retina; Optic nerve; Optic disc; Fovea; Choroid; Retina; Sclera; Ora serrata; B; A; C D; Optic disc-; Ora serrata-; Macula; Parafoveal-; region; Foveola-; Fovea; Retinal; vessels; Peripheral-; retina; Junction of pars plana + pars plicata; XI; اله; IV; VIII; VII VI 4; Oras serrata; Equator noz.
 
-Macula
+B, Diagrammatic fundus view; C, Fundus photograph; D, Amsler Dubois chart diameter of 1.5 mm equal to 1 DD (disc diameter). It is placed 3.4 mm nasal to the fovea. At the optic disc, all the retinal layers terminate except the nerve fibres (1-1.2 million), which constitute neuroretinal rim (NRR) and then pass through the lamina cribrosa to run into the optic nerve. The optic disc thus represents the beginning of the optic nerve and so is also referred to as optic nerve head. A depression seen in the disc surrounded by NRR is called the physiological cup. The central retinal artery and vein emerge through the centre of this cup. Because of absence of photoreceptors (rods and cones), the optic disc produces an absolute scotoma in the visual field called as physiological blind spot of Mariotte.
 
-Parafoveal- region
+2. Macula lutea, also called the yellow spot, is comparatively darker than the surrounding fundus and is situated at the posterior pole temporal to the optic disc. It is about 5.5 mm in diameter. Fovea centralis is the central depressed part of the macula. It is about 1.5 mm in diameter and is the most sensitive part of the retina. With lowest threshold for light and highest visual acuity, because it contains only cones, in its centre is a shining pit called foveola (0.35 mm diameter) which is situated about 2 disc diameters (3 mm) away from the temporal margin of the disc and about 1 mm below the horizontal meridian. The tiny depression in the centre of foveola is called umbo which is seen as shinning foveal reflex on fundus examination. An area about 0.8 mm in diameter (including foveola and some surrounding area) does not contain any retinal capillaries and is called foveal avascular zone (FAZ). Surrounding the fovea are the parafoveal (0.5 mm diameter) and perifoveal (1.5 mm diameter) areas.
 
-Foveola-
+The term posterior pole is customarily used to denote the part of the fundus around center of the macula which reaches temporally up to vascular arcade and medially up to the temporal edge of optic disc.
 
-Fovea
+3. Peripheral retina refers to the area bounded posteriorly by the retinal equator and anteriorly by the ora serrata. Peripheral retina is best examined with indirect ophthalmoscopy and the Goldman three mirror contact lens examination (gives more magnified view).
 
-Retinal vessels
-
-Peripheral- retina
-
-Junction of pars plana + pars plicata
-
-XI
-
-اله
-
-IV
-
-VIII
-
-## VII VI 4
-
-Oras serrata
-
-Equator noz
-
-**Fig. 12.1 Gross anatomy of the retina: A, Parts of retina in horizontal section at the level of fovea; B, Diagrammatic fundus view; C, Fundus photograph; D, Amsler Dubois chart**
-
-Labels in the figure: Peripheral; retina; Optic nerve; Optic disc; Fovea; Choroid; Retina; Sclera; Ora serrata; B; A; the disc and about 1 mm below the horizontal meridian. The tiny; depression in the centre of foveola is called umbo which is seen; as shinning foveal reflex on fundus examination. An area about; 0.8 mm in diameter (including foveola and some surrounding; area) does not contain any retinal capillaries and is called foveal; avascular zone (FAZ). Surrounding the fovea are the parafoveal; (0.5 mm diameter) and perifoveal (1.5 mm diameter) areas.; part of the fundus around center of the macula which reaches; temporally up to vascular arcade and medially up to the; temporal edge of optic disc.; 3. Peripheral retina refers to the area bounded posteriorly by; the retinal equator and anteriorly by the ora serrata. Peripheral; retina is best examined with indirect ophthalmoscopy and the; Goldman three mirror contact lens examination (gives more; magnified view).; Ora serrata. It is the serrated peripheral margin where the; retina ends. Here the retina is firmly attached both to the; vitreous and the choroid. The pars plana extends anteriorly; from the ora serrata. Ora bays refer to extensions of pars plana; on the most peripheral part of retina..
-
-diameter of 1.5 mm equal to 1 DD (disc diameter). It is placed
-
-3.4 mm nasal to the fovea. At the optic disc, all the retinal layers terminate except the nerve fibres (1-1.2 million), which constitute neuroretinal rim (NRR) and then pass through the lamina cribrosa to run into the optic nerve. The optic disc thus represents the beginning of the optic nerve and so is also referred to as optic nerve head. A depression seen in the disc surrounded by NRR is called the physiological cup. The central retinal artery and vein emerge through the centre of this cup. Because of absence of photoreceptors (rods and cones), the optic disc produces an absolute scotoma in the visual field called as physiological blind spot of Mariotte.
-
-2. Macula lutea, also called the yellow spot, is comparatively darker than the surrounding fundus and is situated at the posterior pole temporal to the optic disc. It is about 5.5 mm in diameter. Fovea centralis is the central depressed part of the macula. It is about 1.5 mm in diameter and is the most sensitive part of the retina. With lowest threshold for light and highest visual acuity, because it contains only cones, in its centre is a shining pit called foveola (0.35 mm diameter) which is situated about 2 disc diameters (3 mm) away from the temporal margin of
-
-The term posterior pole is customarily used to denote the
+Ora serrata. It is the serrated peripheral margin where the retina ends. Here the retina is firmly attached both to the vitreous and the choroid. The pars plana extends anteriorly from the ora serrata. Ora bays refer to extensions of pars plana on the most peripheral part of retina.
 
 [p. 256]
+
+Choroidal vessels
+
+Choriocapillaris -Choroid Bruch's membrane
+
+Rod Cone Cone nucleus Rod nucleus Horizontal cell
+
+Bipolar cell Amacrine cell Ganglion cell
 
 ![FIGURE 12.2](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p256_fig12-2.jpg)
 
 **Fig. 12.2 Microscopic structure of the retina**
 
-Labels in the figure: Choroidal vessels; 0000; 000000; 1. Pigmented epithelium; 2. Layer of rods and cones; 3. External limiting membrane; 4. Outer nuclear layer; 5. Outer plexiform layer; 6. Inner nuclear layer; 7. Inner plexiform layer; 8. Ganglion cell layer; 9. Nerve fibre layer; 10. Internal limiting membrane; Vitreous cavity; Choriocapillaris -Choroid; Bruch's membrane; Rod; Cone; Cone nucleus; Rod nucleus; Horizontal cell; Bipolar cell; Amacrine cell; Ganglion cell.
+Labels in the figure: 0000; 000000; 1. Pigmented epithelium; 2. Layer of rods and cones; 3. External limiting membrane; 4. Outer nuclear layer; 5. Outer plexiform layer; 6. Inner nuclear layer; 7. Inner plexiform layer; 8. Ganglion cell layer; 9. Nerve fibre layer; 10. Internal limiting membrane; Vitreous cavity.
 
 Fundus refers to the dome shaped interior of the eye ball as seen on ophthalmoscopic examination. On fundus examination diseases of retina, optic disc, choroid, vitreous and intermediate uvea can be seen.
 
@@ -254,28 +208,30 @@ Cones also contain a photosensitive substance and are primarily responsible for 
 
 [p. 257]
 
-Usually single layered except multilayered in macula and absent at foveola. There are two types of ganglion cells. The midget ganglion cells are present in the macular region and the dendrite of each such cell synapses with the axon of single bipolar cell. Polysynaptic ganglion cells lie predominantly in peripheral retina and each such cell may synapse with up to a hundred bipolar cells.
+geniculate body. Neurons of geniculate body constitutes the Usually single layered except multilayered in macula and absent at foveola. There are two types of ganglion cells. The midget ganglion cells are present in the macular region and the dendrite of each such cell synapses with the axon of single bipolar cell. Polysynaptic ganglion cells lie predominantly in third order neurons in visual pathway (See Fig. 13.1).
 
-9. Nerve fibre layer (stratum opticum) consists of unmyelinated axons of the ganglion cells, which pass through the lamina cribrosa to form the optic nerve. For distribution and arrangement of retinal nerve fibres See Figures 10.12 and 10.13, respectively and page 228.
+Blood supply Outer four layers of the retina, viz, pigment epithelium, layer of rods and cones, external limiting membrane and outer nuclear peripheral retina and each such cell may synapse with up to layer are avascular and get their nutrition from the choroidal a hundred bipolar cells.
 
-10. Internal limiting membrane. It is the innermost layer and separates the retina from vitreous. It is formed by the union of terminal expansions of the Muller's fibres, and is essentially a PAS positive basement membrane.
+and vascular system formed by contribution from anterior
 
-Structure of fovea centralis
+9. Nerve fibre layer (stratum opticum) consists of unmyelinated ciliary arteries and posterior ciliary arteries.
 
-In this area (Fig. 12.3), there are no rods, cones are tightly packed and other layers of retina are very thin. Its central part
-
-(foveola) largely consists of cones and their nuclei covered by a thin internal limiting membrane. All other retinal layers are absent in this region. In the foveal region surrounding the foveola, the cone axons are arranged obliquely (Henle's layer)
-
-to reach the margin of the fovea.
-
-Functional divisions of retina
-
-Functionally, retina can be divided into temporal retina and nasal retina by a line drawn vertically through the centre of fovea. Nerve fibres arising from temporal retina pass through the optic nerve and optic tract of the same side to terminate in the ipsilateral geniculate body while the nerve fibres originating from the nasal retina after passing through the optic nerve cross in the optic chiasma and travel through the contralateral optic tract to terminate in the contralateral
+axons of the ganglion cells, which pass through the lamina Inner six layers of retina are vascular and get their supply from cribrosa to form the optic nerve. For distribution and the central retinal artery, which is a branch of the ophthalmic
 
 **Fig. 12.3 Microscopic structure of the fovea centralis**
 
-Labels in the figure: geniculate body. Neurons of geniculate body constitutes the; third order neurons in visual pathway (See Fig. 13.1).; Blood supply; Outer four layers of the retina, viz, pigment epithelium, layer of; rods and cones, external limiting membrane and outer nuclear; layer are avascular and get their nutrition from the choroidal; and vascular system formed by contribution from anterior; ciliary arteries and posterior ciliary arteries.; Inner six layers of retina are vascular and get their supply from; the central retinal artery, which is a branch of the ophthalmic; artery. In some individuals, cilioretinal artery (branch from; posterior ciliary arteries) is present as a congenital variation; and supplies the macular area. In such cases central vision is; retained in the eventuality of central retinal artery occlusion; (CRAO).; Central retinal artery emerges from centre of the physiological; cup of the optic disc and divides into four branches, namely―; the superior-nasal, superior-temporal, inferior-nasal and; inferior-temporal. These are end arteries, i.e. they do not; anastomose with each other. However, anastomosis between; the retinal vessels and ciliary system of vessels (short posterior; ciliary arteries) does exist with the vessels which enter the; optic nerve head from the arterial circle of Zinn or Haller.; Branches of this circle invade lamina cribrosa and also; send branches to the optic nerve head (optic disc) and the; surrounding retina.; Retinal veins follow the pattern of the retinal arteries.; • Central retinal vein drains into the cavernous sinus directly; Inner plexiform layer; Nerve fibre layer; Internal limiting membrane; Fovea; FAZ; -Foveola; Ganglion; cell layer; Bipolar cell; Outer; nuclear; layer; Choriocapillaries; Retinal pigmented epithelium; Elongated cones; Henle (outer plexiform) layer; Inner nuclear layer; or through the superior ophthalmic vein.; Only place where the retinal system anastomosis with ciliary; system is in the region of lamina cribrosa.; Blood supply of optic nerve head (optic disc):; Surface nerve fibre layer: From retinal arterioles.; •Prelaminar region: Vessels of ciliary region.; •Lamina cribrosa region: Short posterior ciliary arteries and; •Retrolaminar region: Supplied by both ciliary and retinal; 1. Anomalies of the optic disc. These include crescents, sites; 2. Anomalies of the nerve fibres, e.g. medullated (opaque); 3. Anomalies of vascular elements, such as persistent hyaloid; 4. Anomalies of the retina proper. These include albinism,; 5. Congenital anomalies of the macula are aplasia, hypoplasia.
+Labels in the figure: arrangement of retinal nerve fibres See Figures 10.12 and 10.13,; artery. In some individuals, cilioretinal artery (branch from; respectively and page 228.; posterior ciliary arteries) is present as a congenital variation; 10. Internal limiting membrane. It is the innermost layer and; and supplies the macular area. In such cases central vision is; separates the retina from vitreous. It is formed by the union; retained in the eventuality of central retinal artery occlusion; of terminal expansions of the Muller's fibres, and is essentially; (CRAO).; a PAS positive basement membrane.; Central retinal artery emerges from centre of the physiological; Structure of fovea centralis; cup of the optic disc and divides into four branches, namely―; the superior-nasal, superior-temporal, inferior-nasal and; In this area (Fig. 12.3), there are no rods, cones are tightly; inferior-temporal. These are end arteries, i.e. they do not; packed and other layers of retina are very thin. Its central part; (foveola) largely consists of cones and their nuclei covered; anastomose with each other. However, anastomosis between; the retinal vessels and ciliary system of vessels (short posterior; by a thin internal limiting membrane. All other retinal layers; ciliary arteries) does exist with the vessels which enter the; are absent in this region. In the foveal region surrounding the; optic nerve head from the arterial circle of Zinn or Haller.; foveola, the cone axons are arranged obliquely (Henle's layer); Branches of this circle invade lamina cribrosa and also; to reach the margin of the fovea.; send branches to the optic nerve head (optic disc) and the; Functional divisions of retina; surrounding retina.; Functionally, retina can be divided into temporal retina and; Retinal veins follow the pattern of the retinal arteries.; nasal retina by a line drawn vertically through the centre of; • Central retinal vein drains into the cavernous sinus directly; fovea. Nerve fibres arising from temporal retina pass through; the optic nerve and optic tract of the same side to terminate; in the ipsilateral geniculate body while the nerve fibres; originating from the nasal retina after passing through the; optic nerve cross in the optic chiasma and travel through; the contralateral optic tract to terminate in the contralateral; Inner plexiform layer; Nerve fibre layer; Internal limiting membrane; Fovea; FAZ; -Foveola; Ganglion; cell layer; Bipolar cell; Outer; nuclear; layer; Choriocapillaries; Retinal pigmented epithelium; Elongated cones; Henle (outer plexiform) layer; Inner nuclear layer.
 
-circle of Zinn.
+or through the superior ophthalmic vein.
 
-circulation.
+Only place where the retinal system anastomosis with ciliary system is in the region of lamina cribrosa.
+
+Blood supply of optic nerve head (optic disc):
+
+Surface nerve fibre layer: From retinal arterioles.
+
+- Prelaminar region: Vessels of ciliary region.
+
+- Lamina cribrosa region: Short posterior ciliary arteries and circle of Zinn.
+
+- Retrolaminar region: Supplied by both ciliary and retinal circulation.

@@ -94,7 +94,7 @@ Clinical features
 
 Discomfort, foreign body sensation, grittiness, blurring and redness of sudden onset (due to engorgement of vessels) are the usual presenting symptoms.
 
-- Mild photophobia, i.e. difficulty to tolerate
+- Mild photophobia, i.e. difficulty to tolerate light.
 
 Mucopurulent discharge from the eyes.
 
@@ -109,8 +109,6 @@ Slight blurring of vision due to mucous flakes in front of
 ![FIGURE 5.4](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p063_fig5-4.jpg)
 
 **Fig. 5.4 Signs of acute mucopurulent conjunctivitis**
-
-Labels in the figure: light..
 
 - Coloured halos, may be complained by some patients due to prismatic effect of mucus present on cornea.
 
@@ -254,11 +252,13 @@ Signs are as follows (Fig. 5.5):
 
 Complications
 
-1. Corneal involvement is quite frequent as the Gonococcus can invade the normal cornea through an intact epithelium. It may occur in the form of diffuse haze and oedema, central necrosis, corneal ulceration or even perforation.
+1. Corneal involvement is quite frequent as the Gonococcus
 
 ![FIGURE 5.5](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p065_fig5-5.jpg)
 
 **Fig. 5.5 Hyperacute conjunctivitis**
+
+Labels in the figure: can invade the normal cornea through an intact epithelium.; It may occur in the form of diffuse haze and oedema, central; necrosis, corneal ulceration or even perforation..
 
 ![FIGURE 5.6](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p065_fig5-6.jpg)
 

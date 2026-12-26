@@ -36,7 +36,7 @@ Characteristic features include:
 
 - Sudden bilateral loss of vision (c.f. malingering). The patient write).
 
-otherwise shows little concern for the symptoms and negotiates well with the surroundings (c.f. malingering).
+otherwise shows little concern for the symptoms and negotiates well with the surroundings (c.f. malingering). and lacrimation may be associated.
 
 Blepharospasm
 
@@ -98,13 +98,7 @@ Alexia means the inability to read (despite good vision). It is commonly associa
 
 Causes. Alexia associated with agraphia is produced by lesions of the angulate gyrus of the dominant hemisphere.
 
-- Alexia without agraphia is usually caused by lesions that destroy the visual pathway in the left occipital lobe and also
-
-Labels in a figure: and lacrimation may be associated.
-
-[p. 326]
-
-interrupt the association fibres from the right occipital lobe that have crossed in the splenium of corpus callosum.
+- Alexia without agraphia is usually caused by lesions that destroy the visual pathway in the left occipital lobe and also [p. 326] interrupt the association fibres from the right occipital lobe that have crossed in the splenium of corpus callosum.
 
 ### Visual illusions
 
@@ -202,7 +196,11 @@ These depend upon the site of the lesion. Focal signs of ophthalmological intere
 
 1. Prefrontal tumours, particularly meningioma of the olfactory groove, are associated with a pressure atrophy of the optic nerve on the side of lesion and papilloedema on the other side due to raised intracranial pressure (Foster-Kennedy syndrome).
 
-2. Temporal lobe tumours. These may produce incongruous crossed upper quadrantanopia due to pressure on the optic radiations. Visual hallucinations may occur owing to irritation of the visuo-psychic area. Third and fifth cranial nerves may be involved due to downward pressure. Impairment of convergence and of superior conjugate movements may occur in late stages due to prolapse of the uncus through the tentorium cerebelli into the posterior fossa, with resulting distortion of the ventral part of midbrain.
+2. Temporal lobe tumours. These may produce incongruous crossed upper quadrantanopia due to pressure on the optic radiations. Visual hallucinations may occur owing to irritation group.
+
+of the visuo-psychic area. Third and fifth cranial nerves may be involved due to downward pressure. Impairment of convergence and of superior conjugate movements may occur in late stages due to prolapse of the uncus through the tentorium cerebelli into the posterior fossa, with resulting relapses.
+
+distortion of the ventral part of midbrain.
 
 3. Parietal lobe tumours. These are associated with crossed
 
@@ -226,108 +224,26 @@ Gubler syndrome which consists of ipsilateral sixth nerve palsy, contralateral h
 
 7. Cerebellar tumours. Those arising from the cerebellopontine angle produce corneal anaesthesia due to involvement of fifth nerve, early deafness and tinnitis of one side, sixth and seventh cranial nerve paralysis, cerebellar symptoms such as ataxia and vertigo, marked papilloedema and nystagmus.
 
+8. Chiasmal and pituitary tumours. These include: pituitary adenomas, craniopharyngiomas and suprasellar meningiomas. These tumours typically produce chiasmal syndrome which is characterised by bitemporal visual field defects, optic atrophy and sometimes endocrinal disturbances.
+
 ## DEMYELINATING DISEASES
 
-and vestibular or cerebellar nystagmus.
+These include multiple sclerosis, neuromyelitis optica and diffuse sclerosis. Ocular involvement may occur in all these conditions. Their salient features are as follows:
 
-include: optic neuritis (papillitis or retrobulbar neuritis),
+Multiple sclerosis It is a demyelinating disorder of unknown etiology, affecting women more often than men, usually in the 15-50 years age
 
-## OCULAR SIGNS IN HEAD INJURY
+Pathologically, the condition is characterised by a patchy destruction of the myelin sheaths throughout the central nervous system.
 
-unconsciousness which may produce the following ocular
+Clinical course of the condition is marked by remissions and
 
-1. Hutchinson's pupil. It is characterised by initial ipsilateral miosis followed by dilatation with no light reflex due to raised intracranial pressure. If the pressure rises still further, similar changes occur in the contralateral pupil. Therefore, presence of bilateral fixed and dilated pupils is an indication of immediate cerebral decompression.
+- Optic neuritis. In this condition, is usually unilateral (See page
 
-2. Papilloedema. When it appears within 48 hours of the trauma, it indicates extra- or intracerebral haemorrhage and
+- Other ocular lesions include internuclear ophthalmoplegia and vestibular or cerebellar nystagmus.
 
-Labels in a figure: group.
+Neuromyelitis optica (Devic's disease)
 
-Labels in a figure: relapses.
+It is characterised by bilateral optic neuritis associated with ascending myelitis, entailing a progressive quadriplegia and anaesthesia. Unlike multiple sclerosis, this condition is not characterised by remissions and is not associated with ocular palsies and nystagmus.
 
-Labels in a figure: 8. Chiasmal and pituitary tumours. These include: pituitary
+Diffuse sclerosis (Schilder's disease)
 
-Labels in a figure: adenomas, craniopharyngiomas and suprasellar
-
-Labels in a figure: meningiomas. These tumours typically produce chiasmal
-
-Labels in a figure: syndrome which is characterised by bitemporal visual
-
-Labels in a figure: field defects, optic atrophy and sometimes endocrinal
-
-Labels in a figure: disturbances.
-
-Labels in a figure: These include multiple sclerosis, neuromyelitis optica and
-
-Labels in a figure: diffuse sclerosis. Ocular involvement may occur in all these
-
-Labels in a figure: conditions. Their salient features are as follows:
-
-Labels in a figure: Multiple sclerosis
-
-Labels in a figure: It is a demyelinating disorder of unknown etiology, affecting
-
-Labels in a figure: women more often than men, usually in the 15-50 years age
-
-Labels in a figure: Pathologically, the condition is characterised by a patchy
-
-Labels in a figure: destruction of the myelin sheaths throughout the central
-
-Labels in a figure: nervous system.
-
-Labels in a figure: Clinical course of the condition is marked by remissions and
-
-Labels in a figure: • Optic neuritis. In this condition, is usually unilateral (See page
-
-Labels in a figure: •Other ocular lesions include internuclear ophthalmoplegia
-
-Labels in a figure: Neuromyelitis optica (Devic's disease)
-
-Labels in a figure: It is characterised by bilateral optic neuritis associated with
-
-Labels in a figure: ascending myelitis, entailing a progressive quadriplegia and
-
-Labels in a figure: anaesthesia. Unlike multiple sclerosis, this condition is not
-
-Labels in a figure: characterised by remissions and is not associated with ocular
-
-Labels in a figure: palsies and nystagmus.
-
-Labels in a figure: Diffuse sclerosis (Schilder's disease)
-
-Labels in a figure: It typically affects children and adolescents and is
-
-Labels in a figure: characterised by progressive demyelination of the entire
-
-Labels in a figure: white matter of the cerebral hemispheres. Ocular lesions
-
-Labels in a figure: cortical blindness (due to destruction of the visual centres
-
-Labels in a figure: and optic radiations), ophthalmoplegia and nystagmus.
-
-Labels in a figure: Ocular signs related only to the intracranial damage are
-
-Labels in a figure: described here. However, direct trauma to the eyeball and/or
-
-Labels in a figure: orbit is frequently associated with the head injury. Lesions of
-
-Labels in a figure: direct ocular trauma are described in the chapter on ocular
-
-Labels in a figure: injuries (See pages 420-434).
-
-Labels in a figure: A. Concussion injuries to the brain
-
-Labels in a figure: These are usually associated with subdural haemorrhage and [p. 328] is an indication for immediate surgical measures. While the papilloedema appearing after a week of head injury is usually due to cerebral oedema.
-
-B. Fractures of the base of skull
-
-Associated ocular signs are as follows:
-
-1. Raccoon sign or Panda sign, i.e. periorbital ecchymosis, is seen in about 60% cases and serves as a reliable bedside clinical indicator of skull-base fracture.
-
-2. Subconjunctival haemorrhage. It may be seen when fracture of the base of skull is associated with fractures of the orbital roof. The subconjunctival haemorrhage is usually more marked in the upper quadrant and its posterior limit cannot be reached.
-
-3. Pupillary signs. These are inconsistent and thus not pathognomonic. However, usually pupil is dilated on the affected side.
-
-4. Cranial nerve palsies. These are often seen with fractures of the base of the skull; most common being the ipsilateral facial paralysis of the lower motor neuron type. Extraocular muscle palsies due to involvement of sixth, third and fourth cranial nerves may also be seen.
-
-5. Optic nerve injury. It may be injured directly, indirectly or compressed by the haemorrhage. Primary optic atrophy may appear in 2-4 weeks following injury. Presence of papilloedema suggests haemorrhage into the nerve sheath.
+It typically affects children and adolescents and is characterised by progressive demyelination of the entire white matter of the cerebral hemispheres. Ocular lesions include: optic neuritis (papillitis or retrobulbar neuritis), cortical blindness (due to destruction of the visual centres and optic radiations), ophthalmoplegia and nystagmus.

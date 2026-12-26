@@ -22,6 +22,7 @@ Collected by program from the text ("long form (ABBR)"). Use them as extra searc
 | ALH | Atypical lymphoid hyperplasia |
 | ALK | Anterior lamellar keratoplasty |
 | ALT | Argon laser trabeculoplasty |
+| AMPPE | Acute multifocal placoid pigment epitheliopathy |
 | AMT | Amniotic membrane transplantation |
 | AOA | American Optometric Association |
 | APL | above poverty line |
@@ -42,6 +43,7 @@ Collected by program from the text ("long form (ABBR)"). Use them as extra searc
 | BCL | bandage contact lens |
 | BCM | Blue cone monochromatism |
 | BCVA | best corrected visual acuity |
+| BDR | background diabetic retinopathy |
 | BPL | below poverty line |
 | BRAO | Branch retinal artery occlusion |
 | BRLH | Benign reactive lymphoid hyperplasia |
@@ -78,6 +80,7 @@ Collected by program from the text ("long form (ABBR)"). Use them as extra searc
 | CRAO | Central retinal artery occlusion |
 | CRIS | Corneal relaxing incisions |
 | CRVO | Central retinal vein occlusion |
+| CSC | cataract surgical coverage |
 | CSCD | Congenital stromal corneal dystrophy |
 | CSCR | Central serous chorioretinopathy |
 | CSLO | Confocal scanning laser ophthalmoscopy |
@@ -215,6 +218,7 @@ Collected by program from the text ("long form (ABBR)"). Use them as extra searc
 | NFL | nerve fibre layer |
 | NFLA | Nerve fibre layer analyzer |
 | NGOs | Non- Governmental Organisations |
+| NHM | National Health Mission |
 | NRC | Normal retinal correspondence |
 | NTG | normal tension glaucoma |
 | NVI | Neovascularization |
@@ -238,7 +242,6 @@ Collected by program from the text ("long form (ABBR)"). Use them as extra searc
 | PACD | peripheral anterior chamber depth |
 | PACG | Primary Angle Closure Glaucoma |
 | PACS | Primary Angle Closure Suspect |
-| PAL | power add lens |
 | PAM | Potential acuity meter |
 | PAS | peripheral anterior synechiae |
 | PBCT | Prism bar cover test |
@@ -251,7 +254,7 @@ Collected by program from the text ("long form (ABBR)"). Use them as extra searc
 | PCR | Polymerase chain reaction |
 | PDR | proliferative diabetic retinopathy |
 | PDS | pigment dispersion syndrome |
-| PED | pigment epithelial detachment |
+| PED | pigment epithelial defect |
 | PFR | plain film radiology |
 | PFVS | Persistent Fetal Vasculature Syndrome |
 | PG | Prostaglandin |

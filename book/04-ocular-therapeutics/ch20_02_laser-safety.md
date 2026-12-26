@@ -2,6 +2,12 @@
 
 ## LASER SAFETY
 
+International Electrotechnical Commission (IEC) Laser classification system have classified lasers into four classes according to their risks, with class-1 being safe and class-4 most hazardous (Table 20.2).
+
+Ophthalmic lasers and safety. Essential points are:
+
+- Almost all ophthalmic lasers are class 4 indicating high risk.
+
 - Slit lamp laser delivery systems have inbuilt filters within the microscope to prevent the surgeon from being harmed by reflected laser light.
 
 - Surgeons using hand-held lasers of all types laser treatment must wear safety goggles filtering the wavelength in use.
@@ -22,49 +28,13 @@ Cryo machine (Fig. 20.3) is attached to a gas cylinder containing either freon, 
 
 Cryoprobes are available in different sizes such as 1 mm for intravitreal use, 1.5 mm straight or curved probe for cataract extraction, 2.5 mm for retina and 4 mm for cyclocryopexy (Fig. 20.4).
 
-Labels in a figure: :
-
-Labels in a figure: disorder.
-
-Labels in a figure: 2. Optical coherence tomography (OCT), utilizes
-
-Labels in a figure: interferometry and low coherence light in near infrared range
-
-Labels in a figure: (520 nm). It is the most frequently used diagnostic imaging
-
-Labels in a figure: technique both for posterior as well as anterior segment
-
-Labels in a figure: 3. Laser interperometry. It is a technique of estimating visual
-
-Labels in a figure: acuity in the presence of opaque ocular media. It utilizes low
-
-Labels in a figure: power helium-neon gas laser.
-
-Labels in a figure: 4. Wavefront aberrometry. It is a laser based technology for
-
-Labels in a figure: measuring complex optical aberrations of the eye.
-
-Labels in a figure: International Electrotechnical Commission (IEC) Laser
-
-Labels in a figure: classification system have classified lasers into four classes
-
-Labels in a figure: according to their risks, with class-1 being safe and class-4
-
-Labels in a figure: most hazardous (Table 20.2).
-
-Labels in a figure: Ophthalmic lasers and safety. Essential points are:
-
-Labels in a figure: •Almost all ophthalmic lasers are class 4 indicating high risk.
-
 [p. 460]
-
-## COTO SUPER DELUZE AAS
 
 ![FIGURE 20.3](../../images/04-ocular-therapeutics/ch20_p460_fig20-3.jpg)
 
 **Fig. 20.3 Ophthalmic cryo unit**
 
-Labels in the figure: A; B.
+Labels in the figure: COTO SUPER DELUZE AAS; A; B.
 
 Temperature produced (-20°C to -80°C) depends upon the size of the cryoprobe tip, duration of freezing process and the gas used.
 
@@ -86,13 +56,15 @@ Cryopexy produces the required therapeutic effect by different modes which inclu
 
 3. Cornea. Herpes simplex keratitis may be treated by cryotherapy.
 
+Review Questions
+
 Short Answer Questions
 
 ![FIGURE 20.4](../../images/04-ocular-therapeutics/ch20_p460_fig20-4.jpg)
 
 **Fig. 20.4 Cryoprobes: A and B, For cataract extraction straight and**
 
-Labels in the figure: Review Questions; D; 1. Enumerate the uses of light amplification by stimulated emission of radiation (LASER) in ophthalmology.; 2. Enumerate uses of cryotherapy..
+Labels in the figure: D.
 
 curved, respectively; C, For cyclocryopexy; D, Internal structure
 
@@ -109,3 +81,7 @@ curved, respectively; C, For cyclocryopexy; D, Internal structure
 - Anterior retinal cryopexy (ARC) in retinal ischaemic disease, e.g. retinopathy of prematurity to prevent neovascularization.
 
 - Cryo treatment of retinoblastoma and angioma.
+
+1. Enumerate the uses of light amplification by stimulated emission of radiation (LASER) in ophthalmology.
+
+2. Enumerate uses of cryotherapy.

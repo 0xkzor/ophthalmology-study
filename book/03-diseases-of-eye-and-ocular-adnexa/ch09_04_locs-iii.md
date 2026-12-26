@@ -2,11 +2,19 @@
 
 ## (LOCS III)
 
-![FIGURE 9.19](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p188_fig9-19.jpg)
+0
+
+No4 NC4 No5 NC5 No6 NC6
+
+99 C4 C5
+
+P3 P4 P5
+
+Grade 4 Grade 5
 
 **Fig. 9.19 A, Lens opacity classification system (LOCS) III; B, Slit-lamp biomicroscopic grading of nucleus hardness in cataractous lens**
 
-Labels in the figure: Lens opacities classification system III; Opalescence; Nuclear; /; C; o; l; o; r; No1 NC1 No2 NC2 No3 NC3; Cortical; C2; C1; Subcapsular; Posterior; P1; P2; Grade 1 Grade 2 Grade 3; 0; No4 NC4 No5 NC5 No6 NC6; 99; C4; C5; P3; P4; P5; Grade 4 Grade 5.
+Labels in the figure: Lens opacities classification system III; Opalescence; Nuclear; /; C; o; l; o; r; No1 NC1 No2 NC2 No3 NC3; Cortical; C2; C1; Subcapsular; Posterior; P1; P2; Grade 1 Grade 2 Grade 3.
 
 [p. 189]
 
@@ -103,11 +111,11 @@ Characteristic features. Galactosaemia is frequently associated with the develop
 
 [p. 190]
 
+### B
+
 ![FIGURE 9.20](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p190_fig9-20.jpg)
 
 **Fig. 9.20 A, Snow-flake (diabetic) cataract; B, Oil droplet cataract**
-
-Labels in the figure: B.
 
 and occurrence of cataract may be prevented, if milk and milk products (galactose) are eliminated from the diet when diagnosed at an early stage.
 
@@ -145,11 +153,13 @@ Cataract in myotonic dystrophy
 
 Myotonic dystrophy is a type of muscular dystrophy characterized by delayed muscular relaxation after cessation of voluntary effort (myotonia).
 
-Cataract occurs in about 90% of the patients with myotonic dystrophy in the third decade. Typically the cataract starts as iridescent cortical cataract, subsequently it progress to subcapsular and wedge-shaped cortical spokes often in a star like conformation (Fig. 9. 22). Later it may be indistinguishable from cortical cataract.
+Cataract occurs in about 90% of the patients with myotonic dystrophy in the third decade. Typically the cataract starts as iridescent cortical cataract, subsequently it progress to subcapsular and wedge-shaped cortical spokes often in a star like conformation (Fig. 9. 22). Later it may be indistinguishable
 
 ![FIGURE 9.22](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p190_fig9-22.jpg)
 
 **Fig. 9.22 Christmas tree cataract seen in myotonic dystrophy**
+
+Labels in the figure: from cortical cataract..
 
 [p. 191]
 
@@ -199,8 +209,6 @@ Typically, the complicated cataract starts as posterior subcapsular cortical cat
 
 **Fig. 9.23 Complicated cataract with healed iridocyclitis**
 
-Labels in the figure: Therefore, it is recommended that all patients with.
-
 Slowly the opacity spreads in the rest of the cortex, and finally the entire lens becomes opaque, giving dirty white (Fig. 9.23) or chalky white appearance.
 
 - Deposition of calcium is common in the later stages.
@@ -211,7 +219,7 @@ Corticosteroid-induced cataract
 
 Posterior subcapsular opacities are associated with the use of topical as well as systemic steroids. Exact relationship between dose and duration of corticosteroid therapy with the development of cataract is still unclear. However, in general, prolonged use of steroids in high doses may result in cataract formation. Children are more susceptible than adults.
 
-diseases requiring prolonged corticosteroids therapy should be regularly examined on slit-lamp by an ophthalmologist. Further, intermittent regimes should be preferred over regular therapy and whenever possible steroids should be substituted by nonsteroidal anti-inflammatory drugs (NSAIDs).
+Therefore, it is recommended that all patients with diseases requiring prolonged corticosteroids therapy should be regularly examined on slit-lamp by an ophthalmologist. Further, intermittent regimes should be preferred over regular therapy and whenever possible steroids should be substituted by nonsteroidal anti-inflammatory drugs (NSAIDs).
 
 ### Miotics-induced cataract
 

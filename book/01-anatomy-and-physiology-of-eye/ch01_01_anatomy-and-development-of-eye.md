@@ -4,17 +4,33 @@
 
 [p. 3]
 
+Anatomy and 1
+
+Development of Eye
+
 ## CHAPTER
 
 ## CHAPTER OUTLINE
 
 ## ANATOMY OF EYE
 
+- Eyeball
+
+- Visual pathway
+
+- Orbit, extraocular muscles and appendages of the eye Blood vessels and nerves
+
 ## DEVELOPMENT OF EYE
+
+Formation of primordia forming ocular structures
+
+- Formation of optic vesicle and optic stalk
 
 Subject Competencies: The student should be able to
 
 AN41.1 Describe and demonstrate parts and layers of eyeball.
+
+Formation of lens vesicle Formation of optic cup
 
 Changes in the associated mesenchyme
 
@@ -26,9 +42,7 @@ Summary of ocular embryology
 
 - Important milestones in the development of eye
 
-PY10.17: Describe and discuss functional anatomy of eye, physiology of image formation, physiology of vision including colour vision, refractive
-
-AN31.3: Describe anatomical basis of Horner's syndrome.
+PY10.17: Describe and discuss functional anatomy of eye, physiology of image formation, physiology of vision including colour vision, refractive errors, colour blindness, physiology of pupil and light reflex. AN31.3: Describe anatomical basis of Horner's syndrome.
 
 ## ANATOMY OF EYE
 
@@ -46,17 +60,17 @@ Each eyeball (Fig. 1.1) is a cystic structure kept distended by the pressure ins
 
 Dimensions of an adult eyeball
 
-- Anteroposterior diameter
+- Anteroposterior diameter 24 mm
 
-Horizontal diameter
+Horizontal diameter 23.5 mm
 
-- Vertical diameter
+- Vertical diameter 23mm
 
-. Circumference
+. Circumference 75 mm
 
-- Volume
+- Volume 6.5 mL
 
-Weight
+Weight 7 gm
 
 ### Coats of the eyeball
 
@@ -78,57 +92,23 @@ Cornea is the anterior 1/6th of the fibrous coat and is a transparent structure.
 
 - Choroid is the posterior most part of uveal tract which extends from optic disc margin to ora serrata
 
-Labels in a figure: Anatomy and
-
-Labels in a figure: 1
-
-Labels in a figure: Development of Eye
-
-Labels in a figure: • Eyeball
-
-Labels in a figure: •Visual pathway
-
-Labels in a figure: • Orbit, extraocular muscles and appendages of the eye
-
-Labels in a figure: Blood vessels and nerves
-
-Labels in a figure: Formation of primordia forming ocular structures
-
-Labels in a figure: • Formation of optic vesicle and optic stalk
-
-Labels in a figure: Formation of lens vesicle
-
-Labels in a figure: Formation of optic cup
-
-Labels in a figure: errors, colour blindness, physiology of pupil and light reflex.
-
-Labels in a figure: 24 mm
-
-Labels in a figure: 23.5 mm
-
-Labels in a figure: 23mm
-
-Labels in a figure: 75 mm
-
-Labels in a figure: 6.5 mL
-
-Labels in a figure: 7 gm
-
 [p. 4]
+
+Anterior chamber Lens Iris Schlemm's canal Zonules
+
+Retina Choroid Sclera Lateral rectus Fovea
 
 ![FIGURE 1.1](../../images/01-anatomy-and-physiology-of-eye/ch01_p004_fig1-1.jpg)
 
 **Fig. 1.1 Gross anatomy of the eyeball**
 
-Labels in the figure: Pupil; Cornea; Posterior chamber; Conjunctiva; Ciliary body-; Ora serrata; Medial rectus; Optic nerve; Retinal vessels; Anterior chamber; Lens; Iris; Schlemm's canal; Zonules; Retina; Choroid; Sclera; Lateral rectus; Fovea.
-
-Anterior
+Labels in the figure: Pupil; Cornea; Posterior chamber; Conjunctiva; Ciliary body-; Ora serrata; Medial rectus; Optic nerve; Retinal vessels.
 
 ![FIGURE 1.2](../../images/01-anatomy-and-physiology-of-eye/ch01_p004_fig1-2.jpg)
 
 **Fig. 1.2 Poles and equators of the eyeball**
 
-Labels in the figure: Vertical diameter- Geometric equator; Transverse diameter; Antero-posterior diameter; Posterior; pole; Axis; pole; Meridian; Retina; Optic nerve; Optic chiasma; Optic tract; Lateral geniculate body; Optic radiation.
+Labels in the figure: Vertical diameter- Geometric equator; Transverse diameter; Antero-posterior diameter; Anterior; Posterior; pole; Axis; pole; Meridian; Retina; Optic nerve; Optic chiasma; Optic tract; Lateral geniculate body; Optic radiation.
 
 3. Nervous coat (retina). Retina, the innermost coat of the eyeball, is a thin transparent membrane which extends from the optic disc to ora serrata. It is concerned with visual functions and projects to the visual cortex through visual pathway.
 
@@ -172,13 +152,13 @@ Bony orbit. Each orbit is a quadrilateral pyramid shaped bony cavity (socket of 
 
 [p. 5]
 
-Levator palpebrae
-
 ![FIGURE 1.4](../../images/01-anatomy-and-physiology-of-eye/ch01_p005_fig1-4.jpg)
 
-**Fig. 1.4 Section of the orbital cavity to demonstrate eyeball and its accessory structures**
+**Fig. 1.4 Section of the orbital cavity to demonstrate**
 
-Labels in the figure: Roof of orbit; Frontal sinus; Superior rectus; Eyebrow; Tenon's capsule; superioris; Optic nerve; Upper lid; Orbital fat; Eyeball; -Inferior rectus; Lower lid; Floor of orbit; Inferior oblique; Iris vessels; Branch of anterior ciliary; vein from ciliary muscle; Major arterial circle of iris; Anterior ciliary vessels; Rectus; Vein from ciliary muscle to; vortex vein.
+Labels in the figure: Roof of orbit; Frontal sinus; Superior rectus; Eyebrow; Levator palpebrae; Tenon's capsule; superioris; Optic nerve; Upper lid; Orbital fat; Eyeball; -Inferior rectus; Lower lid; Floor of orbit; Inferior oblique; Iris vessels; Branch of anterior ciliary; vein from ciliary muscle; Major arterial circle of iris; Anterior ciliary vessels; Rectus; Vein from ciliary muscle to; vortex vein.
+
+eyeball and its accessory structures
 
 Extraocular muscles, six in number on each side, control movements of the eyeball.
 
@@ -200,9 +180,7 @@ Branches of ophthalmic artery, shown in Fig. 1.5, include:
 
 I. Ocular group
 
-- Central retinal artery
-
-Long posterior ciliary arteries (02 in number)
+- Central retinal artery Long posterior ciliary arteries (02 in number)
 
 - Short posterior ciliary arteries (20 in number)
 
@@ -210,21 +188,11 @@ Long posterior ciliary arteries (02 in number)
 
 - Anterior ciliary arteries (07 in number)
 
-II. Orbital group
-
-Lacrimal artery:
-
-- Lateral palpebral artery
-
-Medial palpebral artery-
-
-Supratrochlear artery.
-
 ![FIGURE 1.5](../../images/01-anatomy-and-physiology-of-eye/ch01_p005_fig1-5.jpg)
 
 **Fig. 1.5 Ophthalmic artery and its branches**
 
-Labels in the figure: Palpebral arcade; -Lateral palpebral; Dorsal nasal artery.; artery; Supraorbital artery.; Anterior ethmoidal-; artery; -Lacrimal artery; Long and short-; posterior ciliary; Central retinal artery; arteries; Posterior ethmoidal-; Ophthalmic artery; artery; Recurrent; meningeal artery; Muscular-; Ophthalmic artery; arteries; Internal carotid artery; Middle-cerebral artery; VEINS; NERVES.
+Labels in the figure: II. Orbital group; Lacrimal artery:; - Lateral palpebral artery; Medial palpebral artery-; Palpebral arcade; Supratrochlear artery.; -Lateral palpebral; Dorsal nasal artery.; artery; Supraorbital artery.; Anterior ethmoidal-; artery; -Lacrimal artery; Long and short-; posterior ciliary; Central retinal artery; arteries; Posterior ethmoidal-; Ophthalmic artery; artery; Recurrent; meningeal artery; Muscular-; Ophthalmic artery; arteries; Internal carotid artery; Middle-cerebral artery.
 
 ![FIGURE 1.6](../../images/01-anatomy-and-physiology-of-eye/ch01_p005_fig1-6.jpg)
 
@@ -247,6 +215,8 @@ Labels in the figure: Vortex vein; Episcleral vessels; Long posterior ciliary ar
 - Supratrochlear artery (terminal branch)
 
 Arterial supply of eyeball is depicted in Fig. 1.6.
+
+VEINS
 
 Veins draining blood from the eyeball include (Figs 1.6 and 1.7):
 
@@ -274,6 +244,8 @@ Main venous channels which ultimately get tributaries from various orbital struc
 
 Cavernous sinus.
 
+NERVES
+
 Sensory nerves
 
 ### Ophthalmic nerve
@@ -282,13 +254,11 @@ Ophthalmic nerve, smallest of the three divisions of trigeminal (5th cranial) ne
 
 [p. 6]
 
-veins
-
 ![FIGURE 1.7](../../images/01-anatomy-and-physiology-of-eye/ch01_p006_fig1-7.jpg)
 
 **Fig. 1.7 Schematic drawing showing orbital veins draining blood from the ocular tissues**
 
-Labels in the figure: Inferior ophthalmic vein; Optic nerve; Middle; Cavernous sinus-; meningeal; Superior petrosal sinus; Transverse sinus; Inferior petrosal sinus.; Jugular vein; Pterygoid plexus; Posterior facial vein; Internal jugular vein; Superior ophthalmic vein; Frontal sinus; Supraorbital vein; Supratrochlear vein; Angular vein; Maxillary sinus; -Deep facial vein; Anterior facial vein; Submental vein.
+Labels in the figure: Inferior ophthalmic vein; Optic nerve; Middle; Cavernous sinus-; meningeal; veins; Superior petrosal sinus; Transverse sinus; Inferior petrosal sinus.; Jugular vein; Pterygoid plexus; Posterior facial vein; Internal jugular vein; Superior ophthalmic vein; Frontal sinus; Supraorbital vein; Supratrochlear vein; Angular vein; Maxillary sinus; -Deep facial vein; Anterior facial vein; Submental vein.
 
 1. Lacrimal nerve. It lies in the lateral part of the orbit and supplies lacrimal gland, conjunctiva and lateral part of upper eyelid.
 
@@ -354,77 +324,11 @@ Short ciliary nerves, branches of ciliary ganglion, about 10 in number, pierce t
 
 [p. 7]
 
-Superior oblique muscle-
-
-Levator palpebrae superioris muscle
-
-Superior rectus muscle
-
-Optic nerve (NI)
-
-Ciliary ganglion-
-
-Medial rectus muscle
-
-Inferior oblique muscle
-
-Inferior rectus muscle
-
-Supraorbital nerve
-
-Lacrimal gland
-
-Communication from zygomaticotemporal nerve
-
-Lacrimal nerve
-
-Ciliary ganglion
-
-Frontal nerve
-
-Maxillary nerve in foramen rotundum
-
-Mandibular nerve in foramen ovale
-
-Motor root of trigeminal nerve
-
-Sensory root of trigeminal nerve
-
-Trochlear
-
-Oculomotor nerve (N IV)
-
-nerve (N II)
-
-Optic chiasm.
-
-Trigeminal
-
-NV), cut nerve (Facial
-
-VII), cut nerve (N
-
-Abducens
-
-Vestibulocochlear nerve (N VI)
-
-nerve (N
-
-VIII), cut
-
-Lateral rectus muscle (cut)
-
 ![FIGURE 1.8](../../images/01-anatomy-and-physiology-of-eye/ch01_p007_fig1-8.jpg)
 
 **Fig. 1.8 Ocular nerves: A, Sensory ophthalmic nerves and B, Motor-3rd, 4th and 6th cranial nerves**
 
-Labels in the figure: Infratrochlear nerve-; Supratrochlear nerve-; Short ciliary nerves-; Anterior ethmoidal nerve-; Posterior ethmoidal nerve-; Long ciliary nerves-; Nasociliary nerve-; Optic nerve; A; Trochlea; B.
-
-Sympathetic inhibitory pathway
-
-Excitatory pathway (psycho-optical).
-
-Hypothalamic sympathetic centre-
+Labels in the figure: Infratrochlear nerve-; Supratrochlear nerve-; Short ciliary nerves-; Anterior ethmoidal nerve-; Posterior ethmoidal nerve-; Long ciliary nerves-; Nasociliary nerve-; Optic nerve; A; Superior oblique muscle-; Trochlea; Levator palpebrae; superioris muscle; Superior rectus muscle; Optic nerve (NI); Ciliary ganglion-; Medial rectus muscle; Inferior oblique muscle; Inferior rectus muscle; B; Supraorbital nerve; Lacrimal gland; Communication from; zygomaticotemporal nerve; Lacrimal nerve; Ciliary ganglion; Frontal nerve; Maxillary nerve in foramen rotundum; Mandibular nerve in foramen ovale; Motor root of trigeminal nerve; Sensory root of trigeminal nerve; Trochlear; Oculomotor; nerve (N IV); nerve (N II); Optic chiasm.; Trigeminal; NV), cut; nerve (Facial; VII), cut; nerve (N; Abducens; Vestibulocochlear; nerve (N VI); nerve (N; VIII), cut; Lateral rectus; muscle (cut).
 
 Inhibitory pathway
 
@@ -446,7 +350,7 @@ Fibres of convergence
 
 **Fig. 1.9 Course of parasympathetic nerve supply from Edinger-Westphal nucleus to ciliary muscle and sphincter pupillae muscle**
 
-Labels in the figure: Occipital cortex; Edinger-Westphal nucleus; Third nerve-.
+Labels in the figure: Sympathetic inhibitory pathway; Occipital cortex; Excitatory pathway (psycho-optical).; Hypothalamic sympathetic centre-; Edinger-Westphal nucleus; Third nerve-.
 
 [p. 8]
 
@@ -455,6 +359,8 @@ Labels in the figure: Occipital cortex; Edinger-Westphal nucleus; Third nerve-.
 **Fig. 1.10 Course of parasympathetic nerve supply from lacrimatory nucleus to the lacrimal gland**
 
 Labels in the figure: Basal ganglion; Thalamus; Hypothalamus; Trigeminal ganglion; Facial ganglion; Lacrimal nucleus; Spinal cord; Frontal cortex; Ophthalmic nerve; Lacrimal gland; Lacrimal nerve; Zygomatic nerve; Sphenopalatine ganglion; Internal carotid artery; Superior cervical ganglion; Sensory fibres; Parasympathetic fibres; Sympathetic fibres.
+
+***
 
 ### Sympathetic nerves
 
@@ -465,8 +371,6 @@ Postganglionic fibres from the superior cervical ganglion enter the skull with t
 - Orbital arteries receive vasomotor fibres through the plexuses around ophthalmic artery.
 
 - Dilator pupillae muscle is supplied by the sympathetic fibres from the carotid plexuses which enter the Gasserian ganglion of 5th cranial nerve and ultimately reach the dilator pupillae muscle along with long ciliary branches of nasociliary nerve (branch of ophthalmic division of 5th nerve).
-
-Hypothalamic
 
 ![FIGURE 1.11](../../images/01-anatomy-and-physiology-of-eye/ch01_p008_fig1-11.jpg)
 

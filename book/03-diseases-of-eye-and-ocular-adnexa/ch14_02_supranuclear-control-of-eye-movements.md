@@ -18,7 +18,7 @@ Supranuclear eye movement systems include:
 
 6. Position maintenance system.
 
-one is controlled by a different neural system but share the same final common path the motor neurons that supply the extraocular muscles.
+All these systems perform specific functions and each one is controlled by a different neural system but share the same final common path the motor neurons that supply the extraocular muscles.
 
 ### Supranuclear eye movements
 
@@ -33,12 +33,6 @@ I. Versions, also known as conjugate movements, are synchronous (simultaneous) s
 - Reflex saccades (involuntary or reflective) are generated to correct the preceding slow deviations of the eyes from the target following vestibular optokinetic stimulation (= rapid phase of the vestibular and optokinetic nystagmus).
 
 2. Smooth pursuit eye movements are slow conjugate tracking movements of the eye that follow the moving objects of interest and keep them stable on the fovea centralis of retina.
-
-Labels in a figure: innervation.
-
-Labels in a figure: oblique receive equal and simultaneous
-
-Labels in a figure: All these systems perform specific functions and each
 
 [p. 335]
 
@@ -84,7 +78,7 @@ Advantages of the two eyes facing in the same direction and that facing in the o
 
 Binocular single vision is a conditioned reflex which is not present since birth but is acquired during first 4 months and is completed during first few years (6 to 7 years), called as critical period of visual development.
 
-understood.
+The process of its development is complex and partially understood.
 
 Important milestones in the visual development are:
 
@@ -98,9 +92,7 @@ At birth, there is no central fixation and the eyes move randomly.
 
 - Well developed binocular vision with stereopsis up to 10-15 sec of arc is attained by the age of 6-7 years
 
-Prerequisites for development of binocular single vision
-
-Prerequisite include normal sensory, motor and central mechanisms as below:
+Prerequisites for development of binocular single vision 1 Prerequisite include normal sensory, motor and central mechanisms as below:
 
 1. Sensory mechanisms, i.e.
 
@@ -119,10 +111,6 @@ Prerequisite include normal sensory, motor and central mechanisms as below:
 Worth has described three grades of binocular single vision, which are best tested with the help of a synoptophore.
 
 Grade I-Simultaneous macular perception. It is the power to see two dissimilar objects simultaneously. It is tested by projecting two dissimilar objects (which can be joined or
-
-Labels in a figure: The process of its development is complex and partially
-
-Labels in a figure: 1
 
 [p. 336]
 
@@ -182,6 +170,8 @@ Clinical characteristics of an amblyopic eye are:
 
 1. Visual acuity is reduced. Recognition acuity is more affected than resolution acuity. Depending upon the level of visual acuity, amblyopia can be graded as below:
 
+Mild amblyopia: visual acuity 20/25 to 20/60 Moderate amblyopia: visual acuity 20/70 to 20/100 Deep or severe amblyopia: visual acuity 20/200 or worse.
+
 2. Effect of neutral density filter. Visual acuity when tested through neutral density filter improves by one or two lines in amblyopia and decreases in patients with organic lesions.
 
 3. Crowding phenomenon is present in amblyopics, i.e. visual acuity is less when tested with multiple letter charts (e.g. Snellen's chart) than when tested with single charts (optotype).
@@ -221,8 +211,6 @@ II. Penalization, i.e. blurring of vision of normal eye either by using atropine
 ![FIGURE 14.9](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p337_fig14-9.jpg)
 
 **Fig. 14.9 Methods of occlusion**
-
-Labels in the figure: Mild amblyopia: visual acuity 20/25 to 20/60; Moderate amblyopia: visual acuity 20/70 to 20/100; Deep or severe amblyopia: visual acuity 20/200 or worse..
 
 2. Binocular therapy to address ocular dominance has recently gained popularity as satisfactory results are reported and is also effective in adults amblyopia. Dichoptic vision therapy is delivered as computerized games and movies. Some specially designed softwares commercially available include: AmblyGo from Bynocs, and Falling Blocks Game on I-PAD.
 

@@ -8,12 +8,6 @@ Etiological types
 
 1. Optical aniseikonia may occur due to either inherent or acquired anisometropia of high degree.
 
-Labels in a figure: anisometropia) or hypermetropic (simple hypermetropic
-
-Labels in a figure: anisometropia).
-
-Labels in a figure: are as follows:
-
 [p. 45]
 
 ![FIGURE 4.12](../../images/02-optics-and-refraction/ch04_p045_fig4-12.jpg)
@@ -70,15 +64,17 @@ Treatment
 
 As we know that in an emmetropic eye, parallel rays of light coming from infinity are brought to focus on the retina, with accommodation being at rest. However, our eyes have been provided with a unique mechanism by which we can even focus the diverging rays coming from a near object on the retina in a bid to see clearly. This mechanism is called accommodation. Accommodation is a part of near reflex, also known as near response. The near reflex is stimulated by the blurred retinal image formed by the divergent rays of light entering the eye from a near object (Fig. 4.13).
 
+reflex are: Components of near
+
 - Accommodation, i.e., increase in curvature of anterior surface of the crystalline lens, leading to increase in focussing power of the lens.
 
-lens (R) is 10 mm and that of posterior surface (R) is 6 mm (Fig. 4.14A). During accommodation, curvature of the posterior surface remains almost the same but that of anterior surface changes. In strong accommodation radius of curvature of anterior surface also becomes 6 mm (Fig. 4.14B).
+At rest the radius of curvature of anterior surface of the lens (R) is 10 mm and that of posterior surface (R) is 6 mm (Fig. 4.14A). During accommodation, curvature of the posterior surface remains almost the same but that of anterior surface changes. In strong accommodation radius of curvature of anterior surface also becomes 6 mm (Fig. 4.14B).
 
 ![FIGURE 4.13](../../images/02-optics-and-refraction/ch04_p045_fig4-13.jpg)
 
 **Fig. 4.13 Divergent rays entering the eye are focused behind the**
 
-Labels in the figure: reflex are: Components of near; At rest the radius of curvature of anterior surface of the; B; A.
+Labels in the figure: B; A.
 
 retina at point A, when accommodation is at rest, and on the retina at point B, when accommodation is used
 
@@ -110,9 +106,11 @@ According to von Helmholtz's capsular theory the process of accommodation is ach
 
 ![FIGURE 4.16](../../images/02-optics-and-refraction/ch04_p046_fig4-16.jpg)
 
-**Fig. 4.16 Far point in: A, Emmetropic eye; B, Hypermetropic eye; C, Myopic eye**
+**Fig. 4.16 Far point in: A, Emmetropic eye;**
 
 Labels in the figure: Blurred retinal image; (due to divergent rays from the near object); C.
+
+B, Hypermetropic eye; C, Myopic eye
 
 When the eye is at rest (unaccommodated), the ciliary ring is large and keeps the zonules tense. Because of zonular tension the lens is kept compressed (flat) by the capsule (Fig. 4.14A).
 
@@ -203,7 +201,11 @@ Presbyopia (eye sight of old age) is not an error of refraction but a condition 
 
 To understand the pathophysiology of presbyopia a working knowledge about accommodation (as described above) is mandatory. As we know, in an emmetropic eye far point is infinity (o) and near point varies with age (being about 7 cm at the age of 10 years, 25 cm at the age of 40 years and 33 cm at the age of 45 years). Therefore, at the age of 10 years, amplitude of accommodation (A) =100/7 (dioptric power needed to see clearly at near point)-1/∞ (dioptric power needed to see clearly at far point) i.e. A (at age 10) = 14 dioptres;
 
-Similarly A (at age 40) = read comfortably up to the age of 40 years. After the age of 40 years, near point of accommodation recedes beyond the normal reading or working range. This condition of failing near vision due to age-related decrease in the amplitude of accommodation or increase in punctum proximum is called presbyopia.
+100 1
+
+Similarly A (at age 40) = 25 00 = 4 dioptres.
+
+= Since, we usually keep the book at about 25 cm, so we can read comfortably up to the age of 40 years. After the age of 40 years, near point of accommodation recedes beyond the normal reading or working range. This condition of failing near vision due to age-related decrease in the amplitude of accommodation or increase in punctum proximum is called presbyopia.
 
 ### Causes
 
@@ -252,14 +254,6 @@ Treatment
 - 45 to 49 years: +1 to +1.25D
 
 - 50 to 54 years: +1.5 to 1.75D
-
-Labels in a figure: 100 1
-
-Labels in a figure: 25 00 = 4 dioptres.
-
-Labels in a figure: =
-
-Labels in a figure: Since, we usually keep the book at about 25 cm, so we can
 
 [p. 48]
 
@@ -313,7 +307,7 @@ Causes
 
 1. Drug induced cycloplegia results due to the effect of atropine, homatropine or other parasympatholytic drugs.
 
-2. Paralytic internal ophthalmoplegia (paralysis of ciliary muscle and sphincter pupillae) may rarely result from
+2. Paralytic internal ophthalmoplegia (paralysis of ciliary muscle and sphincter pupillae) may rarely result from neuritis associated with diphtheria, syphilis, diabetes, alcoholism, cerebral or meningeal diseases. The condition is usually bilateral.
 
 3. Paralysis of accommodation as a component of complete third nerve paralysis may occur due to intracranial or orbital causes. The lesions may be traumatic, inflammatory or neoplastic in nature.
 

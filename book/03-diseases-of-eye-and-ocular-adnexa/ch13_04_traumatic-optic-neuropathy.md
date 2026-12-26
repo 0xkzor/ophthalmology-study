@@ -30,7 +30,7 @@ Causes. As discussed above, papilloedema is a non-inflammatory oedema of optic d
 
 I. Intracranial space-occupying lesions (ICSOLs)
 
-These include brain tumours, abscess, tuberculoma, gumma, subdural haematoma and aneurysms. The ICSOLS reflex on the affected side with preservation of ipsilateral consensual light reflex and loss of consensual light reflex on the contralateral side with preservation of contralateral direct light reflex.
+These include brain tumours, abscess, tuberculoma, gumma, subdural haematoma and aneurysms. The ICSOLS occurs loss of direct light ⚫ Posterior fossa tumours, which obstruct aqueduct of Sylvius, reflex on the affected side with preservation of ipsilateral consensual light reflex and loss of consensual light reflex on the contralateral side with preservation of contralateral direct light reflex.
 
 - Relative afferent pupillary defect (RAPD) or Marcus Gunn pupil is the first sign.
 
@@ -96,27 +96,15 @@ II. Other causes of raised intracranial pressure associated with papilloedema ar
 
 9. Cerebral venous sinus thrombosis may also cause papilloedema. Pathogenesis. Till date, Hayreh's theory is the most accepted one. It states that, 'papilloedema develops as a result of stasis of axoplasm in the prelaminar region of optic disc, due to an alteration in the pressure gradient across the lamina cribrosa. Increased intracranial pressure, malignant hypertension and orbital lesions produce disturbance in the pressure gradient by increasing the tissue pressure within the retrolaminar region. While, ocular hypotony alters it by lowering the tissue pressure within the prelaminar area.
 
-prelaminar region is the initial structural alteration, which in turn produces venous congestion and ultimately the
-
-Labels in a figure: occurs loss of direct light ⚫ Posterior fossa tumours, which obstruct aqueduct of Sylvius,
-
-Labels in a figure: Thus, the axonal swelling due to axoplasmic stasis in
+Thus, the axonal swelling due to axoplasmic stasis in prelaminar region is the initial structural alteration, which in turn produces venous congestion and ultimately the
 
 [p. 317]
-
-Disc oedema
-
-- Obliteration of optic cup
-
-- Elevation of optic disc
-
-. Spread of oedema to
 
 ![FIGURE 13.14](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p317_fig13-14.jpg)
 
 **Fig. 13.14 Pathogenesis of papilledema and it's signs (Hayre's theory)**
 
-Labels in the figure: Raised intracranial pressure; Raised pressure in subdural space around the retrolaminar part; of the optic nerve; Stasis of axoplasm in prelaminar region of optic disc; (due to pressure gradient created by raised axoplasmic pressure; in the retrolaminar region); Venous congestion and stasis; Hyperemia of optic disc; Peripapillary haemorrhages; Blurring of disc margin; Cotton wool spots; • Hard exudates; peripapillary nerve fibres; Retinal folds (Paton's lines); B. Ocular features; 2. Pupillary reactions are normal except in atrophic stage; when light reflex is impaired.; 3. Diplopia may occur in some cases due to pressure palsy of; 6th cranial nerve (false localizing sign).; 4. Fundus changes/signs seen on ophthalmoscopy vary; depending on the degree of papilledema. These have been; divided in to 5 stages by Frisen. A modified grading system; is depicted in Table 13.2 (Fig. 13.15) Stage 0 is labelled when; optic disc is normal.; 5. Visual field changes very early and early papilledema; visual fields are usually normal. In moderate and marked; cases blind spot is enlarged. In severe cases in addition; to enlargement to blind spot peripheral visual field; constriction is also seen..
+Labels in the figure: Raised intracranial pressure; Raised pressure in subdural space around the retrolaminar part; of the optic nerve; Stasis of axoplasm in prelaminar region of optic disc; (due to pressure gradient created by raised axoplasmic pressure; in the retrolaminar region); Disc oedema; Venous congestion and stasis; • Obliteration of optic cup; Hyperemia of optic disc; • Elevation of optic disc; Peripapillary haemorrhages; Blurring of disc margin; Cotton wool spots; . Spread of oedema to; • Hard exudates; peripapillary nerve fibres; Retinal folds (Paton's lines).
 
 extracellular oedema (Fig. 13.14). This theory discards the old view that the papilloedema results due to compression of the central retinal vein by the raised cerebrospinal fluid pressure around the optic nerve.
 
@@ -144,7 +132,19 @@ Patients usually present to general physicians with:
 
 - Focal neurological deficit may be associated.
 
+B. Ocular features
+
 1. Visual symptoms. Initially the symptoms are usually absent and visual acuity is normal. Patients may give history of recurrent attacks of transient blackout of vision (amaurosis fugax). In advance cases, visual acuity is variably reduced depending upon the duration of the papilloedema. Post-papilloedemic optic atrophy develops after 6-9 months of chronic papilloedema and is characterized by severely impaired visual acuity.
+
+2. Pupillary reactions are normal except in atrophic stage when light reflex is impaired.
+
+3. Diplopia may occur in some cases due to pressure palsy of
+
+6th cranial nerve (false localizing sign).
+
+4. Fundus changes/signs seen on ophthalmoscopy vary depending on the degree of papilledema. These have been divided in to 5 stages by Frisen. A modified grading system is depicted in Table 13.2 (Fig. 13.15) Stage 0 is labelled when optic disc is normal.
+
+5. Visual field changes very early and early papilledema visual fields are usually normal. In moderate and marked cases blind spot is enlarged. In severe cases in addition to enlargement to blind spot peripheral visual field constriction is also seen.
 
 ### Differential diagnosis
 
@@ -204,15 +204,13 @@ B. Ophthalmoscopic classification. It is more useful to classify optic atrophy b
 
 5. Vascular (ischaemic) optic atrophy.
 
-considered separately.
+The etiology and salient features of each type will be considered separately.
 
 C. Ascending versus descending optic atrophy.
 
 - Ascending or autograde optic atrophy (Wallerian degeneration) follows damage to ganglion cells or nerve fibre layer due to diseases of the retina or optic disc. In it the nerve fibre degeneration progresses (ascends) from the eyeball towards the geniculate body.
 
 - Descending or retrograde optic atrophy proceeds from the region of the optic tract, chiasma or posterior portion of the optic nerve towards the optic disc. Damage beyond lateral geniculate nucleus (LGN), i.e. optic radiations and occipital cortex does not cause optic atrophy as the
-
-Labels in a figure: The etiology and salient features of each type will be
 
 [p. 319]
 

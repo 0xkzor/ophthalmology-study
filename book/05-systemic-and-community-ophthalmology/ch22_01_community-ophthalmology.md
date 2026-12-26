@@ -4,6 +4,8 @@
 
 [p. 473]
 
+22 Community Ophthalmology
+
 ## CHAPTER
 
 ## CHAPTER OUTLINE
@@ -12,11 +14,7 @@
 
 Definitions: Vision impairment and blindness
 
-- Vision impairment
-
-. Blindness
-
-Concept of prevention and control of blindness
+- Vision impairment. Blindness Concept of prevention and control of blindness
 
 ## BLINDNESS AND VISION IMPAIRMENT IN INDIA
 
@@ -26,11 +24,7 @@ Magnitude and causes of vision impairment and blindness in India
 
 - Causes of vision impairment and blindness in India
 
-- Visual disability in India
-
-National Programme for Control of Blindness and Visual
-
-Impairment
+- Visual disability in India National Programme for Control of Blindness and Visual Impairment Inception and present status
 
 - Objectives
 
@@ -38,11 +32,15 @@ Impairment
 
 - Plan of Action and Activities
 
+- Vision 2020: Right to Sight in India; Strategic Plan 2021-2026
+
 Subject Competencies: The student should be able to
 
-- Role of eye camps in prevention of blindness
+Me
 
-- Eye banking
+- Role of eye camps in prevention of blindness Role of National Health Insurance Schemes in prevention of visual impairment and blindness
+
+- Eye banking Rehabilitation of the blind
 
 ## GLOBAL BLINDNESS AND VISION IMPAIRMENT
 
@@ -54,7 +52,7 @@ Magnitude and causes of global vision impairment and blindness
 
 Developed versus developing countries
 
-Global initiatives for prevention of blindness
+Global initiatives for prevention of blindness WHO: Prevention of blindness programme Vision 2020: The Right to Sight
 
 - Universal Eye Health: A Global Action Plan
 
@@ -62,9 +60,9 @@ Global initiatives for prevention of blindness
 
 - Global Eye Health: Vision beyond 2020
 
-- Vision for everyone: A United Nations resolution
+- Vision for everyone: A United Nations resolution 2030 in sight: Ending avoidable sight loss
 
-OP9.4 Enumerate, describe and discuss the causes of avoidable blindness and the National Programms for Control of Blindness (including
+OP9.4 Enumerate, describe and discuss the causes of avoidable blindness and the National Programms for Control of Blindness (including vision 2020).
 
 OP4.5: Enumerate the causes of corneal blindness.
 
@@ -81,30 +79,6 @@ Community ophthalmology, over the years, has developed as an important disciplin
 ## VISION IMPAIRMENT
 
 Categories as per WHO, Eleventh Revision of International Classification of Diseases (ICD), The International Classification of Diseases 11 (May 2019), classifies vision
-
-Labels in a figure: 22
-
-Labels in a figure: Community Ophthalmology
-
-Labels in a figure: Inception and present status
-
-Labels in a figure: • Vision 2020: Right to Sight in India; Strategic Plan 2021-2026
-
-Labels in a figure: Me
-
-Labels in a figure: Role of National Health Insurance Schemes in prevention of
-
-Labels in a figure: visual impairment and blindness
-
-Labels in a figure: Rehabilitation of the blind
-
-Labels in a figure: WHO: Prevention of blindness programme
-
-Labels in a figure: Vision 2020: The Right to Sight
-
-Labels in a figure: 2030 in sight: Ending avoidable sight loss
-
-Labels in a figure: vision 2020).
 
 [p. 474]
 
@@ -136,7 +110,7 @@ The distance vision impairment, maximum presenting distance visual acuity (PVA) 
 
 ### Near vision impairment
 
-Near visual acuity worse than N6 or M.08 at 40
+Near visual acuity worse than N6 or M.08 at 40 cm.
 
 ## BLINDNESS
 
@@ -204,8 +178,6 @@ III. Tertiary prevention i.e. timely treatment of persons having curable blindne
 
 National Blindness and Visual Impairment Survey, India 2015-2019,7 was planned by Ministry of Health and Family Welfare, Government of India, and was conducted by Dr RP Centre for Ophthalmic Sciences, AIIMS, New Delhi. The survey was conducted in population aged ≥50 years using Rapid Assessment of Avoidable Blindness (RAAB) strategy. An additional survey was performed in 0-49 years age group in Jan-Feb 2019. The results of both surveys, in 0-49 years age group and in aged ≥50 years population, were used to estimate the prevalence of blindness and visual impairment in India across all age groups.
 
-Labels in a figure: cm.
-
 [p. 475]
 
 Magnitude of blindness and vision impairment in India as per latest survey (2015-2019)
@@ -266,11 +238,31 @@ ARMD: 0.7%
 
 All other globe/CNS abnormalities: 0.5%
 
+0.5% -0.1% 5.9% -1.7% 0.7%- 1.2% 5.5% 2.8%-
+
+7.4%
+
+0.8%
+
+7.2%
+
+66.2% Major causes of blindness in population aged 0-49 years. Corneal opacity: 37.5%
+
 All globe/CNS abnormality (amblyopia): 25.0%
 
 Phthisis: 12.5%
 
+- Other/undetermined: 25.0% Major causes of visual impairment in population aged ≥50 years
+
+- Cataract: 71.2%
+
+- Refractive error: 13.4%
+
 Cataract surgical complications (including PCO): 5.9%
+
+Major causes of visual impairment in population aged 0-49 years
+
+- Refractive error: 29.6%
 
 ## VISUAL DISABILITY IN INDIA
 
@@ -286,11 +278,35 @@ Cataract surgical complications (including PCO): 5.9%
 
 - To reduce the prevalence of blindness in population from 1.38% (ICMR 1971-1974) to 0.31 by 2000 AD.
 
+Refractive error (0.1)
+
+Aphakia uncorrected (1.7)
+
+☐ Cataract untreated (66.2)
+
+☐ Cataract surgical complications (7.2)
+
+Trachomatous corneal opacity (0.8)
+
+Non-trachomatous corneal opacity (7.4)
+
+Phthisis (2.8)
+
+Glaucoma (5.5)
+
+Diabetic retinopathy (1.2)
+
+ARMD (0.7)
+
+Other posterior segment disease (5.9)
+
+All other globe/CNS abnormalities (0.5)
+
 ![FIGURE 22.1](../../images/05-systemic-and-community-ophthalmology/ch22_p475_fig22-1.jpg)
 
 **Fig. 22.1 Causes of blindness (PVA<3/60 better eye) in population aged ≥ 50 years'**
 
-Labels in the figure: 0.5%; -0.1%; 5.9%; -1.7%; 0.7%-; 1.2%; 5.5%; 2.8%-; 7.4%; 0.8%; 7.2%; 66.2%; Major causes of blindness in population aged 0-49 years; . Corneal opacity: 37.5%; •Other/undetermined: 25.0%; Major causes of visual impairment in population aged ≥50 years; .Cataract: 71.2%; .Refractive error: 13.4%; Major causes of visual impairment in population aged 0-49 years; .Refractive error: 29.6%; .Cataract: 25.4%; ⚫All globe/CNS abnormality (amblyopia): 15.5%; •Corneal opacity: 14%; Categories and percentage of visual disability; As per National Programme for Control of Blindness and; Visual Impairment (NPCB & VI) of India 12-a new criteria of; visual disability categories and percentage has been evolved; in 2017 (Fig. 22.2 and Table 22.2).; India was the first country in the world to launch the 'National; Programme for Control of Blindness (NPCB)' in year 1976 as; Refractive error (0.1); Aphakia uncorrected (1.7); ☐ Cataract untreated (66.2); ☐ Cataract surgical complications (7.2); Trachomatous corneal opacity (0.8); Non-trachomatous corneal opacity (7.4); Phthisis (2.8); Glaucoma (5.5); Diabetic retinopathy (1.2); ARMD (0.7); Other posterior segment disease (5.9); All other globe/CNS abnormalities (0.5).
+Labels in the figure: .Cataract: 25.4%; ⚫All globe/CNS abnormality (amblyopia): 15.5%; •Corneal opacity: 14%; Categories and percentage of visual disability; As per National Programme for Control of Blindness and; Visual Impairment (NPCB & VI) of India 12-a new criteria of; visual disability categories and percentage has been evolved; in 2017 (Fig. 22.2 and Table 22.2).; India was the first country in the world to launch the 'National; Programme for Control of Blindness (NPCB)' in year 1976 as.
 
 [p. 476]
 

@@ -1,8 +1,12 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 28: Ophthalmology Logbook: Concepts and Templates. Part 1 of 2. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 28: Ophthalmology Logbook: Concepts and Templates. Part 1 of 1. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 # Chapter 28 Ophthalmology Logbook: Concepts and Templates
 
 [p. 615]
+
+28 Ophthalmology Logbook:
+
+Concepts and Templates
 
 ## CHAPTER
 
@@ -10,11 +14,27 @@
 
 ## CONCEPT OF LOGBOOK
 
+- Introduction
+
+- Advantages of maintaining logbook
+
+- Pitfalls of maintaining logbook
+
+- Tips for successfully implementing logbooks in clinical training Terms used in logbook
+
 (OSPE)
+
+- Portfolio
 
 (OSCE)
 
+- Activity
+
+- Remedial
+
 ## GUIDELINES FOR OPHTHALMOLOGY LOGBOOK
+
+Contents of the logbook buna bue ogol solito
 
 Learning Objectives: The student should be able to
 
@@ -28,81 +48,47 @@ Learning Objectives: The student should be able to
 
 Competency-Based Medical Education (CBME) curriculum for Indian Medical Graduates (IMG), introduced in the academic year 2019-20, lays greater emphasis on the acquisition of specific competencies and essential skills.
 
-A logbook, to maintain a record of the activities conducted and the competencies and skills acquired is now a mandatory requirement. A record of activities completed and competen- cies acquired is necessary to ensure that the learner has acquired the key competencies. The logbook forms an integral part of the formative/continuous assessment programme.
+A logbook, to maintain a record of the activities conducted and the competencies and skills acquired is now a mandatory requirement. A record of activities completed and competencies acquired is necessary to ensure that the learner has acquired the key competencies. The logbook forms an integral part of the formative/continuous assessment programme.
 
 In fact the logbook is a verified record of progression of the learner documenting the acquisition of requisite knowledge, skills, attitude and/or competencies. The logbook is thus an academic document that becomes both a snapshot of the progress of the learner as well as a prerequisite for progression to the next phase of learning or graduation from the course.
 
+Introductory pages Templates for documentation of DOAP academic activities
+
+- Template for the long case and its assessment
+
+- Template for the short case and its assessment
+
+- Template for the objectively structured practical examination
+
+- Template for the objectively structured clinical examination
+
 Template for the skill demonstration exercise
+
+Template for record of AETCOM activities
 
 ## ADVANTAGES OF MAINTAINING LOGBOOK
 
-information concerning a specific educational period.
+- To ensure consistent quality and educational standards logbooks have been introduced in clinical training.,
+
+- Logbooks are a collection of learning objectives and additional information concerning a specific educational period.
 
 Logbooks are widely used to set learning outcomes and to structure and standardize teaching in clinical settings.
 
-give trainees and clinical teachers a quick overview of the requirements of training and an idea of the learning progress.
+- Logbooks provide a clear setting of learning objectives and give trainees and clinical teachers a quick overview of the requirements of training and an idea of the learning progress.
 
-in the training to set a (minimum) standard of training.
+- Logbooks are especially useful if different sites are involved in the training to set a (minimum) standard of training.
 
 Logbooks assist supervisors and trainees to see at one glance which points require practice.
 
-which learning objectives have not yet been accomplished and to set a learning plan.
+. Logbooks assist supervisors and trainees to see at one glance which learning objectives have not yet been accomplished and to set a learning plan.
 
 Logbooks facilitate communication between the trainee and clinical teacher.
-
-Labels in a figure: 28 Ophthalmology Logbook:
-
-Labels in a figure: Concepts and Templates
-
-Labels in a figure: • Introduction
-
-Labels in a figure: • Advantages of maintaining logbook
-
-Labels in a figure: • Pitfalls of maintaining logbook
-
-Labels in a figure: • Tips for successfully implementing logbooks in clinical training
-
-Labels in a figure: Terms used in logbook
-
-Labels in a figure: • Portfolio
-
-Labels in a figure: • Activity
-
-Labels in a figure: • Remedial
-
-Labels in a figure: Contents of the logbook buna bue ogol solito
-
-Labels in a figure: Introductory pages
-
-Labels in a figure: Templates for documentation of DOAP academic activities
-
-Labels in a figure: • Template for the long case and its assessment
-
-Labels in a figure: • Template for the short case and its assessment
-
-Labels in a figure: • Template for the objectively structured practical examination
-
-Labels in a figure: ⚫Template for the objectively structured clinical examination
-
-Labels in a figure: Template for record of AETCOM activities
-
-Labels in a figure: • To ensure consistent quality and educational
-
-Labels in a figure: standards logbooks have been introduced in clinical training.,
-
-Labels in a figure: •Logbooks are a collection of learning objectives and additional
-
-Labels in a figure: ⚫Logbooks provide a clear setting of learning objectives and
-
-Labels in a figure: ⚫Logbooks are especially useful if different sites are involved
-
-Labels in a figure: . Logbooks assist supervisors and trainees to see at one glance
 
 [p. 616]
 
 - They help to structure and standardize learning in clinical settings, especially when multiple sites are involved. Standardization of logbooks in clinical training can increase the number of performed procedures.
 
-training and can evaluate whether trainees have fulfilled the minimum requirements of training.
+The analysis of logbooks can reveal weak points of training and can evaluate whether trainees have fulfilled the minimum requirements of training.
 
 ## PITFALLS OF MAINTAINING LOGBOOK
 
@@ -186,6 +172,8 @@ Section II: Record of Clinical Academic and AETCOM Practices
 
 4. Demonstrate, Observe, Assist, and Perform (DOAP)
 
+Long case presentation Short case presentation Objectively structured clinical examination (OSCE) Objectively structured practical examination (OSPE).
+
 5. Small group discussion/Seminars/Tutorials
 
 6. Self-directed learning
@@ -210,16 +198,6 @@ Section III. Record of Assessment, Attendance, Extra-curricular and Sports Activ
 
 15. Records of sports and physical education
 
-Labels in a figure: The analysis of logbooks can reveal weak points of
-
-Labels in a figure: Long case presentation
-
-Labels in a figure: Short case presentation
-
-Labels in a figure: Objectively structured clinical examination (OSCE)
-
-Labels in a figure: Objectively structured practical examination (OSPE).
-
 [p. 617]
 
 Section IV. Documentation of Clinical Academic Activities
@@ -234,21 +212,37 @@ Section IV. Documentation of Clinical Academic Activities
 
 ## GENERAL INSTRUCTIONS
 
-1. The logbook is a record of the academic/co-curricular
+1. The logbook is a record of the academic/co-curricular activities of the designated student, who would be responsible for maintaining his/her logbook.
 
-2. The student is responsible for getting the entries in the
+2. The student is responsible for getting the entries in the logbook verified by the Faculty in charge regularly.
 
-3. Entries in the logbook will reflect the activities undertaken
+3. Entries in the logbook will reflect the activities undertaken in the department and have to be scrutinized by the Head of the concerned department.
 
-4. The logbook is a record of various activities by the student in that department/specialty and should be verified by the college before submitting the application of the students for the university examination.
+4. The logbook is a record of various activities by the student like:
+
+Overall participation and performance - Attendance Participation in sessions - Record of completion of pre-determined activities Acquisition of selected competencies.
+
+5. The logbook is the record of work done by the candidate in that department/specialty and should be verified by the college before submitting the application of the students for the university examination.
 
 ## TEMPLATE FOR DOCUMENTATION OF DOAP ACADEMIC ACTIVITIES
 
-assessment
+An effort has been made to provide suggestions in the form of templates for purpose of preparing an ophthalmic logbook. Modifications may be done, in these templates, if deemed necessary by the concerned institution. Templates for the common DOAP exercises to be included in the ophthalmic logbook are as below:
+
+- Template for the long case in ophthalmology and its assessment
+
+- Template for the short case in ophthalmology and its assessment
+
+- Template for record of AETCOM activities
+
+- Template for the objectively structured practical examination
 
 (OSPE)
 
+- Template for the objectively structured clinical examination
+
 (OSCE)
+
+- Template for the skill demonstration exercises.
 
 ## TEMPLATE FOR RECORD OF LONG CASE IN OPHTHALMOLOGY AND ITS ASSESSMENT
 
@@ -275,54 +269,6 @@ ORBIT
 ## ALIGNMENT MOVEMENTS UNIOCULAR BINOCULAR EYELIDS POSITION MOVEMENTS LID MARGIN
 
 ## LEFT EYE
-
-Labels in a figure: activities of the designated student, who would be
-
-Labels in a figure: responsible for maintaining his/her logbook.
-
-Labels in a figure: logbook verified by the Faculty in charge regularly.
-
-Labels in a figure: in the department and have to be scrutinized by the Head
-
-Labels in a figure: of the concerned department.
-
-Labels in a figure: like:
-
-Labels in a figure: Overall participation and performance
-
-Labels in a figure: - Attendance
-
-Labels in a figure: Participation in sessions
-
-Labels in a figure: - Record of completion of pre-determined activities
-
-Labels in a figure: Acquisition of selected competencies.
-
-Labels in a figure: 5. The logbook is the record of work done by the candidate
-
-Labels in a figure: An effort has been made to provide suggestions in the form of
-
-Labels in a figure: templates for purpose of preparing an ophthalmic logbook.
-
-Labels in a figure: Modifications may be done, in these templates, if deemed
-
-Labels in a figure: necessary by the concerned institution. Templates for the
-
-Labels in a figure: common DOAP exercises to be included in the ophthalmic
-
-Labels in a figure: logbook are as below:
-
-Labels in a figure: •Template for the long case in ophthalmology and its assessment
-
-Labels in a figure: •Template for the short case in ophthalmology and its
-
-Labels in a figure: •Template for record of AETCOM activities
-
-Labels in a figure: •Template for the objectively structured practical examination
-
-Labels in a figure: •Template for the objectively structured clinical examination
-
-Labels in a figure: •Template for the skill demonstration exercises.
 
 [p. 618]
 
@@ -394,7 +340,7 @@ LENS
 
 ## INTRAOCULAR PRESSURE. DIGITAL SCHIOTZ TONOMETER APPLANATION TONOMETER FUNDUS EXAMINATION
 
-. DISC
+- MEDIA. DISC
 
 ## BLOOD VESSELS MACULAR AREA GENERAL BACKGROUND PROVISIONAL DIAGNOSIS: OCULAR DIAGNOSTIC TESTS AND INVESTIGATIONS: FINAL DIAGNOSIS: TREATMENT:
 
@@ -406,7 +352,7 @@ Diagnosis of the case:
 
 E: Exceed expectation
 
-Components
+B: Below expectation M: Meets expectation Components 2 3 4 1
 
 ### History taking skills
 
@@ -420,9 +366,7 @@ Clinical acumen
 
 ### Professionalism
 
-Evaluator grading B: Below expectation
-
-Signature (of evaluating teacher)
+Evaluator grading B: Below expectation M: Meets expectation C: Completed Decision of Faculty R: Repeat Signature (of student) Signature (of evaluating teacher)
 
 9
 
@@ -459,22 +403,6 @@ ORBIT
 ## ALIGNMENT MOVEMENTS UNIOCULAR BINOCULAR EYELIDS. POSITION MOVEMENTS LID MARGIN
 
 ## RIGHT EYE LEFT EYE
-
-Labels in a figure: .MEDIA
-
-Labels in a figure: B: Below expectation M: Meets expectation
-
-Labels in a figure: 2 3 4
-
-Labels in a figure: 1
-
-Labels in a figure: M: Meets expectation
-
-Labels in a figure: C: Completed Decision of Faculty
-
-Labels in a figure: R: Repeat
-
-Labels in a figure: Signature (of student)
 
 [p. 620]
 
@@ -519,3 +447,97 @@ PUPIL
 - NUMBER
 
 - SIZE
+
+## . SHAPE. POSITION
+
+- COLOUR
+
+## . PUPILLARY MARGIN PUPILLARY REACTIONS - DIRECT LIGHT REFLEX - CONSENSUAL LIGHT REFLEX - SWINGING FLASHLIGHT TEST NEAR REFLEX
+
+LENS
+
+## POSITION - APHAKIA - PSEUDOPHAKIA - SUBLUXATION - DISLOCATION
+
+- SHAPE
+
+## TRANSPARENCY
+
+- COLOUR
+
+## DEPOSITS ON THE ANTERIOR SURFACE PURKINJE-SAMSON IMAGES
+
+## LEFT EYE
+
+[p. 621]
+
+## INTRAOCULAR PRESSURE. DIGITAL SCHIOTZ TONOMETER. APPLANATION TONOMETER FUNDUS EXAMINATION
+
+- MEDIA. DISC
+
+## . BLOOD VESSELS. MACULAR AREA. GENERAL BACKGROUND PROVISIONAL DIAGNOSIS: OCULAR DIAGNOSTIC TESTS AND INVESTIGATIONS: FINAL DIAGNOSIS: TREATMENT:
+
+Name of the evaluating teacher:
+
+Diagnosis of the case:
+
+B: Below expectation RING Components 1 2 3 4 History taking skills
+
+General physical examination skill
+
+Ocular examination skill
+
+Communication skills
+
+Clinical acumen
+
+Professionalism B: Below expectation M: Meets expectation Evaluator grading C: Completed R: Repeat
+
+Decision of faculty Signature (of student) Signature (of evaluating teacher)
+
+## TEMPLATE FOR RECORD OF AETCOM ACTIVITIES
+
+Assessment of the communication skills
+
+Name of the evaluating teacher:
+
+Diagnosis of the case:
+
+E: Exceed expectation
+
+M: Meets expectation
+
+7 9
+
+56 8
+
+E: Exceed expectation
+
+Re: Remedial
+
+E: Exceed expectation
+
+B: Below expectation M: Meets expectation Components 1 2 3 4 Greets the patient and introduces himself
+
+Makes the patient seated comfortably
+
+Art of opening the dialogue and effective listening
+
+Capability to counsel for examination and to gather the requisite information
+
+Capability to understand patients prospective (empathy)
+
+and capability to maintain and manage the flow of dialogue
+
+Reassurance to the patients/ attendants and conveying thanks
+
+Evaluator grading B: Below expectation M: Meets expectation Decision of Faculty C: Completed R: Repeat
+
+Signature (of evaluating teacher)
+
+Signature (of student)
+
+5 6 7 8 9
+
+E: Exceed expectation
+
+Re: Remedial

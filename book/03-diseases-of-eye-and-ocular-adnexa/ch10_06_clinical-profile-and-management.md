@@ -4,7 +4,7 @@
 
 Clinical profile of three stages of primary angle- closure disease described below is based on the new ISGEO classification.
 
-next in an orderly sequence.
+The angle closure may not progress from one stage to the next in an orderly sequence.
 
 I. Primary Angle-Closure Suspect
 
@@ -48,9 +48,11 @@ Diagnostic criteria for PAC suspect as per ISGEO classification includes:
 
 ![FIGURE 10.17](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p235_fig10-17.jpg)
 
-**Fig. 10.17 Estimation of anterior chamber depth by oblique illumination: A, Normal; B, Shallow**
+**Fig. 10.17 Estimation of anterior chamber depth by oblique**
 
-Labels in the figure: The angle closure may not progress from one stage to the; A; B.
+Labels in the figure: A; B.
+
+illumination: A, Normal; B, Shallow
 
 - Gonioscopy should reveal irido-trabecular contact in greater than 270° angle and no peripheral anterior synechia (PAS absent).
 
@@ -82,7 +84,7 @@ Periodic follow-up. Patients with PAC suspect in both eyes need to be followed p
 
 **Fig. 10.18 Van Herick method of slit-lamp grading of angle width:**
 
-Labels in the figure: Grade Slit-lamp; Anatomic; IV CT; PACD; A; III; CT; PACD-; B; || CT; PACD; C; I CT; PACD; D; 0 CT; PACD; E; Coloured halos in conjunctivitis, can be eliminated by; irrigating the discharge..
+Labels in the figure: Grade Slit-lamp; Anatomic; IV CT; PACD; A; III; CT; PACD-; B; || CT; PACD; C; I CT; PACD; D; 0 CT; PACD; E.
 
 A, Grade IV; B, Grade III; C, Grade II; and D, Grade I; E, Grade 0. PACD=Peripheral anterior chamber depth; CT = Corneal thickeners get glaucoma; and so does not justify prophylactic Laser peripheral iridotomy (LPI) in all such cases.
 
@@ -104,9 +106,7 @@ Features of primary angle closure (PAC) as per ISGEO classifi cation include:
 
 - Gonioscopy reveal irido-trabecular contact in greater than 270° angle,
 
-- Optic disc: Normal, and
-
-Visual fields: Normal.
+- Optic disc: Normal, and Visual fields: Normal.
 
 Impression: Angle is abnormal either in function (elevated IOP) and/or structure (PAS +ve).
 
@@ -135,6 +135,8 @@ Pain. Typically acute attack is characterised by sudden onset of very severe pai
 - Rapidly progressive impairment of vision, redness, photophobia and lacrimation develop in all cases.
 
 - Coloured halos around light are generally seen during an acute attack. The coloured halos in glaucoma must be differentiated from those found in acute purulent conjunctivitis and early cataractous changes.
+
+Coloured halos in conjunctivitis, can be eliminated by irrigating the discharge.
 
 - Coloured halos of glaucoma and immature cataract may be differentiated by Fincham's test in which a stenopaeic slit is passed across the pupil. During this test glaucomatous halo remains intact, while a halo due to cataract is broken up into segments (Fig. 10.19).
 
@@ -373,6 +375,8 @@ Management of absolute glaucoma
 1. Retrobulbar alcohol injection: It may be given to relieve pain.
 
 First, 1 mL of 2% xylocaine is injected followed after about 5-10 minutes by 1 mL of 80% alcohol. It destroys the ciliary ganglion.
+
+below:
 
 2. Destruction of secretory ciliary epithelium to lower the IOP may be carried out by cyclocryotherapy (See page 247) or cyclodiathermy or cyclophotocoagulation.
 

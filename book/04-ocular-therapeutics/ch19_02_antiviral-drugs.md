@@ -74,8 +74,6 @@ Preparations. It is available as 0.1% eye drops and 0.5% eye ointment.
 
 Indications and doses: Since, the intraocular penetration of topically applied IDU is very poor, it is not of much value in the treatment of chronic stromal herpetic keratitis. It is mainly used in acute epithelial herpetic keratitis. IDU drops are used one hourly during day and two hourly during night and has to be continued till microscopic staining disappears.
 
-Labels in a figure: Its molecule is relatively small and lipid soluble. Therefore,
-
 [p. 441]
 
 **Table 19.2: Commonly used antiviral agents**
@@ -175,11 +173,17 @@ Amphotericin B-deoxycholate, and
 
 3. Routes of administration include:
 
+0.1-0.25% solution
+
 - Topical:
 
 - Subconjunctival:
 
+0.8-1.0 mg
+
 - Intravitreal:
+
+0.005 mg/0.1 mL (5 μg)
 
 - Intravenous, liposomal: 5-10 mg/kg/day
 
@@ -191,11 +195,13 @@ Amphotericin B-deoxycholate, and
 
 3. Routes of administration include:
 
+5% solution
+
 - Topical:
 
 - Intravenous/Oral: 50-150 mg qd divided into four doses. Topical application of 5% pimaricin suspension produces effective concentrations within the corneal stroma but not in intraocular fluid.
 
-adheres well to the surface of the ulcer, making the contact time of the antifungal agent with the eye greater. It is not recommended for injection.
+It is the drug of choice for Fusarium solani keratitis. It adheres well to the surface of the ulcer, making the contact time of the antifungal agent with the eye greater. It is not recommended for injection.
 
 ### II. Imidazole antifungal drugs
 
@@ -227,16 +233,6 @@ Various imidazole derivatives available for use in ocular fungal infections incl
 
 1. Spectrum: Acanthamoeba, Blastomyces, Candida, Coccidioides, Cryptococcus, Epidermophyton, Histoplasma, Paracoccidioides, Sporothrix, Trichophyton.
 
-Labels in a figure: 0.1-0.25% solution
-
-Labels in a figure: 0.8-1.0 mg
-
-Labels in a figure: 0.005 mg/0.1 mL (5 μg)
-
-Labels in a figure: 5% solution
-
-Labels in a figure: It is the drug of choice for Fusarium solani keratitis. It
-
 [p. 443]
 
 2. Indications: Fungal keratitis, Acanthamoeba keratitis, Fungal endophthalmitis.
@@ -259,7 +255,7 @@ cell membrane.
 
 - Spectrum. It is active against Aspergillus, Candida and mucor, especially in patients who are unable to tolerate posaconazole.
 
-is 200 mg every 8 hours for 6 doses given over a period of 48 hours, followed by maintenance dose of 200 mg daily.
+Recommended dose for both oral and IV administration is 200 mg every 8 hours for 6 doses given over a period of 48 hours, followed by maintenance dose of 200 mg daily.
 
 ### III. Pyridine
 

@@ -6,7 +6,7 @@
 
 The word 'cataract' dates from the Middle Ages and has been derived from the Greek word 'katarraktes' which means 'waterfall. This term was coined assuming that an 'abnormal humour' developed and flowed in front of the lens to decrease the vision.
 
-understanding of the lens anatomy and of the fact that normal lens is a transparent structure.
+The present definition of cataract came much later after the understanding of the lens anatomy and of the fact that normal lens is a transparent structure.
 
 As of today, the term cataract refers to development of any opacity in the lens or its capsule. Cataract, thus may occur, either due to formation of opaque lens fibres (congenital and developmental cataracts) or due to degenerative process leading to opacification of the normally formed transparent lens fibres (acquired cataract).
 
@@ -26,37 +26,25 @@ II. Acquired cataract
 
 4. Cataract in systemic diseases
 
-Labels in a figure: Tightly-packed nature of lens cells,
+i. Metabolic cataract Diabetic cataract Galactosemic cataract Hypocalcemic cataract Cataract due to error of copper metabolism Cataract in Lowe's syndrome
 
-Labels in a figure: includes vitamin C, vitamin E
+ii. Cataract associated with skin disease (Syndermatotic cataract)
 
-Labels in a figure: The present definition of cataract came much later after the
-
-Labels in a figure: i. Metabolic cataract
-
-Labels in a figure: Diabetic cataract
-
-Labels in a figure: Galactosemic cataract
-
-Labels in a figure: Hypocalcemic cataract
-
-Labels in a figure: Cataract due to error of copper metabolism
-
-Labels in a figure: Cataract in Lowe's syndrome
-
-Labels in a figure: ii. Cataract associated with skin disease (Syndermatotic
-
-Labels in a figure: cataract)
-
-Labels in a figure: iii. Cataract in myotonic dystrophy
+iii. Cataract in myotonic dystrophy
 
 [p. 179]
 
 ![FIGURE 9.5](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p179_fig9-5.jpg)
 
-**Fig. 9.5 Morphological shapes of cataract iv. Cataract in neurofibromatosis type 2 v. Cataract associated with osseous diseases vi. Cataract in Down's syndrome vii.Cataract in Treacher Collins syndrome**
+**Fig. 9.5 Morphological shapes of cataract**
 
-Labels in the figure: Posterior polar; Lamellar; Nuclear; Reduplicate; Pyramidal-; Subcapsular; Anterior cortical; Coronary; (peripheral cortical); Posterior subcapsular-; i. Corticosteroid-induced cataract; ii. Miotics-induced cataract; iii. Copper (in chalcosis) and iron (in siderosis) induced; cataract; i. Anterior capsular cataract, may rarely occur along with; anterior subcapsular cataract, especially in anterior; polar cataract.; ii. Posterior capsular cataract, may sometimes occur; along with posterior subcapsular cataract, especially in; posterior polar cataract.; i. Anterior subcapsular cataract; ii. Posterior subcapsular cataract; i. Anterior polar cataract; ii. Posterior polar cataract.
+Labels in the figure: Posterior polar; Lamellar; Nuclear; Reduplicate; Pyramidal-; Subcapsular; Anterior cortical; Coronary; (peripheral cortical); Posterior subcapsular-.
+
+iv. Cataract in neurofibromatosis type 2
+
+v. Cataract associated with osseous diseases
+
+vi. Cataract in Down's syndrome vii.Cataract in Treacher Collins syndrome
 
 5. Electric cataract
 
@@ -64,17 +52,35 @@ Labels in the figure: Posterior polar; Lamellar; Nuclear; Reduplicate; Pyramidal
 
 7. Toxic cataract, e.g.
 
+i. Corticosteroid-induced cataract
+
+ii. Miotics-induced cataract
+
+iii. Copper (in chalcosis) and iron (in siderosis) induced cataract
+
 B. Morphological classification (Fig. 9.5)
 
 1. Capsular cataract. It involves the capsule and never occurs alone:
 
+i. Anterior capsular cataract, may rarely occur along with anterior subcapsular cataract, especially in anterior polar cataract.
+
+ii. Posterior capsular cataract, may sometimes occur along with posterior subcapsular cataract, especially in posterior polar cataract.
+
 2. Subcapsular cataract. It involves the superficial most part of the cortex (just below the capsule) and includes:
+
+i. Anterior subcapsular cataract
+
+ii. Posterior subcapsular cataract
 
 3. Cortical cataract. It involves the major part of the cortex.
 
 4. Nuclear cataract. It involves the nucleus of the crystalline lens.
 
 5. Polar cataract. It involves the capsule and superficial part of the cortex in the polar region only and may be:
+
+i. Anterior polar cataract
+
+ii. Posterior polar cataract
 
 ## CONGENITAL AND DEVELOPMENTAL CATARACTS
 
@@ -128,9 +134,7 @@ IV. Foetal or infantile factors include:
 
 4. Cataracts associated with other congenital anomalies, e.g. as seen in Down's syndrome, Lowe's syndrome, myotonia dystrophica and congenital icthyosis.
 
-5. Ocular diseases associated with developmental cataract include persistent hyperplastic primary vitreous (PHPV),
-
-[p. 180]
+5. Ocular diseases associated with developmental cataract include persistent hyperplastic primary vitreous (PHPV), [p. 180] aniridia anterior chamber cleavage syndrome retinopathy of prematurity, lenticonus posterior and microphthalmos.
 
 6. Malnutrition in early infancy may also cause developmental cataract.
 
@@ -140,11 +144,39 @@ Congenital and developmental cataracts have been variously classified. A simple 
 
 A. Congenital capsular cataracts
 
+1. Anterior capsular cataract
+
+2. Posterior capsular cataract
+
 B. Congenital polar cataracts
 
-C. Congenital nuclear cataracts
+1. Anterior polar cataract
+
+2. Posterior polar cataract
+
+### C. Congenital nuclear cataracts
+
+I. Cataracts involving embryonic nucleus
+
+1. Cataracta pulverulenta
+
+II. Cataracts involving foetal nucleus
+
+1. Lamellar cataract
+
+2. Sutural and axial cataracts Floriform cataract Coralliform cataract Spear-shaped cataract Anterior axial embryonic cataract Dendritic suture cataract
+
+III. Cataract involving whole (embryonic, fetal and infantile) nucleus
+
+1. Total congenital cataract
+
+2. Congenital membranous cataract
 
 D. Cataracts involving adult nucleus and cortex
+
+1. Coronary cataract
+
+2. Blue dot cataract
 
 A. Congenital capsular cataracts
 
@@ -200,13 +232,13 @@ II. Cataracts involving foetal nucleus
 
 1. Lamellar (zonular) cataract
 
-Lamellar or Zonular cataract refer to the developmental cataract in which the opacity occupies a discrete zone (foetal nucleus) in the lens. It is the most common type of congenital cataract presenting with visual impairment. It accounts for about 50% of the cases.
+Lamellar or Zonular cataract refer to the developmental cataract in which the opacity occupies a discrete zone (foetal nucleus) in the lens. It is the most common type of congenital cataract presenting with visual impairment. It accounts for
 
 ![FIGURE 9.6](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p180_fig9-6.jpg)
 
 **Fig. 9.6 Posterior polar cataract**
 
-Labels in the figure: aniridia anterior chamber cleavage syndrome retinopathy; of prematurity, lenticonus posterior and microphthalmos.; 1. Anterior capsular cataract; 2. Posterior capsular cataract; 1. Anterior polar cataract; 2. Posterior polar cataract; I. Cataracts involving embryonic nucleus; 1. Cataracta pulverulenta; II. Cataracts involving foetal nucleus; 1. Lamellar cataract; 2. Sutural and axial cataracts; Floriform cataract; Coralliform cataract; Spear-shaped cataract; Anterior axial embryonic cataract; Dendritic suture cataract; III. Cataract involving whole (embryonic, fetal and; infantile) nucleus; 1. Total congenital cataract; 2. Congenital membranous cataract; 1. Coronary cataract; 2. Blue dot cataract.
+Labels in the figure: about 50% of the cases..
 
 [p. 181]
 

@@ -4,18 +4,6 @@
 
 Surgery to correct refractive errors has become very popular. It should be performed after the refractive error has stabilized;
 
-Labels in a figure: • Daily disposables
-
-Labels in a figure: Bi-weekly disposables
-
-Labels in a figure: •
-
-Labels in a figure: Monthly disposables
-
-Labels in a figure: Quarterly disposables
-
-Labels in a figure: .
-
 [p. 53]
 
 preferably after 20-21 years of age. Various surgical techniques in vogue are described below:
@@ -30,7 +18,7 @@ Radial keratotomy, is an obsolete procedure, not done nowadays due to its unacce
 
 Radial keratotomy (RK) refers to making deep (90% of corneal thickness) radial incisions in the peripheral part of cornea leaving the central 4 mm optical zone (Fig. 4.20). These incisions on healing; flatten the central cornea thereby reducing its refractive power. This procedure correct to 2 to 6 D of myopia.
 
-safe techniques (LASIK and PRK) RK is not recommended presently.
+However, because of its disadvantages and advent of safe techniques (LASIK and PRK) RK is not recommended presently.
 
 - Disadvantages of RK: (i) Cornea is weakened, so chances of globe rupture following trauma are more after RK than after PRK. This point is particularly important for patients who are at high risk of blunt trauma, e.g. sports persons, athletes and military personnel. (ii) Rarely, uneven healing may lead to irregular astigmatism. (iii) Patients may feel glare at night.
 
@@ -48,23 +36,25 @@ In this technique first a flap of 130-160 micron thickness of anterior corneal t
 
 **Fig. 4.20 Radial keratotomy: A, Configuration of radial incisions; B, Depth of incision**
 
-Labels in the figure: Incision; A; B; After ablation, ensure a minimum residual bed thickness.
+Labels in the figure: Incision; A; B.
 
 ![FIGURE 4.21](../../images/02-optics-and-refraction/ch04_p053_fig4-21.jpg)
 
-**Fig. 4.21 Photorefractive keratectomy (PRK) in: A, Myopia; B, Hypermetropia; and C, Astigmatism**
+**Fig. 4.21 Photorefractive keratectomy (PRK) in: A, Myopia;**
 
 Labels in the figure: A C; B.
+
+B, Hypermetropia; and C, Astigmatism
 
 110
 
 **Fig. 4.22 Procedure of laser in-situ keratomileusis (LASIK)**
 
-Labels in the figure: However, because of its disadvantages and advent of; Cornea is; Tissue flap Laser sculpts; flattened; surface.
+Labels in the figure: Cornea is; Tissue flap Laser sculpts; flattened; surface.
 
 is ablated directly with an excimer laser beam, ultimately flattening the cornea (Fig. 4.22). Currently, this procedure is being considered the refractive surgery of choice for myopia of up to -6 D.
 
-of 250μ to maintain the corneal biomechanical stability and prevent iatrogenic ectasia.
+After ablation, ensure a minimum residual bed thickness of 250μ to maintain the corneal biomechanical stability and prevent iatrogenic ectasia.
 
 Patient selection criteria are:
 
@@ -102,13 +92,13 @@ Refractive lenticule extraction (ReLEx), also called as 'All- Femtolaser-Vision-
 
 4. Intracorneal ring (ICR) implantation
 
-Intracorneal ring (ICR) implantation into the peripheral cornea at approximately 2/3 stromal depth is being considered. It results in a vaulting effect that flattens the central cornea, decreasing myopia. The ICR procedure has the advantage of being reversible.
+Intracorneal ring (ICR) implantation into the peripheral cornea at approximately 2/3 stromal depth is being considered. It results in a vaulting effect that flattens the central cornea, decreasing myopia. The ICR procedure has the advantage of
 
-LO
+![FIGURE 4.23](../../images/02-optics-and-refraction/ch04_p054_fig4-23.jpg)
 
 **Fig. 4.23 Surgical technique of small incision lenticule extraction**
 
-Labels in the figure: -Anterior; - Lenticule; side-cut; removal; B; A.
+Labels in the figure: being reversible.; -Anterior; - Lenticule; side-cut; removal; LO; B; A.
 
 (SMILE): A, Creation of lenticule and anterior side-cut; B, Removal of lenticule
 
@@ -158,7 +148,7 @@ Refractive surgical techniques employed for myopia can be adapted to correct ast
 
 2. Limbal relaxing incisions (LRIs) are useful for correcting astigmatism of up to 2D. These are especially used during cataract surgery and should preferably be made with the help of a diamond knife.
 
-3. Corneal relaxing incisions (CRIS), similar to LRIS, can correct astigmatism up to 2D and are made with diamond knife. Now-a-days CRIS are also made with femtosecond laser during
+3. Corneal relaxing incisions (CRIS), similar to LRIS, can correct astigmatism up to 2D and are made with diamond knife. Now-a-days CRIS are also made with femtosecond laser during FLACS).
 
 4. Photo-astigmatic refractive keratotomy (PARK) is performed using excimer laser.
 
@@ -182,13 +172,15 @@ I. Cornea based procedures
 
 5. Presbyond laser blended vision is a micro-monovision LASIK with added laser treatment to create a positive spherical aberration in the centre of eye.
 
+Review Questions
+
 Short Answer Questions
 
 ![FIGURE 4.24](../../images/02-optics-and-refraction/ch04_p055_fig4-24.jpg)
 
 **Fig. 4.24 Astigmatic keratotomy: A, Showing flat and deep meridians**
 
-Labels in the figure: FLACS).; Review Questions; 0.00; A B; C; 1. Define emmetropia and describe normal age-related changes in refractive status of eye.; 2. Describe etiology, clinical features and treatment of hypermetropia.; 3. Describe optics, etiology, clinical features and treatment of aphakia.; 4. Describe etiology, clinical features and treatment of myopia.; 5. Describe type of regular astigmatism with the help of sturm's conoid.; 6. Write short note on accommodation.; 7. Describe etiology, clinical features, prophylaxis and management of digital eye syndrome.; 8. Describe briefly about surgical treatment of myopia..
+Labels in the figure: 0.00; A B; C.
 
 of cornea; B, Paired transverse incisions to flatten the steep meridian; C, Showing correction of astigmatism after astigmatic keratotomy
 
@@ -209,3 +201,19 @@ Following scleral expansion procedures are being tried, but results are controve
 2. Scleral spacing procedures and scleral ablation with erbium: YAG laser are other sclera-based procedures still under trial.
 
 3. Scleral expansion with insertion of intrascleral segments of collagen or silicone expansion plugs may help by improving accommodation.
+
+1. Define emmetropia and describe normal age-related changes in refractive status of eye.
+
+2. Describe etiology, clinical features and treatment of hypermetropia.
+
+3. Describe optics, etiology, clinical features and treatment of aphakia.
+
+4. Describe etiology, clinical features and treatment of myopia.
+
+5. Describe type of regular astigmatism with the help of sturm's conoid.
+
+6. Write short note on accommodation.
+
+7. Describe etiology, clinical features, prophylaxis and management of digital eye syndrome.
+
+8. Describe briefly about surgical treatment of myopia.

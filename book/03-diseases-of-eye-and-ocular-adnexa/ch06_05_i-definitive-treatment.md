@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 5 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 5 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## I. DEFINITIVE TREATMENT
 
@@ -12,7 +12,7 @@
 
 2. Mechanical debridement of the involved area along with a rim of surrounding healthy epithelium with the help of sterile cotton applicator under magnification helps by removing the virus-laden cells.
 
-of choice. Now it is reserved for resistant cases, cases with noncompliance and those allergic to antiviral drugs.
+Before the advent of antiviral drugs, it was the treatment of choice. Now it is reserved for resistant cases, cases with noncompliance and those allergic to antiviral drugs.
 
 3. Systemic antiviral drugs for a period of 10 to 21 days are increasingly being considered for recurrent and even acute cases in following doses:
 
@@ -99,8 +99,6 @@ Diffuse endothelitis manifests as diffuse stromal oedema with scattered KPs. It 
 IV. Trophic ulceration (metaherpetic keratitis)
 
 Epithelial sterile trophic ulceration, previously known as metaherpetic keratitis is not an active viral disease, but is a mechanical healing problem due to persistent defects in the basement membrane of corneal epithelium (similar to recurrent traumatic erosions) which occurs at the site of a previous herpetic ulcer.
-
-Labels in a figure: Before the advent of antiviral drugs, it was the treatment
 
 [p. 108]
 
@@ -194,7 +192,7 @@ affected areas becomes red and oedematous, mimicking erysipelas (cellulitis).
 
 - Crusting ulcers are then formed due to bursting of the pustules and vesicles, which dry up after 2-3 weeks.
 
-- Depigmented pitted scars and areas of residual skin destruc- tion are left after healing and shedding of the crusts.
+- Depigmented pitted scars and areas of residual skin destruc- S tion are left after healing and shedding of the crusts.
 
 Zoster sine herpetic lesions refer to the shingles without the skin rashes and is known to occur in some cases. It may be more common than previously realized.
 
@@ -202,15 +200,17 @@ Zoster sine herpetic lesions refer to the shingles without the skin rashes and i
 
 Ocular lesions usually appear at the subsidence of skin eruptions and may present as a combination of two or more of the following lesions:
 
-1. Conjunctivitis is one of the most common lesion of herpes zoster. It may occur as:
+1. Conjunctivitis is one of the most common lesion of herpes e zoster. It may occur as:
 
-- Mucopurulent conjunctivitis with petechial haemorrhages or
+- Mucopurulent conjunctivitis with petechial haemorrhages a or e
 
 - Acute follicular conjunctivitis with regional lymphadenopathy.
 
-- Severe necrotizing membranous inflammation may also be seen, sometimes.
+- Severe necrotizing membranous inflammation may also be t seen, sometimes.
 
-2. Zoster keratitis occurs in 40% of all patients and sometimes may precede the neuralgia or skin lesions. It may occur in several forms (Fig. 6.11):
+e
+
+2. Zoster keratitis occurs in 40% of all patients and sometimes may precede the neuralgia or skin lesions. It may occur in e several forms (Fig. 6.11):
 
 - Epithelial keratitis. To begin with there occurs fine or coarse punctate epithelial keratitis (Figs 6.11A and B). It is followed by microdendritic epithelial ulcers (Figs 6.11C and D) 5 which unlike dendritic ulcers of herpes simplex are usually peripheral and stellate rather than exactly dendritic in shape. In contrast to Herpes simplex dendrites, they have tapered ends which lack bulbs. So, also labelled as pseudodendritic keratitis.
 
@@ -232,7 +232,7 @@ Nummular keratitis (Figs 6.11E and F) characterised by anterior stromal infiltra
 
 **Fig. 6.11 Types of zoster keratitis. Diagrammatic depictions and**
 
-Labels in the figure: S; e; a; e; t; e; e; A; D; C; F; E; G; H; about 1% of cases. •Optic neuritis occurs in.
+Labels in the figure: A; D; C; F; E; G; H.
 
 clinical photographs of: A and B, Punctate epithelial keratitis; C and D, Microdendritic epithelial ulcer; E and F, Nummular keratitis; G and H, Disciform keratitis
 
@@ -244,13 +244,17 @@ Herpes zoster ophthalmicus may also be associated with other neurological compli
 
 - Motor nerve palsies especially involving the third (most common), fourth, sixth or seventh nerve.
 
+about 1% of cases. •Optic neuritis occurs in
+
 - Encephalitis occurs rarely with severe infection.
 
 ### II. Chronic stage lesions
 
 Chronic stage lesions are basically sequelae of acute stage, which may persist for up to 10 years.
 
-1. Post-herpetic neuralgia refers to persistence of pain (for more than 1 month) even after subsidence of eruptive phase of [p. 110] zoster. It occurs in about 10% cases. Pain is mild to moderate in intensity, worsens at night and is aggravated by touch and heat. But sometimes, it may persist for years with little diminution of intensity. There occurs some anaesthesia of the affected skin which when associated with continued postherpetic neuralgia is called anaesthesia
+1. Post-herpetic neuralgia refers to persistence of pain (for more than 1 month) even after subsidence of eruptive phase of [p. 110] zoster. It occurs in about 10% cases. Pain is mild to moderate in intensity, worsens at night and is aggravated by touch and heat. But sometimes, it may persist for years with little diminution of intensity. There occurs some anaesthesia of the affected skin which when associated with continued dolorosa.
+
+postherpetic neuralgia is called anaesthesia
 
 2. Lid lesions, which occur as sequelae of scarring include ptosis, trichiasis, entropion and notching.
 

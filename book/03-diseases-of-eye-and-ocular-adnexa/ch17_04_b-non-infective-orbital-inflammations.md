@@ -4,11 +4,7 @@
 
 ## IDIOPATHIC ORBITAL INFLAMMATORY DISEASE (PSEUDOTUMOUR)
 
-of the orbit which clinically presented as tumours but histopathologically proved to be chronic inflammations. However, recently, the use of this term has been restricted for an idiopathic localized inflammatory disease consisting principally of a lymphocytic infiltration associated with a polymorphonuclear cellular response and a fibrovascular tissue reaction that has a variable but self-limiting course.
-
-Labels in a figure: 3. Anticoagulants' role is controversial.
-
-Labels in a figure: The term 'pseudotumour' was coined for those conditions
+The term 'pseudotumour' was coined for those conditions of the orbit which clinically presented as tumours but histopathologically proved to be chronic inflammations. However, recently, the use of this term has been restricted for an idiopathic localized inflammatory disease consisting principally of a lymphocytic infiltration associated with a polymorphonuclear cellular response and a fibrovascular tissue reaction that has a variable but self-limiting course.
 
 **Table 17.1: Differential diagnosis of acute inflammatory proptosis**
 
@@ -174,6 +170,8 @@ Clinical features (Fig. 17.11)
 
 - Fullness of eyelids due to puffy oedematous swelling (Enroth's sign);
 
+.
+
 - Infrequent blinking (Stellwag's sign).
 
 - Increased pigmentation of the lids (Jellinek's sign).
@@ -185,8 +183,6 @@ Clinical features (Fig. 17.11)
 ![FIGURE 17.11](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p409_fig17-11.jpg)
 
 **Fig. 17.11 A patient with Graves' ophthalmopathy having bilateral exophthalmos and lid retraction**
-
-Labels in the figure: .; lid retraction, with or without lid lag and mild; proptosis)..
 
 3. Pupillary signs. These are of less importance and may be evident as inequality of dilatation of pupils.
 
@@ -202,19 +198,19 @@ Labels in the figure: .; lid retraction, with or without lid lag and mild; propt
 
 I. American Thyroid Association (ATA) has classified Graves' ophthalmopathy, irrespective of the hormonal status into following classes, characterised by the acronym 'NOSPECS! Class 0: N: No signs and symptoms.
 
-Class 1:0: Only signs, no symptoms (signs are limited to
+Class 1:0: Only signs, no symptoms (signs are limited to lid retraction, with or without lid lag and mild proptosis).
 
 [p. 410]
 
-Class 2: S: Soft tissue involvement with signs (as described
+Class 2: S: Soft tissue involvement with signs (as described in Class 1) and symptoms including lacrimation, photophobia, lid or conjunctival swelling.
 
 Class 3: P: Proptosis is well established.
 
-Class 4 E: Extraocular muscle involvement (limitation of
+Class 4 E: Extraocular muscle involvement (limitation of movement and diplopia).
 
 Class 5: C: Corneal involvement (exposure keratitis).
 
-Class 6: S: Sight loss due to optic nerve involvement with
+Class 6: S: Sight loss due to optic nerve involvement with disc pallor or papilloedema and visual field defects.
 
 II. EUGOGO Classification of the Severity of the Ophthalmopathy. The management of patients with TAO depends on the degree of severity of the ophthalmopathy, which is established according to the impact of the disease on the patient's quality of life and the risk of vision loss. The disease is classified as mild, moderate, severe, or sight-threatening as follows:
 
@@ -266,6 +262,8 @@ For initial CAS, score items 1-7 considered are: 1. Spontaneous orbital pain, 2.
 
 IV. VISA Classification is an other system based on clinical activity score and thus allows to assess the severity and activity of the disease. VISA stands for four severity parameters each of which is given a grading score with a maximum score of 20 for all the parameters, as below:
 
+: 01
+
 - Inflammation (congestion): 10
 
 - Strabismus (diplopia): 06
@@ -284,7 +282,7 @@ Thyroid eye disease (TED) is a self-limiting disease that lasts from 1-5 years (
 
 Clinical diagnosis is not difficult in advanced cases of Graves' ophthalmopathy with bilateral proptosis.
 
-be differentiated from other causes of unilateral proptosis of adulthood onset (See page 399).
+However, early cases having unilateral proptosis need to be differentiated from other causes of unilateral proptosis of adulthood onset (See page 399).
 
 Investigations
 
@@ -304,20 +302,6 @@ Management of thyroid eye disease (TED), described below, it is in addition to a
 
 - Periodic clinical work up,
 
-Labels in a figure: in Class 1) and symptoms including lacrimation,
-
-Labels in a figure: photophobia, lid or conjunctival swelling.
-
-Labels in a figure: movement and diplopia).
-
-Labels in a figure: disc pallor or papilloedema and visual field
-
-Labels in a figure: defects.
-
-Labels in a figure: : 01
-
-Labels in a figure: However, early cases having unilateral proptosis need to
-
 [p. 411]
 
 - Non-surgical measures, and
@@ -330,13 +314,31 @@ It is essential to document the clinical course of the disease periodically to d
 
 Clinical activity score has been described to measure the activity of disease at a given time. Total score is noted by giving a score of 1 for each of the following 10 features:
 
+1. Retrobulbar pain,
+
 Pain:
+
+2. Pain on ocular movement,
 
 Redness:
 
+3. Redness of lids,
+
+4. Redness (congestion) of conjunctiva,
+
 Swelling:
 
-Loss of
+5. Swelling of lids,
+
+6. Swelling (chemosis) of conjunctiva,
+
+7. Swelling of caruncle, 8.
+
+Proptosis (≥2 mm increase in proptosis over 1-3 months,
+
+Loss of function: 9. Decrease in eye movement by ± 5° over 1-3 months,
+
+10. Decreased vision by ≥1 Snellen line over 1-3 months.
 
 Ocular motility work up. In addition to eye movements, the ocular motility workup should also include:
 
@@ -348,23 +350,23 @@ Field of uniocular fixation, and
 
 B. Non-surgical management
 
-1. Smoking cessation should be insisted with the patients as
+1. Smoking cessation should be insisted with the patients as it may markedly influence the course of disease.
 
-2. Head elevation at night and cold compresses in the morning
+2. Head elevation at night and cold compresses in the morning help in reducing periorbital oedema.
 
-3. Lubricating artificial tear drops instilled frequently in the
+3. Lubricating artificial tear drops instilled frequently in the day time and ointment at bed time are useful for relief of foreign body sensation and other symptoms of dry ocular surface.
 
 4. Eyelid taping at night prevents complication of exposure.
 
-5. Guanethidine 5% eye drops may decrease the lid retraction
+5. Guanethidine 5% eye drops may decrease the lid retraction caused by overaction of Muller's muscle.
 
-6. Prisms may be prescribed to alleviate annoying diplopia
+6. Prisms may be prescribed to alleviate annoying diplopia till the quiescent phase is reached.
 
-7. Systemic steroids may be indicated in acutely inflamed orbit
+7. Systemic steroids may be indicated in acutely inflamed orbit with rapidly progressive chemosis and proptosis with or without optic neuropathy.
 
-8. Radiotherapy. 2000 rads given over 10 days period may help
+8. Radiotherapy. 2000 rads given over 10 days period may help in reducing orbital oedema in patients where steroids are contraindicated. However, radiotherapy may transiently worsen the disease
 
-9. Combined therapy with low dose steroids, azathioprine and
+9. Combined therapy with low dose steroids, azathioprine and irradiation is reported to be more effective than steroids or radiotherapy alone.
 
 ### C. Surgical management
 
@@ -372,19 +374,29 @@ During active phase, orbital decompression may be required for an acutely progre
 
 During quiescent burn-out phase, the surgical management is required to improve function and cosmesis.
 
-(if required to restore normal globe position) followed by followed by eyelid surgery is recommended. Alteration of this
+A stepwise surgical approach, starting with orbital decompression
 
-1. Orbital decompression may be carried out by an external or
+(if required to restore normal globe position) followed by extraocular muscle surgery (for diplopia if still persisting)
+
+followed by eyelid surgery is recommended. Alteration of this results.
+
+sequence may lead to unpredictable
+
+1. Orbital decompression may be carried out by an external or endoscopic approach and may involve 2, 3 or 4 walls:
 
 - Two-wall decompression, in which part of the orbital floor and medial wall are removed, allows 3-6 mm of replacement of the globe.
 
 - Three-wall decompression involves removal of parts of the floor, medial wall and lateral wall, and allows about 6-10 mm of retroplacement of the globe.
 
-roof and large portion of sphenoid at the apex, in addition to three-wall removal as above. This allows 10-16 mm of retroplacement of the globe and is indicated very rarely in patients with severe proptosis.
+- Four-wall decompression involves removal of lateral half of roof and large portion of sphenoid at the apex, in addition to three-wall removal as above. This allows 10-16 mm of retroplacement of the globe and is indicated very rarely in patients with severe proptosis.
 
-for mild lid retraction.
+2. Extraocular muscle surgery should always be carried out after the orbital decompression, since the latter may alter extraocular motility. Extraocular muscle surgery in the form of recession is required to achieve binocular single vision in the primary gaze and reading position. Inferior rectus recession is the most commonly performed surgery.
 
-to severe upper eyelid retraction.
+3. Eyelid surgery, when required, should be undertaken last, as the extraocular muscle surgery may affect eyelid retraction. As temporary measures, before the definitive surgical correction, the botulinum toxin injection aimed at Muller's muscle and LPS muscle may be used, if so desired by the patient. Eyelid surgery for definitive correction may include:
+
+- Mullerectomy, i.e. disinsertion of Muller's muscle is required for mild lid retraction.
+
+- Levator recession/disinsertion may be required for moderate to severe upper eyelid retraction.
 
 - Scleral grafts with LPS recession may be required in very severe cases.
 

@@ -4,13 +4,17 @@
 
 [p. 494]
 
-24
+Clinical Methods and Skill 24
+
+Exercises in Ophthalmology
 
 ## CHAPTER
 
 ## CHAPTER OUTLINE
 
 ## INTRODUCTION
+
+Clinical methods Clinical skill exercises
 
 ## HISTORY AND EXAMINATION
 
@@ -44,15 +48,21 @@ TESTS
 
 Subject Competencies: The student should be able to
 
-- Electroretinography and electro-oculography
+Fundus fluorescein angiography
+
+- Electroretinography and electro-oculography Visually evoked response (VER)
+
+Ocular ultrasonography
 
 - Optical coherence tomography
 
 ## SPECIAL EVALUATION SCHEMES*
 
+Evaluation of a case of glaucoma
+
 - Examination of a case of squint
 
-- Evaluation of a case of epiphora
+- Evaluation of a case of epiphora Evaluation of a case of dry eye
 
 - Evaluation of a case of proptosis
 
@@ -68,17 +78,19 @@ Laboratory investigations*
 
 ## RELATED QUESTIONS
 
-* Discussed in the related chapters
+* Discussed in the related chapters IC
 
-OP1.3
+De
 
-OP3.1
+: Demonstrate the steps in performing the visual acuity assessment for distance vision, near vision, colour vision, the pin-hole test and OP1.3 the menace and blink reflexes.
 
-OP3.2
+Re
 
-OP6.4
+: Elicit document and present an appropriate history in a patient presenting with a "red eye" including congestion, discharge, pain. OP3.1: Demonstrate document and present the correct method of examination of a "red eye" including vision assessment, corneal lustre, pupil OP3.2 abnormality, ciliary tenderness.
 
-OP8.3
+OP6.4: Describe and distinguish hyphema and hypopyon.
+
+: Demonstrate the correct technique of a fundus examination and describe and distinguish the funduscopic features in a normal OP8.3 condition and in conditions causing an abnormal retinal examination.
 
 PY10.20 Demonstrate testing of visual acuity, colour and field of vision involunteer/simulated environment.
 
@@ -106,46 +118,6 @@ Clinical skill exercises are highlighted wherever these appear ⚫ Chief present
 
 - History of present illness
 
-Labels in a figure: Clinical Methods and Skill
-
-Labels in a figure: Exercises in Ophthalmology
-
-Labels in a figure: Clinical methods
-
-Labels in a figure: Clinical skill exercises
-
-Labels in a figure: Fundus fluorescein angiography
-
-Labels in a figure: Visually evoked response (VER)
-
-Labels in a figure: Ocular ultrasonography
-
-Labels in a figure: Evaluation of a case of glaucoma
-
-Labels in a figure: Evaluation of a case of dry eye
-
-Labels in a figure: IC
-
-Labels in a figure: De
-
-Labels in a figure: : Demonstrate the steps in performing the visual acuity assessment for distance vision, near vision, colour vision, the pin-hole test and
-
-Labels in a figure: the menace and blink reflexes.
-
-Labels in a figure: Re
-
-Labels in a figure: : Elicit document and present an appropriate history in a patient presenting with a "red eye" including congestion, discharge, pain.
-
-Labels in a figure: : Demonstrate document and present the correct method of examination of a "red eye" including vision assessment, corneal lustre, pupil
-
-Labels in a figure: abnormality, ciliary tenderness.
-
-Labels in a figure: : Describe and distinguish hyphema and hypopyon.
-
-Labels in a figure: : Demonstrate the correct technique of a fundus examination and describe and distinguish the funduscopic features in a normal
-
-Labels in a figure: condition and in conditions causing an abnormal retinal examination.
-
 [p. 495]
 
 - History of past illness
@@ -168,9 +140,11 @@ Occupation. An information about patient's occupation is helpful since ophthalmi
 
 - Heat cataract is known in glass factory workers.
 
-- Photo-ophthalmitis is known in welders not taking adequate protective measures.
+- Photo-ophthalmitis is known in welders not taking adequate error.
 
-is useful in providing ocular health education and patient's visual rehabilitation.
+protective measures.
+
+In addition, information about the patient's occupation is useful in providing ocular health education and patient's visual rehabilitation.
 
 Religion. Recording the religion of the patient may be helpful in ascertaining the diseases which are more common in a particular community. It also helps in knowing the aptitude and practices prevalent in different communities for various common eye problems.
 
@@ -218,25 +192,63 @@ Mode of onset with duration
 
 ## HISTORY OF PAST ILLNESS
 
-important in recurrent conditions such as herpes simplex keratitis, uveitis and recurrent corneal erosions.
+A probe into history of past illness should be made to know:
 
-bilateral conditions such as uveitis, senile cataract and retinal detachment.
+- History of similar ocular complaint in the past. It is especially important in recurrent conditions such as herpes simplex keratitis, uveitis and recurrent corneal erosions.
 
-of lesions such as delayed rosette cataract and retinal detachment.
+- History of similar complaints in other eye is important in bilateral conditions such as uveitis, senile cataract and retinal detachment.
 
-in the past.
+- History of trauma to eye in the past may explain occurrence of lesions such as delayed rosette cataract and retinal detachment.
 
-syphilis, leprosy may sometimes explain the occurrence of present ocular disease.
+It is important to know about history of any ocular surgery in the past.
+
+- History of any systemic disease in the past such as tuberculosis, syphilis, leprosy may sometimes explain the occurrence of present ocular disease.
+
+- History of drug intake and allergies is also important.
 
 ## FAMILY HISTORY
+
+Efforts should be made to establish familial predisposition of inheritable ocular disorders like congenital cataract, ptosis, squint, corneal dystrophies, glaucoma and refractive
 
 ## COMMON OCULAR SYMPTOMS AND THEIR
 
 CAUSES
 
+1. Defective vision. It is the commonest ocular symptom. Enquiry should reveal its onset (sudden or gradual), duration, whether it is painless or painful, whether it is more during the day, night or constant, and so on. Important causes of defective vision can be grouped as under:
+
+Sudden painless loss of vision
+
+- Central retinal artery occlusion
+
+- Massive vitreous haemorrhage
+
+- Retinal detachment involving macular area
+
+- Ischaemic central retinal vein occlusion.
+
+Sudden painless onset of defective vision
+
+- Central serous chorioretinopathy
+
+- Optic neuritis
+
+- Methyl alcohol amblyopia
+
+- Nonischaemic central retinal vein occlusion. Sudden painful loss of vision
+
+- Acute congestive glaucomas (primary or secondary)
+
 Acute iridocyclitis
 
+- Chemical injuries to the eyeball
+
+- Mechanical injuries to the eyeball.
+
+Gradual painless defective vision
+
 - Progressive pterygium involving pupillary area
+
+- Corneal degenerations
 
 Corneal dystrophies
 
@@ -253,72 +265,6 @@ Corneal dystrophies
 - Diabetic retinopathy
 
 - Refractive errors.
-
-Labels in a figure: error.
-
-Labels in a figure: In addition, information about the patient's occupation
-
-Labels in a figure: A probe into history of past illness should be made to know:
-
-Labels in a figure: ⚫History of similar ocular complaint in the past. It is especially
-
-Labels in a figure: • History of similar complaints in other eye is important in
-
-Labels in a figure: •History of trauma to eye in the past may explain occurrence
-
-Labels in a figure: It is important to know about history of any ocular surgery
-
-Labels in a figure: •History of any systemic disease in the past such as tuberculosis,
-
-Labels in a figure: •History of drug intake and allergies is also important.
-
-Labels in a figure: Efforts should be made to establish familial predisposition
-
-Labels in a figure: of inheritable ocular disorders like congenital cataract,
-
-Labels in a figure: ptosis, squint, corneal dystrophies, glaucoma and refractive
-
-Labels in a figure: 1. Defective vision. It is the commonest ocular symptom.
-
-Labels in a figure: Enquiry should reveal its onset (sudden or gradual), duration,
-
-Labels in a figure: whether it is painless or painful, whether it is more during
-
-Labels in a figure: the day, night or constant, and so on. Important causes of
-
-Labels in a figure: defective vision can be grouped as under:
-
-Labels in a figure: Sudden painless loss of vision
-
-Labels in a figure: • Central retinal artery occlusion
-
-Labels in a figure: .Massive vitreous haemorrhage
-
-Labels in a figure: • Retinal detachment involving macular area
-
-Labels in a figure: .Ischaemic central retinal vein occlusion.
-
-Labels in a figure: Sudden painless onset of defective vision
-
-Labels in a figure: ⚫ Central serous chorioretinopathy
-
-Labels in a figure: • Optic neuritis
-
-Labels in a figure: •Methyl alcohol amblyopia
-
-Labels in a figure: .Nonischaemic central retinal vein occlusion.
-
-Labels in a figure: Sudden painful loss of vision
-
-Labels in a figure: • Acute congestive glaucomas (primary or secondary)
-
-Labels in a figure: • Chemical injuries to the eyeball
-
-Labels in a figure: • Mechanical injuries to the eyeball.
-
-Labels in a figure: Gradual painless defective vision
-
-Labels in a figure: • Corneal degenerations
 
 [p. 496]
 
@@ -362,7 +308,7 @@ Day blindness (Hemeralopia)
 
 - Central corneal opacity
 
-. Central vitreous opacity
+. Central vitreous opacity rarely).
 
 Diminution of vision for near only
 
@@ -382,9 +328,7 @@ Diminution of vision for near only
 
 - Vitreous degeneration, e.g.
 
-- senile vitreous degeneration
-
-- vitreous degeneration in pathological myopia
+- senile vitreous degeneration - vitreous degeneration in pathological myopia
 
 Exudates in vitreous
 
@@ -502,8 +446,6 @@ Affections of uveal tissue: Iritis, cyclitis, iridocyclitis.
 
 - Orbital cellulitis.
 
-Labels in a figure: rarely).
-
 [p. 497]
 
 - Central lacrimation (psychical lacrimation). The exact area concerned with central lacrimation is still not known. It is seen in emotional states, voluntary lacrimation and hysterical lacrimation.
@@ -521,6 +463,8 @@ II. Mechanical obstruction in lacrimal passages may lie at the level of punctum,
 - Punctal causes (See page 389).
 
 - Causes in the canaliculi (See page 389).
+
+:
 
 - Congenital mucous membrane folds,
 
@@ -560,6 +504,8 @@ Dacryolithiasis, and
 
 8. Asthenopic symptoms. Asthenopia refers to mild eyeache, headache and tiredness of the eyes which are aggravated by near work. Asthenopia is a feature of extraocular muscle imbalance and uncorrected mild refractive errors especially astigmatism.
 
+9. Other ocular symptoms include:
+
 - Deviation of the eyeball (squint)
 
 - Protrusion of the eyeball (proptosis)
@@ -572,4 +518,8 @@ Dacryolithiasis, and
 
 Swelling on the lids (e.g. chalazion and tumours)
 
-concerned chapters).
+(These specific symptoms have been discussed in the concerned chapters).
+
+## GENERAL PHYSICAL AND SYSTEMIC EXAMINATION
+
+General physical and systemic examination should be carried out in each case. Sometimes it may help in establishing the aetiological diagnosis, e.g. ankylosing spondylitis may be associated with uveitis. Further, it is essential to treat associated diseases like bronchial asthma, hypertension, diabetes and urinary tract problems before taking up the patient for cataract surgery.

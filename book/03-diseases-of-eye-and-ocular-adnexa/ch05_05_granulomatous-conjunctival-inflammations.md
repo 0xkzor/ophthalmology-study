@@ -1,127 +1,5 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 5: Diseases of Conjunctiva. Part 5 of 8. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
-## OPHTHALMIA NEONATORUM
-
-Ophthalmia neonatorum, or neonatal conjunctivitis is the name given to bilateral inflammation of the conjunctiva occurring in an infant, less than 30 days old. It is a preventable disease usually occurring as a result of carelessness at the time of birth. As a matter of fact any discharge or even watering from the eyes in the first week of life should arouse suspicion of ophthalmia neonatorum, as tears are not formed till then. Etiology
-
-### Source and mode of infection
-
-Infection may occur in three ways: before birth, during birth or after birth.
-
-1. Before birth infection is very rare through the infected liquor amnii in mothers with ruptured membranes.
-
-2 During birth. In vaginally delivered infants, the most common mode of infection is from the infected birth canal especially when the child is born with face presentation or with forceps.
-
-3. After birth. Infection may occur during first bath of newborn or from the clothes or fingers soiled with infected lochia. Causative agents
-
-1. Chemical neonatal conjunctivitis. It is caused by povidone iodine or antibiotics used for prophylaxis (in older days silver nitrate was the common cause).
-
-2. Gonococcal infection was considered a serious disease in the past, as it used to be responsible for 50% of blindness in children. But, the decline in the incidence of gonorrhoea as well as effective methods of prophylaxis and treatment have almost eliminated it in developed countries. However, in many developing countries, it still continues to be a problem.
-
-3. Other bacterial infections, responsible for ophthalmia neonatorum are Staphylococcus aureus, Haemophilus species, Streptococcus haemolyticus, and Streptococcus pneumoniae.
-
-4. Neonatal inclusion conjunctivitis, caused by serotypes D to K of Chlamydia trachomatis, is at present the commonest cause of ophthalmia neonatorum in developed countries. 5.
-
-[p. 76]
-
-Clinical features
-
-### Incubation period
-
-It varies depending on the type of the causative agent as shown below:
-
-Causative agent
-
-- Chemical
-
-- Gonococcal
-
-- Other bacterial
-
-- Herpes simplex type 2
-
-- Neonatal inclusion conjunctivitis
-
-Symptoms and signs
-
-1. Pain and tenderness in the eyeball.
-
-2. Conjunctival discharge. It is purulent in gonococcal ophthalmia neonatorum (Fig. 5.22) and mucoid or mucopurulent in other bacterial cases and neonatal inclusion conjunctivitis.
-
-3. Lids are usually swollen in infective cases. Eyelids and periocular vesicles may occur in HSV infection.
-
-4. Conjunctiva may show hyperaemia and chemosis. There might be mild papillary response in neonatal inclusion conjunctivitis and herpes simplex ophthalmia neonatorum. Follicular response is typically absent in infants because of immaturity of lymphoid system up to 6-8 weeks of life.
-
-5. Corneal involvement, though rare, may occur in the form of superficial punctate keratitis especially in herpes simplex ophthalmia neonatorum.
-
-### Complications
-
-Untreated cases, especially of gonococcal ophthalmia neonatorum, may develop corneal ulceration, which may perforate rapidly resulting in corneal opacification or staphyloma formation.
-
-### Prophylaxis
-
-Prophylactic treatment is always better than curative. Prophylaxis needs antenatal, natal and postnatal care.
-
-1. Antenatal measures include thorough care of mother and treatment of genital infections when suspected. Surveillance of women during the third trimester of pregnancy for evidence of chlamydial, herpetic or gonococcal infection is critical in prevention of neonatal conjunctivitis.
-
-2. Natal measures are of utmost importance, as mostly infection occurs during childbirth.
-
-- Deliveries should be conducted under hygienic conditions taking all aseptic measures.
-
-- The newborn baby's closed lids should be thoroughly cleansed and dried.
-
-![FIGURE 5.22](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p076_fig5-22.jpg)
-
-**Fig. 5.22 Gonococcal ophthalmic neonatorum**
-
-Labels in the figure: Incubation period; 6 hours; 1-2 days; 2-5 days; 5-7 days; >7 days.
-
-3. Postnatal measures include:
-
-- Povidone-iodine 2.5% solution is effective against the common pathogens, and is widely used.
-
-- Use of either 1% tetracycline ointment or 0.5% erythromycin ointment into the eyes of the babies immediately after birth are useful for preventing bacterial and chlamydial ophthalmia neonatorum.
-
-- Single injection of ceftriaxone 50 mg/kg IM or IV (not to exceed 125 mg) should be given to infants born to mothers with untreated gonococcal infection.
-
-Note. In the past, 1% silver nitrate solution was put in the eyes of babies immediately after birth (Crede's method). It is mentioned here just for the historical value.
-
-### Treatment
-
-As a rule, conjunctival cytology samples and culture sensitivity swabs should be taken before starting the treatment.
-
-1. Chemical ophthalmia neonatorum is a self-limiting condition, and does not require any treatment.
-
-2. Gonococcal ophthalmia neonatorum needs prompt treatment to prevent complications.
-
-- Topical therapy should include:
-
-- Saline lavage hourly till the discharge is eliminated.
-
-- Bacitracin eye ointment 4 times/day.
-
-- Topical penicillin therapy is not reliable because of resistant strains. However, in cases with proved penicillin susceptibility, penicillin drops 5,000-10,000 units per mL should be instilled every minute for half an hour, every five minutes for next half an hour and then half hourly till the infection is controlled.
-
-- If cornea is involved then atropine sulphate ointment should be applied.
-
-- Systemic therapy. Neonates with gonococcal ophthalmia should be treated for 7 days with one of the following regimes:
-
-- Ceftriaxone 75-100 mg/kg/day IV or IM, qid or
-
-Cefotaxime 100-150 mg/kg/day IV or IM, 12 hourly or
-
-- Ciprofloxacin 10-20 mg/kg/day or norfloxacin 10 mg/kg/ day or
-
-If the gonococcal isolate is proved to be susceptible to penicillin, crystalline benzyl penicillin G 50,000 units to full term, normal weight babies and 20,000 units to premature or low weight babies should be given intramuscularly twice daily for 3 days.
-
-3. Other bacterial ophthalmia neonatorum should be treated for 2 weeks by broad-spectrum antibiotic drops and ointments such as neomycin-bacitracin or tobramycin.
-
-4. Neonatal inclusion conjunctivitis responds well to topical tetracycline 1% or erythromycin 0.5% eye ointment qid for 3 weeks. However, systemic erythromycin 50 mg/kg/day in three or four divided days for 2-3 weeks should also be given since the presence of Chlamydia agents in the conjunctiva implies colonization of upper respiratory tract as well. Alternatively azithromycin suspension 20 mg/kg either as a single dose or once daily for 3 days should be administered. Both parents should also be treated with systemic erythromycin.
-
-5. Herpes simplex conjunctivitis is usually a self-limiting disease. However, topical antiviral drugs control the infection more effectively and may prevent the recurrence. High dose intravenous acyclovir is indicated in cases suspected of having systemic herpes infection.
-
-[p. 77]
-
 ## GRANULOMATOUS CONJUNCTIVAL INFLAMMATIONS
 
 Granulomatous inflammations of the conjunctiva are characterised by proliferative lesions which usually tend to remain localized to one eye and are mostly associated with regional lymphadenitis.
@@ -212,7 +90,7 @@ Pathological features of simple allergic conjunctivitis comprise vascular, cellu
 
 Clinical features
 
-Symptoms
+Symptoms eyes associated
 
 - Intense itching and burning sensation in the with
 
@@ -243,8 +121,6 @@ Treatment
 1. Avoiding known allergen triggers is critical. Possible strategies for avoiding allergens include:
 
 - SAC patients may benefit from staying indoor during times of high pollen counts, using room and car air conditioners, and keeping windows closed.
-
-Labels in a figure: eyes associated
 
 [p. 78]
 
@@ -286,7 +162,7 @@ Predisposing factors
 
 5. Family history of atopy is found in 40-60% of patients. Pathology
 
-1. Conjunctival epithelium in papillary region contains large number of mast cells, eosinophils and undergoes
+1. Conjunctival epithelium in papillary region contains large number of mast cells, eosinophils and undergoes hyperplasia and sends downward projections into the subepithelial tissue.
 
 2. Adenoid layer shows marked cellular infiltration by mast cells, eosinophils, plasma cells, lymphocytes and histiocytes.
 
@@ -294,7 +170,7 @@ Predisposing factors
 
 4. Conjunctival vessels also show proliferation, increased permeability and vasodilation.
 
-papillae in the upper tarsal conjunctiva.
+All these pathological changes lead to formation of multiple papillae in the upper tarsal conjunctiva.
 
 ### Clinical features
 
@@ -326,8 +202,6 @@ Other associated symptoms include: mild photophobia, lacrimation, stringy (ropy)
 
 **Fig. 5.23 Palpebral form of vernal keratoconjunctivitis**
 
-Labels in the figure: hyperplasia and sends downward projections into the; subepithelial tissue.; All these pathological changes lead to formation of multiple.
-
 [p. 79]
 
 ![FIGURE 5.24](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p079_fig5-24.jpg)
@@ -338,9 +212,11 @@ Labels in the figure: A; B; A.
 
 ![FIGURE 5.25](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p079_fig5-25.jpg)
 
-**Fig. 5.25 Artist's diagram of mixed form of vernal keratoconjunctivitis**
+**Fig. 5.25 Artist's diagram of mixed form of vernal**
 
-Labels in the figure: Cobblestone; papillae; Hexagonal; papillae; Gelatinous; limbal membrane; Tranta's spot; Dusky red; triangular; congestion; Steroid preparations commonly used are of fluoro-.
+Labels in the figure: Cobblestone; papillae; Hexagonal; papillae; Gelatinous; limbal membrane; Tranta's spot; Dusky red; triangular; congestion.
+
+keratoconjunctivitis
 
 3. Mixed VKC. It shows combined features of both palpebral and bulbar forms (Fig. 5.25).
 
@@ -380,7 +256,7 @@ A. Topical anti-allergic and anti-inflammatory drugs forms the mainstay of treat
 
 3. Topical steroids. These are effective in all forms of VKC. However, their use should be reserved for moderate to severe and recalcitrant cases as they frequently cause steroid induced glaucoma. Therefore, monitoring of intraocular pressure is very important during steroid therapy. Intensive but short tapering course, i.e. frequent instillation (2 hourly) to start with (7 days) followed by tapering dose for 3-4 weeks.
 
-metholone (0.1%), loteprednol (0.5%), prednisolone, betamethasone or dexamethasone. Loteprednol and fluorometholone are safest of all these.
+Steroid preparations commonly used are of fluorometholone (0.1%), loteprednol (0.5%), prednisolone, betamethasone or dexamethasone. Loteprednol and fluorometholone are safest of all these.
 
 4. Topical Immunomodulators are indicated when steroids are ineffective, inadequate, or poorly tolerated, or when given as [p. 80] a steroid-sparing agent in patients with severe disease. These include:
 

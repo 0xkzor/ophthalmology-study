@@ -24,15 +24,11 @@ To secure participation of voluntary organizations/private practitioners in deli
 
 ## PROGRAMME ORGANIZATION AND IMPLEMENTATION
 
-. Since 2021, NPCB & VI is being implemented as per guidelines of the initiative 'Vision 2020: Right to Sight.13
-
-During 12th Five Year Plan (2012-2017), from the financial year 2013-14, it has been decided to continue the NPCB
-
-& VI under the NCD flexipool within the overarching umbrella of the 'National Health Mission'. The contribution of the central government will be 75% and that of state/UT government will be 25% of the total fund requirement for
+. Since 2021, NPCB & VI is being implemented as per guidelines of the initiative 'Vision 2020: Right to Sight.13 During 12th Five Year Plan (2012-2017), from the financial year 2013-14, it has been decided to continue the NPCB & VI under the NCD flexipool within the overarching umbrella of the 'National Health Mission'. The contribution of the central government will be 75% and that of state/UT government will be 25% of the total fund requirement for
 
 ## NPCB & VI.
 
-- Strategic plan April 2016 to March 2021 was aimed at explaining and consolidating the Vision 2020 India network.
+- Strategic plan April 2016 to March 2021 was aimed at Functions explaining and consolidating the Vision 2020 India network.
 
 - Strategic plan April 2021 to March 2026 is an attempt to build upon the strength and success of the previous strategic plan.
 
@@ -48,17 +44,11 @@ At the central level, programme organization is the responsibility of the 'Natio
 
 To oversee the implementation of the programme, three national bodies have been constituted as below:
 
-- National Blindness Control Board, chaired by Secretary
+- National Blindness Control Board, chaired by Secretary Health to GOI.
 
-Health to GOI.
+- National Programme Coordination Committee, chaired by Additional Secretary to GOI.
 
-- National Programme Coordination Committee, chaired by
-
-Additional Secretary to GOI.
-
-- National Technical Advisor Committee, headed by Director
-
-General Health Services, GOI.
+- National Technical Advisor Committee, headed by Director General Health Services, GOI.
 
 Central level activities include formulation of policies and guidelines for all activities related to eye care such as:
 
@@ -68,9 +58,7 @@ Central level activities include formulation of policies and guidelines for all 
 
 - Organizing central level training courses.
 
-- Information, education and communication (IEC) activities
-
-(prototype development and mass media).
+- Information, education and communication (IEC) activities (prototype development and mass media).
 
 - Development of MIS, monitoring and evaluation.
 
@@ -82,19 +70,33 @@ Central level activities include formulation of policies and guidelines for all 
 
 The NPCB is implemented through the State Government
 
-Via 'State Ophthalmic Cell'. All the work related to blindness
+Via 'State Ophthalmic Cell'. All the work related to blindness control shall be routed through State Programme Officer/Joint Director (ophthalmology) in-charge of NPCB & VI. The Joint Director shall submit it to Director Health Services for final approval in accordance with the latest norms and parameters laid down.
+
+'State Blindness Control Society' (SBCS) has been merged with State Health Society after launch of National Health Mission (NHM) for implementing the programme at the state level. State Health Society (Blindness Division)
+
+The primary purpose of the State Health Society (Blindness Division) under the NRHM is to plan, implement and monitor blindness control activities in all the districts of the state as per the pattern of assistance approved for National Programme for Control of Blindness and Visual Impairment (NPCBVI) by the Mission Steering Group (MSG) in centre.
+
+Composition
+
+.
+
+- Vice-Chairman: Director Health Services
+
+- Member Secretary: Joint/Dy. Director (from the state cadre)
+
+To coordinate and monitor with all the District Health
 
 Society.
 
-coordination with centre.
+To conduct regular review meeting with districts in coordination with centre.
 
-facilities.
+To procure equipment and drugs required in GOI facilities.
 
-material from the government and other agencies.
+- To receive and monitor use of funds equipments and material from the government and other agencies.
 
 To involve voluntary organization and private practitioners providing free/subsidized eye care services in district and identity NGO facilities that can be considered for nonrecurring grants under NPCBVI.
 
-monitor the districts for collection and utilization of eyes collected by eye donation centers and eye banks and directly identify NGO facilities that can be considered for grants under NPCBVI.
+- To promote eye donation through various media and monitor the districts for collection and utilization of eyes collected by eye donation centers and eye banks and directly identify NGO facilities that can be considered for grants under NPCBVI.
 
 3. District level
 
@@ -111,56 +113,6 @@ Composition. The District Health Society has a maximum of 15 members, consisting
 - Member Secretary: Officer of the level of Deputy CMO preferably an ophthalmologist may be designated as District Programme Manager (DPM) who would also be the Member Secretary of the society.
 
 - Technical Advisor: Chief Ophthalmic Surgeon of District Hospital. In districts where Medical Colleges are located,
-
-Labels in a figure: Functions
-
-Labels in a figure: control shall be routed through State Programme Officer/Joint
-
-Labels in a figure: Director (ophthalmology) in-charge of NPCB & VI. The Joint
-
-Labels in a figure: Director shall submit it to Director Health Services for final
-
-Labels in a figure: approval in accordance with the latest norms and parameters
-
-Labels in a figure: laid down.
-
-Labels in a figure: 'State Blindness Control Society' (SBCS) has been merged with
-
-Labels in a figure: State Health Society after launch of National Health Mission
-
-Labels in a figure: (NHM) for implementing the programme at the state level.
-
-Labels in a figure: State Health Society (Blindness Division)
-
-Labels in a figure: The primary purpose of the State Health Society (Blindness
-
-Labels in a figure: Division) under the NRHM is to plan, implement and monitor
-
-Labels in a figure: blindness control activities in all the districts of the state as per
-
-Labels in a figure: the pattern of assistance approved for National Programme
-
-Labels in a figure: for Control of Blindness and Visual Impairment (NPCBVI) by
-
-Labels in a figure: the Mission Steering Group (MSG) in centre.
-
-Labels in a figure: Composition
-
-Labels in a figure: .
-
-Labels in a figure: • Vice-Chairman: Director Health Services
-
-Labels in a figure: •Member Secretary: Joint/Dy. Director (from the state cadre)
-
-Labels in a figure: To coordinate and monitor with all the District Health
-
-Labels in a figure: To conduct regular review meeting with districts in
-
-Labels in a figure: To procure equipment and drugs required in GOI
-
-Labels in a figure: • To receive and monitor use of funds equipments and
-
-Labels in a figure: • To promote eye donation through various media and
 
 [p. 478]
 
@@ -262,7 +214,7 @@ The activities of "National Programme for Control of Blindness and Vision Impair
 
 [p. 479]
 
-2020: The Right to Sight launched in October 2001, 13 will now be guided for next five years as per objectives of" Strategic Plan
+2020: The Right to Sight launched in October 2001, 13 will now Targets be guided for next five years as per objectives of" Strategic Plan
 
 2021-2026,15 with same strategies which include:
 
@@ -286,9 +238,9 @@ National and state level
 
 - Increased frequency of broadcast and telecast of messages on eye care, and
 
-Introduction of topics on eye care in school
+Introduction of topics on eye care in school curricula.
 
-- Involvement of professional organisations such as All India
+- Involvement of professional organisations such as All India Abhiyan)
 
 ### Ophthalmological Society (AIOS), Eye Bank Association of
 
@@ -342,113 +294,41 @@ According to latest National Survey in India (2015-2019),"
 
 Objective. To improve the quantity and quality of cataract surgery.
 
-standards set by WHO (i.e. 80% to have visual outcome 6/18 or >6/18 after surgery).
+- Target for cataract surgery rate (CSR) at present is 6000.
 
-persons with visual impairment (finger counting <6 m in any eye).
+- To improve the visual outcome of surgery to match the standards set by WHO (i.e. 80% to have visual outcome 6/18 or >6/18 after surgery).
 
-base level (district hospital).
+- IOL surgery for all.
 
-of cost for bilateral cases and underserved poor people, especially women.
+- YAG capsulotomy services at all district hospitals.
 
-economic and gender based.
+Strategic activities to clear backlog of cataract include:
 
-for those with defects.
+- Primary screening by community health worker to identify persons with visual impairment (finger counting <6 m in any eye).
 
-Labels in a figure: Targets
+- Case selections by eye surgeons at screening camps and at base level (district hospital).
 
-Labels in a figure: curricula.
+- Cataract extraction with IOL implantation to be done free of cost for bilateral cases and underserved poor people, especially women.
 
-Labels in a figure: Abhiyan)
+- Reduction in disparities based on geographical, socio- economic and gender based.
 
-Labels in a figure: ⚫Target for cataract surgery rate (CSR) at present is 6000.
+Mission Mode Cataract Surgery campaign (Netra Jyoti
 
-Labels in a figure: • To improve the visual outcome of surgery to match the
+Under National Programme for Control of Blindness and Visual Impairment (NPCBVI), a Mission Mode Cataract Surgery campaign (Netra Jyoti Abhiyan) has been launched (2022-2025) to clear backlog of eligible cataract cases by allotting yearly targets to each State and Union Territory. For the FY-2022-23, a target of 75,00,000 cataract surgery was kept against which 83,44,824 cataract surgeries were done. This drive is a major step taken to reduce the prevalence of avoidable blindness to 0.25% by 2025.
 
-Labels in a figure: .IOL surgery for all.
+2. Childhood blindness Childhood blindness is an important public health problem in developing countries due to its social and economic implications. Though prevalence of childhood blindness is low as compared to blindness in the aged, it assumes significance due to large number of disability years of every child remaining blind.
 
-Labels in a figure: ⚫YAG capsulotomy services at all district hospitals.
+Extent and causes of problem. Prevalence of childhood blindness in India has been projected to be 0.8/1000 children by using the correlation between under five mortality rate and prevalence. Currently, there are about 270,000 blind children in India. Common causes of childhood blindness are vitamin A deficiency, measles, conjunctivitis, ophthalmia neonatorum, injuries, congenital cataract, retinopathy of prematurity (ROP), and childhood glaucoma.
 
-Labels in a figure: Strategic activities to clear backlog of cataract include:
+Refractive errors are the commonest cause of visual impairment in children.
 
-Labels in a figure: • Primary screening by community health worker to identify
+Aim is to eliminate avoidable causes of childhood blindness. Strategies and activities include:
 
-Labels in a figure: •Case selections by eye surgeons at screening camps and at
+i. Detection of eye disorders. Following schedule of ophthalmic examination of children is recommended to identify early childhood disorders, refractive errors, squint, amblyopia and corneal diseases:
 
-Labels in a figure: • Cataract extraction with IOL implantation to be done free
+- At the time of primary immunization, At school entry, and
 
-Labels in a figure: •Reduction in disparities based on geographical, socio-
-
-Labels in a figure: Mission Mode Cataract Surgery campaign (Netra Jyoti
-
-Labels in a figure: Under National Programme for Control of Blindness and
-
-Labels in a figure: Visual Impairment (NPCBVI), a Mission Mode Cataract
-
-Labels in a figure: Surgery campaign (Netra Jyoti Abhiyan) has been launched
-
-Labels in a figure: (2022-2025) to clear backlog of eligible cataract cases by
-
-Labels in a figure: allotting yearly targets to each State and Union Territory. For
-
-Labels in a figure: the FY-2022-23, a target of 75,00,000 cataract surgery was
-
-Labels in a figure: kept against which 83,44,824 cataract surgeries were done.
-
-Labels in a figure: This drive is a major step taken to reduce the prevalence of
-
-Labels in a figure: avoidable blindness to 0.25% by 2025.
-
-Labels in a figure: 2. Childhood blindness
-
-Labels in a figure: Childhood blindness is an important public health problem
-
-Labels in a figure: in developing countries due to its social and economic
-
-Labels in a figure: implications. Though prevalence of childhood blindness
-
-Labels in a figure: is low as compared to blindness in the aged, it assumes
-
-Labels in a figure: significance due to large number of disability years of every
-
-Labels in a figure: child remaining blind.
-
-Labels in a figure: Extent and causes of problem. Prevalence of childhood blindness in
-
-Labels in a figure: India has been projected to be 0.8/1000 children by using the
-
-Labels in a figure: correlation between under five mortality rate and prevalence.
-
-Labels in a figure: Currently, there are about 270,000 blind children in India.
-
-Labels in a figure: Common causes of childhood blindness are vitamin A deficiency,
-
-Labels in a figure: measles, conjunctivitis, ophthalmia neonatorum, injuries,
-
-Labels in a figure: congenital cataract, retinopathy of prematurity (ROP), and
-
-Labels in a figure: childhood glaucoma.
-
-Labels in a figure: Refractive errors are the commonest cause of visual
-
-Labels in a figure: impairment in children.
-
-Labels in a figure: Aim is to eliminate avoidable causes of childhood blindness.
-
-Labels in a figure: Strategies and activities include:
-
-Labels in a figure: i. Detection of eye disorders. Following schedule of ophthalmic
-
-Labels in a figure: examination of children is recommended to identify early
-
-Labels in a figure: childhood disorders, refractive errors, squint, amblyopia and
-
-Labels in a figure: corneal diseases:
-
-Labels in a figure: •At the time of primary immunization,
-
-Labels in a figure: At school entry, and
-
-Labels in a figure: • Periodic check up every 3 years for normal and every year
+- Periodic check up every 3 years for normal and every year for those with defects.
 
 [p. 480]
 
@@ -471,6 +351,8 @@ iii. Curable childhood blindness due to cataract, ROP, corneal opacity and other
 Targets, include:
 
 - Establishment of paediatric ophthalmology units.
+
+.
 
 3. Refractive errors and low vision
 
@@ -534,17 +416,15 @@ II. Disease-specific strategies are as below:
 
 3. Trachoma blindness. In India, the corneal blindness due to trachoma is 0.8% as per National Blindness and Visual Impairment Survey 2015-2019 (For prevention of trachoma blindness, See page 71).
 
-Labels in a figure: .
-
 [p. 481]
 
-4. Prevention of xerophthalmia will make a strong dent in
+4. Prevention of xerophthalmia will make a strong dent in the number of corneal blinds. The three major known intervention strategies for the prevention and control of vitamin A deficiency are described on page 451.
 
-5. A total ban should be placed on the ophthalmic practice
+5. A total ban should be placed on the ophthalmic practice by quacks and sale of harmful eye medicines especially various 'surmas.
 
-6. Protective measures for the eyes of industrial workers and ul. Keratoplasty and eye banking. There is a need of around
+6. Protective measures for the eyes of industrial workers and agriculturists should include use of goggles and eye shades.
 
-2 lakh corneas per year for transplantation to clear the backlog of corneal blindness. Currently, we are collecting around
+ul. Keratoplasty and eye banking. There is a need of around 2 lakh corneas per year for transplantation to clear the backlog of corneal blindness. Currently, we are collecting around
 
 60,000 eyes per year. As keratoplasty operation can restore vision in a significant number of corneal blinds, an intensive publicity and cooperation of government and nongovernment agencies is needed to enhance the voluntary eye donations.
 
@@ -558,11 +438,13 @@ More eye banks should be established and more ophthalmic surgeons should be trai
 
 For 'Vision 2020' initiative in India, the human resource needs identified to combat blindness by 2020 and beyond are (Table 22.3):
 
+million.
+
 Mid-level ophthalmic personnel (MLOP). The term MLOP has been introduced to include all categories of paramedics who work full time in eye care. Broadly two streams of such personnels are envisaged:
 
-1. Hospital-based MLOP. These include ophthalmic nurses,
+1. Hospital-based MLOP. These include ophthalmic nurses, ophthalmic technicians, optometrists, and orthoptists, etc.
 
-2. Community-based MLOP include those with outreach/
+2. Community-based MLOP include those with outreach/ field functions such as primary eye-care workers and ophthalmic assistants.
 
 ### IV. Eye-care infrastructure development
 
@@ -578,6 +460,12 @@ Based on the recommendations of WHO, there is a need to develop the infrastructu
 
 ![FIGURE 22.3](../../images/05-systemic-and-community-ophthalmology/ch22_p481_fig22-3.jpg)
 
-**Fig. 22.3 The infrastructure pyramid, based on the recommendations of WHO**
+**Fig. 22.3 The infrastructure pyramid, based on the**
 
-Labels in the figure: the number of corneal blinds. The three major known; intervention strategies for the prevention and control of; vitamin A deficiency are described on page 451.; by quacks and sale of harmful eye medicines especially; various 'surmas.; agriculturists should include use of goggles and eye shades.; million.; ophthalmic technicians, optometrists, and orthoptists, etc.; field functions such as primary eye-care workers and; ophthalmic assistants.; 20; Centres of; Excellence; 200; Training Centres; 1 for 5 million; 2,000; Service Centres; to be 1 for 5 lakhs; 20,000; Vision Centres; 1 for 50 thousand; ophthalmologists and 8 paramedics (Hospital-based MLOP),; covering a population of 5,00,000. One eye-care manager will; be required at each service centre.; 3. Tertiary level: Training centres. There is a need to develop 200; 'Training centres' for the training of ophthalmologists. Each; tertiary level training centre will cater to a population of 5; 4. Centre of excellence (COE). There is need to develop 20 COE; with well-developed all sub-specialities of ophthalmology.; Each advanced tertiary level centre of excellence will cater to; a population of 50 millions.; •Setting up of more PHC/Vision Centres to broaden access of; • To extend financial support to NGOs for treatment of.
+Labels in the figure: 20; Centres of; Excellence; 200; Training Centres; 1 for 5 million; 2,000; Service Centres; to be 1 for 5 lakhs; 20,000; Vision Centres; 1 for 50 thousand.
+
+recommendations of WHO ophthalmologists and 8 paramedics (Hospital-based MLOP), covering a population of 5,00,000. One eye-care manager will be required at each service centre.
+
+3. Tertiary level: Training centres. There is a need to develop 200 'Training centres' for the training of ophthalmologists. Each tertiary level training centre will cater to a population of 5
+
+4. Centre of excellence (COE). There is need to develop 20 COE with well-developed all sub-specialities of ophthalmology. Each advanced tertiary level centre of excellence will cater to a population of 50 millions.

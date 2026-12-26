@@ -1,5 +1,29 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 7 of 7. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+## OCULAR SIGNS IN HEAD INJURY
+
+Ocular signs related only to the intracranial damage are described here. However, direct trauma to the eyeball and/or orbit is frequently associated with the head injury. Lesions of direct ocular trauma are described in the chapter on ocular injuries (See pages 420-434).
+
+A. Concussion injuries to the brain These are usually associated with subdural haemorrhage and unconsciousness which may produce the following ocular
+
+1. Hutchinson's pupil. It is characterised by initial ipsilateral miosis followed by dilatation with no light reflex due to raised intracranial pressure. If the pressure rises still further, similar changes occur in the contralateral pupil. Therefore, presence of bilateral fixed and dilated pupils is an indication of immediate cerebral decompression.
+
+2. Papilloedema. When it appears within 48 hours of the trauma, it indicates extra- or intracerebral haemorrhage and [p. 328] is an indication for immediate surgical measures. While the papilloedema appearing after a week of head injury is usually due to cerebral oedema.
+
+B. Fractures of the base of skull
+
+Associated ocular signs are as follows:
+
+1. Raccoon sign or Panda sign, i.e. periorbital ecchymosis, is seen in about 60% cases and serves as a reliable bedside clinical indicator of skull-base fracture.
+
+2. Subconjunctival haemorrhage. It may be seen when fracture of the base of skull is associated with fractures of the orbital roof. The subconjunctival haemorrhage is usually more marked in the upper quadrant and its posterior limit cannot be reached.
+
+3. Pupillary signs. These are inconsistent and thus not pathognomonic. However, usually pupil is dilated on the affected side.
+
+4. Cranial nerve palsies. These are often seen with fractures of the base of the skull; most common being the ipsilateral facial paralysis of the lower motor neuron type. Extraocular muscle palsies due to involvement of sixth, third and fourth cranial nerves may also be seen.
+
+5. Optic nerve injury. It may be injured directly, indirectly or compressed by the haemorrhage. Primary optic atrophy may appear in 2-4 weeks following injury. Presence of papilloedema suggests haemorrhage into the nerve sheath.
+
 ## HEADACHE
 
 Headache is a common symptom with which patients often first visit the ophthalmologist or are referred by the physician to ophthalmologist to rule out the ophthalmic causes.
@@ -116,7 +140,15 @@ Typical syndrome of classic migraine
 
 The classic attack of migraine can be divided into five stages:
 
+Review Questions
+
 Short Answer Questions
+
+1. Draw and label the diagram of visual pathways.
+
+2. Explain effects of pituitary tumor on visual pathways.
+
+3. Describe anatomical basis and clinical features of Horner's syndrome.
 
 1. Prodrome. It occurs hours to days before headache and consist of irritability, restlessness, depression, euphoria, anorexia, diarrhea, food craving, etc.
 
@@ -134,24 +166,16 @@ Treatment
 
 - Prophylactic treatment with ẞ-blockers, calcium channel blockers, anticonvulsants, Methysergide (causes retroperitoneal fibrosis) or vasodilators (nitroglycerine/ nifedipine), is indicated for those with frequent attacks and not responding even to sumatriptan.
 
+4. Describe pathway of pupillary light reflexes and write short note on Marcus Gunn pupil.
+
+5. Describe pathway of pupillary light reflexes and write short note on Argyll Robertson pupil (ARP).
+
+6. Write short note on papillitis.
+
+7. Write short note on retrobulbar neuritis.
+
+8. Write short note on papilledema.
+
+9. Classify optic atrophy and describe etiology and clinical features of primary optic atrophy.
+
 10. Write short note on color blindness.
-
-Labels in a figure: Review Questions
-
-Labels in a figure: 1. Draw and label the diagram of visual pathways.
-
-Labels in a figure: 2. Explain effects of pituitary tumor on visual pathways.
-
-Labels in a figure: 3. Describe anatomical basis and clinical features of Horner's syndrome.
-
-Labels in a figure: 4. Describe pathway of pupillary light reflexes and write short note on Marcus Gunn pupil.
-
-Labels in a figure: 5. Describe pathway of pupillary light reflexes and write short note on Argyll Robertson pupil (ARP).
-
-Labels in a figure: 6. Write short note on papillitis.
-
-Labels in a figure: 7. Write short note on retrobulbar neuritis.
-
-Labels in a figure: 8. Write short note on papilledema.
-
-Labels in a figure: 9. Classify optic atrophy and describe etiology and clinical features of primary optic atrophy.

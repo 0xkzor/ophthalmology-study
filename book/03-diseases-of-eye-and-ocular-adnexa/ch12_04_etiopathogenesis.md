@@ -10,7 +10,9 @@ Note. With adequate hypertension treatment, resolution of signs may occur over a
 
 ## RETINOPATHY IN PREGNANCY-INDUCED HYPERTENSION
 
-Pregnancy-induced hypertension (PIH), previously known as 'toxaemia of pregnancy, is a disease of unknown etiology characterised by raised blood pressure, proteinuria and generalised oedema.
+Pregnancy-induced hypertension (PIH), previously known as 'toxaemia of pregnancy, is a disease of unknown etiology in type 2.
+
+characterised by raised blood pressure, proteinuria and generalised oedema.
 
 Retinal changes are liable to occur in this condition when blood pressure rises above 160/100 mm of Hg and are marked when blood pressure rises above 200/130 mm of Hg.
 
@@ -38,111 +40,57 @@ Diabetic retinopathy (DR) refers to retinal changes seen in patients with diabet
 
 (DR) has increased. Diabetic retinopathy is a leading cause of blindness.
 
-mediated glycolysis, cells due to non-enzymatic binding of several sugars to proteins, adhesion molecules, and radicals.
+Risk factors
+
+1. Duration of diabetes is the most important and, directly proportional determining risk factor. It is important to note that it is the duration of disease after the onset of puberty which acts as a risk factor.
+
+2. Poor metabolic control, i.e., raised HbA1c is a risk factor for the development and progression of DR. Hyperglycaemia of long duration triggers the onset.
+
+3. Heredity. It is transmitted as a recessive trait without sex linkage. The effect of heredity is more on the proliferative retinopathy.
+
+4. Pregnancy may accelerate the changes of diabetic retinopathy.
+
+5. Types of diabetes. Relative risk of developing diabetic retinopathy (DR) is higher in type 1 compared to type 2. The risk of proliferative diabetic retinopathy (PDR) is higher in type 1, whereas diabetic macular edema (DME) is more common
+
+6. Age of onset of diabetes also act as a risk factor. The risk of retinopathy in a child with onset of diabetes at the age of 2 years is negligible for the first 10 years. After onset of puberty, age of onset is not a risk factor.
+
+7. Sex. Incidence is more in females than males (4:3).
+
+8. Hypertension, stroke and cardiovascular diseases when associated, may also accentuate the changes of diabetic retinopathy.
+
+9. Diabetic nephropathy, serum creatinine levels correlate with the risk of DR.
+
+10. Smoking and alcohol consumption have not been found to be related with diabetic retinopathy.
+
+11. Other risk factors include obesity, anaemia and hyperlipidaemia.
+
+Pathogenesis Chronic hyperglycaemia, in uncontrolled diabetes mellitus, is the fundamental underlying cause for development of DR. Diabetic retinopathy is essentially a microangiopathy, affecting retinal pre-capillary arterioles, capillaries and venules, produced by the hyperglycaemia.
+
+Mechanisms by which chronic hyperglycemia produces microangiopathy include:
+
+i. Biochemical and hematological changes induced by chronic hyperglycaemia which play role in the development of microangiopathy include:
+
+Biochemical changes:
+
+- Sorbitol accumulation in the cells due to aldose reductase mediated glycolysis,
+
+- Advanced glycation end product (AGE) accumulates in the cells due to non-enzymatic binding of several sugars to proteins,
+
+- Activation of several protein kinase C isoforms,
+
+- Activation of eicosanoids, nitric oxides and intracellular adhesion molecules, and
+
+- Excessive oxidative stress to the cells due to excess of free radicals.
+
+Hematological changes:
 
 Platelet adhesiveness increase,
 
+- increase,
+
 Blood viscosity
 
-Labels in a figure: in type 2.
-
-Labels in a figure: Risk factors
-
-Labels in a figure: 1. Duration of diabetes is the most important and, directly
-
-Labels in a figure: proportional determining risk factor. It is important to note
-
-Labels in a figure: that it is the duration of disease after the onset of puberty
-
-Labels in a figure: which acts as a risk factor.
-
-Labels in a figure: 2. Poor metabolic control, i.e., raised HbA1c is a risk factor for the
-
-Labels in a figure: development and progression of DR. Hyperglycaemia of long
-
-Labels in a figure: duration triggers the onset.
-
-Labels in a figure: 3. Heredity. It is transmitted as a recessive trait without sex
-
-Labels in a figure: linkage. The effect of heredity is more on the proliferative
-
-Labels in a figure: retinopathy.
-
-Labels in a figure: 4. Pregnancy may accelerate the changes of diabetic retinopathy.
-
-Labels in a figure: 5. Types of diabetes. Relative risk of developing diabetic
-
-Labels in a figure: retinopathy (DR) is higher in type 1 compared to type 2. The
-
-Labels in a figure: risk of proliferative diabetic retinopathy (PDR) is higher in type
-
-Labels in a figure: 1, whereas diabetic macular edema (DME) is more common
-
-Labels in a figure: 6. Age of onset of diabetes also act as a risk factor. The risk of
-
-Labels in a figure: retinopathy in a child with onset of diabetes at the age of 2
-
-Labels in a figure: years is negligible for the first 10 years. After onset of puberty,
-
-Labels in a figure: age of onset is not a risk factor.
-
-Labels in a figure: 7. Sex. Incidence is more in females than males (4:3).
-
-Labels in a figure: 8. Hypertension, stroke and cardiovascular diseases when associated,
-
-Labels in a figure: may also accentuate the changes of diabetic retinopathy.
-
-Labels in a figure: 9. Diabetic nephropathy, serum creatinine levels correlate with
-
-Labels in a figure: the risk of DR.
-
-Labels in a figure: 10. Smoking and alcohol consumption have not been found to
-
-Labels in a figure: be related with diabetic retinopathy.
-
-Labels in a figure: 11. Other risk factors include obesity, anaemia and hyper-
-
-Labels in a figure: lipidaemia.
-
-Labels in a figure: Pathogenesis
-
-Labels in a figure: Chronic hyperglycaemia, in uncontrolled diabetes mellitus, is
-
-Labels in a figure: the fundamental underlying cause for development of DR.
-
-Labels in a figure: Diabetic retinopathy is essentially a microangiopathy, affecting
-
-Labels in a figure: retinal pre-capillary arterioles, capillaries and venules,
-
-Labels in a figure: produced by the hyperglycaemia.
-
-Labels in a figure: Mechanisms by which chronic hyperglycemia produces
-
-Labels in a figure: microangiopathy include:
-
-Labels in a figure: i. Biochemical and hematological changes induced by chronic
-
-Labels in a figure: hyperglycaemia which play role in the development of
-
-Labels in a figure: microangiopathy include:
-
-Labels in a figure: Biochemical changes:
-
-Labels in a figure: •Sorbitol accumulation in the cells due to aldose reductase
-
-Labels in a figure: • Advanced glycation end product (AGE) accumulates in the
-
-Labels in a figure: • Activation of several protein kinase C isoforms,
-
-Labels in a figure: •Activation of eicosanoids, nitric oxides and intracellular
-
-Labels in a figure: • Excessive oxidative stress to the cells due to excess of free
-
-Labels in a figure: Hematological changes:
-
-Labels in a figure: •increase,
-
-Labels in a figure: • Red blood cells deformation and Rouleaux formation,
+- Red blood cells deformation and Rouleaux formation,
 
 [p. 268]
 
@@ -178,7 +126,7 @@ Speculated pathogenesis of DR based on the above described changes is summarized
 
 **Fig. 12.13 Flowchart depicting pathogenesis of diabetic retinopathy**
 
-Labels in the figure: Chronic hyperglycemia; Vascular damage, biochemical and haematological changes; Thickening of capillary basement membrane; Capillary endothelial cell damage; RBCs: deformation and rouleaux formation; Increased stickiness of platelets; Increased plasma viscosity; Loss of capillary pericytes; Microvascular occlusion; Retinal hypoxia; Capillary leakage+; Microaneurysms; Haemorrhage; Retinal oedema; Hard exudates; Arteriovenous shunts; (Intraretinal microvascular; abnormalities-IRMA); VEGF-A; Neovascularisation; and other factors; ); Early mild IRMA..
+Labels in the figure: Chronic hyperglycemia; Vascular damage, biochemical and haematological changes; Thickening of capillary basement membrane; Capillary endothelial cell damage; RBCs: deformation and rouleaux formation; Increased stickiness of platelets; Increased plasma viscosity; Loss of capillary pericytes; Microvascular occlusion; Retinal hypoxia; Capillary leakage+; Microaneurysms; Haemorrhage; Retinal oedema; Hard exudates; Arteriovenous shunts; (Intraretinal microvascular; abnormalities-IRMA); VEGF-A; Neovascularisation; and other factors.
 
 ## CLASSIFICATION AND FEATURES
 
@@ -192,7 +140,7 @@ Moderate NPDR
 
 - Severe NPDR
 
-- Very severe NPDR
+- Very severe NPDR)
 
 - PDR without high-risks (early PDR)
 
@@ -232,83 +180,45 @@ ETDRS (Early Treatment Diabetic Retinopathy Study) classification. On the basis 
 
 Microaneurysms/intraretinal haemorrhage in 2 or 3 quadrants.
 
+Early mild IRMA.
+
 [p. 269]
 
-of Retina
+A B
 
-Fig. NPDR;;
+D C
 
-- Hard exudates and cotton-wool spots may or may not be present.
+F E
+
+(2) Hard exudates with th 500 μm of the center of (1) Any retinal the fovea if associated edema within with adjacent areas of 500 μm of the retinal thickening center of the fovea,
+
+$500 um radius 1 disc diam radius (3) Retinal edema >1 disc area in size and within 1 disc diameter of the center of the fovea
+
+H G of Retina
+
+Fig. NPDR;; E, Early PDR; F, High-risk PDR; G, Criteria of CSME; H, Focal exudative diabetic maculopathy
+
+- One quadrant of IRMA changes.
+
+- Hard exudates and cotton-wool spots may or may not be
+
+4. Very severe NPDR. Any two of the following (4-2-1 Rule) present.
 
 3. Severe NPDR. Any one of the following (4-2-1 Rule) (Fig.
 
 (Fig. 12.14D):
 
+- Four quadrants of microaneurysms and extensive intraretinal 12.14C):
+
 - Four quadrants of microaneurysms and extensive intraretinal haemorrhages.
 
 - Two quadrants of venous beading.
 
-Labels in a figure: A
+haemorrhages.
 
-Labels in a figure: B
+. One quadrant of IRMA changes.
 
-Labels in a figure: D
-
-Labels in a figure: C
-
-Labels in a figure: F
-
-Labels in a figure: E
-
-Labels in a figure: (2) Hard exudates with th
-
-Labels in a figure: 500 μm of the center of
-
-Labels in a figure: (1) Any retinal
-
-Labels in a figure: the fovea if associated
-
-Labels in a figure: edema within
-
-Labels in a figure: with adjacent areas of
-
-Labels in a figure: 500 μm of the
-
-Labels in a figure: retinal thickening
-
-Labels in a figure: center of the fovea,
-
-Labels in a figure: $500 um radius
-
-Labels in a figure: 1 disc diam radius
-
-Labels in a figure: (3) Retinal edema >1
-
-Labels in a figure: disc area in size and
-
-Labels in a figure: within 1 disc diameter
-
-Labels in a figure: of the center of the fovea
-
-Labels in a figure: H
-
-Labels in a figure: G
-
-Labels in a figure: E, Early PDR; F, High-risk PDR; G, Criteria of CSME; H, Focal exudative diabetic maculopathy
-
-Labels in a figure: ⚫ One quadrant of IRMA changes.
-
-Labels in a figure: 4. Very severe NPDR. Any two of the following (4-2-1 Rule)
-
-Labels in a figure: • Four quadrants of microaneurysms and extensive intraretinal
-
-Labels in a figure: 12.14C):
-
-Labels in a figure: haemorrhages.
-
-Labels in a figure: • Two quadrants of venous beading.
-
-Labels in a figure: . One quadrant of IRMA changes.
+- Two quadrants of venous beading.
 
 [p. 270]
 
@@ -327,6 +237,8 @@ Note. Interestingly cotton wool spots were not found to be significant predictor
 II. Proliferative diabetic retinopathy (PDR)
 
 Proliferative diabetic retinopathy (Figs 12.14E and F) develops in more than 50% of cases after about 25 years of the onset of disease. Therefore, it is more common in patients with juvenile onset (type I) diabetes.
+
+of PDR Ophthalmoscopic features
 
 - Occurrence of neovascularization over the changes of very severe non-proliferative diabetic retinopathy is hallmark of PDR. It is characterised by proliferation of new vessels from the capillaries, in the form of neovascularization at the optic disc (NVD) and/or elsewhere (NVE) in the fundus, usually along the course of the major temporal retinal vessels. These new vessels may proliferate in the plane of retina or spread into the vitreous as vascular fronds. Later on results in formation of:
 
@@ -378,7 +290,7 @@ Clinico-angiographic classification of diabetic maculopathy
 
 OCT-based classification of diabetic macular edema.
 
-On the basis of OCT examination the diabetic macular edema
+On the basis of OCT examination the diabetic macular edema below:
 
 (DME) has been classified as
 
@@ -411,10 +323,6 @@ It is the end result of uncontrolled proliferative diabetic retinopathy. It is m
 ● Tractional retinal detachment with PDR, and
 
 - Rubeosis iridis and neovascular glaucoma with PDR.
-
-Labels in a figure: of PDR Ophthalmoscopic features
-
-Labels in a figure: below:
 
 [p. 271]
 

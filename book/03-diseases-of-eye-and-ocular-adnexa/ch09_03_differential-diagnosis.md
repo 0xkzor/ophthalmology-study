@@ -46,7 +46,9 @@ Prognostic factors which need to be noted are:
 
 C. Indications and timing of paediatric cataract surgery
 
-1. Partial cataracts and small central cataracts which are visually insignificant can safely be ignored and observed or may need non-surgical treatment with pupillary
+1. Partial cataracts and small central cataracts which are visually insignificant can safely be ignored and observed or may need dilatation.
+
+non-surgical treatment with pupillary
 
 2. Bilateral dense cataracts should be removed early (within 6-12 weeks of birth) to prevent stimulus deprivation amblyopia. Second eye should be operated within a few days of the first eye.
 
@@ -82,11 +84,7 @@ Power of IOL. Most surgeons target:
 
 - Undercorrection by 20% below 2 years is recommended from the calculated biometric power to counter the myopic shift, or alternatively, use axial length measurement only and select IOL power as below:
 
-- 19 mm 23D
-
-- 20 mm - 21D
-
-- 21 mm 19D
+17 mm - 25D 18 mm - 24D - 19 mm 23D - 20 mm - 21D - 21 mm 19D
 
 ### F. Correction of amblyopia
 
@@ -99,12 +97,6 @@ We have studied that congenital and developmental cataracts occur due to disturb
 ## COMMON VARIETIES OF ACQUIRED CATARACTS
 
 A few common varieties of acquired cataract are described here.
-
-Labels in a figure: dilatation.
-
-Labels in a figure: 17 mm - 25D
-
-Labels in a figure: 18 mm - 24D
 
 [p. 184]
 
@@ -162,7 +154,7 @@ C. Mechanism of loss of lens transparency and maturation of cataract
 
 Mechanism of loss of lens transferancy
 
-Its main biochemical features are decreased levels in the crystalline lens of total proteins, amino acids and potassium associated with increased concentration of sodium and marked hydration of the lens, followed by coagulation of lens proteins. The probable course of events is depicted in Fig. 9.11.
+Its main biochemical features are decreased levels in the crystalline lens of total proteins, amino acids and potassium associated with increased concentration of sodium and marked hydration of the lens, followed by coagulation of lens proteins. The probable course of events is depicted in Fig. 9.11. of cortical senile cataract
 
 Stages of maturation
 
@@ -170,13 +162,11 @@ Stages of maturation
 
 2. Stage of incipient cataract. In this stage, early detectable opacities with clear areas between them are seen. Two distinct
 
-Decreases in the function of active transport pump
-
 ![FIGURE 9.11](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p184_fig9-11.jpg)
 
 **Fig. 9.11 Flowchart depicting probable course of events involved in occurrence of cortical senile cataract**
 
-Labels in the figure: of cortical senile cataract; With increasing age; (senility); Reduced oxidative; reactions; mechanism of lens; Aquaporin or; Reversal of; MPP mutation Decreased level of; amino acids; Na+/K+ ratio; Hydration of lens; Decreased synthesis of; fibres; proteins in lens fibres; Denaturation of lens proteins; Opacification of cortical lens fibres.
+Labels in the figure: With increasing age; (senility); Reduced oxidative; Decreases in the function; of active transport pump; reactions; mechanism of lens; Aquaporin or; Reversal of; MPP mutation Decreased level of; amino acids; Na+/K+ ratio; Hydration of lens; Decreased synthesis of; fibres; proteins in lens fibres; Denaturation of lens proteins; Opacification of cortical lens fibres.
 
 [p. 185]
 
@@ -186,7 +176,7 @@ a. Cortical senile cataract. It is characterised by wedge-shaped (cuneiform) opa
 
 b. Posterior subcapsular senile cataract (PSC). Here a saucer-shaped (cupuliform) opacity develops just below the capsule usually in the central part of posterior cortex, which gradually extends outwards (Figs 9.12C and D). There is usually a definite demarcation between the cataract and the surrounding clear cortex. Posterior subcapsular cataract lies right in the pathway of the axial rays and thus causes an early loss of visual acuity.
 
-3. Immature senile cataract (IMSC). In this stage, opacification progresses further. The cuneiform (Figs 9.12A and B) or cupuliform patterns (Figs 9.12C and D) can be recognised till the advanced stage of IMSC when opacification becomes more diffuse and irregular. The lens appears greyish white (Fig. 9.13), but clear cortex is still present and so iris shadow is visible.
+3. Immature senile cataract (IMSC). In this stage, opacification progresses further. The cuneiform (Figs 9.12A and B) or cupuliform patterns (Figs 9.12C and D) can be recognised till the advanced stage of IMSC when opacification becomes more diffuse and irregular. The lens appears greyish white (Fig. 9.13), but clear cortex is still present and so iris shadow
 
 ![FIGURE 9.12](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p185_fig9-12.jpg)
 
@@ -202,9 +192,11 @@ A and B, Cortical (cuneiform) cataract; C and D, Posterior subcapsular (cupulifo
 
 ![FIGURE 9.14](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p185_fig9-14.jpg)
 
-**Fig. 9.14 Mature senile cortical cataract In some patients, at this stage, lens may become swollen**
+**Fig. 9.14 Mature senile cortical cataract**
 
-due to continued hydration. This condition is called 'intumescent cataract'. Intumescence may persist even in the next stage of maturation. Due to swollen lens anterior chamber becomes shallow.
+Labels in the figure: is visible..
+
+In some patients, at this stage, lens may become swollen due to continued hydration. This condition is called 'intumescent cataract'. Intumescence may persist even in the next stage of maturation. Due to swollen lens anterior chamber becomes shallow.
 
 4. Mature senile cataract (MSC). In this stage, opacification becomes complete, i.e. whole of the cortex is involved. Lens becomes pearly white in colour. Such a cataract is also labelled as 'ripe cataract' (Fig. 9.14).
 
@@ -218,9 +210,11 @@ b. Sclerotic type hypermature cataract. Sometimes after the stage of maturity, t
 
 ![FIGURE 9.15](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p186_fig9-15.jpg)
 
-**Fig. 9.15 Morgagnian hypermature senile cataract: A, Diagrammatic depiction; B, Clinical photograph proliferation of anterior cells and a dense white capsular cataract may be formed in the pupillary area. Due to shrinkage of lens, anterior chamber becomes deep and iris becomes tremulous (iridodonesis).**
+**Fig. 9.15 Morgagnian hypermature senile cataract:**
 
-Labels in the figure: B; The nucleus may become diffusely cloudy (greyish).
+Labels in the figure: B.
+
+A, Diagrammatic depiction; B, Clinical photograph proliferation of anterior cells and a dense white capsular cataract may be formed in the pupillary area. Due to shrinkage of lens, anterior chamber becomes deep and iris becomes tremulous (iridodonesis).
 
 2. Nuclear senile cataract
 
@@ -230,25 +224,9 @@ A B
 
 ![FIGURE 9.16](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p186_fig9-16.jpg)
 
-**Fig. 9.16 Early nuclear senile cataract**
+**Fig. 9.16 Early nuclear senile cataract Maturation of nuclear senile cataract Progressive nuclear sclerotic process renders the lens inelastic and hard, decreases its ability to accommodate and obstructs the light rays. These changes begin centrally (Fig. 9.16) and spread slowly peripherally almost up to the capsule when it becomes mature; however, a very thin layer of clear cortex may remain unaffected. The nucleus may become diffusely cloudy (greyish) or tinted (yellow to black) due to deposition of pigments. In practice, the commonly observed pigmented nuclear cataracts are either amber, brown (cataracta brunescens) or black (cataracta nigra) and rarely reddish (cataracta rubra) in colour (Fig. 9.17). Clinical features Symptoms An opacity of the lens may be present without causing any symptoms; and may be discovered on routine ocular examination. Common visual symptoms of cataract are as follows: 1. Glare. One of the earliest visual disturbance with the cataract is glare or intolerance of bright light; such as direct sunlight or the headlights of an oncoming motor vehicle. The amount of glare or dazzle will vary with the location and size of the opacity, being most common with posterior subcapsular and cortical cataract. 2. Uniocular diplopia or polyopia (i.e. doubling or trebling of objects). It is also one of the early symptoms. It occurs due**
 
 Labels in the figure: A.
-
-Maturation of nuclear senile cataract
-
-Progressive nuclear sclerotic process renders the lens inelastic and hard, decreases its ability to accommodate and obstructs the light rays. These changes begin centrally (Fig. 9.16) and spread slowly peripherally almost up to the capsule when it becomes mature; however, a very thin layer of clear cortex may remain unaffected.
-
-or tinted (yellow to black) due to deposition of pigments. In practice, the commonly observed pigmented nuclear cataracts are either amber, brown (cataracta brunescens) or black (cataracta nigra) and rarely reddish (cataracta rubra) in colour (Fig. 9.17).
-
-Clinical features
-
-### Symptoms
-
-An opacity of the lens may be present without causing any symptoms; and may be discovered on routine ocular examination. Common visual symptoms of cataract are as follows:
-
-1. Glare. One of the earliest visual disturbance with the cataract is glare or intolerance of bright light; such as direct sunlight or the headlights of an oncoming motor vehicle. The amount of glare or dazzle will vary with the location and size of the opacity, being most common with posterior subcapsular and cortical cataract.
-
-2. Uniocular diplopia or polyopia (i.e. doubling or trebling of objects). It is also one of the early symptoms. It occurs due
 
 **Fig. 9.17 Nuclear cataract: A, Cataracta brunescens; B, Cataracta nigra; C, Cataracta rubra**
 
@@ -302,13 +280,13 @@ Slit-lamp examination, and
 
 **Fig. 9.17)**
 
-Labels in the figure: See; . 9.15 ).
-
 - Immature senile cataract: Greyish white (See Fig. 9.13)
 
 - Mature senile cataract: Pearly white (See Fig. 9.14)
 
-- Morgagnian hypermature senile cataract: Milky white (Fig
+See
+
+- Morgagnian hypermature senile cataract: Milky white (Fig. 9.15)
 
 - Sclerotic HMSC: Dirty white with hyper white spots.
 
@@ -331,9 +309,11 @@ ISC: Immature senile cataract, MSC: Mature senile cataract, HMSC (M) Hypermature
 
 [p. 188]
 
-**Fig. 9.18 Diagrammatic depiction of iris shadow in: immature cataract (A) and no iris shadow in mature cataract (B)**
+**Fig. 9.18 Diagrammatic depiction of iris shadow in: immature cataract**
 
 Labels in the figure: oo; B.
+
+(A) and no iris shadow in mature cataract (B)
 
 nucleus). Three components of the cataract noted are cortical cataract (CC), posterior subcapsular cataract (PSC), and nuclear cataract (denoted by nuclear opalescence, i.e. No and nuclear colour changes, i.e. NC).
 

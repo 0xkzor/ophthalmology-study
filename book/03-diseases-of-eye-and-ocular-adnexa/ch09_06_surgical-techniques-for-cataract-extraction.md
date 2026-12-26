@@ -1,4 +1,122 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 9: Diseases of Lens. Part 7 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 9: Diseases of Lens. Part 6 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+
+## SURGICAL TECHNIQUES FOR CATARACT EXTRACTION
+
+## INTRACAPSULAR CATARACT EXTRACTION
+
+Presently, the technique of intracapsular cataract extraction (ICCE) is obsolete and sparingly performed worldwide. However, the surgical steps are described here as a mark of respect to the technique which has been widely employed for about 100 years over the world and is an important landmark in the history of cataract surgery.
+
+Surgical steps of the ICCE technique are as follows:
+
+1. Superior rectus (bridle) suture is passed to fix the eye in downward gaze (Fig. 9.24A).
+
+2. Conjunctival flap (fornix based) is prepared to expose the limbus (Fig. 9.24B) and haemostasis is achieved by wet field or heat cautery. All surgeons do not make conjunctival flap.
+
+3. Partial thickness groove or gutter is made through about two-thirds depth of anterior limbal area from 9.30 to 2.30 O'clock (150°) with the help of a razor blade knife (Fig. 9.24C).
+
+4. Corneoscleral section. The anterior chamber is opened with the razor blade knife or with 3.2 mm keratome and section is completed using sclerocorneal scissors (Fig. 9.24D).
+
+5. Iridectomy (Fig. 9.24E). A peripheral iridectomy may be performed by using iris forceps and de Wecker's scissors to block glaucoma. prevent postoperative pupil
+
+6. Methods of lens delivery. In ICCE, the lens can be delivered by any of the following methods:
+
+[p. 196]
+
+![FIGURE 9.24](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p196_fig9-24.jpg)
+
+**Fig. 9.24 Surgical steps of intracapsular cataract extraction with anterior chamber intraocular lens implantation: A, Passing of superior rectus**
+
+Labels in the figure: O; A; O; E; D; e; H; G; C; F.
+
+suture; B, Fornix-based conjunctival flap; C, Partial thickness groove; D, Completion of corneo-scleral section; E, Peripheral iridectomy; F, Cryo-lens extraction; G and H, Insertion of Kelman multiflex intraocular lens in anterior chamber; I, Corneoscleral suturing
+
+i. Smith Indian method. Here the lens is delivered with tumbling technique by applying pressure on limbus at 6
+
+O'clock position with lens expressor and counterpressure at
+
+12 O'clock with the lens spatula. With this method lower pole is delivered first.
+
+ii. Cryoextraction. In this technique, cornea is lifted cataracts.
+
+The surgical techniques of ECCE presently up, lens surface is dried with a swab, iris is in vogue for adulthood cataracts include: retracted up and tip of the cryoprobe is applied on the anterior surface of the lens in the upper quadrant.
+
+Freezing is activated (-40°C) to create adhesions between the lens and the probe. The zonules are ruptured by gentle rotatory movements and the lens is then extracted out by sliding movements. In this technique, upper pole of the lens is delivered first (Fig. 9.24F).
+
+iii. Capsule forceps method. The Arruga's capsule holding forceps is introduced close into the anterior chamber and the anterior capsule of the lens is caught at 6 O'clock position. The lens is lifted slightly and its zonules are ruptured by gentle sideways movements. Then the lens is extracted with gentle sliding movements by the forceps assisted by a pressure at 6 O'clock position on the limbus by the lens expressor.
+
+iv. Irisophake method. This technique is obsolete and thus not in much use.
+
+v. Wire vectis method. It is employed in cases with subluxated or dislocated lens only. In this method, the loop of the wire vectis is slide gently below the subluxated lens, which is then lifted out of the eye.
+
+7. Formation of anterior chamber. After the delivery of lens, iris is reposited into the anterior chamber with the help of [p. 197] iris repositor and chamber is formed by injecting sterile air or balanced salt solution.
+
+8. Implantation of anterior chamber (ACIOL) (Figs 9.24G and H) (For details See page 206).
+
+9. Closure of incision is done with 5 to 7 interrupted sutures (8-0, 9-0 or 10-0 nylon) (Fig. 9.241).
+
+10. Conjunctival flap is reposited and secured by wet-field cautery.
+
+11. Subconjunctival injection of dexamethasone 0.25 mL and gentamicin 0.5 mL is given.
+
+12. Patching of eye is done with a pad and sticking plaster or a bandage is applied.
+
+## SURGICAL TECHNIQUES OF EXTRACAPSULAR CATARACT EXTRACTION FOR ADULTHOOD CATARACTS
+
+The surgical techniques of ECCE can be described separately for adulthood cataracts and childhood cataracts. The surgical techniques of ECCE presently in vogue for adulthood cataracts include:
+
+- Conventional, extracapsular cataract extraction (ECCE),
+
+- Manual small incision cataract surgery (SICS), and
+
+- Phacoemulsification.
+
+## CONVENTIONAL EXTRACAPSULAR CATARACT EXTRACTION
+
+Surgical steps of conventional ECCE are:
+
+1. Superior rectus (bridle) suture is passed to fix the eye in downward gaze (See Fig. 9.24A).
+
+2. Conjunctival flap (fornix based) is prepared to expose the limbus (See Fig. 9.24B) and haemostasis is achieved by wet field cautery. Many surgeons do not make conjunctival flap.
+
+3. Partial thickness groove or gutter is made through about two-thirds depth of anterior limbal area from 10 to 2 O'clock (120°) with the help of a razor blade knife (See Fig. 9.24C).
+
+4. Entry into anterior chamber. The anterior chamber is entered with the razor blade knife or with 3.2 mm keratome.
+
+5. Injection of viscoelastic substance in anterior chamber. A viscoelastic substance such as 2% methylcellulose or 1% sodium hyaluronate is injected into the anterior chamber. This maintains the anterior chamber and protects the endothelium (For details See page 451).
+
+6. Anterior capsulotomy. It can be performed by any of the following methods:
+
+i. Can-opener's technique. In this an irrigating cystitome (or simply a 26-gauge needle, bent at its tip) is introduced into the anterior chamber and multiple small radial cuts are made in the anterior capsule for 360° (Fig. 9.25A).
+
+ii. Linear capsulotomy (Envelope technique). Here a straight incision is made in the anterior capsule (in the upper part) from 2-10 O' clock position. The rest of the capsulotomy is completed in the end after removal of nucleus and cortex.
+
+iii. Continuous circular capsulorrhexis (CCC). Recently, this is the most commonly performed procedure. In this, the anterior capsule is torn in a circular fashion either with the help of an irrigating bent-needle cystitome or with a capsulorrhexis forceps (See Fig. 9.27B).
+
+7. Removal of anterior capsule. It is removed with the help of a Kelman-McPherson forceps (Fig. 9.25B).
+
+8. Completion of corneoscleral section. It is completed from 10 to 20'clock position either with the help of corneoscleral section enlarging scissors or 5.2 mm blunt keratome (Fig. 9.25C).
+
+9. Hydrodissection. After the anterior capsulotomy, the balanced salt solution (BSS) is injected under the peripheral part of the anterior capsule. This manoeuvre separates the corticonuclear mass from the capsule.
+
+10. Removal of nucleus. After hydrodissection the nucleus can be removed by any of the following techniques:
+
+i. Pressure and counterpressure method. In it, the posterior pressure is applied at 12 O'clock position with corneal forceps or lens spatula and the nucleus is expressed out by counterpressure exerted at 6 O'clock position with a lens hook (Fig. 9.25D).
+
+ii. Irrigating wire vectis technique. In this method, loop of an irrigating wire vectis is gently passed below the nucleus, which is then lifted out of the eye.
+
+11. Aspiration of the cortex. The remaining cortex is aspirated out using a two-way irrigation and aspiration cannula (Fig. 9.25E).
+
+12. Implantation of IOL. The PMMA posterior chamber IOL is implanted in the capsular bag after inflating the bag with viscoelastic substance (Figs 9.24G and H).
+
+13. Closure of the incision is done by a total of 3 to 5 interrupted or continuous 10-0 nylon sutures (Fig. 9.251).
+
+14. Removal of viscoelastic substance. Before tying the last suture the viscoelastic material is aspirated out with 2 way cannula and anterior chamber is filled with BSS.
+
+15. Conjunctival flap is reposited and secured by wet field cautery.
+
+16. Subconjunctival injection of dexamethasone 0.25 mL and gentamicin 0.5 mL is given.
+
+17. Patching of eye is done with a pad and sticking plaster or a bandage is applied.
 
 ## MANUAL SMALL INCISION CATARACT SURGERY
 
@@ -18,7 +136,7 @@ Note. SICS can also be performed from temporal side, especially in patients with
 
 **Fig. 9.25 Surgical steps of conventional extracapsular cataract extraction with posterior chamber intraocular lens implantation: A, Anterior**
 
-Labels in the figure: !; A; B; E; D; ==; H; G; C; F; 7; 0; で.
+Labels in the figure: !; A; B; E; D; ==; H; G; C; F.
 
 capsulotomy can-opener's technique; B, Removal of anterior capsule; C, Completion of corneoscleral section; D, Removal of nucleus (pressure and counter-pressure method); E, Aspiration of cortex; F, Insertion of inferior haptic of posterior chamber IOL; G, Insertion of superior haptic of PCIOL; H, Dialing of the IOL; I, Corneoscleral suturing
 
@@ -36,9 +154,7 @@ iii. Internal corneal incision. It is made with the help of a sharp 3.2 mm angle
 
 5. Side-port entry of about 1.5 mm valvular corneal incision is made at 9 O'clock position (Fig. 9.26F). This helps in aspiration of the subincisional cortex and deepening the anterior chamber at the end of surgery.
 
-6. Anterior capsulotomy. As described in conventional ECCE, the capsulotomy in manual SICS can be either a Can Opener, or envelope or CCC. However, a large sized CCC is preferred
-
-(Fig. 9.26G).
+6. Anterior capsulotomy. As described in conventional ECCE, 7 the capsulotomy in manual SICS can be either a Can Opener, 0 or envelope or CCC. However, a large sized CCC is preferred で (Fig. 9.26G).
 
 [p. 199]
 
@@ -86,7 +202,7 @@ ii. Delivery of the nucleus outside through the corneoscleral tunnel can be done
 
 Phacoemulsification is an advanced technique of performing extracapsular cataract extraction with the help of phacoemulsification machine (Fig. 9.27).
 
-chamber intraocular lens implantation in the bag is now the procedure of choice for cataract surgery world over.
+Phacoemulsification along with foldable posterior chamber intraocular lens implantation in the bag is now the procedure of choice for cataract surgery world over.
 
 Steps of phacoemulsification with differences from the conventional ECCE and manual SICS are follows:
 
@@ -100,7 +216,7 @@ Steps of phacoemulsification with differences from the conventional ECCE and man
 
 **Fig. 9.27 Phacoemulsification machine**
 
-Labels in the figure: Phacoemulsification along with foldable posterior; 酒.
+Labels in the figure: 酒.
 
 anterior chamber with oculo-viscoelastic device (OVD). The OVD is used at every step in phacoemulsification, it helps during surgery by:
 
@@ -126,7 +242,7 @@ Three commonly used techniques of nucleotomy are described below:
 
 **Fig. 9.28 Surgical steps of phacoemulsification: A, Side port entry; B, Clear corneal incision; C, Continuous curvilinear capsulorrhexis;**
 
-Labels in the figure: B; E; G; H; C; F; fashioned with FSL offers the.
+Labels in the figure: B; E; G; H; C; F.
 
 D, Hydrodissection; E, Hydrodelineation; F and G, Nucleus emulsification by divide and conquer technique (four quadrant cracking); H, Aspiration of cortex; I, Implantation of foldable IOL with injector system
 
@@ -144,7 +260,7 @@ Femtosecond laser-assisted cataract surgery
 
 Femtosecond laser assisted cataract surgery (FLACS), is the best available procedure presently, FLACS is basically a microincision cataract surgery (MICS) or microphaco in which femtosecond laser (FSL) is used to perform certain steps: Surgical steps with femtosecond laser are as below:
 
-Clear corneal incision advantages of decreased leakage and added stability.
+fashioned with FSL offers the Clear corneal incision advantages of decreased leakage and added stability.
 
 - Arcuate corneal incisions are created to tackle any co-existing astigmatism.
 
@@ -163,63 +279,3 @@ Post-femtosecond laser surgical steps. Patient is shifted under an operating mic
 - Lens fragments are phacoaspirated, and
 
 - Foldable IOL is implanted in the capsular bag and the procedure is completed.
-
-## SURGICAL TECHNIQUES OF EXTRACAPSULAR CATARACT EXTRACTION FOR CHILDHOOD CATARACT
-
-Surgical techniques employed for childhood cataract are essentially of two types:
-
-1. Lens aspiration
-
-2. Lensectomy
-
-## 1. LENS ASPIRATION
-
-Irrigation and aspiration of lens matter is preferably done by clear corneal tunnel incision techniques.
-
-Surgical steps of lens aspiration by clear corneoscleral tunnel incision technique are as follows:
-
-1. Clear corneal incision of 2.8 mm is made with the help of a keratome
-
-[p. 202]
-
-2. Anterior chamber is filled with viscoelastic material (preferably sodium hyaluronate).
-
-3. Anterior capsulorrhexis of about 5 mm size is made as described on page 201 (See Fig. 9.28B). In children, the anterior capsule is more elastic than in adults and therefore, the capsulorrhexis may be difficult due to tendency to run outwards.
-
-4. Hydrodissection is performed to separate the capsule from the cortex by injecting fluid. (See Fig. 9.28D).
-
-5. Irrigation and aspiration of lens matter (which is soft in children) can be done by any of the following methods:
-
-- Manually with a two-way irrigation and aspiration Simcoe cannula (See Fig. 9.26K) or,
-
-- Phaco-aspiration technique using phaco machine (See Fig. 9.28G).
-
-6. Posterior capsulorrhexis of about 3-4 mm size is recommended in younger children to avoid the problem of posterior capsule opacification.
-
-7. Anterior vitrectomy of limited amount should be performed with a vitrector in very young children.
-
-8. Implantation of IOL is done in the capsular bag after inflating it with viscoelastic substance (See Fig. 9.27H). Foldable acrylic IOLs are preferred in children. It has been postulated that acrylic IOLs induce less cellular reaction and are more adhesive to the capsular bag than PMMA IOLs. Some surgeons prefer to capture the lens optic through posterior capsulorrhexis.
-
-9. Removal of viscoelastic material is done with the help of two-way cannula or irrigation-aspiration probe of phaco machine.
-
-10. Intracameral antibiotics (preservative free moxifloxacin or vancomycin) use is reported to decrease postoperative bacterial endophthalmitis.
-
-11. Wound closure. Though a well-constructed corneoscleral tunnel often does not require a suture in adults. However, it is mandatory to close the wound in children to ensure wound stability and reduce postoperative astigmatism. The absorbable suture (10-0 vicryl) is adequate for closure of the wound keeping in mind the rapid healing characteristic and difficulty of removing sutures in children.
-
-## 2. LENSECTOMY
-
-In this operation, most of the lens including anterior and posterior capsule along with anterior vitreous are removed with the help of a vitreous cutter (Fig. 9.29). Childhood cataracts, both congenital/developmental and acquired, being soft can be easily dealt with this procedure especially in very young children (less than 2 years of age) in which primary IOL implantation is not planned. Lensectomy in children is performed under general anaesthesia.
-
-In pars plana approach, the lens is punctured at its equator and stirred with the help of a Ziegler's or any other needle-knife introduced through the sclera and ciliary body, from a point about 3.5-4 mm behind the limbus. The cutter (ocutome) of the vitrectomy machine is introduced after enlarging the sclerotomy (Fig. 9.30) and lensectomy along with anterior vitrectomy is completed using cutting, irrigation and
-
-![FIGURE 9.29](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p202_fig9-29.jpg)
-
-**Fig. 9.29 Vitrectomy probe**
-
-![FIGURE 9.30](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p202_fig9-30.jpg)
-
-**Fig. 9.30 Pars plana lensectomy**
-
-Labels in the figure: Either pars plana or limbal approach may be adopted.; Secondary IOL implantation can be planned at a later date.; The IOL implant history had its beginning on November.
-
-aspiration mechanisms. The aim of modern lensectomy is to leave in situ a peripheral rim of capsule as an alternative to complete lensectomy.

@@ -1,4 +1,252 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 25: Clinical Ophthalmic Cases, OSCE and Viva Questions. Part 11 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 25: Clinical Ophthalmic Cases, OSCE and Viva Questions. Part 10 of 10. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+
+## COMMON DISORDERS OF SKIN AND MUCOUS MEMBRANES
+
+What are ocular associations of atopic dermatitis?
+
+- Atopic keratoconjunctivitis
+
+- Keratoconus
+
+- Atopic cataract.
+
+What are the ocular manifestations of rosacea.
+
+- Blepharitis
+
+- Conjunctivitis
+
+- Keratitis
+
+Rosacea pannus.
+
+## DISEASES OF CENTRAL NERVOUS SYSTEM
+
+What are ocular manifestations of intracranial infections (meningitis, encephalitis and brain abscess)?
+
+- Papillitis
+
+Papilloedema
+
+- Optic atrophy
+
+- Paralysis of 3rd, 4th and 6th cranial nerves
+
+Enumerate ocular manifestations of intracranial aneurysms?
+
+- Visual field defects
+
+- Ophthalmoplegia
+
+- Facial pain
+
+Horner's syndrome
+
+- Pulsating exophthalmos
+
+What are ocular manifestations of intracranial haemorrhages?
+
+- Intracerebral haemorrhage may produce tonic conjugate and dysjugate deviations.
+
+[p. 569]
+
+- Subarachnoid haemorrhage may produce retinal haemorrhages (especially subhyaloid haemorrhage), papilloedema, and ocular palsies.
+
+Name the ocular manifestations of intracranial space occupying lesions.
+
+Depending upon the site and size of the tumour any one or more of the following ocular manifestations may occur:
+
+- Papilloedema
+
+- Extraocular muscle palsies
+
+- Optic atrophy
+
+Pupillary abnormalities
+
+- Field defects
+
+- Impairment of convergence and of superior conjugate movements.
+
+What are ocular features of chiasmal and pituitary tumours?
+
+These produce chiasmal syndrome which is characterized by:
+
+- Bitemporal visual field defects
+
+- Optic atrophy
+
+- Sometimes endocrinal disturbances.
+
+What are ocular manifestations of multiple sclerosis?
+
+- Optic neuritis
+
+- Internuclear ophthalmoplegia
+
+Vestibular or cerebellar nystagmus.
+
+Enumerate ocular features of diffuse sclerosis
+
+(Schilder's disease).
+
+- Ptosis.
+
+- Optic neuritis
+
+Cortical blindness
+
+- Ophthalmoplegia
+
+- Nystagmus.
+
+Enumerate the ocular signs in head injury.
+
+- Hutchinson's pupil
+
+- Papilloedema
+
+- Ptosis
+
+- Extraocular muscle paralysis
+
+- Optic nerve injury.
+
+## I COMMON SYNDROMES
+
+Enumerate ocular manifestations of trisomy 13
+
+(D trisomy or Patau syndrome).
+
+- Microphthalmos
+
+- Ptosis
+
+- Colobomas (almost 100%)
+
+- Retinal dysplasia
+
+- Myopia
+
+- Cataract
+
+- Corneal opacities
+
+- Optic nerve hypoplasia
+
+- Cyclopia
+
+- Intraocular cartilage.
+
+Enumerate ocular manifestations of trisomy-18
+
+(E trisomy or Edwards syndrome)
+
+- Blepharophimosis
+
+- Ptosis
+
+- Epicanthal fold
+
+- Ptosis
+
+- Hypertelorism
+
+- Microphthalmos
+
+Uveal coloboma Congenital glaucoma
+
+- Corneal opacities Enumerate ocular abnormalities with trisomy (G trisomy or Down syndrome).
+
+Upward slanting palpebral fissure (mongoloid slant)
+
+- Almond-shaped palpebral fissure
+
+- Epicanthus
+
+- Telecanthus Narrowed interpupillary distance
+
+Esotropia (35% cases)
+
+High refractive errors
+
+- Cataract
+
+- Iris hypoplasia
+
+- Keratoconus.
+
+Enumerate ocular abnormalities associated with cri-du-chat syndrome (5p).
+
+Hypertelorism
+
+Epicanthus
+
+Antimongoloid slant
+
+- Strabismus.
+
+Enumerate ocular abnormalities associated with cri-du-chat syndrome (11p).
+
+- Aniridia
+
+- Glaucoma
+
+Foveal hypoplasia
+
+Nystagmus
+
+Enumerate ocular abnormalities associated with cri-du-chat syndrome (13q).
+
+- Retinoblastoma
+
+- Hypertelorism
+
+Microphthalmos
+
+- Epicanthus
+
+- Coloboma
+
+- Cataract.
+
+Enumerate ocular abnormalities associated with de Granchy syndrome (18q).
+
+Hypertelorism
+
+- Epicanthus
+
+- Strabismus
+
+- Glaucoma
+
+- Microphthalmos (with or without cyst)
+
+- Coloboma
+
+- Optic atrophy
+
+- Corneal opacity.
+
+Enumerate ocular abnormalities associated with Turner syndrome (XO).
+
+- Antimongoloid slant
+
+- Epicanthus
+
+- Strabismus
+
+- Blue sclera
+
+[p. 570]
+
+- Eccentric pupils
+
+- Cataract
+
+- Colour blindness
+
+- Pigmentary disturbances of fundus.
 
 ## ADVERSE OCULAR EFFECTS OF COMMON SYSTEMIC DRUGS
 
@@ -98,19 +346,19 @@ Chloroquine:
 
 - Ocular palsies
 
-- Ptosis
+- Ptosis W
 
 - Electroretinographic depression.
 
 What are ocular side-effects associated with use of amoebicides?
 
-Diodohydroxy quinoline: Subacute myelo-optic neuropathy
-
-(SMON), optic atrophy.
+Diodohydroxy quinoline: Subacute myelo-optic neuropathy И (SMON), optic atrophy.
 
 What are ocular side-effects associated with use of chemotherapeutic agents?
 
 - Sulphonamides: Stevens-Johnson syndrome.
+
+P
 
 - Ethambutol: Optic neuritis and optic atrophy.
 
@@ -152,12 +400,6 @@ What are ocular side-effects associated with use of antirheumatic agents?
 
 - Phenylbutazone: Retinal haemorrhages.
 
-Labels in a figure: W
-
-Labels in a figure: И
-
-Labels in a figure: P
-
 [p. 571]
 
 ## COMMUNITY OPHTHALMOLOGY
@@ -176,11 +418,17 @@ As per 11th revision of International Classification of Diseases
 
 (ICD-11, 2019) visual impairment is labelled when the best corrected visual acuity (BCVA) is less than 6/12 (Snellen).
 
-What is the magnitude of blindness in the world vis-a- vis India?
+What is the magnitude of blindness in the world vis-a-vis India?
+
+World India
 
 No. of estimated blinds:
 
+43 million 4.95 million
+
 Prevalence of blindness:
+
+0.67% 0.3%
 
 ## (NPCBVI, 2020)
 
@@ -202,9 +450,11 @@ Control of Blindness?
 
 National Programme for Control of Blindness (NPCB) was formulated and launched as a centrally sponsored scheme in 1976-77 with the following objectives:
 
-1. To provide comprehensive eye care services at primary,
+1. To provide comprehensive eye care services at primary, secondary and tertiary levels of healthcare system.
 
-2. To reduce prevalence of blindness from 1.49% to 0.3% by
+2. To reduce prevalence of blindness from 1.49% to 0.3% by 2000 AD.
+
+?
 
 Present objectives of the NPCB include:
 
@@ -220,11 +470,31 @@ Present objectives of the NPCB include:
 
 - Enhancement in community awareness on eye care.
 
-feedback between organizations dedicated to prevention, treatment and rehabilitation.
+- Setting up of mechanism for referral, coordination and feedback between organizations dedicated to prevention, treatment and rehabilitation.
+
+What are the activities of National Programme for Control of Blindness?
+
+1. Intensification of eye health education.
+
+2. Extension of eye care services through 'eye camps.
+
+3. Establishment of permanent infrastructure at peripheral, intermediate and central level.
+
+How will you rehabilitate a blind person? A blind person needs the following types of rehabilitation:
+
+1. Medical rehabilitation: By low vision aids (LVA), many visually handicapped can have useful vision.
+
+2. Training and psychological rehabilitation: The blinds should be assured and made to feel that they are equally useful and not inferior than the sighted persons. Their training should include:
+
+Mobility training with the help of a slide.
+
+Training for daily living skills such as bathing, washing, putting on clothes, shaving, etc.
 
 3. Educational rehabilitation: It includes provision of educational avenues in blind schools with facility for Braille system of education.
 
 4. Vocational rehabilitation in the field of handicraft, canning, bookbinding, candle and chalk making, cottage industries and telephone operator, etc. will help them to earn their own livelihood.
+
+What is District Blindness Control Society?
 
 The concept of 'District Blindness Control Society (DBCS)' was introduced recently with the primary purpose to plan, implement and monitor the blindness control activities comprehensively at the district level under the overall guidance of the (NPCB) with the district collector as its chairman.
 
@@ -244,77 +514,19 @@ The main factors responsible for higher prevalence of blindness in India are:
 
 - Lack of knowledge and concern for eye care
 
-- Malnutrition
-
-Superstitions and ignorance
+- Malnutrition Superstitions and ignorance
 
 - Prevalence of infections
 
 - Man-made blindness due to quack practice and home remedies.
 
-Labels in a figure: World
-
-Labels in a figure: India
-
-Labels in a figure: 43 million
-
-Labels in a figure: 4.95 million
-
-Labels in a figure: 0.67%
-
-Labels in a figure: 0.3%
-
-Labels in a figure: secondary and tertiary levels of healthcare system.
-
-Labels in a figure: 2000 AD.
-
-Labels in a figure: ?
-
-Labels in a figure: • Setting up of mechanism for referral, coordination and
-
-Labels in a figure: What are the activities of National Programme for
-
-Labels in a figure: Control of Blindness?
-
-Labels in a figure: 1. Intensification of eye health education.
-
-Labels in a figure: 2. Extension of eye care services through 'eye camps.
-
-Labels in a figure: 3. Establishment of permanent infrastructure at peripheral,
-
-Labels in a figure: intermediate and central level.
-
-Labels in a figure: How will you rehabilitate a blind person?
-
-Labels in a figure: A blind person needs the following types of rehabilitation:
-
-Labels in a figure: 1. Medical rehabilitation: By low vision aids (LVA), many
-
-Labels in a figure: visually handicapped can have useful vision.
-
-Labels in a figure: 2. Training and psychological rehabilitation: The blinds
-
-Labels in a figure: should be assured and made to feel that they are equally
-
-Labels in a figure: useful and not inferior than the sighted persons. Their
-
-Labels in a figure: training should include:
-
-Labels in a figure: Mobility training with the help of a slide.
-
-Labels in a figure: Training for daily living skills such as bathing, washing,
-
-Labels in a figure: putting on clothes, shaving, etc.
-
-Labels in a figure: What is District Blindness Control Society?
-
 [p. 572]
 
 What is the present-day scenario of cataract blindness in India?
 
-Today, in India, there is a backlog of 10 million cataract cases and 2 million new cases are being added each year. India currently requires 49 lakh surgeries to clear the backlog of blindness due to cataract and 53.63 lakh surgeries are needed to clear the backlog of severe visual impairment due to cataract. Over the next three years, an addition of 61.58 lakh surgeries are expected to be added to both these groups. A total of the three categories would be 164.22 lakh in three years. Cataract surgeries would be now done under a special campaign to clear the backlog number of cataract surgeries to be carried out progressively in the financial year 2022-23 (75 lakh), 2023-24 (90 lakh) and 2024-25 (105 lakh).
+Today, in India, there is a backlog of 10 million cataract cases and 2 million new cases are being added each year. India currently requires 49 lakh surgeries to clear the backlog of blindness due to cataract and 53.63 lakh surgeries are needed to clear the backlog of severe visual impairment due to cataract. Over the next three years, an addition of 61.58 lakh surgeries are expected to be added to both these groups. A total of the three categories would be 164.22 lakh in three years. Cataract surgeries would be now done under a special campaign to clear the backlog The government of India has proposed to increase the number of cataract surgeries to be carried out progressively in the financial year 2022-23 (75 lakh), 2023-24 (90 lakh) and 2024-25 (105 lakh).
 
-between 2020-22.
+Ninety-three lakh cataract surgeries were performed between 2020-22.
 
 What are the common causes of corneal blindness in India?
 
@@ -371,7 +583,3 @@ Objective 3: Systematization of eye care services, by designing and demonstratin
 Objective 4: Coordinate, i.e. intra-organizational coordination to bring together the diverse members of the Vision 2020. India network.
 
 Objective 5: To undertake policy advocacy, at the level of central and state governments.
-
-Labels in a figure: The government of India has proposed to increase the
-
-Labels in a figure: Ninety-three lakh cataract surgeries were performed

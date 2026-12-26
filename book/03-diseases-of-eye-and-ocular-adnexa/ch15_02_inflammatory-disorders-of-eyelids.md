@@ -1,39 +1,5 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 15: Disorders of Eyelids. Part 2 of 5. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
-## BLEPHAROCHALASIS
-
-eyelids and lip becomes swollen) is suggested.
-
-infiltration of the dermis and loss of elastic fibres.
-
-The disease usually begins in pubertal age group and is equally common in males and females and peaks in teenage lasts for 2-3 days and may occur several times a year.
-
-There occurs lid laxity, loose skin fold overhanging the lid margin and a pseudoepicanthal fold formation
-
-- Entropion, ectropion, orbital fat prolapse and lacrimal gland prolapse have also been reported to occur
-
-- Ptosis due to levator dehiscence is also reported to occur
-
-- This often makes the young patient appear much older than their actual age. At this stage, blepharochalasis can easily be mistaken for dermatochalasis, the disease of elderly, usually beginning after four decades of life.
-
-![FIGURE 15.7](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p359_fig15-7.jpg)
-
-**Fig. 15.7 Blepharochalasis**
-
-Labels in the figure: stye, hordeolum internum, insect bites, cellulitis and lid; abscess.; membranous and pseudomembranous conjunctivitis.; and lacrimal abscess.; dacryoadenitis.; endophthalmitis and panophthalmitis.; orbital abscess and pseudotumour.; sinusitis.; and angioneurotic oedema.; Association with Ascher syndrome (in which upper eyelid; •Pathological characteristic finding reported is lymphocytic; Clinical features; Phase of episodic eyelid inflammation is characterized by:; .Recurrent attacks of inflammation involving both upper; •The attack of painless eyelid swelling (non-pitting oedema); Quiescent phase of baggy eyelid folds; Quiescent phase occurs when, following recurrent attacks; of eyelid oedema, the skin stretches and becomes atrophic.; The quiescent phase occurs within 10 years of onset of active; phase and is characterized by:; • 'Cigarette paper skin' that appear thin and finely wrinkled; Treatment; Medical treatment of active phase with systemic and topical; steroid, anti-histaminic and anti-inflammatory drugs, has; not been reported to change the overall course of the disease..
-
-[p. 360]
-
-Surgical treatment in quiescent phase, depending on the clinical situation, may include:
-
-- Blepharoplasty
-
-- Levator aponeurosis dehiscence repair
-
-- Eyelid tightening
-
-- Canthal tendon reattachment
-
 ## INFLAMMATORY DISORDERS OF EYELIDS
 
 ## INFLAMMATIONS OF LID MARGIN
@@ -136,7 +102,9 @@ discomfort, irritation, occasional watering and a history of falling of eyelashe
 
 Signs include:
 
-- Accumulation of white dandruff-like scales is seen on the lid margin, among the lashes (Fig. 15.9). On removing these scales underlying surface is found to be hyperaemic and greasy (no ulcers).
+- Accumulation of white dandruff-like scales is seen on the lid margin, among the lashes (Fig. 15.9). On removing these morning.
+
+scales underlying surface is found to be hyperaemic and greasy (no ulcers).
 
 - The lashes fall out easily but are usually replaced quickly without distortion.
 
@@ -148,13 +116,13 @@ Complications are similar to bacterial blepharitis with comparatively lesser fre
 
 Treatment includes:
 
-- General measures include improvement of health and balanced diet.
+- General measures include improvement of health and.
+
+balanced diet.
 
 - Associated seborrhoea of the scalp should be adequately treated.
 
-- Local measures include removal of scales from the lid margin seen.
-
-with the help of lukewarm solution of 3% soda bicarb or baby shampoo and frequent application of combined antibiotic and steroid eye ointment at the lid margin.
+- Local measures include removal of scales from the lid margin with the help of lukewarm solution of 3% soda bicarb or baby shampoo and frequent application of combined antibiotic and steroid eye ointment at the lid margin.
 
 - Antibiotics, as described above in bacterial blepharitis, may be required in patients with mixed seborrhoeic and bacterial blepharitis.
 
@@ -166,25 +134,37 @@ Meibomitis, i.e. inflammation of Meibomian glands occurs in chronic and acute fo
 
 (MGD)
 
-Chronic meibomitis is a commonly occurring meibomian gland dysfunction (MGD), seen more commonly in middle- aged persons, especially those with acne rosacea and/or seborrhoeic dermatitis. Bacterial lipases are being blamed to play main role in the pathogenesis of chronic meibomitis.
+Chronic meibomitis is a commonly occurring meibomian gland dysfunction (MGD), seen more commonly in middle-aged persons, especially those with acne rosacea and/or seborrhoeic dermatitis. Bacterial lipases are being blamed to play main role in the pathogenesis of chronic meibomitis.
 
 ![FIGURE 15.10](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p361_fig15-10.jpg)
 
 **Fig. 15.10 Chronic meibomitis**
 
-Labels in the figure: morning.; .; Clinical features; Symptoms include chronic irritation, burning, itching,; grittiness, mild lacrimation with remissions and exacerbations; intermittently. Symptoms are characteristically worse in the; Signs include (Fig. 15.10):; . White frothy (foam like) secretions are frequently seen on the; •Opening of meibomian glands become prominent with; •Secondary changes in the form of papillary conjunctivitis,; Investigation include:; Meibography is an imaging technique used for direct; visualization of meibomian glands in vivo. It helps in early; detection of morphological changes such as gland atrophy and; drop out, and aids in timely diagnosis of MGD. Lipiview is an; example of a meibography device, based on interferometry.; 2. Acute meibomitis; Acute meibomitis occurs due to staphylococcal infection. It is; characterized by painful swelling around the involved gland.; serosanguinous discharge.; Treatment of meibomitis.
+Labels in the figure: seen..
 
-eyelid margins and canthi (meibomian seborrhoea).
+Clinical features Symptoms include chronic irritation, burning, itching, grittiness, mild lacrimation with remissions and exacerbations intermittently. Symptoms are characteristically worse in the
 
-thick secretions which can be expressed out by pressure on the lids giving 'toothpaste appearance'. Meibomian gland orifices may also show capping with oil globules, pouting, recession, or plugging.
+Signs include (Fig. 15.10):
+
+. White frothy (foam like) secretions are frequently seen on the eyelid margins and canthi (meibomian seborrhoea).
+
+- Opening of meibomian glands become prominent with thick secretions which can be expressed out by pressure on the lids giving 'toothpaste appearance'. Meibomian gland orifices may also show capping with oil globules, pouting, recession, or plugging.
 
 Vertical yellowish streaks shining through conjunctiva can be seen on eversion of the lids. These represent the meibomian ducts filled with thick secretion.
 
 Hyperaemia and telangiectasia of posterior lid margin around the orifices of meibomian glands can be seen frequently. Oily and foamy tear film with accumulation of froth on the lid margins or inner canthus.
 
-and inferior corneal punctate epithelial erosions may be
+- Secondary changes in the form of papillary conjunctivitis, and inferior corneal punctate epithelial erosions may be
 
-Pressure on it results in expression of pus bead followed by
+Investigation include:
+
+Meibography is an imaging technique used for direct visualization of meibomian glands in vivo. It helps in early detection of morphological changes such as gland atrophy and drop out, and aids in timely diagnosis of MGD. Lipiview is an example of a meibography device, based on interferometry.
+
+2. Acute meibomitis Acute meibomitis occurs due to staphylococcal infection. It is characterized by painful swelling around the involved gland.
+
+Pressure on it results in expression of pus bead followed by serosanguinous discharge.
+
+Treatment of meibomitis
 
 1. Lid hygiene is essential at least once a day and should include:
 
@@ -228,11 +208,13 @@ Signs are as below (Fig. 15.11):
 
 - Lid margins are red and inflamed.
 
-- Lice anchoring the lashes with their claws may be seen on slit-lamp examination.
+- Lice anchoring the lashes with their claws may be seen on
 
 ![FIGURE 15.11](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p362_fig15-11.jpg)
 
 **Fig. 15.11 Phthiriasis palpebrarum**
+
+Labels in the figure: slit-lamp examination..
 
 - Nits (eggs) may be seen as opalescent pearls adherent to the base of cilia.
 
@@ -242,9 +224,7 @@ Treatment
 
 - Mechanical removal of the lices and nits with forceps. Application of antibiotic ointment and yellow mercuric oxide
 
-- 
-
-1% to the lid margins and lashes.
+- 1% to the lid margins and lashes.
 
 - Tea tree oil application is useful for Demodex blepharitis.
 
@@ -301,3 +281,87 @@ Evacuation of the pus should be done by epilating the involved cilia, when the p
 - Systemic antibiotics should be used for early control of infection.
 
 - In recurrent styes, try to find out and treat the associated predisposing condition.
+
+## CHALAZION
+
+Chalazion, also called a tarsal or meibomian cyst, is a chronic non-infective (non-suppurative) lipogranulomatous inflammation of the meibomian gland. This is the commonest of all lid lumps.
+
+Etiology
+
+1. Predisposing factors are similar to hordeolum externum.
+
+2. Pathogenesis. Usually, first there occurs mild grade infection of the meibomian gland by organisms of very low virulence. As a result, there occurs proliferation of the epithelium and infiltration of the walls of the ducts, which are blocked. Consequently, there occurs retention of secretions (sebum) in the gland, causing its enlargement. The pent-up and extravasated secretions (fatty in nature) act like an irritant and excite non-infective lipogranulomatous inflammation of the blocked meibomian glands and surrounding tissue.
+
+Clinical features
+
+Symptoms include:
+
+- Painless swelling in the eyelid, gradually increasing in size is the main presenting symptom.
+
+- Mild heaviness in the lid may be felt with moderately large chalazion.
+
+- Blurred vision may occur occasionally due to induced astigmatism by a very large chalazion pressing on the cornea.
+
+- Watering (epiphora) may occur sometimes due to eversion of lower punctum caused by a large chalazion of the lower eyelid.
+
+Signs include:
+
+- Nodule is noted slightly away from the lid margin (Fig. 15.13) which is firm to hard and non-tender on palpation. Upper lid is involved more commonly than the lower lid probably because of the fact that upper lid contains more meibomian glands than the lower lid. Frequently multiple chalazia may be seen.
+
+- Reddish purple area, where the chalazion usually points, is seen on the palpebral conjunctiva after eversion of the lid.
+
+- Projection of the main bulk of the swelling on the skin side may be seen rarely instead of conjunctival side.
+
+- Marginal chalazion, occurring occasionally, may present as small reddish grey nodule on the lid margin.
+
+![FIGURE 15.13](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p363_fig15-13.jpg)
+
+**Fig. 15.13 Chalazion upper eyelid**
+
+Clinical course and complications
+
+Complete spontaneous resolution may occur rarely.
+
+- Slow increase in size is often seen and eventually it may become very large.
+
+- Fungating mass of granulation tissue, known as pyogenic granuloma, may be formed occasionally when the lesion bursts on the conjunctival side.
+
+- Secondary infection may lead to formation of hordeolum internum.
+
+Calcification may occur, though very rarely.
+
+- Malignant change into meibomian gland adenocarcinoma (sebaceous cell carcinoma) may be seen occasionally in elderly people.
+
+Treatment
+
+1. Conservative treatment. In a small, soft and recent chalazion, self-resolution may be helped by conservative treatment in the form of hot fomentation, topical antibiotic eye ointment and oral anti-inflammatory drugs.
+
+2. Intralesional injection of long-acting steroid (triamcinolone) is reported to cause resolution in about 50% cases, especially in small and soft chalazia of recent onset, located near the puncta, where incision and curettage may cause damage.
+
+3. Incision and curettage (Fig. 15.14) is the conventional and effective treatment for chalazion.
+
+- Surface anaesthesia is obtained by instillation of xylocaine drops in the eye and the lid in the region of the chalazion is infiltrated with 2% xylocaine solution.
+
+- Incision is made with a sharp blade, which should be vertical on the conjunctival side (to avoid injury to other meibomian ducts) and horizontal on skin side (to have an invisible scar).
+
+- Contents are curetted out with the help of a chalazion scoop.
+
+- Carbolic acid cautery followed by neutralization with methylated spirit should be preformed in the cavity to avoid recurrence.
+
+- Patching of eye should be done, after instilling antibiotic eye ointment, for about 6 to 12 hours.
+
+- Postoperative treatment, to decrease discomfort and prevent infection, should be given in the form of hot fomentation,
+
+[p. 364]
+
+![FIGURE 15.14](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p364_fig15-14.jpg)
+
+**Fig. 15.14 Incision and curettage of chalazion**
+
+from the conjunctival side antibiotic eye drops, oral anti-inflammatory, analgesics and oral antibiotics for 4-5 days.
+
+4. Diathermy. A marginal chalazion is better treated by diathermy.
+
+5. Oral tetracycline should be given as prophylaxis in recurrent chalazia, especially if associated with acne rosacea or seborrhoeic dermatitis.
+
+Note. In recurrent chalazion, malignancy (sebaceous cell carcinoma) should be ruled out.

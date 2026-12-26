@@ -2,9 +2,61 @@
 
 ## RETINAL VEINOUS OCCLUSIVE DISEASE
 
+Signs
+
 Retinal vein occlusions are more common than the artery occlusions. These typically affect elderly patients in sixth or seventh decade of life.
 
+Etiopathogenesis Retinal venous occlusive disease results due to thrombus
+
+Predisposing factors include:
+
+1. Age is the most important factor which affects all the three components of Virchow's triad. Most cases occur above 50 years of age.
+
+2. Systemic vascular diseases include hypertension (most common cause), carotid insufficiency, and diabetic mellitus are other common predisposing factors.
+
+3. Hyperviscosity of blood as in polycythemia, hyperlipidemia, macroglobulinemia, leukemia, multiple myeloma, cryoglobulinemia, hyperhomocysteinemia (common).
+
+4. Periphlebitis retinae which can be central or peripheral associated with sarcoidosis, syphilis, SLE, Behcet's disease, Wegener's granulomatosis, HIV and HZV infections.
+
+5. Raised intraocular pressure. Central retinal vein occlusion is more common in patients with primary open-angle glaucoma.
+
+6. Oral contraceptive pills in younger females and hormone replacement therapy (HRT) in elderly females are common risk factors. Diuretics can also cause vein occlusions.
+
+7. Smoking also predisposes to venous occlusive diseases.
+
+8. Local causes are orbital cellulitis, orbital tumors, facial erysipelas and cavernous sinus thrombosis.
+
+Pathogenesis Pressure on the vein by an atherosclerotic retinal artery where the two share a common adventitia (e.g. just behind the lamina cribrosa and at arteriovenous crossings), secondarily induces thrombosis in the lumen of vein in predisposed patients. According to Virchow's triad the factors which cause thrombus formation are:
+
+Slowing of blood stream,
+
+- Changes in vessel wall (damage to endothelium), and
+
+- Changes in the blood.
+
+Classification to retinal venous occlusive disease
+
+1. Central retinal vein occlusion (CRVO). It may be:
+
+Impending central retinal vein occlusion
+
+- Non-ischaemic CRVO (venous stasis retinopathy)
+
+- Ischaemic CRVO (haemorrhagic retinopathy).
+
+2. Branch retinal vein occlusion (BRVO) includes:
+
+- Hemiretinal vein occlusion,
+
+- Quadroretinal vein occlusion, and Small branch occlusion.
+
 ## CENTRAL RETINAL VEIN OCCLUSION
+
+Impending central retinal venous occlusion Impending (partial) CRVO is more common in younger patients as compared to adults.
+
+Clinical features Symptoms Mild blurring of vision, which is worse on waking up in the morning and improves over the day.
+
+Mild retinal venous dilatation and tortuosity; associated with few, scattered, small flame shaped haemorrhages and mild macular oedema.
 
 [p. 262]
 
@@ -68,7 +120,7 @@ Ischaemic CRVO (haemorrhagic retinopathy) refers to acute (sudden) complete occl
 
 Vision loss is marked and sudden, and
 
-RAPD is almost always
+RAPD is almost always present.
 
 ### Fundus examination
 
@@ -86,7 +138,7 @@ Early cases on fundus examination (Fig. 12.10) reveal:
 
 - Break through vitreous haemorrhage may be seen in some cases In late stages, fundus shows:
 
-- Marked sheathing around veins
+- Marked sheathing around veins.
 
 - Neovascularization may be seen at the disc (NVD) or in the periphery (NVE).
 
@@ -112,21 +164,19 @@ It is more common than the central retinal vein occlusion. It may occur as:
 
 - Hemispheric occlusion due to occlusion in the main branch at the disc.
 
-- Quadrantic occlusion occurs at the level of AV crossing commonest is superotemporal branch retinal vein occlusion (BRVO), and
+- Quadrantic occlusion occurs at the level of AV crossing commonest is superotemporal branch retinal vein occlusion
 
 ![FIGURE 12.10](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p262_fig12-10.jpg)
 
 **Fig. 12.10 Central retinal vein occlusion (ischaemic)**
 
-Labels in the figure: present.; ..
+Labels in the figure: (BRVO), and.
 
 [p. 263]
 
-![FIGURE 12.11](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p263_fig12-11.jpg)
+**Fig. 12.11 Superotemporal branch of retinal vein occlusion**
 
-**Fig. 12.11 Superotemporal branch of retinal vein occlusion (BRVO)**
-
-Labels in the figure: evaluation of macular oedema, sub-retinal fluid accumulation; and development of epiretinal membrane (ERM).; II. Systemic examination and investigations; Systemic associations which need to be looked for are:; ⚫ Hypercoagulative conditions, and; ⚫ Homocysteinosis, especially in young; patients.; B. Differential diagnosis; Diabetic retinopathy is generally bilateral and CRVO is usually; unilateral.; Ocular ischaemic syndrome (OIS) due to carotid occlusive; disease has only dilated veins without tortuosity (in CRVO; tortuosity is also seen) and retinal haemorrhages are typically; seen in the mid-periphery (also see Table 12.2).; C. Treatment; I. Treatment of systemic and ocular associations such as; hypertension, diabetes, hyperlipidaemias, hyperhomocy-; steinemia, POAG, and other conditions mentioned in; predisposing factors is important in all cases. Smoking should; be avoided.; with mild to moderate visual loss (VA better than 6/18), as the.
+(BRVO)
 
 - Small branch occlusion either as macular branch occlusion or peripheral branch occlusion.
 
@@ -152,7 +202,7 @@ Ocular examination should include:
 
 IOP should be recorded and associated POAG should be ruled out.
 
-Undilated slit-lamp examination to detect neovasculariza- tion of iris (NVI).
+Undilated slit-lamp examination to detect neovascularization of iris (NVI).
 
 - Gonioscopy to rule out neovascularization of angle (NVA).
 
@@ -170,17 +220,29 @@ Fundus fluorescein angiography (FFA) should be carried out
 
 (to assess state of retinal perfusion) after resolution of retinal haemorrhage.
 
-- In ischaemic CRVO usually areas of capillary non-perfusion
-
-(CNP) of more than 10 disc area are seen.
+- In ischaemic CRVO usually areas of capillary non-perfusion (CNP) of more than 10 disc area are seen.
 
 - In non-ischaemic CRVO, FFA shows delayed A-V transit time, masking by haemorrhages, usually good retinal capillary perfusion and some late leakage.
 
-Optical coherence tomography (OCT) is particularly useful for
+Optical coherence tomography (OCT) is particularly useful for evaluation of macular oedema, sub-retinal fluid accumulation and development of epiretinal membrane (ERM).
+
+II. Systemic examination and investigations Systemic associations which need to be looked for are:
 
 Hypertension, diabetes mellitus, heart diseases, dyslipidaemia,
 
-II. Observation and monitoring is all that is required in patients condition (especially non-ischaemic CRVO), in more than 50% cases of CRVO resolves with almost normal vision.
+- Hypercoagulative conditions, and
+
+- Homocysteinosis, especially in young patients.
+
+B. Differential diagnosis Diabetic retinopathy is generally bilateral and CRVO is usually unilateral.
+
+Ocular ischaemic syndrome (OIS) due to carotid occlusive disease has only dilated veins without tortuosity (in CRVO tortuosity is also seen) and retinal haemorrhages are typically seen in the mid-periphery (also see Table 12.2).
+
+C. Treatment
+
+I. Treatment of systemic and ocular associations such as hypertension, diabetes, hyperlipidaemias, hyperhomocysteinemia, POAG, and other conditions mentioned in predisposing factors is important in all cases. Smoking should be avoided.
+
+II. Observation and monitoring is all that is required in patients with mild to moderate visual loss (VA better than 6/18), as the condition (especially non-ischaemic CRVO), in more than 50% cases of CRVO resolves with almost normal vision.
 
 III. Treatment for macular oedema and retinal neovascularisation, as described below, is required in patients presenting with marked visual loss (usually ischaemic CRVO) and those with progressive visual loss on observation.
 
@@ -268,7 +330,7 @@ Benign or Chronic Hypertensive Retinopathy
 
 Patients with chronic hypertensive retinopathy are usually asymptomatic. Clinical situations in which chronic hypertensive retinopathy occurs include:
 
-1. Hypertension with involutionary (senile) sclerosis. When hypertension occurs in elderly patients (after the age of 50 years) in the presence of involutionary sclerosis the fundus
+1. Hypertension with involutionary (senile) sclerosis. When hypertension occurs in elderly patients (after the age of 50 years) in the presence of involutionary sclerosis the fundus retinopathy. changes comprise augmented arteriosclerotic
 
 2. Chronic hypertension with compensatory arteriolar sclerosis. This condition is seen in young patients with prolonged benign hypertension usually associated with benign nephrosclerosis. The young arterioles respond by proliferative and fibrous changes in the media (compensatory arteriolar sclerosis). Advanced fundus changes in these patients earlier have been described as 'albuminuric or renal retinopathy!
 
@@ -290,15 +352,15 @@ Bonnet sign, i.e. banking of veins distal to arteriovenous crossings, and
 
 Gunn sign, i.e. tapering of veins on either side of the crossings.
 
-Labels in a figure: retinopathy. changes comprise augmented arteriosclerotic
-
 [p. 265]
+
+### D
 
 ![FIGURE 12.12](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p265_fig12-12.jpg)
 
 **Fig. 12.12 Hypertensive retinopathy: A, Grade I; B, Grade II; C, Grade III; D, Grade IV**
 
-Labels in the figure: B; A; C; D.
+Labels in the figure: B; A; C.
 
 4. Arteriolar reflex changes. The normal light reflex of the retinal vasculature is formed by the reflection from the interface between the blood column and vessel wall.
 
@@ -364,7 +426,7 @@ Keith and Wagner classification
 
 - Grade II. Marked generalized narrowing and focal attenuation of arterioles associated with deflection of veins at arteriovenous crossings (Salus' sign) (Fig. 12.12B).
 
-- Grade III. Grade II banking of veins distal to arteriovenous crossings (Bonnet sign), tapering of veins on either side of the crossings (Gunn sign) and right-angle deflection of veins (Salu's sign). Flame-shaped haemorrhages, cotton-wool spots and hard exudates are also present (Fig. 12.12C).
+- Grade III. Grade II changes plus copper-wiring of arterioles, banking of veins distal to arteriovenous crossings (Bonnet sign), tapering of veins on either side of the crossings (Gunn sign) and right-angle deflection of veins (Salu's sign). Flame-shaped haemorrhages, cotton-wool spots and hard exudates are also present (Fig. 12.12C).
 
 - Grade IV. All changes of grade III plus silver-wiring of arterioles and papilloedema (Fig. 12.12D).
 
@@ -401,8 +463,6 @@ Severity of hypertensive retinopathy has been graded into mild, moderate and mal
 Management of hypertensive retinopathy
 
 Mild hypertensive retinopathy requires blood pressure control only.
-
-Labels in a figure: changes plus copper-wiring of arterioles,
 
 **Table 12.1: Mitchell-Wong classification of hypertensive retinopathy**
 

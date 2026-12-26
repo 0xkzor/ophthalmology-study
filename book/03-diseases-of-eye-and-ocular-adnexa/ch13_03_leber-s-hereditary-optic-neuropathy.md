@@ -18,9 +18,7 @@ Investigations
 
 - OCT optic disc may show:
 
-- In affected carriers; thickening of temporal retinal fibers is seen
-
-- In patients, thickening of superior and inferior fibers is seen in acute phase
+- In affected carriers; thickening of temporal retinal fibers is seen - In patients, thickening of superior and inferior fibers is seen in acute phase When OA supervenes, pathognomonic sign is nerve fibre layer dropout of small fibres of the papillomacular bundle
 
 - Fluorescein angiography shows no leakage from the disc or microangiopathic vessel.
 
@@ -46,13 +44,11 @@ Inheritance; AD
 
 - Age at presentation; 5-10 years, bilateral insidious visual loss Systemic association; sensorineural hearing loss
 
-- 
-
 ![FIGURE 13.12](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p312_fig13-12.jpg)
 
 **Fig. 13.12 Flowchart depicting pathogenesis of congenital and acquired mitochondrial optic neuropathy**
 
-Labels in the figure: When OA supervenes, pathognomonic sign is nerve fibre; layer dropout of small fibres of the papillomacular bundle; Acquired; Congenital; Mitochondrial; Nutritional; Toxic agents point mutations; deficiencies; Deranged mitochondrial oxidative; phosphorylation; Decreased ATP production; Disturbed axonal transport; (which is highly energy dependent); Papillomacular bundle are more affected; (due to long unmyelinated and thin neurons); Optic neuropathy.
+Labels in the figure: •; Acquired; Congenital; Mitochondrial; Nutritional; Toxic agents point mutations; deficiencies; Deranged mitochondrial oxidative; phosphorylation; Decreased ATP production; Disturbed axonal transport; (which is highly energy dependent); Papillomacular bundle are more affected; (due to long unmyelinated and thin neurons); Optic neuropathy.
 
 [p. 313]
 
@@ -72,9 +68,7 @@ Inheritance: AR (autosomal recessive) with gene defect localized at chromosome 4
 
 ### Age at presentation: 5-21 years
 
-Syndrome is characterized by association of Diabetes insipidus,
-
-Diabetes Mellitus, Optic Atrophy and Deafness (DIDMOAD)
+Syndrome is characterized by association of Diabetes insipidus, Diabetes Mellitus, Optic Atrophy and Deafness (DIDMOAD)
 
 ### Autosomal Heredity Optic Atrophy
 
@@ -106,7 +100,9 @@ Wherein visual loss results from damage to the optic nerve fibres (papillomacula
 
 (commonly) or endogenous (rarely) toxins. The effect of toxins is usually exaggerated, if the patient has concurrent deficiency of vitamin B12 B, and folic acid and that is why the condition is commonly addressed as toxic nutritional optic neuropathy. It is frequently bilateral and has a chronic course with permanent visual deterioration.
 
-Taxic agents involved may be tobacco, ethyl alcohol, methyl alcohol, ethylene glycol, lead, arsenic, cannabis, indica, carbon disulphide, various drugs like quinine, chloroquine, ethambutol, isoniazid, streptomycin, digitalis (digoxin) amiodarone, NSAIDs, vigabatrin and disulfiram
+Taxic agents involved may be tobacco, ethyl alcohol, methyl alcohol, ethylene glycol, lead, arsenic, cannabis, indica, carbon disulphide, various drugs like quinine, chloroquine, ethambutol, isoniazid, streptomycin, digitalis (digoxin) amiodarone, NSAIDs, vigabatrin and disulfiram.
+
+,
 
 ### Pathogenesis
 
@@ -114,9 +110,27 @@ Factors involved in the pathogenesis of toxic and nutritional optic neuropathy h
 
 ### Common Clinical Features
 
-Bilateral, insidious progressive visual loss with dyschroma- topsia occurs
+Bilateral, insidious progressive visual loss with dyschromatopsia
 
-Ethyl alcohol toxic optic neuropathy entity.
+- Bilateral centrocecal scotoma
+
+- Optic disk usually normal, until primary optic atrophy occurs
+
+Treatment 1,000 units of hydroxocobalamin weekly for 10 weeks. Acquired Mitochondrial Optic Neuropathies Described briefly here include:
+
+- Tobacco-alcohol-nutritional optic neuropathy
+
+Ethyl alcohol toxic optic neuropathy
+
+- Methyl alcohol toxic optic neuropathy
+
+- Quinine toxic optic neuropathy
+
+- Ethambutol toxic optic neuropathy Tobacco-alcohol/Nutritional-amblyopia Tobacco optic neuropathy typically occurs in men who are generally pipe smokers, heavy drinkers and have a diet deficient in proteins and vitamin B complex; and hence also labelled as 'tobacco-alcohol-optic neuropathy.
+
+- Nutritional optic neuropathy, a more accurate term for this entity.
+
+Pathogenesis. It is caused by excessive use of tabacco by smoking and chewing. The toxic agent involved is cyanide found in tobacco. The pathogenesis is summarised in Fig. 13.12. Clinical features. The condition usually occurs in men between 40 and 60 years and is characterised by:
 
 - Impairment of central vision, which is bilateral and gradually progressive. Patients usually complain of fogginess and difficulty in doing near work
 
@@ -144,55 +158,9 @@ It usually occurs in association with tobacco optic neuropathy. However, it may 
 
 Clinical feature and treatment is similar to tobacco amblyopia, but the prognosis is not so good.
 
-Labels in a figure: .
-
-Labels in a figure: ,
-
-Labels in a figure: .Bilateral centrocecal scotoma
-
-Labels in a figure: • Optic disk usually normal, until primary optic atrophy
-
-Labels in a figure: Treatment
-
-Labels in a figure: 1,000 units of hydroxocobalamin weekly for 10 weeks.
-
-Labels in a figure: Acquired Mitochondrial Optic Neuropathies
-
-Labels in a figure: Described briefly here include:
-
-Labels in a figure: •Tobacco-alcohol-nutritional optic neuropathy
-
-Labels in a figure: .Methyl alcohol toxic optic neuropathy
-
-Labels in a figure: • Quinine toxic optic neuropathy
-
-Labels in a figure: .Ethambutol toxic optic neuropathy
-
-Labels in a figure: Tobacco-alcohol/Nutritional-amblyopia
-
-Labels in a figure: Tobacco optic neuropathy typically occurs in men who
-
-Labels in a figure: are generally pipe smokers, heavy drinkers and have a diet
-
-Labels in a figure: deficient in proteins and vitamin B complex; and hence also
-
-Labels in a figure: labelled as 'tobacco-alcohol-optic neuropathy.
-
-Labels in a figure: .Nutritional optic neuropathy, a more accurate term for this
-
-Labels in a figure: Pathogenesis. It is caused by excessive use of tabacco by smoking
-
-Labels in a figure: and chewing. The toxic agent involved is cyanide found in
-
-Labels in a figure: tobacco. The pathogenesis is summarised in Fig. 13.12.
-
-Labels in a figure: Clinical features. The condition usually occurs in men between
-
-Labels in a figure: 40 and 60 years and is characterised by:
-
 [p. 314]
 
-Methyl alcohol
+Methyl alcohol toxic optic neuropathy
 
 Unlike ethyl alcohol (which produces toxic optic neuropathy), poisoning by methyl alcohol (methanol) is typically acute, usually resulting in optic atrophy and permanent blindness. Etiology. It usually occurs due to intake of wood alcohol or methylated spirit in cheap adulterated or fortified beverages. Sometimes, it may also be absorbed by inhalation of fumes in industries, where methyl alcohol is used as a solvent. Rarely, it may also be absorbed from the skin following prolonged daily use of liniments.
 
@@ -265,8 +233,6 @@ Features of AAION are as follows:
 Visual loss is usually marked (visual acuity <6/60) and sudden, may be preceded by TIA and general features of GCA.
 
 - RAPD is present.
-
-Labels in a figure: toxic optic neuropathy
 
 [p. 315]
 

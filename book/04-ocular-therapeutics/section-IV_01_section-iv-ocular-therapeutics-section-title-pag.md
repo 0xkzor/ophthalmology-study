@@ -8,6 +8,8 @@ IV
 
 ## SECTION
 
+OCULAR
+
 ## THERAPEUTICS
 
 ## SECTION OUTLINE
@@ -15,5 +17,3 @@ IV
 19. Ocular Pharmacology
 
 20. Lasers and Cryotherapy in Ophthalmology
-
-Labels in a figure: OCULAR

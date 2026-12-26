@@ -18,14 +18,6 @@ Ophthalmoscopic features Astrocytomas look as yellowish white plaque, nodule or 
 
 Treatment is generally not required.
 
-Labels in a figure: Bilateral Intraocular Retinoblastoma
-
-Labels in a figure: melphalan, while topotecan and carboplatin are added as
-
-Labels in a figure: the second and the third drugs, respectively, for a faster
-
-Labels in a figure: and a better response.
-
 [p. 299]
 
 ## RETINAL VASCULAR TUMOURS
@@ -108,9 +100,7 @@ Congenital simple hamartoma of RPE
 
 - Combined hamartoma of retina and RPE
 
-- Adenoma and adenocarcinoma of RPE
-
-Hyperplasia and migration of RPE simulating uveal melanoma.
+- Adenoma and adenocarcinoma of RPE Hyperplasia and migration of RPE simulating uveal melanoma.
 
 ## PHACOMATOSES
 
@@ -152,7 +142,7 @@ Ocular manifestations
 
 1. Eyelid neurofibromas are described on page 379.
 
-,
+, plexiform neurofibroma and meningioma.
 
 3. Intraocular lesions include:
 
@@ -222,17 +212,13 @@ Surgical technique
 
 4. Removal of eyeball. The eyeball is pulled out of the orbit by incising the remaining tissue adherent to it and haemostasis
 
-Labels in a figure: plexiform neurofibroma and meningioma.
-
 [p. 301]
-
-D E
 
 ![FIGURE 12.40](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p301_fig12-40.jpg)
 
 **Fig. 12.40 Surgical steps of enucleation operation: A, Separation of conjunctiva and Tenon's capsule; B, Separation of extraocular muscles; C, Cutting of optic nerve and removal of eyeball; D, Insertion of an orbital implant; and E, Closure of the conjunctiva**
 
-Labels in the figure: A; C; B.
+Labels in the figure: A; C; B; D E.
 
 is achieved by packing the orbital cavity with a wet pack and pressing it back.
 
@@ -244,12 +230,26 @@ Fitting of artificial prosthetic eye
 
 Conformer may be used postoperatively so that the conjunctival fornices are retained deep. A proper sized prosthetic eye can be inserted for good cosmetic appearance (Fig. 12.41) after 6 weeks when healing of the enucleated socket is complete.
 
+Review Questions
+
 Short Answer Questions
 
-Long Answer Question
+1. Write briefly about central retinal vein occlusion (CRVO).
+
+2. Describe briefly hypertensive retinopathy.
+
+3. Write short note on diabetic retinopathy.
+
+4. Write short note on retinitis pigmentosa.
+
+5. Describe briefly rhegmatogenous retinal detachment.
+
+6. Describe clinical features and differential diagnosis of retinoblastoma. Long Answer Question
 
 **Fig. 12.41 Photographs of a patient: A, Without artificial eye;**
 
-Labels in the figure: Review Questions; 1. Write briefly about central retinal vein occlusion (CRVO).; 2. Describe briefly hypertensive retinopathy.; 3. Write short note on diabetic retinopathy.; 4. Write short note on retinitis pigmentosa.; 5. Describe briefly rhegmatogenous retinal detachment.; 6. Describe clinical features and differential diagnosis of retinoblastoma.; B; 1. A 60-year-old pseudophakic male presents with history of floaters and flashes of light in front of the right eye for the last 10 days; followed by sudden painless loss of vision for the last 2 days. How will you manage this case?.
+Labels in the figure: B.
 
 B, With artificial eye
+
+1. A 60-year-old pseudophakic male presents with history of floaters and flashes of light in front of the right eye for the last 10 days followed by sudden painless loss of vision for the last 2 days. How will you manage this case?

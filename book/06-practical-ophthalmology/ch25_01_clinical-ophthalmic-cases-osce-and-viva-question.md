@@ -1,10 +1,12 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 25: Clinical Ophthalmic Cases, OSCE and Viva Questions. Part 1 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 25: Clinical Ophthalmic Cases, OSCE and Viva Questions. Part 1 of 10. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 # Chapter 25 Clinical Ophthalmic Cases, OSCE and Viva Questions
 
 [p. 528]
 
 25 Clinical Ophthalmic Cases,
+
+OSCE and Viva Questions
 
 ## CHAPTER
 
@@ -64,7 +66,7 @@ Subject Competencies: The student should be able to
 
 - A case of stye
 
-- A case of trichiasis and entropion
+- A case of trichiasis and entropion A case of ectropion
 
 - A case of ptosis
 
@@ -74,6 +76,8 @@ Subject Competencies: The student should be able to
 
 ## DISEASES OF ORBIT
 
+A case of proptosis
+
 ## DISORDERS OF OCULAR MOTILITY
 
 A case of squint
@@ -82,25 +86,21 @@ A case of squint
 
 . A case of blunt ocular trauma
 
-OP3.6
+: Describe the etiology, pathophysiology, ocular features, differential diagnosis, complications and management of pterygium. OP3.6: Enumerate and discuss the differential diagnosis of infective keratitis.
 
-OP4.2
+OP4.2: Identify and distinguish acute iridocyclitis from chronic iridocyclitis.
 
 ### OP6.2
 
 OP7.3: Demonstrate the correct technique of ocular examination in a patient with a cataract.
 
-OP7.4
+: Enumerate the types of cataract surgery and describe the steps, intraoperative and postoperative complications of extracapsular OP7.4 cataract extraction surgery.
 
-OP6.7
+: Enumerate and discuss the etiology, the clinical distinguishing features of various glaucomas associated with shallow and deep anterior OP6.7 chamber. Choose appropriate investigations and treatment for patients with above conditions.
 
-OP2.2
+OP2.2: Demonstrate the symptoms and clinical signs of conditions enumerated in OP2.1.
 
-OP2.6
-
-OP9.2
-
-OP9.5
+OP2.6: Enumerate the causes and describe the differentiating features, and clinical features and management of proptosis. OP9.2: Classify, enumerate the types, methods of diagnosis and indications for referral in a patient with heterotropia/strabismus. OP9.5: Describe the evaluation and enumerate the steps involved in the stabilisation, initial management and indication for referral in a patient with ocular injury.
 
 ## INTRODUCTION
 
@@ -111,36 +111,6 @@ Clinical case discussion is the most important method of assessing the students'
 Presentation of a long case
 
 Students are supposed to evaluate a long case under following headings:
-
-Labels in a figure: OSCE and Viva Questions
-
-Labels in a figure: A case of ectropion
-
-Labels in a figure: A case of proptosis
-
-Labels in a figure: : Describe the etiology, pathophysiology, ocular features, differential diagnosis, complications and management of pterygium.
-
-Labels in a figure: : Enumerate and discuss the differential diagnosis of infective keratitis.
-
-Labels in a figure: : Identify and distinguish acute iridocyclitis from chronic iridocyclitis.
-
-Labels in a figure: : Enumerate the types of cataract surgery and describe the steps, intraoperative and postoperative complications of extracapsular
-
-Labels in a figure: cataract extraction surgery.
-
-Labels in a figure: : Enumerate and discuss the etiology, the clinical distinguishing features of various glaucomas associated with shallow and deep anterior
-
-Labels in a figure: chamber. Choose appropriate investigations and treatment for patients with above conditions.
-
-Labels in a figure: : Demonstrate the symptoms and clinical signs of conditions enumerated in OP2.1.
-
-Labels in a figure: : Enumerate the causes and describe the differentiating features, and clinical features and management of proptosis.
-
-Labels in a figure: : Classify, enumerate the types, methods of diagnosis and indications for referral in a patient with heterotropia/strabismus.
-
-Labels in a figure: : Describe the evaluation and enumerate the steps involved in the stabilisation, initial management and indication for referral in a
-
-Labels in a figure: patient with ocular injury.
 
 [p. 529]
 
@@ -196,9 +166,15 @@ Objectively structured clinical examination (OSCE) is a concept to objectively j
 
 Commonly asked questions
 
-- Make spot diagnosis/identify the clinical procedure being performed management in time.
+- Make spot diagnosis/identify the clinical procedure being performed
 
-assessing the students clinical skills. In OSCE, students are
+- Investigations required for confirming diagnosis and/or for management
+
+- Treatment required for this case
+
+- Complications, which can occur if this disease is not treated in time.
+
+Commonly used clinical photographs for OSCE, are same as listed above in the list of long and short cases. OSCE vs clinical case discussion Ideally speaking OSCE is not an alternate but supplementary and complimentary to clinical case discussion method of assessing the students clinical skills. In OSCE, students are also judged for the ability to make spot diagnosis. So, use of
 
 OSCE as a tool to assess the student is increasing. Further, OSCE becomes specially relevant and useful in the situation of lack of clinical material (real patients) and also in the event of compulsions to hold online examination, as the situation arose during COVID-19 crises in the year 2020.
 
@@ -232,24 +208,6 @@ A fully-developed pterygium consists of three parts: Head (optical part present 
 
 Regressive pterygium is thin, atrophic, attenuated with very little vascularity. There is no cap. Ultimately, it becomes membranous (pterygium siccus) but never disappears.
 
-Labels in a figure: ⚫ Investigations required for confirming diagnosis and/or for
-
-Labels in a figure: •Treatment required for this case
-
-Labels in a figure: • Complications, which can occur if this disease is not treated
-
-Labels in a figure: Commonly used clinical photographs for OSCE, are same as listed
-
-Labels in a figure: above in the list of long and short cases.
-
-Labels in a figure: OSCE vs clinical case discussion
-
-Labels in a figure: Ideally speaking OSCE is not an alternate but supplementary
-
-Labels in a figure: and complimentary to clinical case discussion method of
-
-Labels in a figure: also judged for the ability to make spot diagnosis. So, use of
-
 [p. 530]
 
 Differential diagnosis: Pterygium must be differentiated from pseudopterygium.
@@ -264,7 +222,7 @@ What is a pseudopterygium; how does it differ from the pterygium?
 
 Pseudopterygium is a fold of bulbar conjunctiva attached to the cornea. It is formed due to adhesions of chemosed bulbar conjunctiva to the marginal corneal ulcer. It usually occurs following chemical burns of the eye.
 
-are depicted in Table 5.4.
+Differences between the pterygium and pseudopterygium are depicted in Table 5.4.
 
 What complications can occur in an untreated case of pterygium?
 
@@ -304,9 +262,7 @@ I. Parenchymatous xerosis: It occurs due to cicatricial disorganisation of the c
 
 - Pemphigus
 
-- Pemphigoid
-
-Conjunctival burns (thermal, chemical or radiational)
+- Pemphigoid Conjunctival burns (thermal, chemical or radiational)
 
 Prolonged exposure of conjunctiva as in lagophthalmos.
 
@@ -324,7 +280,7 @@ Age and sex. May occur at any age in both the sexes. Comparatively males are mor
 
 Presenting symptoms. A case of corneal ulcer presents with pain, photophobia, lacrimation, discharge, redness, swelling of eyelids and detective vision.
 
-Predisposing factors. A meticulous history taking may reveal
+Predisposing factors. A meticulous history taking may reveal of the following predisposing factors: presence of any
 
 - Injury to the eye by vegetative matter, nail, foreign body, etc.
 
@@ -342,7 +298,7 @@ Chronic foreign body sensation in the eye as in trichiasis and concretions
 
 General physical and systemic examination should be performed with specific aim to rule out presence of vitamin A deficiency, malnutrition, diabetes mellitus, source of infection in the body including nasal cavity, paranasal sinuses and teeth and gums.
 
-Signs on
+Signs on ocular examination (See Figs. 6.5 and 6.6):
 
 - Visual acuity is diminished.
 
@@ -376,12 +332,6 @@ Signs on
 
 (Note: To record IOP, Schiotz tonometer is never used in corneal ulcer. Always noncontact tonometer is used).
 
-Labels in a figure: Differences between the pterygium and pseudopterygium
-
-Labels in a figure: of the following predisposing factors: presence of any
-
-Labels in a figure: ocular examination (See Figs. 6.5 and 6.6):
-
 [p. 531]
 
 Differential diagnosis. Efforts should be made to describe the type of corneal ulcer whether bacterial, fungal, viral, degenerative or nutritional.
@@ -406,19 +356,55 @@ A. Ulcerative keratitis (corneal ulcer): It can be further classified variously 
 
 1. Depending on location:
 
+a. Central corneal ulcer
+
+b. Peripheral corneal ulcer.
+
 2. Depending on purulence:
+
+a. Purulent corneal ulcer or suppurative corneal ulcer (mostly bacterial and fungal corneal ulcers are purulent).
+
+b. Nonpurulent corneal ulcer (most of the viral, chlamydial, allergic and other noninfective corneal ulcers are nonsuppurative).
 
 3. Depending upon association of hypopyon:
 
+a. Simple corneal ulcer (without hypopyon)
+
+b. Hypopyon corneal ulcer.
+
 4. Depending upon depth:
 
+a. Superficial corneal ulcer
+
+b. Deep corneal ulcer
+
+c. Corneal ulcer with impending perforation
+
+d. Perforated corneal ulcer.
+
 5. Depending upon slough formation:
+
+a. Nonsloughing corneal ulcer
+
+b. Sloughing corneal ulcer.
 
 B. Nonulcerative keratitis
 
 1. Superficial keratitis
 
+a. Superficial punctate keratitis
+
+b. Diffuse superficial keratitis.
+
 2. Deep keratitis
+
+a. Nonsuppurative Interstitial keratitis Disciform keratitis Keratitis profunda Sclerosing keratitis
+
+b. Suppurative deep keratitis Central corneal abscess Posterior corneal abscess.
+
+Etiological classification
+
+1. Infective keratitis
 
 a. Bacterial
 
@@ -432,27 +418,39 @@ e. Protozoal
 
 f. Spirochaetal.
 
+2. Allergic keratitis
+
 a. Phlyctenular keratitis
 
 b. Vernal keratitis
 
 c. Atopic keratitis.
 
+3. Trophic keratitis
+
 a. Exposure keratitis
 
 b. Neuroparalytic keratitis.
 
-membranes.
+4. Keratitis associated with diseases of the skin and mucous membranes.
 
-disorders.
+5. Keratitis associated with systemic collagen vascular disorders.
 
-trauma, chemical burns, radiational burns or thermal burns.
+6. Traumatic keratitis, which may be due to mechanical trauma, chemical burns, radiational burns or thermal burns.
+
+7. Idiopathic keratitis, e.g.
 
 a. Mooren's ulcer
 
 b. Superior limbic keratoconjunctivitis
 
 c. Superficial punctate keratitis of Thygeson.
+
+Name the common bacteria responsible for corneal ulceration.
+
+Common bacteria associated with corneal ulceration are: Pseudomonas pyocyanea, streptococcus pneumoniae, E. coli, Proteus, Klebsiella, Neisseria gonorrhoeae, Neisseria meningitidis and Corynebacterium diphtheriae. What is the prerequisite for most of the infecting agents to produce corneal ulceration?
+
+Damage to the corneal epithelium is a prerequisite for most of the infecting organisms to produce corneal ulceration.
 
 Damage to corneal epithelium may occur in following forms:
 
@@ -486,94 +484,6 @@ Name the layers of cornea.
 
 6. Endothelium.
 
-Labels in a figure: a. Central corneal ulcer
-
-Labels in a figure: b. Peripheral corneal ulcer.
-
-Labels in a figure: a. Purulent corneal ulcer or suppurative corneal ulcer
-
-Labels in a figure: (mostly bacterial and fungal corneal ulcers are
-
-Labels in a figure: purulent).
-
-Labels in a figure: b. Nonpurulent corneal ulcer (most of the viral, chlamydial,
-
-Labels in a figure: allergic and other noninfective corneal ulcers are
-
-Labels in a figure: nonsuppurative).
-
-Labels in a figure: a. Simple corneal ulcer (without hypopyon)
-
-Labels in a figure: b. Hypopyon corneal ulcer.
-
-Labels in a figure: a. Superficial corneal ulcer
-
-Labels in a figure: b. Deep corneal ulcer
-
-Labels in a figure: c. Corneal ulcer with impending perforation
-
-Labels in a figure: d. Perforated corneal ulcer.
-
-Labels in a figure: a. Nonsloughing corneal ulcer
-
-Labels in a figure: b. Sloughing corneal ulcer.
-
-Labels in a figure: a. Superficial punctate keratitis
-
-Labels in a figure: b. Diffuse superficial keratitis.
-
-Labels in a figure: a. Nonsuppurative
-
-Labels in a figure: Interstitial keratitis
-
-Labels in a figure: Disciform keratitis
-
-Labels in a figure: Keratitis profunda
-
-Labels in a figure: Sclerosing keratitis
-
-Labels in a figure: b. Suppurative deep keratitis
-
-Labels in a figure: Central corneal abscess
-
-Labels in a figure: Posterior corneal abscess.
-
-Labels in a figure: Etiological classification
-
-Labels in a figure: 1. Infective keratitis
-
-Labels in a figure: 2. Allergic keratitis
-
-Labels in a figure: 3. Trophic keratitis
-
-Labels in a figure: 4. Keratitis associated with diseases of the skin and mucous
-
-Labels in a figure: 5. Keratitis associated with systemic collagen vascular
-
-Labels in a figure: 6. Traumatic keratitis, which may be due to mechanical
-
-Labels in a figure: 7. Idiopathic keratitis, e.g.
-
-Labels in a figure: Name the common bacteria responsible for corneal
-
-Labels in a figure: ulceration.
-
-Labels in a figure: Common bacteria associated with corneal ulceration are:
-
-Labels in a figure: Pseudomonas pyocyanea, streptococcus pneumoniae, E.
-
-Labels in a figure: coli, Proteus, Klebsiella, Neisseria gonorrhoeae, Neisseria
-
-Labels in a figure: meningitidis and Corynebacterium diphtheriae.
-
-Labels in a figure: What is the prerequisite for most of the infecting agents
-
-Labels in a figure: to produce corneal ulceration?
-
-Labels in a figure: Damage to the corneal epithelium is a prerequisite for most
-
-Labels in a figure: of the infecting organisms to produce corneal ulceration.
-
 [p. 532]
 
 What are the pathological stages of corneal ulceration?
@@ -600,6 +510,8 @@ Name the common organisms responsible for hypopyon corneal ulceration.
 
 2. Common bacteria producing hypopyon ulcer are:
 
+Pneumococcus, Pseudomonas, Gonococcus and Staphylococcus.
+
 What is ulcus serpens?
 
 The characteristic hypopyon ulcer caused by Pneumococcus is called ulcus serpens.
@@ -614,7 +526,11 @@ Name the complications of corneal ulcer.
 
 4. Corneal perforation, which may be complicated by:
 
+- Iris prolapse Subluxation or dislocation of the lens Anterior capsular cataract Purulent iridocyclitis often leading to endophthalmitis or even panophthalmitis - Intraocular haemorrhage in the form of a vitreous haemorrhage or expulsive choroidal haemorrhage.
+
 5. After healing of corneal ulcer following complications may be left as sequelae:
+
+Keractasia - Corneal opacity which may be nebular, macular, leucomatous or adherent leucoma Anterior staphyloma which usually follows a sloughing corneal ulceration.
 
 What is a descemetocele?
 
@@ -642,93 +558,33 @@ Laboratory investigations
 
 2. Microbiological investigations: Material is obtained by scraping the base and margins of the corneal ulcer (under topical anaesthesia) and is used for following investigations:
 
-Treatment of uncomplicated corneal ulcer
+Gram and Giemsa-stained smear for possible identification of infecting organisms About 10% KOH wet preparation is made for, identification of fungal hyphae Culture on blood agar medium for aerobic organisms Culture on Sabouraud's dextrose agar medium for fungi. Treatment of uncomplicated corneal ulcer
 
 I. Specific treatment for the cause: Bacterial corneal ulcer is treated by topical and systemic antibiotics.
 
+1. It is preferable to start concentrated amikacin (40-100 mg/mL) eye drops along with fortified cephazolin (33 mg/mL) eye drops every one hourly for first 5 days and then reduced to 2 hourly, 3 hourly, 4 hourly and 6 hourly.
+
+2. Antibiotic eye ointment should be applied at night.
+
+3. Subconjunctival injection of gentamicin 40 mg and cephazolin 125 mg once a day for 5 days should be given in sloughing corneal ulcer.
+
 II. Non-specific treatment includes:
+
+1. Cycloplegic drugs, e.g. 1% atropine, 0.5% homatropine or cyclopentolate.
+
+2. Systemic analgesics and anti-inflammatory drugs to relieve the pain and oedema.
+
+3. Vitamins (A, B-complex and C) help in early healing of the ulcer.
 
 III. Physical and general measures:
 
-What do you mean by a nonhealing corneal ulcer?
+1. Hot fomentation gives comfort, reduces pain and causes vasodilatation.
+
+2. Rest and good diet are useful for smooth convalescence. What do you mean by a nonhealing corneal ulcer?
 
 Enumerate its common causes.
 
 When a corneal ulcer does not start healing despite the best therapy for about 7 to 10 days it is labeled as a nonhealing corneal ulcer. Common causes of non-healing corneal ulcers are as follows:
-
-Labels in a figure: Pneumococcus, Pseudomonas, Gonococcus and
-
-Labels in a figure: Staphylococcus.
-
-Labels in a figure: - Iris prolapse
-
-Labels in a figure: Subluxation or dislocation of the lens
-
-Labels in a figure: Anterior capsular cataract
-
-Labels in a figure: Purulent iridocyclitis often leading to endophthalmitis
-
-Labels in a figure: or even panophthalmitis
-
-Labels in a figure: - Intraocular haemorrhage in the form of a vitreous
-
-Labels in a figure: haemorrhage or expulsive choroidal haemorrhage.
-
-Labels in a figure: Keractasia
-
-Labels in a figure: - Corneal opacity which may be nebular, macular,
-
-Labels in a figure: leucomatous or adherent leucoma
-
-Labels in a figure: Anterior staphyloma which usually follows a sloughing
-
-Labels in a figure: corneal ulceration.
-
-Labels in a figure: Gram and Giemsa-stained smear for possible
-
-Labels in a figure: identification of infecting organisms
-
-Labels in a figure: About 10% KOH wet preparation is made for,
-
-Labels in a figure: identification of fungal hyphae
-
-Labels in a figure: Culture on blood agar medium for aerobic organisms
-
-Labels in a figure: Culture on Sabouraud's dextrose agar medium for fungi.
-
-Labels in a figure: 1. It is preferable to start concentrated amikacin (40-100
-
-Labels in a figure: mg/mL) eye drops along with fortified cephazolin (33
-
-Labels in a figure: mg/mL) eye drops every one hourly for first 5 days and
-
-Labels in a figure: then reduced to 2 hourly, 3 hourly, 4 hourly and 6 hourly.
-
-Labels in a figure: 2. Antibiotic eye ointment should be applied at night.
-
-Labels in a figure: 3. Subconjunctival injection of gentamicin 40 mg and
-
-Labels in a figure: cephazolin 125 mg once a day for 5 days should be given
-
-Labels in a figure: in sloughing corneal ulcer.
-
-Labels in a figure: 1. Cycloplegic drugs, e.g. 1% atropine, 0.5% homatropine
-
-Labels in a figure: or cyclopentolate.
-
-Labels in a figure: 2. Systemic analgesics and anti-inflammatory drugs to
-
-Labels in a figure: relieve the pain and oedema.
-
-Labels in a figure: 3. Vitamins (A, B-complex and C) help in early healing of
-
-Labels in a figure: the ulcer.
-
-Labels in a figure: 1. Hot fomentation gives comfort, reduces pain and causes
-
-Labels in a figure: vasodilatation.
-
-Labels in a figure: 2. Rest and good diet are useful for smooth convalescence.
 
 [p. 533]
 
@@ -754,7 +610,7 @@ Systemic causes
 
 - Diabetes mellitus
 
-- Severe anaemia
+- Severe anaemia ulcer?
 
 - Malnutrition
 
@@ -766,33 +622,37 @@ Systemic causes
 
 How will you treat a case of nonhealing corneal ulcer?
 
-1. Removal of any known cause of nonhealing: A thorough
+1. Removal of any known cause of nonhealing: A thorough search should be made to find out any already missed cause ulcer?
 
-2. Mechanical debridement of the ulcer to remove necrosed
+of nonhealing and when found it should be removed.
 
-3. Chemical cauterization with pure carbolic acid or 10 to 20%
+2. Mechanical debridement of the ulcer to remove necrosed material may hasten the healing.
 
-4. Peritomy, i.e. severing of perilimbal conjunctival vessels
+3. Chemical cauterization with pure carbolic acid or 10 to 20% trichloroacetic acid may be considered in indolent cases.
 
-5. Tarsorhaphy reduces corneal exposure and tear
+4. Peritomy, i.e. severing of perilimbal conjunctival vessels may be useful in the presence of excessive corneal vascularization.
 
-6. Bandage contact lenses (BCL) helps to protect cornea,
+5. Tarsorhaphy reduces corneal exposure and tear evaporation, which helps in faster healing.
+
+6. Bandage contact lenses (BCL) helps to protect cornea, reduce pain and promote healing.
 
 What extra measures will you take for the treatment of impending perforation?
 
-1. Patient should be advised to avoid strain during sneezing,
+1. Patient should be advised to avoid strain during sneezing, ulcer?
 
-2. Pressure bandage should be applied to give some external
+coughing, passing stool, etc.
 
-3. Lowering of intraocular pressure by simultaneous use of
+2. Pressure bandage should be applied to give some external support.
 
-4. Tissue adhesive glue such as cyanoacrylate is helpful in
+3. Lowering of intraocular pressure by simultaneous use of acetazolamide 250 mg qid orally, 0.5% timolol eye drops twice a day and intravenous mannitol (20%) drip stat. Even paracentesis with slow evacuation of the aqueous from the anterior chamber may be done, if required.
 
-5. Conjunctival flap may be used to cover and support the
+4. Tissue adhesive glue such as cyanoacrylate is helpful in preventing perforation.
+
+5. Conjunctival flap may be used to cover and support the weak tissue.
 
 6. Bandage soft contact lenses are also useful.
 
-7. Therapeutic keratoplasty, when available, is considered
+7. Therapeutic keratoplasty, when available, is considered the best mode of treatment.
 
 How will you treat a case of perforated corneal ulcer?
 
@@ -800,17 +660,41 @@ The best treatment is an immediate therapeutic keratoplasty.
 
 However, short of it, depending upon the size and location of the perforation measures like, use of a tissue glue
 
-(cyanoacrylate), bandage soft contact lens or conjunctival flap ulcers.
+(cyanoacrylate), bandage soft contact lens or conjunctival flap may be used over and above the conservative management with pressure bandage.
 
-the cornea far fungal infections.
+What is a marginal catarrhal ulcer?
 
-with elevated rolled out margins and delicate feathery finger-like extensions into the surrounding stroma under the intact epithelium.
+Marginal catarrhal ulcer is a superficial ulcer situated near the limbus, usually seen in association with chronic staphylococcal blepharoconjunctivitis. It is thought to be caused by hypersensitivity reaction to staphylococcal toxins. Name the common fungi associated with mycotic corneal ulceration.
 
-present where fungal antigen and host antibodies meet.
+The fungi most commonly responsible for mycotic corneal ulceration are: Aspergillus, Candida and Fusarium.
 
-the ulcer is very small.
+What are the predisposing factors for a mycotic corneal
 
-clinical signs out of proportion to the symptoms, i.e. less marked photophobia and lacrimation with intense ciliary and conjunctival congestion support a fungal origin.
+1. Injury by vegetative material.
+
+2. Immunosuppressed patients are prone to secondary fungal ulcers.
+
+3. Excessive use of topical antibiotics and steroids predispose the cornea far fungal infections.
+
+What are the characteristic features of a fungal corneal
+
+1. A typical fungal corneal ulcer is dry looking, greyish white with elevated rolled out margins and delicate feathery finger-like extensions into the surrounding stroma under the intact epithelium.
+
+2. A sterile immune ring (yellow line of demarcation) may be present where fungal antigen and host antibodies meet.
+
+3. Multiple, small satellite lesions may be around the ulcer.
+
+4. Usually, a massive and thick hypopyon is present even if the ulcer is very small.
+
+5. A history of trauma (especially by vegetative material) and clinical signs out of proportion to the symptoms, i.e. less marked photophobia and lacrimation with intense ciliary and conjunctival congestion support a fungal origin.
+
+How will you confirm the diagnosis of a fungal corneal
+
+Confirmation is made by laboratory investigations, which include examination of a wet KOH, Gram's and Giemsa-stained films for fungal hyphae and culture on Sabouraud's dextrose agar medium.
+
+Name the ocular antifungal drugs.
+
+I. Polyene antifungals, e.g.
 
 1. Nystatin 3.5% eye ointment
 
@@ -818,9 +702,13 @@ clinical signs out of proportion to the symptoms, i.e. less marked photophobia a
 
 3. Natamycin 5% suspension.
 
-miconazole, clotrimazole and econazole.
+II. Imidazole antifungal drugs, e.g. ketoconazole, fluconazole miconazole, clotrimazole and econazole.
 
 Pyrimidineflucytosine.
+
+IV. Silver compounds, e.g. silver sulphadiazine eye drops. Enumerate the ocular lesions of herpes simplex. Ocular involvement by herpes simplex virus (HSV) occurs in two forms:
+
+I. Primary herpes: It is characterized by:
 
 1. Vesicular lesions involving the skin of lids
 
@@ -828,125 +716,23 @@ Pyrimidineflucytosine.
 
 3. Fine or coarse epithelial punctate keratitis
 
-Labels in a figure: ulcer?
-
-Labels in a figure: search should be made to find out any already missed cause
-
-Labels in a figure: ulcer?
-
-Labels in a figure: of nonhealing and when found it should be removed.
-
-Labels in a figure: material may hasten the healing.
-
-Labels in a figure: trichloroacetic acid may be considered in indolent cases.
-
-Labels in a figure: may be useful in the presence of excessive corneal
-
-Labels in a figure: vascularization.
-
-Labels in a figure: evaporation, which helps in faster healing.
-
-Labels in a figure: reduce pain and promote healing.
-
-Labels in a figure: ulcer?
-
-Labels in a figure: coughing, passing stool, etc.
-
-Labels in a figure: support.
-
-Labels in a figure: acetazolamide 250 mg qid orally, 0.5% timolol eye drops
-
-Labels in a figure: twice a day and intravenous mannitol (20%) drip stat. Even
-
-Labels in a figure: paracentesis with slow evacuation of the aqueous from the
-
-Labels in a figure: anterior chamber may be done, if required.
-
-Labels in a figure: preventing perforation.
-
-Labels in a figure: weak tissue.
-
-Labels in a figure: the best mode of treatment.
-
-Labels in a figure: may be used over and above the conservative management
-
-Labels in a figure: with pressure bandage.
-
-Labels in a figure: What is a marginal catarrhal ulcer?
-
-Labels in a figure: Marginal catarrhal ulcer is a superficial ulcer situated
-
-Labels in a figure: near the limbus, usually seen in association with chronic
-
-Labels in a figure: staphylococcal blepharoconjunctivitis. It is thought to be
-
-Labels in a figure: caused by hypersensitivity reaction to staphylococcal toxins.
-
-Labels in a figure: Name the common fungi associated with mycotic
-
-Labels in a figure: corneal ulceration.
-
-Labels in a figure: The fungi most commonly responsible for mycotic corneal
-
-Labels in a figure: ulceration are: Aspergillus, Candida and Fusarium.
-
-Labels in a figure: What are the predisposing factors for a mycotic corneal
-
-Labels in a figure: 1. Injury by vegetative material.
-
-Labels in a figure: 2. Immunosuppressed patients are prone to secondary fungal
-
-Labels in a figure: 3. Excessive use of topical antibiotics and steroids predispose
-
-Labels in a figure: What are the characteristic features of a fungal corneal
-
-Labels in a figure: 1. A typical fungal corneal ulcer is dry looking, greyish white
-
-Labels in a figure: 2. A sterile immune ring (yellow line of demarcation) may be
-
-Labels in a figure: 3. Multiple, small satellite lesions may be
-
-Labels in a figure: around the ulcer.
-
-Labels in a figure: 4. Usually, a massive and thick hypopyon is present even if
-
-Labels in a figure: 5. A history of trauma (especially by vegetative material) and
-
-Labels in a figure: How will you confirm the diagnosis of a fungal corneal
-
-Labels in a figure: Confirmation is made by laboratory investigations, which
-
-Labels in a figure: include examination of a wet KOH, Gram's and Giemsa-
-
-Labels in a figure: stained films for fungal hyphae and culture on Sabouraud's
-
-Labels in a figure: dextrose agar medium.
-
-Labels in a figure: Name the ocular antifungal drugs.
-
-Labels in a figure: I. Polyene antifungals, e.g.
-
-Labels in a figure: II. Imidazole antifungal drugs, e.g. ketoconazole, fluconazole
-
-Labels in a figure: IV. Silver compounds, e.g. silver sulphadiazine eye drops.
-
-Labels in a figure: Enumerate the ocular lesions of herpes simplex.
-
-Labels in a figure: Ocular involvement by herpes simplex virus (HSV) occurs in
-
-Labels in a figure: two forms:
-
-Labels in a figure: I. Primary herpes: It is characterized by:
-
 [p. 534]
 
 II. Recurrent herpes: Its lesions are as follows:
+
+1. Punctate epithelial keratitis
+
+2. Dendritic ulcer
+
+3. Geographical or amoeboid ulcer
+
+4. Disciform keratitis.
 
 Describe the characteristic features of recurrent herpetic keratitis.
 
 Dendritic ulcer is a typical epithelial lesion of the recurrent herpetic keratitis. The ulcer is of an irregular zigzag linear branching shape (See Fig. 6.9). The branches are generally knobbed at the ends. Floor of the ulcer stains with fluorescein and the virus laden cells at the margin take up rose bengal stain. There is an associated marked diminution of the corneal sensations.
 
-and coalesce to form a large epithelial typically known as geographical or amoeboid ulcer.
+Sometimes, the branches of the dendritic ulcer enlarge and coalesce to form a large epithelial typically known as geographical or amoeboid ulcer.
 
 What are the features of herpes simplex virus (HSV)? Herpes simplex virus is an epitheliotropic, DNA virus. It is of two types: HSV type-1 which typically causes infection above the waist (herpes labialis) and HSV type-II which causes infection below the waist (herpes genitalis).
 
@@ -1052,21 +838,11 @@ Photophthalmia refers to occurrence of multiple epithelial erosions due to expos
 
 1. Exposure to naked arc light as in industrial welding.
 
+bright light of a short circuit.
+
 2. Exposure to
 
 3. Snow blindness due to reflected ultraviolet rays from the snow surface.
-
-Labels in a figure: 1. Punctate epithelial keratitis
-
-Labels in a figure: 2. Dendritic ulcer
-
-Labels in a figure: 3. Geographical or amoeboid ulcer
-
-Labels in a figure: 4. Disciform keratitis.
-
-Labels in a figure: Sometimes, the branches of the dendritic ulcer enlarge
-
-Labels in a figure: bright light of a short circuit.
 
 [p. 535]
 
@@ -1082,7 +858,7 @@ Filamentary keratitis is a type of superficial punctate keratitis associated wit
 
 4. Thygeson's superficial punctate keratitis
 
-5. Prolonged patching of the eye particularly following ocular
+5. Prolonged patching of the eye particularly following ocular surgery like cataract
 
 6. Trachoma.
 
@@ -1094,11 +870,11 @@ What are corneal dystrophies?
 
 Corneal dystrophies are inherited disorders characterized by development of corneal haze in otherwise normal eyes that are free of inflammation or vascularization. These are classified as follows:
 
-1. Anterior dystrophies which primarily affect epithelium
+1. Anterior dystrophies which primarily affect epithelium and Bowman's membrane, e.g. recurrent corneal erosion syndrome.
 
-2. Stromal dystrophies: These include-granular dystrophy,
+2. Stromal dystrophies: These include-granular dystrophy, macular dystrophy and lattice dystrophy.
 
-3. Posterior dystrophies which primarily affect the corneal
+3. Posterior dystrophies which primarily affect the corneal endothelium and Descemet's membrane, e.g. cornea guttata, Fuchs' dystrophy.
 
 4. Ectatic dystrophies, e.g. keratoconus, keratoglobus.
 
@@ -1118,4 +894,4 @@ Define keratoconus and describe its treatment.
 
 Keratoconus is a noninflammatory ectatic condition of the cornea. It is usually bilateral and manifests at puberty with gradual loss of vision.
 
-in keratoconus may be treated by hard contact lens in early stages. Ultimately penetrating keratoplasty is required.
+The high myopic irregular astigmatic refractive error seen in keratoconus may be treated by hard contact lens in early stages. Ultimately penetrating keratoplasty is required.

@@ -42,9 +42,7 @@ Posterior segment lesions
 
 Choroidal tuberculoma
 
-- Serpiginous-like choroiditis
-
-Eales' disease,
+- Serpiginous-like choroiditis Eales' disease,
 
 - Optic atrophy (following chiasmal arachnoiditis secondary to meningitis), and
 
@@ -70,17 +68,11 @@ Ocular lesions include:
 
 - Iridocyclitis
 
-- Interstitial keratitis
-
-Episcleritis and scleritis
+- Interstitial keratitis Episcleritis and scleritis
 
 . Chorioretinitis
 
-- Neuroretinitis
-
-Retinal vasculitis
-
-Dacryocystitis
+- Neuroretinitis Retinal vasculitis Dacryocystitis
 
 - 
 
@@ -94,9 +86,7 @@ Ocular lesions include:
 
 - Gummas of ocular structures and orbit
 
-- Cranial nerve palsies
-
-Nystagmus
+- Cranial nerve palsies Nystagmus
 
 - Horner's syndrome.
 
@@ -104,9 +94,7 @@ Neurosyphilis
 
 Ocular lesions include:
 
-Optic atrophy
-
-Relative afferent pupillary reflex (RAPD)
+Optic atrophy Relative afferent pupillary reflex (RAPD)
 
 Argyll Robertson pupil.
 
@@ -194,75 +182,43 @@ Ocular involvement in diabetes is very common. Structure-wise ocular lesions are
 
 9. Optic nerve. Optic neuritis, diabetic papillopathy
 
+10. Extraocular muscles. Ophthalmoplegia due to diabetic neuropathy.
+
+11. Changes in refraction. Hypermetropic shift in hypo- glycemia, myopic shift in hyperglycemia and decreased accommodation
+
+Galactosemia It is usually associated with congenital cataract (See page 189). Homocystinuria It is associated with bilateral subluxation of lens (See page 210). Mucopolysaccharidosis Ocular lesions include:. Corneal opacification,
+
 Pigmentary retinopathy,
 
+- Glaucoma, and
+
+- Optic atrophy. Hyperthyroidism Ocular lesions include:
+
 Thyroid ophthalmopathy (See pages 409-411),
+
+- Superior limbic keratoconjunctivitis (See page 116), and
+
+- Optic disc oedema. Hypoparathyroidism Ocular lesions include:
 
 - Fasciculation,
 
 - Cataract, and
 
+- Optic disc oedema. Thyroid eye disease (See pages 409-411). Wilson disease Ocular lesions include:
+
+- Kayser-Fleischer ring
+
 Sunflower cataract.
 
 ## OCULAR CHANGES IN PREGNANCY
 
+Ocular changes in pregnancy can be divided in three groups:
+
 Physiological changes,
 
+- Pregnancy specific eye diseases, and
+
 - Modulation of pre-existing eye diseases
-
-Labels in a figure: 10. Extraocular muscles. Ophthalmoplegia due to diabetic
-
-Labels in a figure: neuropathy.
-
-Labels in a figure: 11. Changes in refraction. Hypermetropic shift in hypo-
-
-Labels in a figure: glycemia, myopic shift in hyperglycemia and decreased
-
-Labels in a figure: accommodation
-
-Labels in a figure: Galactosemia
-
-Labels in a figure: It is usually associated with congenital cataract (See page 189).
-
-Labels in a figure: Homocystinuria
-
-Labels in a figure: It is associated with bilateral subluxation of lens (See page 210).
-
-Labels in a figure: Mucopolysaccharidosis
-
-Labels in a figure: Ocular lesions include:
-
-Labels in a figure: . Corneal opacification,
-
-Labels in a figure: • Glaucoma, and
-
-Labels in a figure: • Optic atrophy.
-
-Labels in a figure: Hyperthyroidism
-
-Labels in a figure: Ocular lesions include:
-
-Labels in a figure: • Superior limbic keratoconjunctivitis (See page 116), and
-
-Labels in a figure: •Optic disc oedema.
-
-Labels in a figure: Hypoparathyroidism
-
-Labels in a figure: Ocular lesions include:
-
-Labels in a figure: .Optic disc oedema.
-
-Labels in a figure: Thyroid eye disease (See pages 409-411).
-
-Labels in a figure: Wilson disease
-
-Labels in a figure: Ocular lesions include:
-
-Labels in a figure: ⚫Kayser-Fleischer ring
-
-Labels in a figure: Ocular changes in pregnancy can be divided in three groups:
-
-Labels in a figure: •Pregnancy specific eye diseases, and
 
 [p. 470]
 
@@ -317,6 +273,8 @@ Retinal vascular changes,
 These changes may be secondary to amniotic fluid emboli or a hypercoagulative state.
 
 4. Sheehan syndrome or pituitary apoplexy may occur due to infarct and severe postpartum haemorrhage in the pituitary adenoma. Associated ocular changes include:
+
+chiasma
 
 - Visual field changes due to pressure on
 
@@ -380,8 +338,6 @@ Microphthalmos
 
 - Colobomas (almost 100%)
 
-Labels in a figure: chiasma
-
 [p. 471]
 
 - Retinal dysplasia
@@ -395,6 +351,8 @@ Labels in a figure: chiasma
 - Cyclopia
 
 - Intraocular cartilage.
+
+- Ptosis
 
 Trisomy 18 (E trisomy or Edwards syndrome)
 
@@ -431,6 +389,8 @@ Trisomy 21 (G Trisomy or Down's syndrome)
 - High refractive errors
 
 . Cataract
+
+- 
 
 - Iris hypoplasia
 
@@ -492,15 +452,49 @@ De Grouchy syndrome (18q.)
 
 - Microphthalmos (with or without cyst)
 
+- Coloboma
+
+- Optic atrophy
+
+- Corneal opacity.
+
+Turner syndrome (XO)
+
+- Antimongoloid slant
+
+- Epicanthus
+
+- Strabismus
+
+- Blue sclera
+
+- Eccentric pupils. Cataract
+
+- Colour blindness
+
+- Pigmentary disturbances of fundus.
+
 ## ADVERSE OCULAR EFFECTS OF COMMON SYSTEMIC DRUGS
 
-myopia
+CVS drugs
+
+- Digitalis: Disturbance of colour vision, scotomas
+
+- Quinidine: Optic neuritis (rare)
+
+- Thiazides: Xanthopsia (yellow vision), Myopia
+
+- Carbonic anhydrase inhibitors: Ocular hypotony, Transient myopia
 
 ### Amiodarone: Corneal deposits
 
 Oxprenolol: Photophobia, Ocular irritation.
 
+GIT drugs
+
 - Anticholinergic agents: Risk of angle-closure glaucoma due to mydriasis, Blurring of vision due to cycloplegia (Occasional).
+
+CNS drugs
 
 - Barbiturates: Extraocular muscle palsies with diplopia, Ptosis, Cortical blindness
 
@@ -518,9 +512,7 @@ Oxprenolol: Photophobia, Ocular irritation.
 
 - Neostigmine: Nystagmus, Miosis
 
-- Morphine: Miosis
-
-Haloperidol: Capsular cataract
+- Morphine: Miosis Haloperidol: Capsular cataract
 
 - Lithium carbonate: Exophthalmos, oculogyric crisis
 
@@ -528,63 +520,15 @@ Diazepam: Nystagmus.
 
 ### Female sex hormones
 
-Retinal artery thrombosis
-
-Retinal vein thrombosis
-
-Papilloedema
+Retinal artery thrombosis Retinal vein thrombosis Papilloedema
 
 - Ocular palsies with diplopia
 
 - Nystagmus
 
-- Optic neuritis and atrophy
-
-Retinal vasculitis
+- Optic neuritis and atrophy Retinal vasculitis
 
 - Scotomas
-
-Labels in a figure: • Ptosis
-
-Labels in a figure: •
-
-Labels in a figure: • Coloboma
-
-Labels in a figure: ⚫ Optic atrophy
-
-Labels in a figure: • Corneal opacity.
-
-Labels in a figure: Turner syndrome (XO)
-
-Labels in a figure: •Antimongoloid slant
-
-Labels in a figure: ⚫ Epicanthus
-
-Labels in a figure: • Strabismus
-
-Labels in a figure: • Blue sclera
-
-Labels in a figure: • Eccentric pupils
-
-Labels in a figure: . Cataract
-
-Labels in a figure: .Colour blindness
-
-Labels in a figure: ⚫Pigmentary disturbances of fundus.
-
-Labels in a figure: CVS drugs
-
-Labels in a figure: •Digitalis: Disturbance of colour vision, scotomas
-
-Labels in a figure: • Quinidine: Optic neuritis (rare)
-
-Labels in a figure: • Thiazides: Xanthopsia (yellow vision), Myopia
-
-Labels in a figure: •Carbonic anhydrase inhibitors: Ocular hypotony, Transient
-
-Labels in a figure: GIT drugs
-
-Labels in a figure: CNS drugs
 
 [p. 472]
 
@@ -650,7 +594,13 @@ Chemotherapeutic agents
 
 - Isoniazid: Optic neuritis and optic atrophy
 
+Review Questions
+
 Short Answer Questions
+
+1. Briefly describe causes, clinical features, and treatment of xerophthalmia.
+
+2. Describe prevention of xerophthalmia.
 
 Heavy metals
 
@@ -702,10 +652,4 @@ Keratopathy
 
 - Optic neuropathy.
 
-Labels in a figure: Review Questions
-
-Labels in a figure: 1. Briefly describe causes, clinical features, and treatment of xerophthalmia.
-
-Labels in a figure: 2. Describe prevention of xerophthalmia.
-
-Labels in a figure: 3. Briefly describe ocular lesions in acquired immunodeficiency syndrome (AIDS).
+3. Briefly describe ocular lesions in acquired immunodeficiency syndrome (AIDS).

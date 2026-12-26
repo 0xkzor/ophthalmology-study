@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 25: Clinical Ophthalmic Cases, OSCE and Viva Questions. Part 3 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 25: Clinical Ophthalmic Cases, OSCE and Viva Questions. Part 3 of 10. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## DISEASES OF LENS
 
@@ -72,13 +72,9 @@ I. Congenital and developmental cataract
 
 II. Acquired cataract
 
-Labels in a figure: Since, there is little hope of saving such an eye, evisceration
+1. Senile cataract
 
-Labels in a figure: of a patch of iris atrophy
-
-Labels in a figure: 1. Senile cataract
-
-Labels in a figure: 2. Traumatic cataract
+2. Traumatic cataract
 
 [p. 541]
 
@@ -92,17 +88,37 @@ Labels in a figure: 2. Traumatic cataract
 
 7. Toxic cataract, e.g.
 
+a. Corticosteroid-induced cataract
+
+b. Miotics-induced cataract
+
+c. Copper-induced and iron-induced cataracts (in chalcosis and siderosis respectively).
+
+8. Cataract associated with skin diseases (dermatogenic cataract).
+
+9. Cataract associated with osseous diseases.
+
 10. Cataract associated with miscellaneous syndromes, e.g.
+
+Dystrophic myotonica - Down's syndrome.
 
 B. Morphological classification (See Fig. 9.5)
 
 1. Capsular cataract: It involves the capsule and may be:
 
+a. Anterior capsular cataract
+
+b. Posterior capsular cataract.
+
 2. Cortical cataract: It involves the cortex of the lens.
 
-3. Nuclear cataract: It involves the nucleus of the crystalline
+3. Nuclear cataract: It involves the nucleus of the crystalline lens.
 
-4. Polar cataract: It involves the capsule and superficial part
+4. Polar cataract: It involves the capsule and superficial part of the cortex in the polar region and may be:
+
+a. Anterior polar cataract
+
+b. Posterior polar cataract.
 
 What are the types of senile cataract?
 
@@ -136,15 +152,37 @@ Name the complications which can occur during maturation of cortical cataract.
 
 a. Lens-induced glaucoma, which may be:
 
-1. Phacomorphic glaucoma (secondary narrow-angle
+1. Phacomorphic glaucoma (secondary narrow-angle glaucoma). It occurs due to intumescent (swollen) lens causing blockage of the angle of anterior chamber and pupil.
 
 2. Phacolytic glaucoma (secondary open-angle glaucoma).
 
-macrophages laden with lens proteins leaked from the Morgagnian hypermature cataract.
+It occurs due to blockage of trabecular meshwork by macrophages laden with lens proteins leaked from the Morgagnian hypermature cataract.
 
-treatment of which is hampered by the presence of lens opacities extraction (even with no hope of getting useful vision) in order to obtain a black pupil.
+b. Phacoanaphylaxis
+
+c. Subluxation or dislocation of the lens.
+
+What are the characteristics of diabetic cataract? A true diabetic cataract is characterized by appearance of bilateral snowflake-like opacities hence the name 'snowflake cataract' or 'snow-storm cataract.
+
+What are the characteristics of a complicated cataract? A typical complicated cataract is characterized by 'bread-crumb' appearance of the opacities situated in the posterior subcapsular area, which exhibit 'polychromatic lustre' on slit-lamp examination.
+
+Enumerate the indications for extraction of a cataractous lens.
+
+1. Grossly diminished vision hampering easy living
+
+2. Medical indications, e.g.
+
+- Lens-induced glaucoma Phacoanaphylaxis Patient having diabetic retinopathy or retinal detachment, treatment of which is hampered by the presence of lens opacities
+
+3. Cosmetic indication. Some patients may insist for cataract extraction (even with no hope of getting useful vision) in order to obtain a black pupil.
+
+What preoperative evaluation would you like to carry out before cataract surgery?
+
+1. General physical and systemic examination to rule out:
 
 diabetes mellitus, hypertension, obstructive lung disorders and any potential source of infection in the body such as septic gums, urinary tract infection, etc.
+
+2. Ocular examination with special reference to:
 
 1. Retinal function tests
 
@@ -152,125 +190,31 @@ diabetes mellitus, hypertension, obstructive lung disorders and any potential so
 
 3. Intraocular pressure measurement.
 
-Labels in a figure: a. Corticosteroid-induced cataract
+Name the retinal function tests that you would like to carry out before planning cataract surgery?
 
-Labels in a figure: b. Miotics-induced cataract
+1. Light perception (PL)
 
-Labels in a figure: c. Copper-induced and iron-induced cataracts (in
+2. Projection of light rays (PR)
 
-Labels in a figure: chalcosis and siderosis respectively).
+3. A test for Marcus Gunn pupillary response
 
-Labels in a figure: 8. Cataract associated with skin diseases (dermatogenic
+4. Two-light discrimination test.
 
-Labels in a figure: cataract).
+What is the most accurate method of predicting the macular potential for visual acuity in the presence of advanced cataract?
 
-Labels in a figure: 9. Cataract associated with osseous diseases.
+- Laser interferometry.
 
-Labels in a figure: Dystrophic myotonica
+Name the objective tests for evaluating posterior segment of eye in a cataract patient.
 
-Labels in a figure: - Down's syndrome.
+1. Ultrasonography (A and B scan)
 
-Labels in a figure: a. Anterior capsular cataract
+2. Electroretinography
 
-Labels in a figure: b. Posterior capsular cataract.
+3. Electro-oculography
 
-Labels in a figure: lens.
+4. Visually-evoked response.
 
-Labels in a figure: of the cortex in the polar region and may be:
-
-Labels in a figure: a. Anterior polar cataract
-
-Labels in a figure: b. Posterior polar cataract.
-
-Labels in a figure: glaucoma). It occurs due to intumescent (swollen) lens
-
-Labels in a figure: causing blockage of the angle of anterior chamber and pupil.
-
-Labels in a figure: It occurs due to blockage of trabecular meshwork by
-
-Labels in a figure: b. Phacoanaphylaxis
-
-Labels in a figure: c. Subluxation or dislocation of the lens.
-
-Labels in a figure: What are the characteristics of diabetic cataract?
-
-Labels in a figure: A true diabetic cataract is characterized by appearance of
-
-Labels in a figure: bilateral snowflake-like opacities hence the name 'snowflake
-
-Labels in a figure: cataract' or 'snow-storm cataract.
-
-Labels in a figure: What are the characteristics of a complicated cataract?
-
-Labels in a figure: A typical complicated cataract is characterized by 'bread-
-
-Labels in a figure: crumb' appearance of the opacities situated in the posterior
-
-Labels in a figure: subcapsular area, which exhibit 'polychromatic lustre' on
-
-Labels in a figure: slit-lamp examination.
-
-Labels in a figure: Enumerate the indications for extraction of a
-
-Labels in a figure: cataractous lens.
-
-Labels in a figure: 1. Grossly diminished vision hampering easy living
-
-Labels in a figure: 2. Medical indications, e.g.
-
-Labels in a figure: •Lens-induced glaucoma
-
-Labels in a figure: Phacoanaphylaxis
-
-Labels in a figure: Patient having diabetic retinopathy or retinal detachment,
-
-Labels in a figure: 3. Cosmetic indication. Some patients may insist for cataract
-
-Labels in a figure: What preoperative evaluation would you like to carry
-
-Labels in a figure: out before cataract surgery?
-
-Labels in a figure: 1. General physical and systemic examination to rule out:
-
-Labels in a figure: 2. Ocular examination with special reference to:
-
-Labels in a figure: Name the retinal function tests that you would like to
-
-Labels in a figure: carry out before planning cataract surgery?
-
-Labels in a figure: 1. Light perception (PL)
-
-Labels in a figure: 2. Projection of light rays (PR)
-
-Labels in a figure: 3. A test for Marcus Gunn pupillary response
-
-Labels in a figure: 4. Two-light discrimination test.
-
-Labels in a figure: What is the most accurate method of predicting the
-
-Labels in a figure: macular potential for visual acuity in the presence of
-
-Labels in a figure: advanced cataract?
-
-Labels in a figure: ⚫Laser interferometry.
-
-Labels in a figure: Name the objective tests for evaluating posterior
-
-Labels in a figure: segment of eye in a cataract patient.
-
-Labels in a figure: 1. Ultrasonography (A and B scan)
-
-Labels in a figure: 2. Electroretinography
-
-Labels in a figure: 3. Electro-oculography
-
-Labels in a figure: 4. Visually-evoked response.
-
-Labels in a figure: Surgical management of adulthood cataracts
-
-Labels in a figure: For questions related to surgical management of cataract,
-
-Labels in a figure: See pages 610-612.
+Surgical management of adulthood cataracts For questions related to surgical management of cataract, See pages 610-612.
 
 [p. 542]
 
@@ -302,7 +246,7 @@ History of present illness should include:
 
 - Family history should include history of similar complaints in the family, history of any other ocular or systemic defects in the family, history of diabetes mellitus and history of consanguinous marriage.
 
-General physical and systemic examination should be carried out thoroughly with special attention for any associated mental retardation, cerebral palsies, features of rubella, features of galactosaemia, hepatosplenomegaly and cardiovascular anomalies such as patent ductus arteriosus (PDA), ventricular
+General physical and systemic examination should be carried out thoroughly with special attention for any associated mental retardation, cerebral palsies, features of rubella, features of galactosaemia, hepatosplenomegaly and cardiovascular anomalies such as patent ductus arteriosus (PDA), ventricular stenosis (PS). septal defect (VSD) and pulmonary
 
 Ocular examination. Conspicuous sign is leukocoria (white reflex in pupillary area). Make special note of visual acuity (if possible), any associated squint, nystagmus and other congenital anomalies such as microphthalmos, microcornea, aniridia, iris coloboma, and persistent pupillary membrane. Lens should be examined in detail after dilation of the pupil. If possible fundus should be examined to know the status of the posterior segment.
 
@@ -332,7 +276,11 @@ Enumerate the etiological factors associated with congenital cataract.
 
 2. Maternal factors, e.g.
 
+Malnutrition during pregnancy Rubella infection Toxoplasmosis Cytomegalo inclusion disease Drug ingestion during pregnancy, e.g. thalidomide, corticosteroids
+
 3. Fetal or infantile factors, e.g.
+
+Anoxia due to placental haemorrhage Metabolic disorders, e.g. galactosaemia, neonatal hypoglycaemia Lowe's syndrome Myotonia dystrophica Birth trauma Malnutrition in early infancy
 
 4. Idiopathic (about 50% cases).
 
@@ -376,37 +324,7 @@ How should paediatric aphakia be corrected?
 
 1. Children above the age of 2 years can be corrected by implantation of posterior chamber intraocular lens during surgery.
 
-2. Those below the age of 2 years should preferably be treated by extended wear contact lens. Spectacles can be
-
-Labels in a figure: stenosis (PS). septal defect (VSD) and pulmonary
-
-Labels in a figure: Malnutrition during pregnancy
-
-Labels in a figure: Rubella infection
-
-Labels in a figure: Toxoplasmosis
-
-Labels in a figure: Cytomegalo inclusion disease
-
-Labels in a figure: Drug ingestion during pregnancy, e.g. thalidomide,
-
-Labels in a figure: corticosteroids
-
-Labels in a figure: Anoxia due to placental haemorrhage
-
-Labels in a figure: Metabolic disorders, e.g. galactosaemia, neonatal
-
-Labels in a figure: hypoglycaemia
-
-Labels in a figure: Lowe's syndrome
-
-Labels in a figure: Myotonia dystrophica
-
-Labels in a figure: Birth trauma
-
-Labels in a figure: Malnutrition in early infancy
-
-[p. 543]
+2. Those below the age of 2 years should preferably be treated by extended wear contact lens. Spectacles can be [p. 543] prescribed in bilateral cases. At a later stage, secondary IOL implantation may be considered.
 
 3. Epikeratophakia and keratophakia are still under trial.
 
@@ -439,3 +357,127 @@ Iridodonesis, i.e. tremulousness of the iris can be demonstrated
 - Fundus examination shows hypermetropic small disc
 
 - Retinoscopy reveals high hypermetropia.
+
+## A CASE OF PSEUDOPHAKIA
+
+Case Description
+
+Presenting symptoms
+
+- Patient usually gives a history of cataract operation and may aphakia.
+
+also be aware of the intraocular lens (IOL) implantation.
+
+- Patient may give history of normal far vision (emmetropia produced by IOL) but defective near vision due to loss of accommodation.
+
+- Some patients may give history of normal near vision but defective far vision (due to 2-3 D myopia produced by a high power IOL).
+
+- Some patients are uncomfortable due to defective vision both for distance and near. This occurs due to hypermetropia produced by a low power IOL and loss of accommodation.
+
+Signs of pseudophakia
+
+- Surgical limbal scar may be seen.
+
+- Anterior chamber is slightly deeper than normal.
+
+- When implanted, the angle supported anterior chamber
+
+IOL (See Fig. 9.30) and iris claw IOL (See Fig. 9.31) are seen in the anterior chamber.
+
+- Mild iridodonesis (tremulousness of iris) may be demonstrated.
+
+Purkinje image test shows four images.
+
+- Pupil is blackish in colour. When light is thrown in pupillary area, shining reflexes are observed. When examined under magnification after dilating the pupil, the presence of posterior chamber IOL when implanted is confirmed (See Fig. 9.32).
+
+- Visual status and refraction of the patient will vary depending upon the power of IOL implanted as described above.
+
+Related Questions Define aphakia.
+
+Aphakia literally means absence of the crystalline lens from the eye. However, from the optical point of view, it may be considered as a condition in which the lens is absent from the pupillary area and does not take part in refraction. Optically aphakia may be:
+
+- Complete aphakia, i.e. whole of the lens is absent from its normal position.
+
+- Partial aphakia, i.e. part of the lens is present in the pupillary area. In this situation, aphakic and phakic portions are seen simultaneously in pupillary area.
+
+Enumerate the refractive changes which occur in an aphakic eye.
+
+1. Eye becomes highly hypermetropic.
+
+2. Total power of the eye is reduced to +44 DS from +60 DS.
+
+3. Anterior focal distance becomes 23 mm (from 15 mm in normal phakic eye).
+
+4. Posterior focal distance becomes 31 mm (from 24 mm in normal phakic eye).
+
+5. There is anterior shift of nodal point and principal focus.
+
+6. There is complete loss of accommodation due to absence of lens.
+
+7. Astigmatism is induced due to corneal/limbal scar. Name the various modalities for correction of aphakia and enumerate advantages and disadvantages of each.
+
+1. Spectacles Advantages: It is cheap, easy and safe method of correcting
+
+Disadvantages: (i) Image is magnified by 30 per cent, so not useful in unilateral aphakia (produces diplopia), (ii) problems of spherical and chromatic aberrations may be troublesome, (iii) field of vision is limited, (iv) prismatic effect of thick glasses causes, 'roving ring scotoma' and 'jack in the box' phenomenon, (v) cosmetic blemish, especially in young aphakics.
+
+2. Contact lenses Advantages: (i) Less magnification (5%) of the image, (ii) elimination of aberrations and prismatic effect of thick glasses, (iii) wider and better field of vision, (iv) cosmetically better accepted by young persons.
+
+Disadvantages: (i) more cost, (ii) cumbersome to wear, especially in old age and in childhood, (iii) corneal complications may occur.
+
+3. Intraocular lens implantation It is the best available method of treatment.
+
+Advantages: It offers all the advantages which the contact lenses offer over the spectacles. In addition, the disadvantages of contact lenses are also taken care of.
+
+[p. 544]
+
+Disadvantage: It requires more skilled surgeons and costly equipment.
+
+4. Refractive corneal surgery
+
+It is still under trial and includes keratophakia and epikeratophakia.
+
+What are fundus findings in a patient with high hypermetropia?
+
+Fundus examination in a patient with high hypermetropia may show:
+
+- Pseudopapillitis
+
+- Shot silk appearance of the retina.
+
+Enumerate the signs of aphakia.
+
+- Deep anterior chamber
+
+- Iridodonesis
+
+- Jet black pupil
+
+- Purkinje's image test shows only two images (normally four)
+
+- Fundus examination shows small optic disc Retinoscopy, reveals high hypermetropia.
+
+What is the average standard power of the lenses required for spectacle correction of aphakia?
+
+In preoperative emmetropic patient, the standard power of the lenses required for spectacle correction of aphakia for distance vision is +10DS with an additional cylindrical lens for acquired astigmatism. For near vision correction an additional +3 DS is required as the accommodation is absent in an aphakic eye. What is pseudophakia?
+
+Pseudophakia refers to presence of an intraocular lens in the papillary area.
+
+What is the refractive position of the pseudophakic eye? A pseudophakic eye may be emmetropic, myopic or hypermetropic depending upon the power of the IOL implanted. What is the average standard power of the posterior chamber IOL?
+
+Exact power of an IOL to be implanted varies from individual to individual and is calculated by biometry using keratometer and A-scan ultrasound. However on average 19-21D is the standard IOL power for an emmetropic patient.
+
+What is the average weight of an IOL?
+
+Average weight of an IOL in air is 15 mg and in aqueous humour is about 5 mg.
+
+What is the power of the IOL in air vis-a-vis in the aqueous humour?
+
+Power of an IOL in air is much more (about +60D) than that in the aqueous humour (about +20D).
+
+What is the difference in the power of an anterior chamber IOL versus posterior chamber IOL?
+
+Equivalent power of an anterior chamber IOL is less (say about +18D) than that of posterior chamber IOL (+20D).
+
+Surgical management of cataract
+
+For questions related to surgical management of a cataract patient, See pages 610-612.

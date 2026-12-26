@@ -2,13 +2,17 @@
 
 ## C KRZ VR
 
+NDCOSK
+
 ## DZ XV CE
+
+A
 
 ## 0.00 H SZ DSZ 0.15
 
 ## 0.30 CKR Z VR 0.45
 
-0.60 NDC
+0.60 NDC OSK 0.75 0.90 OZ K VHZ 1.05
 
 ## 1.20 N H 0 N R D
 
@@ -16,7 +20,7 @@
 
 **Fig. 2.7 Pelli-Robson contrast sensitivity chart (A) and log contrast sensitivity score of each triplet (B)**
 
-Labels in the figure: The clinical tests determining visual acuity measure; Thus, the form sense is not purely a retinal function, as; HSZDSN; NDCOSK; A; OSK 0.75; 0.90 OZ K; VHZ 1.05; 1.35; 1.50 V RC; 1.65; OVH; 1.80 CDS; NDC 1.95; 2.10 K V Z; OHR 2.25; B.
+Labels in the figure: 1.35; 1.50 V RC; 1.65; OVH; 1.80 CDS; NDC 1.95; 2.10 K V Z; OHR 2.25; B.
 
 [p. 19]
 
@@ -30,19 +34,21 @@ Red sensitive cone pigment, also known as erythrolabe or long wavelength sensiti
 
 Green sensitive cone pigment, also known as chlorolabe or medium wavelength sensitive (MWS) cone pigment, absorbs maximally in the green portion with a peak at 535 nm.
 
-Absorption
-
 ![FIGURE 2.8](../../images/01-anatomy-and-physiology-of-eye/ch02_p019_fig2-8.jpg)
 
 **Fig. 2.8 Absorption spectrum of three cone pigments**
 
-Labels in the figure: g; r; b l u e; e; r e d; e; n; n m; n m; n; m; 5 6 5; 4 4 0; 5 3 5; 100; 75-; 50-; 25; 0; 400; 500 600; 700; Wavelength (nm); Review Questions; Short Answer Questions; Thus, the Young-Helmholtz theory concludes that blue,; It has been studied that the gene for human rhodopsin is; 1. Briefly describe photochemical changes induced by light falling on retina.; 2. Briefly describe the components of visual perception.; 3. Briefly describe the factors responsible for transparency of cornea.; 4. Briefly describe the factors responsible for transparency of crystalline lens.; 5. Write short note on dark adaptation..
+Labels in the figure: g; r; b l u e; e; r e d; e; n; n m; n m; n; m; 5 6 5; 4 4 0; 5 3 5; 100; 75-; Absorption; 50-; 25; 0; 400; 500 600; 700; Wavelength (nm).
+
+Review Questions
+
+Short Answer Questions
 
 Blue sensitive cone pigment, also known as cyanolabe or short wavelength sensitive (SWS) cone pigment, absorbs maximally in the blueviolet portion of the spectrum with a peak at 440 nm.
 
-green and red are primary colours, but the cones with their maximal sensitivity in the yellow portion of the spectrum are at a lower threshold than green.
+Thus, the Young-Helmholtz theory concludes that blue, green and red are primary colours, but the cones with their maximal sensitivity in the yellow portion of the spectrum are at a lower threshold than green.
 
-located on chromosome 3, and the gene for the blue-sensitive cone is located on chromosome 7. The genes for the red and green sensitive cones are arranged in tandem array on the q arm of the X chromosomes.
+It has been studied that the gene for human rhodopsin is located on chromosome 3, and the gene for the blue-sensitive cone is located on chromosome 7. The genes for the red and green sensitive cones are arranged in tandem array on the q arm of the X chromosomes.
 
 2. Opponent colour theory of Hering. The opponent colour theory of Hering points out that some colours appear to be 'mutually exclusive. There is no such colour as 'reddish-green, and such phenomenon can be difficult to explain on the basis of trichromatic theory alone. In fact, it seems that both theories are useful in that:
 
@@ -71,3 +77,13 @@ Electrophysiological tests have been evolved to assess the function of rods-cone
 Visual evoked potential (VEP) to access the function of visual pathway.
 
 Note. For details of ERG, EOG and VEP (See Chapter 24).
+
+1. Briefly describe photochemical changes induced by light falling on retina.
+
+2. Briefly describe the components of visual perception.
+
+3. Briefly describe the factors responsible for transparency of cornea.
+
+4. Briefly describe the factors responsible for transparency of crystalline lens.
+
+5. Write short note on dark adaptation.

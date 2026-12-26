@@ -24,8 +24,6 @@ Symptoms are similar to acute mucopurulent conjunctivitis and include:
 
 **Fig. 5.17 Signs of acute follicular conjunctivitis**
 
-Labels in the figure: environmental; improve personal a; n; to; d; o; India was declared free of infective trachoma in 2017. In.
-
 - Ocular discomfort, foreign body sensation,
 
 - Mild photophobia, and
@@ -182,9 +180,7 @@ Epidemic keratoconjunctivitis (EKC) needs to be differentiated from other causes
 
 - Other types of adenoviral keratoconjunctivitis such as:
 
-- Nonspecific acute follicular conjunctivitis, and
-
-Pharyngoconjunctival fever.
+- Nonspecific acute follicular conjunctivitis, and Pharyngoconjunctival fever.
 
 - Acute haemorrhagic conjunctivitis,
 
@@ -210,9 +206,7 @@ Treatment
 
 1. Supportive treatment for amelioration of symptoms is the only treatment required and includes:
 
-- Cold compresses, and sun glasses to decrease glare,
-
-Decongestant and lubricant tear drops to decrease discomfort.
+- Cold compresses, and sun glasses to decrease glare, Decongestant and lubricant tear drops to decrease discomfort.
 
 2. Topical antibiotics help to prevent superadded bacterial infections.
 
@@ -284,8 +278,6 @@ The disease is mainly caused by picornaviruses (enterovirus type 70) which are R
 
 **Fig. 5.21 Acute haemorrhagic conjunctivitis**
 
-Labels in the figure: Herpes simplex ophthalmia neonatorum is a rare condition; caused by herpes simplex-II virus from the infected birth; canal..
-
 ### Clinical features
 
 The disease has occurred in an epidemic form in the far East, Africa and England and hence the name 'epidemic haemorrhagic conjunctivitis (EHC)' has been suggested. An epidemic of the disease was first recognized in Ghana in 1969 at the time when Apollo XI spacecraft was launched, hence the name 'Apollo conjunctivitis.
@@ -335,3 +327,127 @@ Primary herpetic infection is usually self-limiting.
 - The topical antiviral drugs control the infection effectively and prevent recurrences.
 
 - Supportive measures are similar to EKC.
+
+## OPHTHALMIA NEONATORUM
+
+Ophthalmia neonatorum, or neonatal conjunctivitis is the name given to bilateral inflammation of the conjunctiva occurring in an infant, less than 30 days old. It is a preventable disease usually occurring as a result of carelessness at the time of birth. As a matter of fact any discharge or even watering from the eyes in the first week of life should arouse suspicion of ophthalmia neonatorum, as tears are not formed till then. Etiology
+
+### Source and mode of infection
+
+Infection may occur in three ways: before birth, during birth or after birth.
+
+1. Before birth infection is very rare through the infected liquor amnii in mothers with ruptured membranes.
+
+2 During birth. In vaginally delivered infants, the most common mode of infection is from the infected birth canal especially when the child is born with face presentation or with forceps.
+
+3. After birth. Infection may occur during first bath of newborn or from the clothes or fingers soiled with infected lochia. Causative agents
+
+1. Chemical neonatal conjunctivitis. It is caused by povidone iodine or antibiotics used for prophylaxis (in older days silver nitrate was the common cause).
+
+2. Gonococcal infection was considered a serious disease in the past, as it used to be responsible for 50% of blindness in children. But, the decline in the incidence of gonorrhoea as well as effective methods of prophylaxis and treatment have almost eliminated it in developed countries. However, in many developing countries, it still continues to be a problem.
+
+3. Other bacterial infections, responsible for ophthalmia neonatorum are Staphylococcus aureus, Haemophilus species, Streptococcus haemolyticus, and Streptococcus pneumoniae.
+
+4. Neonatal inclusion conjunctivitis, caused by serotypes D to K of Chlamydia trachomatis, is at present the commonest cause of ophthalmia neonatorum in developed countries. 5.
+
+Herpes simplex ophthalmia neonatorum is a rare condition caused by herpes simplex-II virus from the infected birth canal.
+
+[p. 76]
+
+Clinical features
+
+### Incubation period
+
+It varies depending on the type of the causative agent as shown below:
+
+Causative agent Incubation period
+
+- Chemical 6 hours
+
+- Gonococcal 1-2 days
+
+- Other bacterial 2-5 days
+
+- Herpes simplex type 2 5-7 days
+
+- Neonatal inclusion conjunctivitis >7 days
+
+Symptoms and signs
+
+1. Pain and tenderness in the eyeball.
+
+2. Conjunctival discharge. It is purulent in gonococcal ophthalmia neonatorum (Fig. 5.22) and mucoid or mucopurulent in other bacterial cases and neonatal inclusion conjunctivitis.
+
+3. Lids are usually swollen in infective cases. Eyelids and periocular vesicles may occur in HSV infection.
+
+4. Conjunctiva may show hyperaemia and chemosis. There might be mild papillary response in neonatal inclusion conjunctivitis and herpes simplex ophthalmia neonatorum. Follicular response is typically absent in infants because of immaturity of lymphoid system up to 6-8 weeks of life.
+
+5. Corneal involvement, though rare, may occur in the form of superficial punctate keratitis especially in herpes simplex ophthalmia neonatorum.
+
+### Complications
+
+Untreated cases, especially of gonococcal ophthalmia neonatorum, may develop corneal ulceration, which may perforate rapidly resulting in corneal opacification or staphyloma formation.
+
+### Prophylaxis
+
+Prophylactic treatment is always better than curative. Prophylaxis needs antenatal, natal and postnatal care.
+
+1. Antenatal measures include thorough care of mother and treatment of genital infections when suspected. Surveillance of women during the third trimester of pregnancy for evidence of chlamydial, herpetic or gonococcal infection is critical in prevention of neonatal conjunctivitis.
+
+2. Natal measures are of utmost importance, as mostly infection occurs during childbirth.
+
+- Deliveries should be conducted under hygienic conditions taking all aseptic measures.
+
+- The newborn baby's closed lids should be thoroughly
+
+![FIGURE 5.22](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p076_fig5-22.jpg)
+
+**Fig. 5.22 Gonococcal ophthalmic neonatorum**
+
+Labels in the figure: cleansed and dried..
+
+3. Postnatal measures include:
+
+- Povidone-iodine 2.5% solution is effective against the common pathogens, and is widely used.
+
+- Use of either 1% tetracycline ointment or 0.5% erythromycin ointment into the eyes of the babies immediately after birth are useful for preventing bacterial and chlamydial ophthalmia neonatorum.
+
+- Single injection of ceftriaxone 50 mg/kg IM or IV (not to exceed 125 mg) should be given to infants born to mothers with untreated gonococcal infection.
+
+Note. In the past, 1% silver nitrate solution was put in the eyes of babies immediately after birth (Crede's method). It is mentioned here just for the historical value.
+
+### Treatment
+
+As a rule, conjunctival cytology samples and culture sensitivity swabs should be taken before starting the treatment.
+
+1. Chemical ophthalmia neonatorum is a self-limiting condition, and does not require any treatment.
+
+2. Gonococcal ophthalmia neonatorum needs prompt treatment to prevent complications.
+
+- Topical therapy should include:
+
+- Saline lavage hourly till the discharge is eliminated.
+
+- Bacitracin eye ointment 4 times/day.
+
+- Topical penicillin therapy is not reliable because of resistant strains. However, in cases with proved penicillin susceptibility, penicillin drops 5,000-10,000 units per mL should be instilled every minute for half an hour, every five minutes for next half an hour and then half hourly till the infection is controlled.
+
+- If cornea is involved then atropine sulphate ointment should be applied.
+
+- Systemic therapy. Neonates with gonococcal ophthalmia should be treated for 7 days with one of the following regimes:
+
+- Ceftriaxone 75-100 mg/kg/day IV or IM, qid or
+
+Cefotaxime 100-150 mg/kg/day IV or IM, 12 hourly or
+
+- Ciprofloxacin 10-20 mg/kg/day or norfloxacin 10 mg/kg/ day or
+
+If the gonococcal isolate is proved to be susceptible to penicillin, crystalline benzyl penicillin G 50,000 units to full term, normal weight babies and 20,000 units to premature or low weight babies should be given intramuscularly twice daily for 3 days.
+
+3. Other bacterial ophthalmia neonatorum should be treated for 2 weeks by broad-spectrum antibiotic drops and ointments such as neomycin-bacitracin or tobramycin.
+
+4. Neonatal inclusion conjunctivitis responds well to topical tetracycline 1% or erythromycin 0.5% eye ointment qid for 3 weeks. However, systemic erythromycin 50 mg/kg/day in three or four divided days for 2-3 weeks should also be given since the presence of Chlamydia agents in the conjunctiva implies colonization of upper respiratory tract as well. Alternatively azithromycin suspension 20 mg/kg either as a single dose or once daily for 3 days should be administered. Both parents should also be treated with systemic erythromycin.
+
+5. Herpes simplex conjunctivitis is usually a self-limiting disease. However, topical antiviral drugs control the infection more effectively and may prevent the recurrence. High dose intravenous acyclovir is indicated in cases suspected of having systemic herpes infection.
+
+[p. 77]

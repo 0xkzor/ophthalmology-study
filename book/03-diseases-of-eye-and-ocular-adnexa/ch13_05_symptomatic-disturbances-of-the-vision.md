@@ -12,9 +12,7 @@ POAG.
 
 Night (scotopic) vision is a function of rods. Therefore, the conditions in which functioning of these nerve endings is deranged will result in night blindness. These include:
 
-- Vitamin A deficiency, tapetoretinal degenerations (e.g. retinitis pigmentosa),
-
-Congenital high myopia,
+- Vitamin A deficiency, tapetoretinal degenerations (e.g. retinitis pigmentosa), Congenital high myopia,
 
 [p. 322]
 
@@ -90,7 +88,7 @@ c. Blue cone monochromatism (BCM). It is a condition of complete absence of red 
 
 Poor day vision but normal night vision,
 
-- Colour vision severely limited, only differences in blue hues are detectable,
+- Colour vision severely limited, only differences in blue hues are detectable,, and,
 
 - Reduced visual acuity (6/24 to 6/6)
 
@@ -126,23 +124,15 @@ It may follow damage to macula or optic nerve, Usually, it is associated with a 
 
 These tests are designed for: (1) Screening defective colour vision from normal; (2) Qualitative classification of colour blindness i.e. protons, deuteran and tritan; and (3) Quantitative analysis of degree of deficiency, i.e. mild, moderate or marked.
 
+Commonly employed colour vision tests are as follows:
+
 1. Pseudoisochromatic charts. It is the most commonly employed test using Ishihara's plates (Fig. 13.17). In this there are patterns of coloured and grey dots which reveal one pattern to the normal individuals and another to the colour deficients. It is a quick method to screen Congenital proton and deuteron (i.e. red-green defects). Another test based on the same principle are:
 
-Ishihara since it can detect all the three congenital defects). American optical colour plate test.
-
-Labels in a figure: , and,
-
-Labels in a figure: Commonly employed colour vision tests are as follows:
-
-Labels in a figure: Hardy-Rand-Rittler plates (HRR) (more sensitive than
+Hardy-Rand-Rittler plates (HRR) (more sensitive than Ishihara since it can detect all the three congenital defects). American optical colour plate test.
 
 [p. 323]
 
-![FIGURE 13.17](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p323_fig13-17.jpg)
-
 **Fig. 13.17 Ishihara's pseudoisochromatic chart**
-
-Labels in the figure: artery occlusion, hypertensive retinopathy, and venous stasis; retinopathy.; Clinical characteristics. An attack of amaurosis fugax is typically; described by the patients as a curtain that descends from; above or ascends from below to occupy the upper or lower; halves of their visual fields.; reverse pattern of progression, leaving no residual deficit. Due; to brief duration of the attack, it is rarely possible to observe; the fundus. When observed shortly after an attack, the fundus; may either be normal or reveal signs of retinal ischaemia such; as retinal oedema and small superficial haemorrhages. In; some cases, retinal emboli in the form of white plugs (fibrin-; platelet aggregates) may be seen.; 2. Uraemic amaurosis; It is a sudden, bilateral, complete loss of sight occurring; probably due to the effect of certain toxic materials upon; the cells of the visual centre in patients suffering from acute; nephritis, eclampsia of pregnancy and renal failure. The visual; loss is associated with dilated pupils which generally react to; light. The fundi are usually normal except for the coincidental; findings of hypertensive retinopathy, when associated.; Usually, the vision recovers in 12-48 hours.; It implies a partial loss of sight in one or both eyes, in the; absence of ophthalmoscopic or other marked objective signs.; It may be either congenital or acquired. Acquired amblyopia; may be organic (toxic amblyopia; See page 313) or functional.; Functional amblyopia results from the psychical suppression; of the retinal image. It may be anisometropic, strabismic or; due to stimulus deprivation (amblyopia ex anopsia) (See; page 336).; Terminology; The term neurological visual impairment (NVI) refers to the; visual loss caused by damage to the parts of brain concerned; with the processing of vision. NVI includes three subsets:; 1. Cerebral visual impairment (CVI). It refers to partial loss of; vision due to brain damage occurring before, during or shortly; after birth. The condition may improve to some extent but; can continue into adulthood. Though the term cortical visual; impairment is used as synonymous, but the term cerebral; visual impairment should be preferred, as in addition to; cortical involvement, subcortical involvement is also seen in; some cases.; 2. Cortical blindness. This term is better reserved for near total; loss of vision occurring due to brain injury in adults. Though; in literature, the term congenital as well as acquired cortical; blindness are reported.; 3. Delayed visual maturation (DVM) is a condition of poor visual; attentiveness in early infancy which usually improves by 4-6; months of age, but sometimes can take up to 12 months of; age to completely resolve. The underlying cause of DVM is; not known, while in CVI there is underlying neurological; problem in the brain..
 
 2. Edridge-Green lantern test. In this test the subject has to name the various colours shown to him by a lantern and the judgement is made by the mistake he makes.
 
@@ -166,13 +156,27 @@ It implies complete loss of sight in one or both eyes, in the absence of ophthal
 
 It refers to a sudden, temporary and painless monocular visual loss occurring due to a transient failure of retinal circulation.
 
-Common causes of amaurosis fugax are: carotid transient ischaemic attacks (TIA), embolization of retinal circulation, papilloedema, giant cell arteritis, Raynaud's disease, migraine, as a prodromal symptom of central retinal artery or carotid
+Common causes of amaurosis fugax are: carotid transient ischaemic attacks (TIA), embolization of retinal circulation, papilloedema, giant cell arteritis, Raynaud's disease, migraine, as a prodromal symptom of central retinal artery or carotid artery occlusion, hypertensive retinopathy, and venous stasis retinopathy.
 
-The attack lasts for two to five minutes and resolves in the
+Clinical characteristics. An attack of amaurosis fugax is typically described by the patients as a curtain that descends from above or ascends from below to occupy the upper or lower halves of their visual fields.
+
+The attack lasts for two to five minutes and resolves in the reverse pattern of progression, leaving no residual deficit. Due to brief duration of the attack, it is rarely possible to observe the fundus. When observed shortly after an attack, the fundus may either be normal or reveal signs of retinal ischaemia such as retinal oedema and small superficial haemorrhages. In some cases, retinal emboli in the form of white plugs (fibrin-platelet aggregates) may be seen.
+
+2. Uraemic amaurosis It is a sudden, bilateral, complete loss of sight occurring probably due to the effect of certain toxic materials upon the cells of the visual centre in patients suffering from acute nephritis, eclampsia of pregnancy and renal failure. The visual loss is associated with dilated pupils which generally react to light. The fundi are usually normal except for the coincidental findings of hypertensive retinopathy, when associated. Usually, the vision recovers in 12-48 hours.
 
 ## AMBLYOPIA
 
+It implies a partial loss of sight in one or both eyes, in the absence of ophthalmoscopic or other marked objective signs. It may be either congenital or acquired. Acquired amblyopia may be organic (toxic amblyopia; See page 313) or functional. Functional amblyopia results from the psychical suppression of the retinal image. It may be anisometropic, strabismic or due to stimulus deprivation (amblyopia ex anopsia) (See page 336).
+
 ## NEUROLOGICAL VISUAL IMPAIRMENT
+
+Terminology The term neurological visual impairment (NVI) refers to the visual loss caused by damage to the parts of brain concerned with the processing of vision. NVI includes three subsets:
+
+1. Cerebral visual impairment (CVI). It refers to partial loss of vision due to brain damage occurring before, during or shortly after birth. The condition may improve to some extent but can continue into adulthood. Though the term cortical visual impairment is used as synonymous, but the term cerebral visual impairment should be preferred, as in addition to cortical involvement, subcortical involvement is also seen in some cases.
+
+2. Cortical blindness. This term is better reserved for near total loss of vision occurring due to brain injury in adults. Though in literature, the term congenital as well as acquired cortical blindness are reported.
+
+3. Delayed visual maturation (DVM) is a condition of poor visual attentiveness in early infancy which usually improves by 4-6 months of age, but sometimes can take up to 12 months of age to completely resolve. The underlying cause of DVM is not known, while in CVI there is underlying neurological problem in the brain.
 
 [p. 324]
 
@@ -300,9 +304,7 @@ Tumours, primary (e.g. falcotentorial meningiomas, bilateral gliomas) or metasta
 
 Clinical features. Cortical blindness is characterized by:
 
-- Bilateral loss of vision,
-
-Normal pupillary light reflexes,
+- Bilateral loss of vision, Normal pupillary light reflexes,
 
 Visual imagination and visual imagery in dream are preserved,
 

@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 27: Ophthalmic Instruments and Operative Ophthalmology. Part 2 of 4. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 27: Ophthalmic Instruments and Operative Ophthalmology. Part 2 of 3. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## OPHTHALMIC SURGICAL DEVICES 00
 
@@ -8,11 +8,13 @@ blunt edges attached to a handle. Use: To separate out the uveal tissue from the
 
 **Fig. 27.80 Evisceration spatula**
 
-3. Evisceration curette (Fig. 27.81). It consists of an oval or rounded shallow cup with blunt margins attached to a stout handle. Use: To curette out the intraocular contents during evisceration operation.
+3. Evisceration curette (Fig. 27.81). It consists of an oval or rounded shallow cup with blunt margins attached to a stout
+
+A handle. Use: To curette out the intraocular contents during
+
+![FIGURE 27.81](../../images/06-practical-ophthalmology/ch27_p607_fig27-81.jpg)
 
 **Fig. 27.81 Evisceration curette**
-
-Labels in the figure: during cataract surgery. Iris hooks are applied by, making four.
 
 During practical examination, the students may be asked to identify, describe and tell uses of the common ophthalmic surgical devices used during various ocular surgeries. These are described briefly:
 
@@ -24,7 +26,7 @@ Surgical devices used in cataract surgery
 
 **Fig. 27.82 Ocular viscoelastic devices (OVDs)**
 
-Labels in the figure: bos vib.
+Labels in the figure: bos vib; in phacoemulsification..
 
 2..
 
@@ -36,19 +38,21 @@ Labels in the figure: bos vib.
 
 ![FIGURE 27.84](../../images/06-practical-ophthalmology/ch27_p607_fig27-84.jpg)
 
-**Fig. 27.84 Capsular tension rings (CTRS): A, Morcher's; B, Cionni's 4. Iris hooks. (Fig. 27.85), made of nylon, are used to**
+**Fig. 27.84 Capsular tension rings (CTRS):**
 
-Labels in the figure: A; B.
+Labels in the figure: evisceration operation.; B.
 
-mechanically dilate the pharmacologically non-dilating pupils
+A, Morcher's; B, Cionni's
+
+4. Iris hooks. (Fig. 27.85), made of nylon, are used to mechanically dilate the pharmacologically non-dilating pupils during cataract surgery. Iris hooks are applied by, making four equidistant paracentesis sites in the peripheral cornea, and are anchored with the help of the external silicone sleeves.
 
 ![FIGURE 27.85](../../images/06-practical-ophthalmology/ch27_p607_fig27-85.jpg)
 
 **Fig. 27.85 Iris hooks**
 
-Labels in the figure: Methyl Cellulose 2%; Ophthalmic Viscosurgical Device; ate to abon; equidistant paracentesis sites in the peripheral cornea, and; are anchored with the help of the external silicone sleeves..
+Labels in the figure: Methyl Cellulose 2%; Ophthalmic Viscosurgical Device; ate to abon.
 
-5. Malyugin ring (Fig. 27.86). This is a rectangular device made of 5-0 polypropylene which is used to expand the narrow pupil in phacoemulsification.
+5. Malyugin ring (Fig. 27.86). This is a rectangular device made of 5-0 polypropylene which is used to expand the narrow pupil
 
 ![FIGURE 27.86](../../images/06-practical-ophthalmology/ch27_p607_fig27-86.jpg)
 
@@ -62,13 +66,15 @@ Labels in the figure: Methyl Cellulose 2%; Ophthalmic Viscosurgical Device; ate 
 
 **Fig. 27.87 B-Hex pupil expander**
 
-7. Butterfly cartridge and intraocular lens injector. The commonly used foldable IOL injector comprises a butterfly shaped cartridge (Fig. 27.88A) and an injector hand piece (Fig. 27.88B). The cartridge comprises a loading chamber adapted to hold a foldable intraocular lens, an injection chamber, and a compression chamber. The injector hand piece is connected with the cartridge loaded with IOL. The tip of injection chamber is introduced in the anterior chamber of eye through the corneal incision and the piston of hand piece is pushed which releases the IOL through the aperture of the injection chamber into the eye.
+7. Butterfly cartridge and intraocular lens injector. The commonly used foldable IOL injector comprises a butterfly shaped cartridge (Fig. 27.88A) and an injector hand piece (Fig. 27.88B). The cartridge comprises a loading chamber adapted to hold a foldable intraocular lens, an injection chamber, and a compression chamber. The injector hand piece is connected with the cartridge loaded with IOL. The tip of injection chamber is introduced in the anterior chamber of eye through the corneal incision and the piston of hand piece is pushed which releases the IOL through the aperture of the injection
 
 ![FIGURE 27.88](../../images/06-practical-ophthalmology/ch27_p608_fig27-88.jpg)
 
-**Fig. 27.88 A, Butterfly cartridge; B, Intraocular lens injector hand piece**
+**Fig. 27.88 A, Butterfly cartridge; B, Intraocular lens**
 
-Labels in the figure: A; B; Sterilization can be accomplished by physical agents (viz..
+Labels in the figure: chamber into the eye.; A; B.
+
+injector hand piece
 
 ## OPHTHALMIC OPERATION THEATRE
 
@@ -106,7 +112,7 @@ Mopping of floor with disinfectant.
 
 Sterilization is a process which kills or removes all micro-organisms including bacterial spores from an article, surface or medium (inanimate objects). It must be differentiated from disinfection which destroys pathogenic micro-organisms but does not kill or remove spores.
 
-sunlight, heat, filtration and radiation) and chemical agents (such as alcohols, aldehydes, halogens, phenol, surface acting agents and gases).
+Sterilization can be accomplished by physical agents (viz. sunlight, heat, filtration and radiation) and chemical agents (such as alcohols, aldehydes, halogens, phenol, surface acting agents and gases).
 
 Methods of sterilisation
 
@@ -132,13 +138,13 @@ Moist heat sterilization methods
 
 4. Autoclaving (steam under pressure). It is the most widely used method for sterilization. It is based on the principle that at boiling point of water, the vapour pressure equates the atmospheric pressure. So, if the pressure is increased, boiling point tends to rise, which increases the penetrating power of the steam.
 
-121°C under 15 lb/in² pressure for 20 min. or at 116°C under 10 lb/in² pressure for 40 min. kills bacteria, spores and viruses. This method is suitable for sterilizing various instruments, linen, glasswares, rubber goods, gowns, towels, gloves dressings and eye drops.
+Autoclaving at 134°C at 34 psi preserve for 3 minutes or 121°C under 15 lb/in² pressure for 20 min. or at 116°C under 10 lb/in² pressure for 40 min. kills bacteria, spores and viruses. This method is suitable for sterilizing various instruments, linen, glasswares, rubber goods, gowns, towels, gloves dressings and eye drops.
 
-which is given out when steam condenses to water. Therefore, to sterilize effectively the steam must come into direct contact with the surface to be sterilized.
+In autoclaving, sterilization occurs due to the latent heat which is given out when steam condenses to water. Therefore, to sterilize effectively the steam must come into direct contact with the surface to be sterilized.
 
-and uses steam and high pressure to kill microbe and spores. Time needed for sterilization depends on the temperature and pressure achieved by the machine. Table top autoclaves are compact machines used to autoclave instruments in short time.
+Autoclave is a machine available in varying sizes and types and uses steam and high pressure to kill microbe and spores. Time needed for sterilization depends on the temperature and pressure achieved by the machine. Table top autoclaves are compact machines used to autoclave instruments in short time.
 
-B. Chemical sterilization
+B. Chemical sterilization:
 
 Alkylating agents
 
@@ -170,9 +176,9 @@ i. Formalin chamber. About 10% solution of formalin in has a marked bactericidal
 
 ii. Formaldehyde gas. It may be used for fumigating wards, sick rooms and laboratories. But this gas is irritant and toxic when inhaled.
 
-5. Glutaraldehyde (2%). It is available as 'Cidex' solution. It has a special activity against tubercle bacilli, fungi and it has no damaging effect on the lenses. It can be safely
+5. Glutaraldehyde (2%). It is available as 'Cidex' solution. It has a special activity against tubercle bacilli, fungi and viruses. It is mostly used for sterilising endoscopes because it has no damaging effect on the lenses. It can be safely used for catheters, face-masks, anaesthetic tubes and metal instruments. However, it is not suitable for silicone tubing. It is specially used to sterilise sharp instruments, as it does not affect the sharpness. In three hours, the instruments are free of pathogens and spores. Instruments should be thoroughly washed with sterile distilled water before use.
 
-6. Hydrogen peroxide. About 3% solution of H2O2 is used for sterilisation of applanation tonometers, prisms and and herpes viruses.
+6. Hydrogen peroxide. About 3% solution of H2O2 is used for sterilisation of applanation tonometers, prisms and ophthalmoscopy lenses. It is especially active against AIDS and herpes viruses.
 
 7. Ethylene oxide gas: Ethylene oxide (ETO) is a highly inflammable gas and is usually mixed with an inert gas like nitrogen or carbon dioxide. It denatures the protein molecules by alkylation in which hydrogen atom is replaced by a hydroxyethyl radical with in the protein molecule. When a sufficient number of proteins within molecules of micro-organisms are alkylated, death ensues. The process kills all micro-organisms including tubercular bacilli, other bacteria, spores and viruses.
 
@@ -190,31 +196,7 @@ D. Radiation sterilization
 
 1. Ionising radiations: These include X-rays, gamma-rays, cosmic rays. They are highly lethal to DNA and thus kill all types of micro-organisms. They can penetrate solids and liquids without raising the temperature appreciably (cold sterilisation). They are used for sterilising plastic syringes, swabs, catheters, tubings, etc.
 
-2. Non-ionising radiation: They act as a form of hot air sterilization since they are absorbed as heat. They include
-
-Labels in a figure: Autoclaving at 134°C at 34 psi preserve for 3 minutes or
-
-Labels in a figure: In autoclaving, sterilization occurs due to the latent heat
-
-Labels in a figure: Autoclave is a machine available in varying sizes and types
-
-Labels in a figure: :
-
-Labels in a figure: viruses. It is mostly used for sterilising endoscopes because
-
-Labels in a figure: used for catheters, face-masks, anaesthetic tubes and metal
-
-Labels in a figure: instruments. However, it is not suitable for silicone tubing. It
-
-Labels in a figure: is specially used to sterilise sharp instruments, as it does not
-
-Labels in a figure: affect the sharpness. In three hours, the instruments are free
-
-Labels in a figure: of pathogens and spores. Instruments should be thoroughly
-
-Labels in a figure: washed with sterile distilled water before use.
-
-Labels in a figure: ophthalmoscopy lenses. It is especially active against AIDS [p. 610] the infrared rays which is used for rapid mass sterilisation of disposable syringes.
+2. Non-ionising radiation: They act as a form of hot air sterilization since they are absorbed as heat. They include [p. 610] the infrared rays which is used for rapid mass sterilisation of disposable syringes.
 
 ## DISINFECTION OF OPERATION THEATRE
 

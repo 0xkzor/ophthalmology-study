@@ -4,11 +4,25 @@
 
 [p. 456]
 
+Lasers and Cryotherapy 20 in Ophthalmology
+
 ## CHAPTER
 
 ## CHAPTER OUTLINE
 
 ## LASERS IN OPHTHALMOLOGY
+
+- Properties of laser light
+
+- Production of laser beam
+
+- Laser delivery system
+
+- Modes of laser operations
+
+- Types of lasers
+
+- Mechanisms of laser effects and their therapeutic applications
 
 Subject Competencies: The student should be able to
 
@@ -20,11 +34,9 @@ Subject Competencies: The student should be able to
 
 - Principle
 
-- Cryo unit
+- Cryo unit Modes of action
 
-Modes of action
-
-OP8.2: Enumerate the indications for laser therapy in the treatment of retinal diseases (including retinal detachment, retinal degenerations,
+OP8.2: Enumerate the indications for laser therapy in the treatment of retinal diseases (including retinal detachment, retinal degenerations, diabetic retinopathy and hypertensive retinopathy)
 
 OP8.4: Enumerate and discuss treatment modalities in management of diseases of the retina
 
@@ -35,8 +47,6 @@ OP8.4: Enumerate and discuss treatment modalities in management of diseases of t
 The word LASER is an acronym for 'Light Amplification by Stimulated Emission of Radiation! Properties of laser light are:
 
 - Monochromatic, i.e. it consist of a narrow beam of a single wavelength and thus, is always colored and can never be white.
-
-(
 
 - Coherence, i.e. its each wave is in phase with the other near it. Collimation, i.e. all the rays are exactly parallel.
 
@@ -58,15 +68,11 @@ In the laser system (Fig. 20.1) atomic environments (gain medium) of various typ
 
 - Exciting methods (Pump source). Surrounding the rod or cavity is an optical or electrical source of energy that will raise the energy level of the atoms within the cavity or rod to a high and unstable level. This phenomenon is called population
 
-Reflection
-
-=
-
 ![FIGURE 20.1](../../images/04-ocular-therapeutics/ch20_p456_fig20-1.jpg)
 
 **Fig. 20.1 Components of laser production system**
 
-Labels in the figure: Lasers and Cryotherapy; 20; in Ophthalmology; • Properties of laser light; • Production of laser beam; • Laser delivery system; • Modes of laser operations; • Types of lasers; • Mechanisms of laser effects and their therapeutic applications; diabetic retinopathy and hypertensive retinopathy); Gain; Laser beam; medium; Pump; Mirror; Mirror; source; (Reflection; 100%); <100%).
+Labels in the figure: (; Gain; Laser beam; medium; Pump; Mirror; Mirror; source; Reflection; (Reflection; 100%); <100%); =.
 
 inversion. From this level, the atoms spontaneously decay back to a lower energy level, releasing the excess energy in the form of light which is amplified to an appropriate wavelength. Thus, laser is created mainly by two means: population inversion in active medium and amplification of appropriate wavelength of light.
 
@@ -107,7 +113,7 @@ Laser can be delivered to the ocular structures by any of the following systems:
 
 Endolaser probes are also available for use in glaucoma surgery and endolaser dacryocystorhinostomy.
 
-4. Transscleral probes are available for diode-cyclophoto- coagulate (DCP) in glaucoma patients.
+4. Transscleral probes are available for diode-cyclophoto-coagulate (DCP) in glaucoma patients.
 
 ## MODES OF LASER ENERGY DELIVERY
 
@@ -131,17 +137,21 @@ Depending on the intensity and duration of interaction the anion mechanism by wh
 
 - Photoradiation (Photochemical effect)
 
-- Photothermal effect
+- Photothermal effect Photocoagulation
 
 - Photovaporisation
 
-0.1 J/cm Vaporization allus
+100 J/cm 10 J/cm 1J/cm
+
+0.1 J/cm Vaporization allus Coagulation
+
+10 10° 10'
 
 ![FIGURE 20.2](../../images/04-ocular-therapeutics/ch20_p457_fig20-2.jpg)
 
 **Fig. 20.2 Categories of laser tissue interaction**
 
-Labels in the figure: Photodisruption; 1012; Nonlinear absorption; 10°; ); c; m; ²; 10°; (W/; Intensity; Linear absorption; 10'; 10°; 10; •Quality switched or Q-switched (very short pulses, 5-100; There are various types of lasers depending upon the type of; Photocoagulation; Photoablation; 100 J/cm; 10 J/cm; 1J/cm; Coagulation; Photoradiation (Photochemistry); T T; 10-12 10° 10; 10 10° 10'; Interaction time (s).
+Labels in the figure: Photodisruption; 1012; Nonlinear absorption; 10°; ); c; m; ²; 10°; (W/; Intensity; Linear absorption; 10'; 10°; 10; •Quality switched or Q-switched (very short pulses, 5-100; There are various types of lasers depending upon the type of; Photoablation; Photoradiation (Photochemistry); T T; 10-12 10° 10; Interaction time (s).
 
 [p. 458]
 
@@ -223,7 +233,7 @@ Prophylactic pan-retinal photocoagulation to prevent neovascular glaucoma in pat
 
 Cyclophotocoagulation for absolute or near absolute glaucoma.
 
-- Laser sustainalized in trabeculectomy for enhanced drainage.
+- Laser sustainalized in trabeculectomy for enhanced aqueous drainage.
 
 iv. Lesions of iris. These include:
 
@@ -247,9 +257,7 @@ Intraocular tumours such as retinoblastoma, malignant melanoma and choroidal hae
 
 - For sealing of holes in retinal detachment.
 
-Complications of laser photocoagulation. These include: accidental foveal burns, macular oedema and macular
-
-Labels in a figure: aqueous [p. 459] pucker, preretinal fibrosis, haemorrhage from retina and choroid, retinal hole formation, ischaemic papillitis, localised opacification of lens and accidental corneal burns.
+Complications of laser photocoagulation. These include: accidental foveal burns, macular oedema and macular [p. 459] pucker, preretinal fibrosis, haemorrhage from retina and choroid, retinal hole formation, ischaemic papillitis, localised opacification of lens and accidental corneal burns.
 
 1. Nd:YAG laser therapeutic applications:
 
@@ -263,7 +271,9 @@ Phacolysis (laser phaco surgery) in phacoemulsification technique of cataract ex
 
 2. Femtosecond laser and its uses. The femtosecond laser uses an infrared beam of light to precisely separate the tissues through photodisruption by generating pulses as short as one-quadrillionth of a second (10-15 femtosecond). It has a wavelength of 1053 nm.
 
-- Photorefractive keratectomy (PRK),
+:
+
+- Photorefractive keratectomy (PRK), disorder.
 
 - Laser assisted in situ keratomileusis (LASIK) for correction of refractive errors, and
 
@@ -314,6 +324,12 @@ iii. Spectralis HRA plus OCT,
 iv. Retinal thickness analyser (RTA), and
 
 v. Scanning laser polarimetry (SLP)
+
+2. Optical coherence tomography (OCT), utilizes interferometry and low coherence light in near infrared range (520 nm). It is the most frequently used diagnostic imaging technique both for posterior as well as anterior segment
+
+3. Laser interperometry. It is a technique of estimating visual acuity in the presence of opaque ocular media. It utilizes low power helium-neon gas laser.
+
+4. Wavefront aberrometry. It is a laser based technology for measuring complex optical aberrations of the eye.
 
 **Table 20.2: International safety classification of lasers**
 

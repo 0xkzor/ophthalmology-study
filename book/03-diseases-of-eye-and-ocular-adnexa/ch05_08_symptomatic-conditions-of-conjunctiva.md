@@ -92,13 +92,13 @@ Symptoms. Subconjunctival haemorrhage per se is symptomless. Except for red disc
 
 Signs. On examination, subconjunctival haemorrhage looks as a flat sheet of homogeneous bright red colour with well-defined limits (Fig. 5.34).
 
-Natural course. In traumatic subconjunctival haemorrhage, posterior limit is visible when it is due to local trauma to eyeball, and not visible when it is due to head injury or injury to the orbit. Most of the time it is absorbed completely within 7 to 21 days. During absorption, colour changes are noted from bright red to orange and then yellow. In severe cases, some pigmentation may be left behind after absorption.
+Natural course. In traumatic subconjunctival haemorrhage, posterior limit is visible when it is due to local trauma to eyeball, and not visible when it is due to head injury or injury to the orbit. Most of the time it is absorbed completely within 7 to 21 days. During absorption, colour changes are noted from bright red to orange and then yellow. In severe cases, some pigmentation may be left behind after
 
 ![FIGURE 5.34](../../images/03-diseases-of-eye-and-ocular-adnexa/ch05_p088_fig5-34.jpg)
 
 **Fig. 5.34 Subconjunctival haemorrhage**
 
-Labels in the figure: Parenchymatous xerosis is characterized by marked.
+Labels in the figure: absorption..
 
 Treatment
 
@@ -130,7 +130,7 @@ Depending upon the etiology, conjunctival xerosis can be divided into two groups
 
 Epithelial xerosis typically occurs in children and is characterized by varying degree of conjunctival dryness, thickening, wrinkling and pigmentation.
 
-dryness, thickening, scarring and even keratinization associated with features and complication of the causative disease.
+Parenchymatous xerosis is characterized by marked dryness, thickening, scarring and even keratinization associated with features and complication of the causative disease.
 
 ### Treatment
 
@@ -150,9 +150,11 @@ In the palpebral region and fornices, it looks pinkish because of underlying fib
 
 Causes. Conjunctiva may show discolouration in various local and systemic diseases given below:
 
-1. Red discolouration. A bright red homogeneous discoloration suggests subconjunctival haemorrhage (See
+1. Red discolouration. A bright red homogeneous dis-
 
 **Fig. 5.34).**
+
+Labels in the figure: coloration suggests subconjunctival haemorrhage (See.
 
 2. Yellow discolouration. It may occur due to: (i) bile pigments in jaundice, (ii) blood pigments in malaria and yellow fever, (iii) conjunctival fat in elder and Negro patients.
 
@@ -163,6 +165,20 @@ Causes. Conjunctiva may show discolouration in various local and systemic diseas
 5. Blue discolouration. It is usually due to ink tattoo from pens or effects of manganese dust. Blue discolouration may also be due to pseudopigmentation as occurs in patients with blue sclera and scleromalacia perforans.
 
 6. Brown pigmentation. Its common causes can be grouped as under:
+
+a. Non-melanocytic pigmentation
+
+i. Endogenous pigmentation. It is seen in patients with Addison's disease and ochronosis.
+
+ii. Exogenous pigmentation. It may follow long-term use of adrenaline for glaucoma. Argyrosis may also present as dark brown pigmentation.
+
+b. Melanocytic pigmentation
+
+i. Conjunctival epithelial melanosis (Fig. 5.35). It develops in early childhood, and then remains stationary. It is found in 90% of the blacks. The pigmented spot freely moves with the movement of conjunctiva. It has got no malignant potential and hence no treatment is required.
+
+ii. Subepithelial melanosis. It may occur as an isolated anomaly of conjunctiva (congenital melanosis oculi, Fig. 5.36) or in association with the ipsilateral hyperpigmentation of the face (oculodermal melanosis or naevus of Ota).
+
+iii. Pigmented tumours. These can be benign naevi, precancerous melanosis or malignant melanoma.
 
 ## CYSTS AND TUMOURS
 
@@ -184,7 +200,7 @@ The common cystic lesions of the conjunctiva are:
 
 **Fig. 5.36 Congenital melanosis oculi**
 
-Labels in the figure: a. Non-melanocytic pigmentation; i. Endogenous pigmentation. It is seen in patients with; Addison's disease and ochronosis.; ii. Exogenous pigmentation. It may follow long-term; use of adrenaline for glaucoma. Argyrosis may also; present as dark brown pigmentation.; b. Melanocytic pigmentation; i. Conjunctival epithelial melanosis (Fig. 5.35). It; develops in early childhood, and then remains; stationary. It is found in 90% of the blacks. The; pigmented spot freely moves with the movement of; conjunctiva. It has got no malignant potential and; hence no treatment is required.; ii. Subepithelial melanosis. It may occur as an isolated; anomaly of conjunctiva (congenital melanosis; oculi, Fig. 5.36) or in association with the ipsilateral; hyperpigmentation of the face (oculodermal; melanosis or naevus of Ota).; iii. Pigmented tumours. These can be benign naevi,; precancerous melanosis or malignant melanoma.; inflammatory conditions, viz., trachoma and pemphigus.; Retention cysts are more common in upper fornix..
+inflammatory conditions, viz., trachoma and pemphigus. Retention cysts are more common in upper fornix.
 
 4. Epithelial implantation cyst (traumatic cyst). It may develop following implantation of conjunctival epithelium in the deeper layers, due to surgical or non-surgical injuries of conjunctiva.
 
@@ -366,6 +382,8 @@ Topical chemotherapy such as mitomycin-C or interferon alpha 2b, in the form of 
 
 [p. 92]
 
+Review Questions
+
 Short Answer Questions
 
 1. Discuss differential diagnosis of acute red eye.
@@ -389,5 +407,3 @@ Long Answer Questions and superadded pain,
 1. A 10-year-old child presents with history of marked itching sensation in both eyes for the last two years excessive watering and marked loss of vision in right eye for the last 15 days. Describe etiology, clinical features, and management of most probable disease.
 
 2. A 40-year-old male presents with acute red eye, purulent discharge, pain and swelling of eyelids for the last 10 days and superadded painful loss of vision for the last 2 days. Describe etiology, clinical features, and management of most probable disease.
-
-Labels in a figure: Review Questions

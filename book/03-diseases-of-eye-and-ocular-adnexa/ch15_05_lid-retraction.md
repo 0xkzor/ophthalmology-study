@@ -56,11 +56,13 @@ Often of cosmetic concern, as it gives a tired and dull look. The excess tissue 
 
 - Decreased peripheral vision becomes annoying in some cases due to lateral hooding (Fig. 15.47).
 
-Differential diagnosis includes blepharochalasis (See page 359), lacrimal gland herniation, facial nerve palsy, floppy eyelid syndrome, brow ptosis and mechanical ptosis due to mass effect.
+Differential diagnosis includes blepharochalasis (See page 359), lacrimal gland herniation, facial nerve palsy, floppy eyelid syndrome, brow ptosis and mechanical ptosis due to
 
 ![FIGURE 15.47](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p378_fig15-47.jpg)
 
 **Fig. 15.47 Dermatochalasis with lateral hooding**
+
+Labels in the figure: mass effect..
 
 ### Treatment
 
@@ -140,8 +142,6 @@ III. Cavernous haemangiomas are developmental venous anomaly and usually occur a
 
 **Fig. 15.50 Neurofibroma upper eyelid**
 
-Labels in the figure: These are comparatively uncommon tumours that grow.
-
 of large endothelium-lined vascular channels and usually does not show any regression.
 
 Treatment is similar to capillary haemangiomas.
@@ -160,7 +160,7 @@ Diffuse or plexiform neurofibroma, which is usually associated with orbital invo
 
 Keratoacanthomas occur as nonpigmented protrusions with a keratin filled central crater.
 
-rapidly for 2 to 6 weeks and then spontaneously involute over a few months.
+These are comparatively uncommon tumours that grow rapidly for 2 to 6 weeks and then spontaneously involute over a few months.
 
 - Differential diagnosis need to be made sometimes from the squamous cell carcinoma
 
@@ -216,7 +216,7 @@ Predisposing factors include increasing age, white skin, sun exposure, xeroderma
 
 Clinical features. It may present in four forms:
 
-- Non-ulcerated nodular form
+- Non-ulcerated nodular form rare presentations
 
 - Sclerosing or morphea type
 
@@ -231,8 +231,6 @@ Histological features. The most common pattern is solid basal cell carcinoma in 
 ![FIGURE 15.52](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p380_fig15-52.jpg)
 
 **Fig. 15.52 Basal cell carcinoma lower eyelid**
-
-Labels in the figure: rare presentations.
 
 masses of basaloid cells with characteristic peripheral palisading appearance.
 
@@ -274,8 +272,6 @@ It is a rare tumour arising from the Meibomian glands (western literature). Howe
 
 **Fig. 15.54 Meibomian gland carcinoma lower eyelid**
 
-Labels in the figure: Review Questions; 1. Draw and label the diagram of cut section of upper eyelid.; 2. Classify blepharitis and describe etiology, clinical features and treatment of bacterial ulcerative blepharitis.; 3. Classify blepharitis and describe etiology, clinical features, and treatment of seborrheic blepharitis.; 4. Briefly write differences between hordeolum externum and hordeolum internum.; 5. Describe etiology, clinical features, and treatment of chalazion.; 6. Enumerate causes, clinical features, and treatment of trichiasis.; 7. Enumerate types of entropion and describe etiology, clinical features, and treatment of cicatricial entropion.; 8. Enumerate types of entropion and describe etiology, clinical features, and treatment of involutional entropion.; 9. Enumerate types of ectropion and describe etiology, clinical features, and treatment of involutional ectropion..
-
 gland carcinoma being the commonest malignancy of eyelid followed by basal cell and squamous cell carcinoma.
 
 Clinical features. It usually presents initially as a nodule
@@ -284,7 +280,11 @@ Clinical features. It usually presents initially as a nodule
 
 (Fig. 15.54). Rarely, a diffuse tumour along the lid margin may be mistaken as chronic blepharitis.
 
+Review Questions
+
 Short Answer Questions
+
+1. Draw and label the diagram of cut section of upper eyelid.
 
 ![FIGURE 15.55](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p381_fig15-55.jpg)
 
@@ -307,6 +307,22 @@ Clinical features. It may present in three forms:
 Metastasis. The tumour spreads locally as well as to distant sites by lymphatics and bloodstream.
 
 Treatment. It is a radio-resistant tumour. Therefore, surgical excision with 5-10 mm margins (confirmed on frozen section) with reconstruction of the lid is the treatment of choice.
+
+2. Classify blepharitis and describe etiology, clinical features and treatment of bacterial ulcerative blepharitis.
+
+3. Classify blepharitis and describe etiology, clinical features, and treatment of seborrheic blepharitis.
+
+4. Briefly write differences between hordeolum externum and hordeolum internum.
+
+5. Describe etiology, clinical features, and treatment of chalazion.
+
+6. Enumerate causes, clinical features, and treatment of trichiasis.
+
+7. Enumerate types of entropion and describe etiology, clinical features, and treatment of cicatricial entropion.
+
+8. Enumerate types of entropion and describe etiology, clinical features, and treatment of involutional entropion.
+
+9. Enumerate types of ectropion and describe etiology, clinical features, and treatment of involutional ectropion.
 
 10. Enumerate types of ectropion and describe etiology, clinical features, and treatment of cicatricial ectropion.
 

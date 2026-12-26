@@ -78,8 +78,6 @@ Focal choroiditis also known as localized or circumscribed choroiditis. It is ch
 
 **Fig. 8.17 Healed lesions of multifocal choroiditis**
 
-Labels in the figure: I. Uveitis in chronic systemic bacterial infections:; 1. Tubercular uveitis; 2. Leprotic uveitis; 1. Syphilitic uveitis; 1. Herpes simplex uveitis; 2. Herpes zoster uveitis; 3. Acquired cytomegalovirus uveitis; 4. Uveitis in acquired immune deficiency syndrome; (AIDS).
-
 patches of choroiditis are described by a name depending upon the location of the lesion which are as follows:
 
 1. Central choroiditis. As the name indicates it involves the macular area and may occur either alone (Fig. 8.16) or in combination with disseminated choroiditis. A typical patch of central choroiditis may occur in toxoplasmosis, histoplasmosis, tuberculosis, syphilis and rarely due to visceral larva migrans.
@@ -160,21 +158,87 @@ Detailed description of each such clinical entity is beyond the scope of this ch
 
 Classification
 
-A. Infectious uveitis
+### A. Infectious uveitis
+
+I. Uveitis in chronic systemic bacterial infections:
+
+1. Tubercular uveitis
+
+2. Leprotic uveitis
 
 II. Spirochetal uveitis
 
+1. Syphilitic uveitis
+
 III. Viral uveitis
+
+1. Herpes simplex uveitis
+
+2. Herpes zoster uveitis
+
+3. Acquired cytomegalovirus uveitis
+
+4. Uveitis in acquired immune deficiency syndrome (AIDS)
 
 [p. 160]
 
 IV. Parasitic uveitis
 
-B. Non-infectious uveitis
+1. Toxoplasmosis
+
+2. Toxocariasis
+
+3. Onchocerciasis
+
+4. Amoebiasis
+
+V. Fungal uveitis
+
+1. Presumed ocular histoplasmosis syndrome
+
+2. Candidiasis.
+
+### B. Non-infectious uveitis
+
+I. Uveitis in non-infectious systemic diseases
+
+1. Uveitis in sarcoidosis
+
+2. Behcet's disease
+
+II. Uveitis associated with arthritis
+
+1. Uveitis with ankylosing spondylitis
+
+2. Reiter's syndrome
+
+3. Still's disease
 
 III. Lens-induced uveitis
 
+1. Phacotoxic uveitis
+
+2. Phacoanaphylactic endophthalmitis
+
 IV. Traumatic uveitis
+
+V. Idiopathic specific uveitis syndromes
+
+1. Fuchs' uveitis syndrome
+
+2. Intermediate uveitis (See page 157)
+
+3. Sympathetic ophthalmitis (See page 430)
+
+4. Glaucomatocyclitic crisis
+
+5. Vogt-Koyanagi-Harada's syndrome
+
+6. Bird shot retinochoroidopathy
+
+7. Acute multifocal placoid pigment epitheliopathy (AMPPE)
+
+8. Serpiginous choroidopathy
 
 C. Masquerade Syndrome
 
@@ -186,7 +250,7 @@ C. Masquerade Syndrome
 
 Tuberculosis is a chronic granulomatous infection caused by bovine or human tubercle bacilli. It may cause both anterior and posterior uveitis. Tubercular uveitis may occur either due to direct invasion or due to delayed hypersensitivity reaction in the uveal tissue. It accounts for 1% of uveitis in developed countries. However, in developing countries, it still continues to be a common cause of uveitis. Uveitis is most common presentation of secondary ocular tuberculosis.
 
-Clinical presentations
+Clinical presentations:
 
 - Acute nongranulomatous iridocyclitis or
 
@@ -236,7 +300,7 @@ Lepromatous uveitis may occur as acute iritis (non-granulomatous) or chronic iri
 
 1. Acute iritis. It is caused by antigen-antibody deposition and is characterised by severe exudative reaction.
 
-2. Chronic granulomatous iritis. It occurs due to direct organismal invasion and is characterised by presence small glistening 'iris pearls' near the pupillary margin in a necklace form; small pearls enlarge and coalesce to form large pearls. Rarely, a nodular lepromata may be seen. Treatment
+2. Chronic granulomatous iritis. It occurs due to direct of organismal invasion and is characterised by presence small glistening 'iris pearls' near the pupillary margin in a necklace form; small pearls enlarge and coalesce to form large pearls. Rarely, a nodular lepromata may be seen. Treatment
 
 1. Standard non-specific therapy of iridocyclitis
 
@@ -245,62 +309,6 @@ Lepromatous uveitis may occur as acute iritis (non-granulomatous) or chronic iri
 - Dapsone (a systemic sulphone): 50 to 100 mg/day for 1 to? years is the drug of choice.
 
 - Other drugs recommended by WHO for resistant cases are clofazimine and rifampicin.
-
-Labels in a figure: 1. Toxoplasmosis
-
-Labels in a figure: 2. Toxocariasis
-
-Labels in a figure: 3. Onchocerciasis
-
-Labels in a figure: 4. Amoebiasis
-
-Labels in a figure: V. Fungal uveitis
-
-Labels in a figure: 1. Presumed ocular histoplasmosis syndrome
-
-Labels in a figure: 2. Candidiasis.
-
-Labels in a figure: I. Uveitis in non-infectious systemic diseases
-
-Labels in a figure: 1. Uveitis in sarcoidosis
-
-Labels in a figure: 2. Behcet's disease
-
-Labels in a figure: II. Uveitis associated with arthritis
-
-Labels in a figure: 1. Uveitis with ankylosing spondylitis
-
-Labels in a figure: 2. Reiter's syndrome
-
-Labels in a figure: 3. Still's disease
-
-Labels in a figure: 1. Phacotoxic uveitis
-
-Labels in a figure: 2. Phacoanaphylactic endophthalmitis
-
-Labels in a figure: V. Idiopathic specific uveitis syndromes
-
-Labels in a figure: 1. Fuchs' uveitis syndrome
-
-Labels in a figure: 2. Intermediate uveitis (See page 157)
-
-Labels in a figure: 3. Sympathetic ophthalmitis (See page 430)
-
-Labels in a figure: 4. Glaucomatocyclitic crisis
-
-Labels in a figure: 5. Vogt-Koyanagi-Harada's syndrome
-
-Labels in a figure: 6. Bird shot retinochoroidopathy
-
-Labels in a figure: 7. Acute multifocal placoid pigment epitheliopathy
-
-Labels in a figure: (AMPPE)
-
-Labels in a figure: 8. Serpiginous choroidopathy
-
-Labels in a figure: :
-
-Labels in a figure: of
 
 [p. 161]
 
@@ -329,3 +337,47 @@ It may occur as disseminated, peripheral or diffuse choroiditis.
 Diagnosis. Once suspected clinically, diagnosis is confirmed by FTA-ABS (fluorescent treponemal antibody absorption) blood test, which is specific and more sensitive than TPI (Treponema pallidum immobilisation) test and VDRL tests.
 
 Treatment. In addition to local therapy of the uveitis, patient should be treated by systemic penicillin or other antisyphilitic drugs.
+
+## III. PARASITIC UVEITIS
+
+## TOXOPLASMOSIS
+
+It is a protozoan infestation caused by Toxoplasma gondii, derived from cats (definitive host). Humans and other animals (cattle, sheep and pigs) are intermediate hosts. The disease primarily affects central nervous system (brain and retina). Systemic lesions are more marked in immunocompromised patients (e.g. HIV+ patients) as compared to immunocompetent patients. Toxoplasmosis is the most common cause of posterior uveitis and accounts for approximately 90% of focal necrotizing retinitis.
+
+### Clinical presentation
+
+Systemic toxoplasmosis (most common cause of retinochoroiditis) occurs in humans in three forms: congenital, acquired and recurrent.
+
+1. Congenital toxoplasmosis
+
+It is much more common than the acquired form, and the infestation is acquired by the foetus through transplacental route from the mother contracting acute infestation during pregnancy. When pregnant females catch disease, about
+
+![FIGURE 8.18](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p161_fig8-18.jpg)
+
+**Fig. 8.18 Head light in fog-appearance due to severe vitritis**
+
+49% infants are born with the disease which may be active or inactive at birth.
+
+Active disease is characterized by:
+
+- 'Head light in fog-appearance' due to severe vitritis (Fig. 8.18),
+
+- Kyrieleis arteriolitis-perivasculitis with venous sheathing, and
+
+- Visual loss due to direct macular lesion-mostly unilateral. Inactive disease. Most of the infants are born with inactive disease, characterised by bilateral healed punched out heavily pigmented chorioretinal scars in the macular area (See Fig. 8.16), which is usually discovered when the child is brought for defective vision or squint check-up.
+
+2. Acquired toxoplasmosis
+
+In the past, acquired toxoplasmosis was considered of doubtful existence and most toxoplasmosis was thought to be congenital but acquired disease is increasingly recognized. The infestation is acquired by eating the under-cooked meat of intermediate host containing cyst form of the parasite. Most of the patients are subclinical (asymptomatic); and the typical chorioretinal lesion similar to congenital toxoplasmosis is discovered by chance. Other lesions include punctate outer retinal toxoplasmosis (PORT). More common in HIV+ patients.
+
+3. Recurrent toxoplasmic retinochoroiditis
+
+Pathogenesis. The parasites reaching the foetus through placenta involve its brain and retina, and also excite antibodies formation. After healing of the active retinal lesion (with which the infant is born), the parasites remain encysted there in inactive form. After about 10-40 years (average 25 years), the retinal cysts rupture and release hundreds of parasites, which by direct invasion cause a fresh lesion of focal necrotizing retinochoroiditis, adjacent to the edge of old inactive pigmented scar. In addition to this lesion, an inflammation in the iris, choroid and retinal vessels is excited due to antigen-antibody reaction.
+
+Characteristic features. Recurrent toxoplasmic retinochoroiditis is a very common disease. It is characterised by a whitish-yellow, slightly raised area of infiltration located near the [p. 162] margin of old punched out scarred lesion in the macular region associated with severe vitritis. There may be associated non-granulomatous type of mild anterior uveitis.
+
+### Diagnosis and treatment
+
+Diagnosis. The clinically suspected lesion is confirmed by 'Indirect fluorescein antibody test, haemagglutination test or ELISA test. The old methylene blue dye test is obsolete.
+
+Treatment. The active lesion of toxoplasmosis is treated by topical and systemic steroids along with a course of a antitoxoplasmic drug either spiramycin, clindamycin, sulfadiazine or pyrimethamine.

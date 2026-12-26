@@ -12,7 +12,11 @@ Posterior uveitis
 
 - Panuveitis
 
+)
+
 ## DEFINITION
+
+.
 
 Anterior uveitis (AU) is inflammation of the uveal tissue from iris up to pars plicata of ciliary body, i.e. anterior uveal tissue. It may be subdivided into:
 
@@ -50,9 +54,7 @@ Clinically, it may present as acute or chronic anterior uveitis.
 
 - Corneal haze (due to oedema and KPs),
 
-Aqueous turbidity,
-
-Pupillary block due to exudates,
+Aqueous turbidity, Pupillary block due to exudates,
 
 - Complicated cataract,
 
@@ -82,10 +84,6 @@ C. Corneal signs include corneal oedema, KPs and posterior corneal opacities.
 
 Mostly, these are arranged in a triangular fashion (Arlt triangle) occupying the centre and inferior part of cornea due to gravity and convection currents in the aqueous humour (Fig. 8.9). The composition and morphology of KPs varies with the severity, duration and type of uveitis. Following types of KPs may be seen:
 
-Labels in a figure: )
-
-Labels in a figure: .
-
 [p. 151]
 
 ![FIGURE 8.8](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p151_fig8-8.jpg)
@@ -94,13 +92,11 @@ Labels in a figure: .
 
 Labels in the figure: Circumcorneal; congestion; Segmental; posterior synechia; Festooned pupil; Keratic precipitates; A; B.
 
-1992 90 do
-
-Atoomalguk worl
+![FIGURE 8.9](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p151_fig8-9.jpg)
 
 **Fig. 8.9 Keratic precipitates (KPS): A, Diagrammatic depiction; B, Clinical photograph of a patient with granulomatous anterior uveitis showing mutton fat KPs and broad segmental synechiae**
 
-Labels in the figure: B.
+Labels in the figure: 1992 90; do; Atoomalguk worl; B.
 
 i. Mutton fat KPs. These typically occur in granulomatous iridocyclitis and are composed of epithelioid cells and macrophages. They are large, thick, fluffy, lardaceous KPS, having a greasy or waxy appearance. Mutton fat KPs are usually a few (10 to 15) in number (Fig. 8.9B).
 
@@ -134,11 +130,11 @@ Laser flare-cell photometry: Automated method for assessment of blood aqueous ba
 
 ![FIGURE 8.10](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p152_fig8-10.jpg)
 
-**Fig. 8.10 Aqueous flare: A, Diagrammatic depiction; B, Clinical photograph of the patient**
+**Fig. 8.10 Aqueous flare: A, Diagrammatic depiction;**
 
-Labels in the figure: B; acute anterior uveitis..
+Labels in the figure: B.
 
-long and 1 mm wide, with maximal light intensity and magnification, and graded as per 'Standardization of Uveitis Nomenclature (SUN)' working group as below:
+B, Clinical photograph of the patient long and 1 mm wide, with maximal light intensity and magnification, and graded as per 'Standardization of Uveitis Nomenclature (SUN)' working group as below:
 
 - - =<1 cells,
 
@@ -146,15 +142,15 @@ long and 1 mm wide, with maximal light intensity and magnification, and graded a
 
 - +1=6-15 cells,
 
-+2=16-25 cells,
-
-+3=26-50 cells, and
++2=16-25 cells, +3=26-50 cells, and
 
 +4= over 50 cells.
 
 3. Hypopyon. When exudates are heavy and thick, they settle down in lower part of the anterior chamber as hypopyon (sterile pus in the anterior chamber) (Fig. 8.11).
 
-- Dense immobile hypopyon, slow to absorb due to high fibrin content, is seen in HLA-B27
+- Dense immobile hypopyon, slow to absorb due to high fibrin acute anterior uveitis.
+
+content, is seen in HLA-B27
 
 Hypopyon in Behcet's syndrome, also known as cold hypopyon, has minimal fibrin and, therefore, is mobile, i.e., shifts with the head position and is quick to absorb.
 
@@ -202,7 +198,7 @@ ii. Annular posterior synechiae (ring synechiae) are 360° adhesions of pupillar
 
 **Fig. 8.12 Iris nodules: A, Diagrammatic depiction; B, Clinical**
 
-Labels in the figure: B; or sub abit; faires to song bus.
+Labels in the figure: B; or sub abit; B4 to vise no; faires to song bus; bowwdesin suosdam.
 
 photograph showing Koeppe's nodules at the pupillary margins in a patient with sarcoidosis
 
@@ -226,7 +222,7 @@ F. Pupillary signs include:
 
 Labels in the figure: Busacca nodule; Koeppe's nodule bounding; A; abilon.
 
-B4 to vise no bowwdesin suosdam
+![FIGURE 8.14](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p153_fig8-14.jpg)
 
 **Fig. 8.14 Total posterior synechiae causing deep anterior chamber**
 
@@ -283,6 +279,8 @@ ii. Late glaucoma in iridocyclitis (post-inflammatory glaucoma) is the result of
 8. Phthisis bulbi. It is the final stage end result of any form of chronic uveitis in which the eye becomes soft, shrunken and atrophic. Development of phthisis bulbi can be divided into three overlapping stages:
 
 i. Stage of atrophic bulbi without shrinkage is the initial stage of loss of function of ocular tissues which occurs due to continued inflammation and loss of nutritional support. In this stage:
+
+,
 
 - Vision is completely lost,
 

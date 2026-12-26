@@ -1,47 +1,5 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 10: Glaucoma. Part 8 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
-## GLAUCOMAS-IN-APHAKIA/PSEUDOPHAKIA
-
-It is the term used to replace the old term 'aphakic glaucoma. It implies association of glaucoma with aphakia or pseudophakia. It includes following conditions:
-
-1. Raised IOP with deep anterior chamber in early postoperative period. It may be due to hyphaema, inflammation, retained cortical matter or vitreous filling the anterior chamber.
-
-2. Secondary angle-closure glaucoma due to flat anterior chamber. It may occur following long-standing wound leak.
-
-3. Secondary angle-closure glaucoma due to pupil block. It may occur following formation of annular synechiae or vitreous herniation.
-
-4. Undiagnosed pre-existing primary open-angle glaucoma may be associated with aphakia. pseudophakia.
-
-5. Steroid-induced glaucoma. It may develop in patients operated for cataract due to postoperative treatment with steroids. (especially in steroid responders)
-
-6. Epithelial ingrowth may cause an intractable glaucoma in late postoperative period by invading the trabeculum and the anterior segment structures.
-
-7. Aphakic/pseudophakic malignant glaucoma (See page 242).
-
-## STEROID-INDUCED GLAUCOMA
-
-It is a type of secondary open-angle glaucoma which develops following topical, and sometimes systemic steroid therapy. Etiopathogenesis. It has been postulated that the response of IOP to steroids is genetically determined. Roughly, 5% of general population is high steroid responder (develop marked rise of IOP after about 6 weeks of steroid therapy), 35% are moderate and 60% are non-responders.
-
-Mechanism responsible for the obstruction to aqueous outflow is unknown. Following theories have been put forward:
-
-- Glycosaminoglycans (GAG) theory. Corticosteroids inhibit the release of hydrolases (by stabilizing lysosomal membrane). Consequently, the GAGS present in the trabecular meshwork cannot depolymerize and they retain water in the extracellular space. This leads to narrowing of trabecular spaces and decrease in aqueous outflow.
-
-- Endothelial cell theory. Under normal circumstances the endothelial cells lining the trabecular meshwork act as phagocytes and phagocytose the debris from the aqueous humour. Corticosteroids are known to suppress the phagocytic activity of endothelial cells leading to collection of debris in the trabecular meshwork and decreasing the aqueous outflow.
-
-- Prostaglandin theory. Prostaglandin E and F (PGE and PGF) are known to increase the aqueous outflow facility.
-
-Corticosteroids can inhibit the synthesis of PGE and PGF leading to decrease in aqueous outflow facility and increase in IOP.
-
-Clinical features. Steroid-induced glaucoma typically resembles POAG (See page 223). It usually develops following weeks of topical therapy with strong steroids and months of therapy with weak steroids.
-
-Management. It can be prevented by a judicious use of steroids and a regular monitoring of IOP when steroid therapy is a must. Treatment consists of:
-
-- Discontinuation of steroids. IOP may normalise within 10 days to 4 weeks in 98% of cases.
-
-- Medical therapy with 0.5% timolol maleate is effective during the normalisation period.
-
-- Filtration surgery is required occasionally in intractable cases.
-
 ## I TRAUMATIC GLAUCOMA
 
 A secondary glaucoma may complicate perforating as well as blunt injuries.
@@ -75,8 +33,6 @@ Mechanism of rise in IOP. It is believed that, rarely following intraocular oper
 ![FIGURE 10.22](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p243_fig10-22.jpg)
 
 **Fig. 10.22 Pockets of aqueous humour in the vitreous in patients with ciliary-block glaucoma**
-
-Labels in the figure: ineffective,; operation usually fails,.
 
 eyes (cilio-lenticular block) or against the intraocular lens in pseudophakic eyes (cilio-IOL block) or against the anterior hyaloid phase of vitreous in aphakic eyes (cilio-vitreal block) and thus block the forward flow of aqueous humour, which is diverted posteriorly and collects as aqueous pockets in the vitreous (Fig. 10.22). As a consequence of this the iris lens diaphragm is pushed forward, IOP is raised and anterior chamber becomes flat.
 
@@ -122,9 +78,7 @@ Intraocular haemorrhages include hyphaema and/or vitreous haemorrhage due to mul
 
 Iridocorneal endothelial (ICE) syndromes include three clinical entities:
 
-- Progressive iris atrophy,
-
-Chandler's syndrome, and
+- Progressive iris atrophy, Chandler's syndrome, and
 
 - Cogan-Reese syndrome.
 
@@ -140,9 +94,9 @@ Clinical features. The ICE syndromes typically affect middle-aged women. The rai
 
 Treatment is usually frustrating:
 
-- Medical treatment is often
+- Medical treatment is often ineffective,
 
-- Trabeculectomy
+- Trabeculectomy operation usually fails,
 
 - Glaucoma drainage device, i.e. artificial filtration shunt may control the IOP.
 
@@ -172,13 +126,13 @@ Technique of surgical iridectomy (Fig. 10.23)
 
 6. Subconjunctival injection of dexamethasone 0.25 mL and gentamicin 0.5 mL is given.
 
-7. Patching of eye is done with a sterile eye pad and sticking plaster.
+7. Patching of eye is done with a sterile eye pad and sticking
 
 ![FIGURE 10.23](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p244_fig10-23.jpg)
 
 **Fig. 10.23 Technique of peripheral iridectomy: A, Anterior limbal**
 
-Labels in the figure: A B; D; C; :.
+Labels in the figure: plaster.; A B; D; C.
 
 incision to open the anterior chamber; B, Prolapse of peripheral iris by pressure at the posterior lip of the incision; C, Excision of the prolapsed knuckle of the iris by de Wecker's scissors; D, Suturing the wound
 
@@ -193,6 +147,8 @@ A. External filtration surgery
 2. Guarded filtering surgery Partial thickness fistula, e.g. trabeculectomy (most common).
 
 3. Non-penetrating filtration surgery, e.g. deep sclerectomy and viscocanalostomy.
+
+:
 
 Angle-based surgeries:
 
@@ -284,15 +240,17 @@ Sutureless trabeculectomy
 
 2. Conjunctival flap fashioning is similar to conventional trabeculectomy.
 
-3. Sclerocorneal valvular tunnel, 4 mm x 4 mm in size, is made by first making about 4 mm long partial thickness scleral groove about 2.5 mm away from the superior limbus with the help of a razor blade fragment (Fig. 10.25A). A 4 mm wide sclerocorneal tunnel which extends about
+3. Sclerocorneal valvular tunnel, 4 mm x 4 mm in size, is
 
 ![FIGURE 10.25](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p245_fig10-25.jpg)
 
 **Fig. 10.25 Sutureless trabeculectomy**
 
-Labels in the figure: A B; D; C; T.
+Labels in the figure: made by first making about 4 mm long partial thickness; scleral groove about 2.5 mm away from the superior limbus; with the help of a razor blade fragment (Fig. 10.25A).; A 4 mm wide sclerocorneal tunnel which extends about; A B; D; C; T.
 
 [p. 246]
+
+1.5 mm in the clear cornea is then made with the help of a crescent knife (Fig. 10.25B).
 
 4. Entry into the anterior chamber is made with the help of a sharp 3.2 mm angled keratome.
 
@@ -310,8 +268,6 @@ Recently some techniques of non-penetrating filteration surgery (in which anteri
 
 **Fig.10.24A), a second deep partial-thickness scleral flap is**
 
-Labels in the figure: 1.5 mm in the clear cornea is then made with the help of a; crescent knife (Fig. 10.25B)..
-
 fashioned and excised leaving behind a thin membrane consisting of very thin sclera, trabeculum and Descemet's membrane (through which aqueous diffuses out). The superficial scleral flap is loosely approximated and conjunctival incision is closed.
 
 2. Viscocanalostomy. It is similar to deep sclerectomy, except that after excising the deeper scleral flap, high viscosity viscoelastic substance is injected into the Schlemm's canal with a special cannula.
@@ -322,7 +278,7 @@ The currently approved procedures work in three different areas of the eye:
 
 I. Canal-based procedures-increase trabecular outflow
 
-1. iStent Micro Bypass. Heparin-coated, non-ferromagnetic titanium stent
+1. iStent Micro Bypass. Heparin-coated, non-ferromagnetic titanium stent Implanted (Ab interno insertion into Schlemm's canal) through 1.5 mm corneal incision Complications are-obstruction (4%) and malpositioning (3%)
 
 2. Kahook Dual Blade. Ab interno trabeculotomy using a single use tapered, stainless steel blade
 

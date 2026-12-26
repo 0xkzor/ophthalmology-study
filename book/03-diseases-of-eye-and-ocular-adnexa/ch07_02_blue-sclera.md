@@ -42,7 +42,15 @@ Labels in the figure: A.
 
 5. Posterior staphyloma. It refers to bulge of weak sclera lined by the choroid behind the equator (Fig. 7.9D). Here again the common causes are pathological myopia (most common cause), posterior scleritis and perforating injuries. It is diagnosed on ophthalmoscopy. The area is excavated with retinal vessels dipping in it (just like marked cupping of optic disc in glaucoma) (Figs 7.12A and B). Its floor is focussed with minus lenses in ophthalmoscope as compared to its margins.
 
+Review Questions
+
 Short Answer Questions
+
+1. Write short note on episcleritis.
+
+2. Write short note on scleritis.
+
+3. What is staphyloma? Describe its types.
 
 ![FIGURE 7.11](../../images/03-diseases-of-eye-and-ocular-adnexa/ch07_p142_fig7-11.jpg)
 
@@ -50,6 +58,6 @@ Short Answer Questions
 
 **Fig. 7.12 Fundus photograph: A, and diagrammatic depiction; B, of**
 
-Labels in the figure: Review Questions; 1. Write short note on episcleritis.; 2. Write short note on scleritis.; 3. What is staphyloma? Describe its types.; B.
+Labels in the figure: B.
 
 excavation of retinal tissue and blood vessels in posterior staphyloma

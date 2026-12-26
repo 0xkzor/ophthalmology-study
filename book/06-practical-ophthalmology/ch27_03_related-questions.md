@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 27: Ophthalmic Instruments and Operative Ophthalmology. Part 3 of 4. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 27: Ophthalmic Instruments and Operative Ophthalmology. Part 3 of 3. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## RELATED QUESTIONS
 
@@ -78,9 +78,9 @@ Operations for Cataract Extraction
 
 Name the instruments required for the basic intraocular surgery set.
 
-The instruments required include superior rectus holding forceps, Stevens' needle holder, artery forceps, plain forceps, [p. 611] curved-ringed scissors, heat cautery or wet-field cautery, razor- blade fragment holder, corneoscleral suturing forceps, corneo- scleral section enlarging scissors, iris forceps, deWecker's iridectomy scissors, lens spatula, lens hook, anterior chamber cannula, iris repositor, spring action fine needle holder.
+The instruments required include superior rectus holding forceps, Stevens' needle holder, artery forceps, plain forceps, [p. 611] curved-ringed scissors, heat cautery or wet-field cautery, razor-blade fragment holder, corneoscleral suturing forceps, corneo-scleral section enlarging scissors, iris forceps, deWecker's iridectomy scissors, lens spatula, lens hook, anterior chamber cannula, iris repositor, spring action fine needle holder.
 
-set.
+These instruments form the basic intraocular surgery set.
 
 Name the additional instruments required for extracapsular cataract extraction.
 
@@ -92,21 +92,21 @@ Anterior chamber cannula for injecting viscoelastic substance, intraocular lens 
 
 What are the advantages of ECCE over ICCE?
 
-1. Extracapsular cataract extraction is a universal operation
+1. Extracapsular cataract extraction is a universal operation and can be performed at all ages, except when zonules are not intact. While ICCE cannot be performed below 40 years of age.
 
-2. Posterior chamber IOL can be implanted after ECCE, while
+2. Posterior chamber IOL can be implanted after ECCE, while it cannot be implanted after ICCE.
 
-3. Postoperative vitreous-related problems (such as herniation
+3. Postoperative vitreous-related problems (such as herniation in anterior chamber, pupillary block and vitreous touch syndrome) associated with ICCE are not seen after ECCE.
 
-4. Incidence of postoperative complications such as
+4. Incidence of postoperative complications such as endophthalmitis, cystoid macular oedema and retinal detachment is much less after ECCE as compared to that after ICCE.
 
 What are the advantages of ICCE over ECCE?
 
-1. The technique of ICCE as compared to ECCE is simple, cheap,
+1. The technique of ICCE as compared to ECCE is simple, cheap, easy and does not need sophisticated microinstruments.
 
-2. Postoperative opacification of posterior capsule is seen in
+2. Postoperative opacification of posterior capsule is seen in a significant number of cases after ECCE. No such problem is there after ICCE.
 
-3. ICCE is less time consuming and hence more useful than
+3. ICCE is less time consuming and hence more useful than ECCE for mass scale operations in eye-camps.
 
 Name the different techniques of extracapsular cataract extraction.
 
@@ -146,17 +146,25 @@ What are the advantages of phacoemulsification over the conventional ECCE operat
 
 1. Corneoscleral incision required is very small (3 mm). Therefore, sutureless surgery is possible with a self-sealing scleral tunnel incision.
 
-useful in mature and hypermature cataracts and when premium IOLs are planned.
+2. Early visual rehabilitation of the patient.
 
-added stability, accuracy, and reproducibility.
+3. Very less astigmatism. What is femtosecond laser-assisted cataract surgery (FLACS)?
+
+FLACS is the most recent technique of micro-incision cataract surgery (MICS) in which femtosecond laser is used to perform certain steps which include capsulotomy, primary and secondary clear corneal incisions, astigmatic arcuate incisions and nuclear fragmentation. What are advantages of FLACS over conventional microphacoemulsification?
+
+- Capsulotomy is precise, accurate and predictable. Especially useful in mature and hypermature cataracts and when premium IOLs are planned.
+
+- Corneal incisions offer the advantages of decreased leakage, added stability, accuracy, and reproducibility.
 
 - Nuclear fragmentation with FSL, decreases the use of ultrasound energy and instrumentation and manipulation. This improves safety and decreases complications.
 
-the eye are as follows:
+What are the main types of intraocular lenses (IOL)? The major classes of IOL based on the method of fixation in the eye are as follows:
 
 1. Anterior chamber IOL, e.g. 'Kelman multiplex (IOL)!
 
 2. Iris supported lenses, e.g. Singh-Worst's iris claw lens.
+
+3. Posterior chamber IOL.
 
 When and who performed the first successful intraocular implant operation?
 
@@ -189,66 +197,6 @@ What are delayed complications of cataract extraction?
 1. Cystoid macular oedema (CME)
 
 2. Retinal detachment (RD)
-
-Labels in a figure: These instruments form the basic intraocular surgery
-
-Labels in a figure: and can be performed at all ages, except when zonules are
-
-Labels in a figure: not intact. While ICCE cannot be performed below 40 years
-
-Labels in a figure: of age.
-
-Labels in a figure: it cannot be implanted after ICCE.
-
-Labels in a figure: in anterior chamber, pupillary block and vitreous touch
-
-Labels in a figure: syndrome) associated with ICCE are not seen after ECCE.
-
-Labels in a figure: endophthalmitis, cystoid macular oedema and retinal
-
-Labels in a figure: detachment is much less after ECCE as compared to that
-
-Labels in a figure: after ICCE.
-
-Labels in a figure: easy and does not need sophisticated microinstruments.
-
-Labels in a figure: a significant number of cases after ECCE. No such problem
-
-Labels in a figure: is there after ICCE.
-
-Labels in a figure: ECCE for mass scale operations in eye-camps.
-
-Labels in a figure: 2. Early visual rehabilitation of the patient.
-
-Labels in a figure: 3. Very less astigmatism.
-
-Labels in a figure: What is femtosecond laser-assisted cataract surgery
-
-Labels in a figure: (FLACS)?
-
-Labels in a figure: FLACS is the most recent technique of micro-incision cataract
-
-Labels in a figure: surgery (MICS) in which femtosecond laser is used to perform
-
-Labels in a figure: certain steps which include capsulotomy, primary and
-
-Labels in a figure: secondary clear corneal incisions, astigmatic arcuate incisions
-
-Labels in a figure: and nuclear fragmentation.
-
-Labels in a figure: What are advantages of FLACS over conventional
-
-Labels in a figure: microphacoemulsification?
-
-Labels in a figure: •Capsulotomy is precise, accurate and predictable. Especially
-
-Labels in a figure: •Corneal incisions offer the advantages of decreased leakage,
-
-Labels in a figure: What are the main types of intraocular lenses (IOL)?
-
-Labels in a figure: The major classes of IOL based on the method of fixation in
-
-Labels in a figure: 3. Posterior chamber IOL.
 
 [p. 612]
 
@@ -390,7 +338,7 @@ What are the advantages of trabeculectomy over other filtration operations?
 
 [p. 613]
 
-3. Chances of postoperative infection through the filtration
+3. Chances of postoperative infection through the filtration bleb are low.
 
 4. Quality of filtration bleb formed is good.
 
@@ -398,21 +346,33 @@ What is Seton operation?
 
 In this operation, a valvular synthetic tube is implanted which drains the aqueous humour from the anterior chamber into the subconjunctival space.
 
-cases of primary and other secondary glaucomas where medical treatment and conventional filtration surgery fail.
+It is performed for neovascular glaucoma and intractable cases of primary and other secondary glaucomas where medical treatment and conventional filtration surgery fail.
 
 What are cycloablative procedures?
 
 In these procedures, ciliary epithelium is destroyed to control the intraocular pressure. These procedures are used for absolute glaucoma. Commonly employed cycloablative procedures include: cyclocryopexy, cyclophotocoagulation and cyclodiathermy.
 
+of action.
+
 Cyclodialysis operation is useful in which type of glaucoma?
+
+Argon
 
 - Glaucoma in aphakes.
 
+Krypton Diode
+
 ## ENUCLEATION AND EVISCERATION OPERATIONS
+
+Nd-YAG
 
 What is enucleation operation?
 
+Nd-YAG
+
 It is complete excision of the eyeball.
+
+Excimer
 
 Enumerate indications of enucleation.
 
@@ -455,3 +415,109 @@ What are the indications of evisceration?
 How can the cosmetic appearance be improved after enucleation or evisceration operation?
 
 For best results, an orbital implant should be implanted at the time of surgery and an artificial eye of plastic should be worn after about 2 weeks of surgery. A delay in the use of artificial eye may lead to a contracted socket.
+
+Operations on Eyelids For important questions related to eyelid operations See pages 548-552.
+
+Lacrimal Apparatus Operations Questions related to operations on the lacrimal apparatus are described on pages 552-554.
+
+## LASERS AND CRYOTHERAPY IN OPHTHALMOLOGY
+
+What are the properties of laser light?
+
+Monochromaticity
+
+- Coherence
+
+- Collimation.
+
+Name the different types of lasers and their mechanism
+
+Mechanism of action
+
+Type of laser
+
+Photocoagulation Photocoagulation Photocoagulation
+
+Frequency doubled
+
+Photocoagulation Photodisruption Photoablation
+
+Enumerate uses of argon/diode laser.
+
+In glaucoma:
+
+1. Laser trabeculoplasty for primary open-angle glaucoma.
+
+2. Laser goniopuncture for developmental glaucoma.
+
+3. Laser iridotomy for narrow-angle glaucoma.
+
+4. Cyclophotocoagulation for absolute glaucoma. In lesions of retina:
+
+1. Diabetic retinopathy
+
+2. Eales' disease
+
+3. Coats' disease
+
+4. Sickle-cell retinopathy
+
+5. Exudative age-related macular degeneration. What are the therapeutic uses of Nd-YAG laser?
+
+1. Capsulotomy for thickened posterior capsule.
+
+2. Membranectomy for pupillary membranes. What are therapeutic applications of excimer laser?
+
+1. LASIK for correction of refractive errors.
+
+2. Photorefractive keratectomy (PRK) for correction of myopia and hypermetropia.
+
+3. Phototherapeutic keratectomy (PTK) for corneal diseases such as band-shaped keratopathy.
+
+Describe the laser treatment for diabetic retinopathy. Photocoagulation by frequency doubled Nd-YAG laser (532 nm) is employed as follows:
+
+1. Panretinal photocoagulation (PRP) is indicated in severe cases of preproliferative and proliferative diabetic retinopathy.
+
+2. Focal laser burns are applied in the centre of the hard exudate's ring in focal exudative maculopathy.
+
+[p. 614]
+
+3. Grid pattern laser burns are applied in diffuse exudative maculopathy.
+
+What is femtosecond laser? Enumerate its applications. A femtosecond laser uses an infrared beam of light to precisely separate the tissues through a process called photodisruption by generating pulses as short as one-quadrillionth of a second (10-15 = femtosecond). It has a wavelength of 1053
+
+On what principle is the working of a cryoprobe based? Working of a cryoprobe is based on the Joule Thompson principle of cooling.
+
+Which gas is used in a cryo-machine?
+
+The cryounit uses freon, nitrous oxide or carbon dioxide gas as a cooling agent.
+
+applications of cryo in ophthalmology.
+
+Uses of Enumerate the nm and is based upon the technology whereby focused laser pulses divide material at the molecular level without transfer of heat or impact to the surrounding tissue.
+
+femtosecond laser include:
+
+- Creation of a corneal flap for LASIK
+
+- Creation of corneal tunnels for implanting intracorneal ring implants
+
+- Arcuate incisions to correct astigmatism
+
+- Corneal keratoplasty incisions
+
+- Femtosecond laser assisted cataract surgery (FLACS).
+
+What do you mean by cryopexy?
+
+Cryopexy means to produce tissue injury by application of extremely low temperature (-100° C to -40° C). This is achieved by a cryoprobe from a cryo-unit.
+
+1. Lids: (i) cryolysis for trichiasis, (ii) cryotherapy for warts and molluscum contagiosum, (iii) cryotherapy for basal cell carcinoma and haemangioma.
+
+2. Conjunctiva: Cryotherapy for hypertrophied papillae of vernal catarrh.
+
+3. Lens: Cryoextraction of the cataractous lens by ICCE technique was done in olden days (not done nowaday).
+
+4. Ciliary body: Cyclocryopexy for absolute glaucoma and neovascular glaucoma.
+
+5. Retina: (i) Cryopexy is widely used for sealing retinal breaks in retinal detachment, (ii) Prophylactic cryopexy to prevent retinal detachment in certain prone cases, (iii) Anterior retinal cryopexy (ARC) for neovascularization and, (iv) Cryotreatment of retinoblastoma.

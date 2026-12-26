@@ -12,8 +12,6 @@
 
 Before ordering investigations, a thorough ocular systemic examination is required, which may provide clues to the underline disease.
 
-Labels in a figure: ,
-
 [p. 155]
 
 **Table 8.1: Distinguishing features between, acute conjunctivitis, acute iridocyclitis and acute congestive glaucoma**
@@ -52,7 +50,7 @@ Labels in a figure: ,
 | 8. | Posterior synechiae | Thick and broad based | Thin and tenuous |
 | 9. | Fundus | Nodular lesions | Diffuse involvement |
 
-varied etiology. However, an experienced ophthalmologist soon learns to order a few investigations of considerable value, which will differ in individual case depending upon the information gained from thorough clinical work up. A few common investigations required are listed here:
+Investigations include a battery of tests because of its varied etiology. However, an experienced ophthalmologist soon learns to order a few investigations of considerable value, which will differ in individual case depending upon the information gained from thorough clinical work up. A few common investigations required are listed here:
 
 1. Haematological investigations
 
@@ -97,8 +95,6 @@ X-rays of chest, paranasal sinuses, sacroiliac joints and lumbar spine.
 - Vitreous biopsy for culture and PCR
 
 - Lungs and lymph node biopsy for sarcoidosis.
-
-Labels in a figure: Investigations include a battery of tests because of its
 
 [p. 156]
 
@@ -212,7 +208,7 @@ Etiology
 
 - Idiopathic in about 85% cases. Immunogenic predisposition is reported with a positive correlation with HLA-DR2.
 
-sarcoidosis, Lyme disease and multiple sclerosis.
+, sarcoidosis, Lyme disease and multiple sclerosis.
 
 Clinical features
 
@@ -293,8 +289,6 @@ Step 1: Periocular and systemic steroids. Topical steroids are not of much use.
 Step 2: Immunosuppressive drugs such as cyclosporine, azathioprine, methotrexate or cyclophosphamide should be given with careful monitoring of effects and potential side effects when step 1 measures fail.
 
 Step 3: Cryotherapy or indirect laser photocoagulation should be tried in cases with snowbanking.
-
-Labels in a figure: ,
 
 [p. 158]
 

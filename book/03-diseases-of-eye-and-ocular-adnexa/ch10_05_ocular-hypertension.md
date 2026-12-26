@@ -90,8 +90,6 @@ Differential diagnosis
 
 1. POAG. In early stages. POAG may present with normal IOP because of a wide diurnal variation. Diurnal variation test usually depicts IOP higher than 21 mm of Hg at some hours of the day in patients with POAG.
 
-Labels in a figure: Trabeculectomy is the most frequently performed filtration
-
 [p. 233]
 
 2. Glaucoma with intermittent rise in IOP, e.g. glaucomatocyclitic crisis and intermittent angle closure glaucoma.
@@ -136,13 +134,15 @@ Salient points regarding epidemiology of primary angle closure disease as per In
 
 - There is great ethnic variability in the prevalence of PACD. The ratio of POAG versus PACD reported for different ethnic groups is as below:
 
-Ethnic group
+PACD
 
-Urban Chinese
+Ethnic group POAG 1: 1:
 
-Mongolian
+Urban Chinese: 1: 2
 
-Europeans, and Africans and Hispanics
+Mongolian: 1: 3
+
+Europeans, and Africans 5: 1 and Hispanics
 
 - Chronic PACG (asymptomatic) is more common than acute PACG (symptomatic) (3:1); meaning thereby that most patients do not know they have disease; justifying need for glaucoma screening.
 
@@ -192,20 +192,6 @@ B. Pathomechanisms of 'rise in intraocular' pressure Three pathomechanisms impli
 
 Pupillary block mechanism is responsible for rise in IOP in most (70%) of the predisposed patients.
 
-Labels in a figure: PACD
-
-Labels in a figure: POAG
-
-Labels in a figure: 1
-
-Labels in a figure: : 1:
-
-Labels in a figure: : 1: 2
-
-Labels in a figure: : 1: 3
-
-Labels in a figure: 5: 1
-
 [p. 234]
 
 Precipitating factors. In a predisposed patient with occludable angles the pupillary block causing angle closure is precipitated by the following factors:
@@ -218,15 +204,15 @@ Precipitating factors. In a predisposed patient with occludable angles the pupil
 
 Mechanism of rise in IOP after mydriasis. The probable sequence of events resulting in rise of IOP in an anatomically predisposed eye is as follows:
 
-occurs mid dilatation of the pupil which increases the amount of apposition between iris and anteriorly placed lens with a considerable pressure resulting in relative pupil block (Fig. 10.16A). Consequently, the aqueous collects in the posterior chamber and pushes the peripheral flaccid iris anteriorly (Iris bombe) (Fig. 10.16B), resulting in appositional angle closure due to iridocorneal contact (Fig. 10.16C). Eventually, there occurs rise in IOP which is transient to begin with. But slowly the appositional angle closure is converted into synechial angle closure (due to formation of peripheral anterior synechiae) and an attack of rise in IOP may last long.
+First of all due to the effect of precipitating factors there occurs mid dilatation of the pupil which increases the amount of apposition between iris and anteriorly placed lens with a considerable pressure resulting in relative pupil block (Fig. 10.16A). Consequently, the aqueous collects in the posterior chamber and pushes the peripheral flaccid iris anteriorly (Iris bombe) (Fig. 10.16B), resulting in appositional angle closure due to iridocorneal contact (Fig. 10.16C). Eventually, there occurs rise in IOP which is transient to begin with. But slowly the appositional angle closure is converted into synechial angle closure (due to formation of peripheral anterior synechiae) and an attack of rise in IOP may last long.
 
 ![FIGURE 10.16](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p234_fig10-16.jpg)
 
 **Fig. 10.16 Mechanism of angle closure glaucoma: A, Relative pupil block; B, Iris bombe formation; C, Appositional angle closure**
 
-Labels in the figure: First of all due to the effect of precipitating factors there; A; B; In some cases, a mechanical occlusion of the angle by the.
+Labels in the figure: A; B.
 
-iris is sufficient to block the drainage of aqueous. For this reason, the instillation of atropine in an eye with a narrow angle is dangerous, since it may precipitate an attack of raised IOP.
+In some cases, a mechanical occlusion of the angle by the iris is sufficient to block the drainage of aqueous. For this reason, the instillation of atropine in an eye with a narrow angle is dangerous, since it may precipitate an attack of raised IOP.
 
 2. Plateau iris configuration and syndrome (non-pupillary block mechanism)
 

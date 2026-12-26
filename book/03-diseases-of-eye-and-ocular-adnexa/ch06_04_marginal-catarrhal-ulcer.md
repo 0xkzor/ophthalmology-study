@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 4 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 4 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## MARGINAL CATARRHAL ULCER
 
@@ -10,7 +10,9 @@ Marginal catarrhal ulcer is thought to be caused by a hypersensitivity reaction 
 
 ![FIGURE 6.7](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p103_fig6-7.jpg)
 
-**Fig. 6.7 Marginal corneal ulcer in a patient with acute conjunctivitis**
+**Fig. 6.7 Marginal corneal ulcer in a patient with**
+
+acute conjunctivitis
 
 Moraxella and Haemophilus are also known to cause such ulcers.
 
@@ -50,6 +52,8 @@ I. Predisposing factors
 
 [p. 104]
 
+Antibiotics disturb the symbiosis between bacteria and fungi; and the steroids make the fungi facultative pathogens which are otherwise symbiotic saprophytes. Therefore, excessive use of these drugs predisposes the patients to fungal infections.
+
 ### II. Causative fungi
 
 The fungi can be classified as below:
@@ -81,8 +85,6 @@ Signs are more prominent than symptoms. A typical fungal corneal ulcer caused by
 ![FIGURE 6.8](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p104_fig6-8.jpg)
 
 **Fig. 6.8 Fungal corneal ulcer**
-
-Labels in the figure: Antibiotics disturb the symbiosis between bacteria and; fungi; and the steroids make the fungi facultative pathogens; which are otherwise symbiotic saprophytes. Therefore,; excessive use of these drugs predisposes the patients to; fungal infections..
 
 - Pigmented ulcer (brownish) may be caused by some species of fungi, e.g. dematiaceous fungi.
 
@@ -168,7 +170,9 @@ Herpes simplex virus (HSV). It is a DNA virus, only natural host is human being.
 
 Modes of infection are as below:
 
-- HSV-I infection. It is acquired by kissing or coming in close contact with
+- HSV-I infection. It is acquired by kissing or coming in close a patient suffering from herpes labialis.
+
+contact with
 
 - HSV-II infection. It is transmitted to eyes of neonates through infected genitalia of the mother.
 
@@ -242,9 +246,7 @@ Ocular lesions seen in SEM herpes include:
 
 - Conjunctivitis
 
-- Keratitis
-
-Iridocyclitis and iris atrophy
+- Keratitis Iridocyclitis and iris atrophy
 
 - Cataract
 
@@ -256,11 +258,7 @@ Iridocyclitis and iris atrophy
 
 Primary infection (first attack) involves a nonimmune person. Up to 6 months of life, child is protected by antibodies passed from the mother so, it typically occurs in children of 6 months till 5 years of age and in teenagers. Initial infection occurs by direct contact of mucous membranes with infected secretions. Clinical features
 
-1. Systemic features include mild fever, malaise and non-suppurative lymphadenopathy. Rarely, severe morbidity can
-
-Labels in a figure: a patient suffering from herpes labialis.
-
-[p. 106]
+1. Systemic features include mild fever, malaise and non-suppurative lymphadenopathy. Rarely, severe morbidity can [p. 106] result from multisystem failure. Disease may be fatal when encephalitis develops.
 
 2. Skin lesions. Vesicular lesions may occur involving skin of face, lips, lids, periorbital region and the lid margin.
 
@@ -316,7 +314,7 @@ Hallmark of HSV keratitis is reduced corneal sensations.
 
 **Fig. 6.9 Lesions of recurrent herpes simplex keratitis; diagrammatic**
 
-Labels in the figure: result from multisystem failure. Disease may be fatal when; encephalitis develops.; B; A; C; D; E; F; G; H.
+Labels in the figure: B; A; C; D; E; F; G; H.
 
 depiction and Clinical photograph: A and B, Punctate epithelial keratitis; C and D, Dendritic ulcer; E and F, Geographical ulcer; G and H, Disciform keratitis
 

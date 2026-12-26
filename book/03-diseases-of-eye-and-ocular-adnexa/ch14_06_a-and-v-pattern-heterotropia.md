@@ -16,6 +16,8 @@ Etiology
 
 - Oblique muscle dysfunction is the commonest cause of AV pattern.
 
+- Other causes include horizontal rectus muscle dysfunction, vertical muscle dysfunction and certain orbital factors. Clinical presentations A and V pattern heterotropia essentially refers to vertically incomitant horizontal strabismus. Thus, the horizontally comitant esotropias and exotropias (described on pages 342- 344) may be associated with A or V patterns. Treatment Surgical treatment consists of correction of horizontal deviation along with:
+
 - Weakening of overacting oblique muscle, inferior oblique for V pattern and superior oblique for A pattern.
 
 - Transpositioning of horizontal rectus muscles is to be considered when there is no associated overaction of the oblique muscle. As shown in Fig. 14.32, Medial recti are transposed toward Apex of A or V (pattern) and Lateral recti toward Empty space (to remember mnemonic is MALE).
@@ -45,26 +47,6 @@ Entrapped inferior rectus muscle in blow-out fracture of orbital floor.
 - Orbital mass lesions causing mass effect on the globe movements.
 
 - Strabismus fixus.
-
-Labels in a figure: ■ Other causes include horizontal rectus muscle dysfunction,
-
-Labels in a figure: vertical muscle dysfunction and certain orbital factors.
-
-Labels in a figure: Clinical presentations
-
-Labels in a figure: A and V pattern heterotropia essentially refers to vertically
-
-Labels in a figure: incomitant horizontal strabismus. Thus, the horizontally
-
-Labels in a figure: comitant esotropias and exotropias (described on pages 342-
-
-Labels in a figure: 344) may be associated with A or V patterns.
-
-Labels in a figure: Treatment
-
-Labels in a figure: Surgical treatment consists of correction of horizontal
-
-Labels in a figure: deviation along with:
 
 [p. 352]
 
@@ -176,7 +158,7 @@ Generally speaking faster the rate, smaller is the amplitude and vice versa.
 
 Nystagmus occurs due to disturbance of the factors responsible for maintaining normal ocular posture. These include disorders of sensory visual pathway, vestibular apparatus, semicircular canals, midbrain and cerebellum.
 
-classification modified from "Classification of Eye Movements
+Many classifications are in vogue for nystagmus. A simple classification modified from "Classification of Eye Movements
 
 Abnormalities and Strabismus (CEMAS)" is as below:
 
@@ -218,13 +200,57 @@ Physiological nystagmus occurs normally in a variety of situations including opt
 
 The eyes will follow a fixed strip momentarily and then jerk back to reposition centrally to fix up a new strip. Similar condition occurs while looking at outside things from a moving train.
 
+2. End-gaze nystagmus. It is a fine jerk horizontal nystagmus seen in normal persons on extreme right or left gaze.
+
+3. Physiological vestibular nystagmus (vestibulo-ocular reflex, i.e. VOR). It is a jerk nystagmus which can be elicited by stimulating the tympanic membrane with hot or cold water. It forms the basis of caloric test. If cold water is poured into right ear the patient develops left jerk nystagmus (rapid phase towards left), while the reverse happens with warm water, i.e. patient develops right jerk nystagmus. It can be remembered by the mnemonic 'COWS' (Cold-Opposite, Warm-Same).
+
 ## B. PATHOLOGICAL NYSTAGMUS
 
-achromatopsia, congenital stationary night blindness, bilateral optic nerve hypoplasia, bilateral congenital toxoplasmosis and bilateral macular hypoplasia.
+I. Early onset (childhood) Nystagmus Three most common forms of nystagmus seen in childhood begin in infancy and therefore, are not congenital as believed earlier. These include:
+
+- Infantile nystagmus syndrome,
+
+- Fusion maldevelopment nystagmus syndrome, and
+
+- Spasmus nutans syndrome.
+
+1. Infantile nystagmus syndrome is the new name given in the CEMAS system for the old congenital, motor and sensory nystagmus.
+
+Etiology. It may be (I) Idiopathic or (II) Associated with sensory deprivation due to any of the following causes:
+
+- Ocular albinism,
+
+- Aniridia,
+
+- Leber's congenital amaurosis, and
+
+- Other causes which include, bilateral congenital cataract, achromatopsia, congenital stationary night blindness, bilateral optic nerve hypoplasia, bilateral congenital toxoplasmosis and bilateral macular hypoplasia.
+
+Characteristic features. It is characterized by erratic waveform with or without roving eye movements associated with reduced visual acuity due to above mentioned conditions. CEMAS criteria for INS include:
+
+- Infantile onset,
+
+- Ocular motor recordings show accelerating slow phases
 
 (diagnostic)
 
-extraocular muscle surgery, contact lenses, and sedation.
+- Wave forms may change in early infancy,
+
+- Head posture usually evident by 4 years of age.
+
+- Vision prognosis dependent on integrity of sensory system. Common associated findings:
+
+- Progression from pendular to jerk,
+
+- Family history often positive,
+
+- Null and neutral zones present, and
+
+- May decrease with induced convergence, increased fusion, extraocular muscle surgery, contact lenses, and sedation.
+
+2. Fusion maldevelopment nystagmus syndrome (FMNS) is the new name for the old term-'latent/latent manifest nystagmus' as described in CEMAS.
+
+Characteristic features are:
 
 - Infantile onset, i.e., usually occurs in first year
 
@@ -232,107 +258,15 @@ extraocular muscle surgery, contact lenses, and sedation.
 
 - Intensity decreases with age
 
-- Nystagmus is latent, i.e., is not present, when both eyes are open but appears when one eye is covered. It becomes manifest under monocular viewing conditions, i.e. in the
-
-Labels in a figure: Many classifications are in vogue for nystagmus. A simple
-
-Labels in a figure: 2. End-gaze nystagmus. It is a fine jerk horizontal nystagmus
-
-Labels in a figure: seen in normal persons on extreme right or left gaze.
-
-Labels in a figure: 3. Physiological vestibular nystagmus (vestibulo-ocular reflex,
-
-Labels in a figure: i.e. VOR). It is a jerk nystagmus which can be elicited by
-
-Labels in a figure: stimulating the tympanic membrane with hot or cold water.
-
-Labels in a figure: It forms the basis of caloric test. If cold water is poured into
-
-Labels in a figure: right ear the patient develops left jerk nystagmus (rapid phase
-
-Labels in a figure: towards left), while the reverse happens with warm water, i.e.
-
-Labels in a figure: patient develops right jerk nystagmus. It can be remembered
-
-Labels in a figure: by the mnemonic 'COWS' (Cold-Opposite, Warm-Same).
-
-Labels in a figure: I. Early onset (childhood) Nystagmus
-
-Labels in a figure: Three most common forms of nystagmus seen in childhood
-
-Labels in a figure: begin in infancy and therefore, are not congenital as believed
-
-Labels in a figure: earlier. These include:
-
-Labels in a figure: • Infantile nystagmus syndrome,
-
-Labels in a figure: • Fusion maldevelopment nystagmus syndrome, and
-
-Labels in a figure: ⚫Spasmus nutans syndrome.
-
-Labels in a figure: 1. Infantile nystagmus syndrome is the new name given in the
-
-Labels in a figure: CEMAS system for the old congenital, motor and sensory
-
-Labels in a figure: nystagmus.
-
-Labels in a figure: Etiology. It may be (I) Idiopathic or (II) Associated with sensory
-
-Labels in a figure: deprivation due to any of the following causes:
-
-Labels in a figure: ⚫ Ocular albinism,
-
-Labels in a figure: • Aniridia,
-
-Labels in a figure: •Leber's congenital amaurosis, and
-
-Labels in a figure: •Other causes which include, bilateral congenital cataract,
-
-Labels in a figure: Characteristic features. It is characterized by erratic waveform
-
-Labels in a figure: with or without roving eye movements associated with
-
-Labels in a figure: reduced visual acuity due to above mentioned conditions.
-
-Labels in a figure: CEMAS criteria for INS include:
-
-Labels in a figure: .Infantile onset,
-
-Labels in a figure: ⚫ Ocular motor recordings show accelerating slow phases
-
-Labels in a figure: •Wave forms may change in early infancy,
-
-Labels in a figure: • Head posture usually evident by 4 years of age.
-
-Labels in a figure: ⚫ Vision prognosis dependent on integrity of sensory system.
-
-Labels in a figure: Common associated findings:
-
-Labels in a figure: ⚫ Progression from pendular to jerk,
-
-Labels in a figure: • Family history often positive,
-
-Labels in a figure: • Null and neutral zones present, and
-
-Labels in a figure: • May decrease with induced convergence, increased fusion,
-
-Labels in a figure: 2. Fusion maldevelopment nystagmus syndrome (FMNS) is the
-
-Labels in a figure: new name for the old term-'latent/latent manifest nystagmus'
-
-Labels in a figure: as described in CEMAS.
-
-Labels in a figure: Characteristic features are:
-
-[p. 354]
-
-presence of decreased vision in one eye as in anisometropic amblyopia, strabismic amblyopia, etc.
+- Nystagmus is latent, i.e., is not present, when both eyes are open but appears when one eye is covered. It becomes manifest under monocular viewing conditions, i.e. in the [p. 354] presence of decreased vision in one eye as in anisometropic amblyopia, strabismic amblyopia, etc.
 
 - It is usually jerk nystagmus with rapid phase towards the uncovered eye. It may also be low-amplitude pendular nystagmus (dual-jerk waveform) with jerk in direction of fixing eye.
 
 Note. While testing visual acuity in such patients, one eye should be fogged (by adding plus lenses in front) rather than occluding to minimize induction of latent nystagmus.
 
 3. Spasmus Nutans syndrome (SNS) is the 3rd most common nystagmus seen in infancy.
+
+:
 
 - Infantile onset
 
@@ -423,8 +357,6 @@ If a patient with gaze-evoked nystagmus attempts to look eccentrically for a sus
 Causes of rebound nystagmus include:
 
 . Cerebellar diseases,
-
-Labels in a figure: :
 
 [p. 355]
 

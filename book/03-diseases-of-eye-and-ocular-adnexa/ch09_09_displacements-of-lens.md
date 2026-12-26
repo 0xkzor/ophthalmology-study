@@ -6,7 +6,9 @@ Displacements of the lens from its normal position (in patellar fossa) results f
 
 ![FIGURE 9.41](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p210_fig9-41.jpg)
 
-**Fig. 9.41 Subluxated cataractous lens in a patient with Marfan's syndrome**
+**Fig. 9.41 Subluxated cataractous lens in a patient with**
+
+Marfan's syndrome
 
 ## CLINICO-ETIOLOGICAL TYPES
 
@@ -65,6 +67,8 @@ of methionine and homocysteine. In it the lens is usually subluxated inferior an
 
 6. Stickler syndrome. Ectopia lentis is occasionally associated in this condition (more common association is retinal detachment) (for details See page 279).
 
+A B
+
 7. Sulphite oxidase deficiency. It is a very rare autosomal recessive disorder of sulphur metabolism. Ectopia lentis is a universal ocular feature. The systemic features include progressive muscular rigidity, decerebrate posture, and mental handicap. It is a fatal disease, death usually occurs before 5 years of age.
 
 B. Traumatic displacement of the lens
@@ -77,41 +81,9 @@ It results from intraocular diseases giving rise to mechanical stretching, infla
 
 ## TOPOGRAPHICAL TYPES
 
-Topographically, displacements of the lens may be classified as subluxation and luxation or dislocation.
-
-### I. Subluxation
-
-It is partial displacement in which lens is moved sideways (up, down, medially or laterally), but remains behind the pupil. It results from partial rupture or unequal stretching of the zonules (Figs 9.41 and 9.43A).
-
-Clinical features
-
-- Defective vision occurs due to marked astigmatism or lenticular myopia.
-
-- Uniocular diplopia may result from partial aphakia.
-
-- Anterior chamber becomes deep and irregular.
-
-- Iridodonesis is usually present.
-
-- Edge of the subluxated lens is seen as dark crescent line on distant direct ophthalmoscopy and as a shining (bright) golden crescent on slit-lamp examination.
-
-- Phacodonesis, i.e. tremulousness of lens may be seen.
-
-- Retinoscopy reveals hypermetropia in aphakic area and myopia (index) in phakic area.
-
-- Fundus examination shows large optic disc through phakic area and small optic disc through aphakic area.
-
-Complications of subluxated lens include:
-
-- Complete dislocation,
-
-- Cataractous changes,
-
-![FIGURE 9.43](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p211_fig9-43.jpg)
-
 **Fig. 9.43 Displacements of lens: A, Subluxation; B, Anterior dislocation; C, Posterior dislocation**
 
-Labels in the figure: A B; C.
+Labels in the figure: Topographically, displacements of the lens may be classified; as subluxation and luxation or dislocation.; I. Subluxation; It is partial displacement in which lens is moved sideways (up,; down, medially or laterally), but remains behind the pupil.; It results from partial rupture or unequal stretching of the; zonules (Figs 9.41 and 9.43A).; Clinical features; •Defective vision occurs due to marked astigmatism or; lenticular myopia.; • Uniocular diplopia may result from partial aphakia.; •Anterior chamber becomes deep and irregular.; .Iridodonesis is usually present.; •Edge of the subluxated lens is seen as dark crescent line on; distant direct ophthalmoscopy and as a shining (bright); golden crescent on slit-lamp examination.; .Phacodonesis, i.e. tremulousness of lens may be seen.; •Retinoscopy reveals hypermetropia in aphakic area and; myopia (index) in phakic area.; • Fundus examination shows large optic disc through phakic; area and small optic disc through aphakic area.; Complications of subluxated lens include:; ⚫Complete dislocation,; ⚫ Cataractous changes,; C.
 
 [p. 212]
 
@@ -209,15 +181,17 @@ Labels in the figure: A; B.
 
 [p. 213]
 
-Fig.;
+raw sy dood to consump alod naby voqelinom to zzolarining subs A dece
+
+B Fig.;
+
+9.45 Lenticonus Slit-lamp anterior: A, Diagrammatic B, Slit - lamp photograph
 
 (lenticonus posterior, Fig. 9.46) of the lens. On distant direct ophthalmoscopy, both present as an oil globule lying in the centre of the red reflex. Slit-lamp examination confirms the diagnosis.
 
 Anterior lenticonus, usually bilateral, axial cone-shaped bulging of lens visible as an oil droplet reflex on retinoscopy. It is associated with:
 
 1. Alport syndrome, which is characterized by:
-
-- 
 
 ### AD/XLR inheritance
 
@@ -227,13 +201,25 @@ Systemic features: Sensorineural deafness, abnormal glomerular basement membrane
 
 2. Waardenburg syndrome, characterized by: Poliosis-graying of eyelashes, anterior lenticonus, heterochromia iridis and telecanthus.
 
+Review Questions
+
 Short Answer Questions
+
+1. Describe the anatomy of crystalline lens.
+
+2. Write short note on complicated cataract.
+
+3. Describe diabetic cataract.
+
+4. Describe stages of maturation of age-related cortical cataract.
 
 ![FIGURE 9.46](../../images/03-diseases-of-eye-and-ocular-adnexa/ch09_p213_fig9-46.jpg)
 
-**Fig. 9.46 Lenticonus posterior: A, Diagrammatic; B, Slit-lamp photograph**
+**Fig. 9.46 Lenticonus posterior: A, Diagrammatic;**
 
-Labels in the figure: raw sy dood to consump; alod naby voqelinom; to zzolarining subs; A; dece; B; 9.45 Lenticonus Slit-lamp anterior: A, Diagrammatic B , Slit - lamp photograph; Review Questions; 1. Describe the anatomy of crystalline lens.; 2. Write short note on complicated cataract.; 3. Describe diabetic cataract.; 4. Describe stages of maturation of age-related cortical cataract.; nous solooibidw.r; nomms to jo; earthmob ra; wollo; 20 asinis vicem; an blo; Analline; B.
+Labels in the figure: •; nous solooibidw.r; nomms to jo; earthmob ra; wollo; 20 asinis vicem; an blo; Analline; B.
+
+B, Slit-lamp photograph
 
 Posterior lenticonus. Unilateral, usually sporadic posterior cone-shaped bulge of the lens.
 

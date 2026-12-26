@@ -40,7 +40,7 @@ def render(blocks_):
             # continuation of the paragraph before (column change or page turn)
             j=len(out)-1;mk=None
             while j>=0 and out[j][0]=='m':mk=out[j][1] if mk is None else mk;j-=1
-            if j>=0 and out[j][0]=='p' and not b['bullet'] and t[:1].islower() and not re.match(r'^([ivxIVX]{1,5}|[a-z])[.)]\s',t) and not re.search(r'[.:;?!)"\u201d]$',out[j][1].rstrip()):
+            if j>=0 and out[j][0]=='p' and not b['bullet'] and (t[:1].islower() or re.match(r'^\d+(\.\d+)?\s+[a-z%\u00b0]',t)) and not re.match(r'^([ivxIVX]{1,5}|[a-z])[.)]\s',t) and not re.search(r'[.:;?!)"\u201d]$',out[j][1].rstrip()):
                 mm=[o for o in out[j+1:] if o[0]=='m']
                 joined=out[j][1].rstrip()
                 joined=(joined[:-1]+t) if joined.endswith('-') and False else joined+' '+(f'[p. {mm[-1][1]}] ' if mm else '')+t

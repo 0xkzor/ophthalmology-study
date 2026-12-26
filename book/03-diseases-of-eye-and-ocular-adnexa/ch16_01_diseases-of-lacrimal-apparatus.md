@@ -4,17 +4,41 @@
 
 [p. 382]
 
+Diseases of 1
+
+6
+
 ## CHAPTER
+
+Lacrimal Apparatus
 
 ## CHAPTER OUTLINE
 
 ## APPLIED ANATOMY
 
+- Main lacrimal gland
+
+- Accessory lacrimal glands
+
+- Lacrimal passages
+
 ## TEAR FILM
+
+- Structure
+
+- Functions
+
+- Secretion of tears
+
+- Elimination of tears
 
 ## DRY EYE DISEASE
 
+- Sjogren's syndrome
+
 ## THE WATERING EYE
+
+- Etiology Clinical evaluation
 
 Subject Competencies: The student should be able to
 
@@ -42,11 +66,11 @@ Disorders of puncta and canaliculi
 
 - Tumours of the lacrimal gland
 
-OP2.1
+: Enumerate the causes, describe and discuss the etiology, clinical presentations and diagnostic features of common conditions of the OP2.1 lid and adnexa including Hordeolum externum/internum, blepharitis, preseptal cellulitis, dacryocystitis, haemangioma, dermoid, ptosis, entropion, lid lag, lagophthalmos.
 
-OP2.2
+: Demonstrate the symptoms and clinical signs of conditions enumerated in OP2.1.
 
-OP2.3
+OP2.2: Demonstrate under supervision clinical procedures performed in the lid including: bells phenomenon, assessment of entropion/ectropion, OP2.3 perform the regurgitation test of lacrimal sac, massage technique in congenital dacryocystitis, and trichiatic cilia removal by epilation.: Enumerate the causes and discuss the management of dry eye.
 
 OP4.4
 
@@ -68,13 +92,13 @@ It consists of an upper orbital and a lower palpebral part.
 
 1. Orbital part
 
-Orbital part is larger, about the size and shape of a small almond, and is situated in the fossa for lacrimal gland at the outer part of the orbital plate of frontal bone. It has got two surfaces-superior and inferior. The superior surface is canaliculus
+Orbital part is larger, about the size and shape of a small almond, and is situated in the fossa for lacrimal gland at the outer part of the orbital plate of frontal bone. It has got two surfaces-superior and inferior. The superior surface is
 
 ![FIGURE 16.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch16_p382_fig16-1.jpg)
 
 **Fig. 16.1 The lacrimal apparatus**
 
-Labels in the figure: Diseases of; 1; 6; Lacrimal Apparatus; •Main lacrimal gland; • Accessory lacrimal glands; • Lacrimal passages; • Structure; • Functions; • Secretion of tears; •Elimination of tears; • Sjogren's syndrome; • Etiology; Clinical evaluation; : Enumerate the causes, describe and discuss the etiology, clinical presentations and diagnostic features of common conditions of the; lid and adnexa including Hordeolum externum/internum, blepharitis, preseptal cellulitis, dacryocystitis, haemangioma, dermoid, ptosis,; entropion, lid lag, lagophthalmos.; : Demonstrate the symptoms and clinical signs of conditions enumerated in OP2.1.; : Demonstrate under supervision clinical procedures performed in the lid including: bells phenomenon, assessment of entropion/ectropion,; perform the regurgitation test of lacrimal sac, massage technique in congenital dacryocystitis, and trichiatic cilia removal by epilation.; : Enumerate the causes and discuss the management of dry eye.; Superior ampulla; Superior punctum; Inferior punctum; Lacrimal-; Superior; gland; canaliculus; Lacrimal; Common; ducts; canaliculus; Inferior canaliculus; -Lacrimal sac; Nasolacrimal duct; Inferior; Maxilla bone; ampulla; Inferior meatus; Inferior concha; Lower; Valve of Hasner.
+Labels in the figure: Superior ampulla; Superior punctum; Inferior punctum; Lacrimal-; Superior; gland; canaliculus; Lacrimal; Common; ducts; canaliculus; Inferior canaliculus; -Lacrimal sac; Nasolacrimal duct; Inferior; Maxilla bone; ampulla; Inferior meatus; Inferior concha; Lower; canaliculus; Valve of Hasner.
 
 convex and lies in contact with the bone. The inferior surface is concave and lies on the levator palpebrae superioris muscle.
 
@@ -104,11 +128,11 @@ Blood supply. Main lacrimal gland is supplied by lacrimal artery which is a bran
 
 Nerve supply includes:
 
-1. Sensory supply comes from lacrimal nerve, a branch of the
+1. Sensory supply comes from lacrimal nerve, a branch of the ophthalmic division of the fifth nerve.
 
-2. Sympathetic supply comes from the carotid plexus of the
+2. Sympathetic supply comes from the carotid plexus of the cervical sympathetic chain.
 
-3. Secretomotor fibres are derived from the superior salivary
+3. Secretomotor fibres are derived from the superior salivary nucleus (pons) greater petrosal nerve synapse at lacrimal zygomatic nerve pterygopalatine ganglion nerve lacrimal gland.
 
 ## LACRIMAL PASSAGES
 
@@ -126,27 +150,27 @@ vertical (1-2 mm) and horizontal (6-8 mm) which lie at right angle to each other
 
 3. Lacrimal sac
 
-Location. It lies in the lacrimal fossa located in the anterior part of medial orbital wall. The lacrimal fossa is formed by lacrimal bone and frontal process of maxilla. It is bounded
+Location. It lies in the lacrimal fossa located in the anterior part of medial orbital wall. The lacrimal fossa is formed by lacrimal bone and frontal process of maxilla. It is bounded by anterior and posterior lacrimal crests. Lacrimal fascia, which encloses the lacrimal sac, is formed by periorbita. The periorbita splits at the posterior lacrimal crest into two layers which enclose the sac and again fuse at the anterior lacrimal crest. Between the lacrimal sac and the fascia lies alveolar tissue and venous plexus which becomes continuous around the nasolacrimal duct.
 
-## TEAR FILM
+Size. When distended, lacrimal sac is about 12-15 mm in length and 5-6 mm in breadth with a volume of about 2 cc. Parts. It has got three parts: fundus (portion above the opening of canaliculi), body (middle part) and the neck (lower small part which is narrow and continuous with the nasolacrimal duct).
 
-Lipid layer
+4. Nasolacrimal duct (NLD)
 
-0.1 μm
+Dimensions and location. It extends from neck of the lacrimal sac to inferior meatus of the nose (See Fig. 16.1). It is about 15-18 mm long and lies in a bony canal formed by the maxilla and the inferior turbinate.
 
-Aqueous layer
+Direction of the NLD is downwards, backwards and laterally. Externally, its location is represented by a line joining inner canthus to the ala of nose. The upper end of the NLD is the narrowest part.
 
-7.0 μm
+Numerous membranous valves are present in the NLD, the most important is the valve of Hasner, which is present at the lower end of the duct and prevents reflux from the nose.
 
-Mucin layer
+Structure of tear film Wolff was the first to describe the detailed structure of the fluid covering the cornea and called it precorneal film. He described this film to consist of three layers, which from posterior to anterior are mucus layer, aqueous layer and lipid or oily layer (Fig. 16.2).
 
-0.2 μm
+1. Mucin layer. It is the innermost and about 0.2 μm thick stratum of the tear film. It consists of mucin (high molecular weight glycoprotein) secreted by conjunctival goblet cells and glands of Manz. It converts the hydrophobic corneal surface into hydrophilic one.
 
-Membrane glycoprotein with microvilli
+2. Aqueous layer. The bulk of tear film (7.0 μm) is formed by this intermediate layer which consists of tears secreted by the main
 
 **Fig. 16.2 Structure of the tear film**
 
-Labels in the figure: ophthalmic division of the fifth nerve.; cervical sympathetic chain.; nucleus (pons) greater petrosal nerve synapse at; lacrimal; zygomatic nerve; pterygopalatine ganglion; nerve lacrimal gland.; by anterior and posterior lacrimal crests. Lacrimal fascia,; which encloses the lacrimal sac, is formed by periorbita. The; periorbita splits at the posterior lacrimal crest into two layers; which enclose the sac and again fuse at the anterior lacrimal; crest. Between the lacrimal sac and the fascia lies alveolar; tissue and venous plexus which becomes continuous around; the nasolacrimal duct.; Size. When distended, lacrimal sac is about 12-15 mm in; length and 5-6 mm in breadth with a volume of about 2 cc.; Parts. It has got three parts: fundus (portion above the opening; of canaliculi), body (middle part) and the neck (lower small part; which is narrow and continuous with the nasolacrimal duct).; 4. Nasolacrimal duct (NLD); Dimensions and location. It extends from neck of the lacrimal; sac to inferior meatus of the nose (See Fig. 16.1). It is about; 15-18 mm long and lies in a bony canal formed by the maxilla; and the inferior turbinate.; Direction of the NLD is downwards, backwards and laterally.; Externally, its location is represented by a line joining inner; canthus to the ala of nose. The upper end of the NLD is the; narrowest part.; Numerous membranous valves are present in the NLD, the most; important is the valve of Hasner, which is present at the lower; end of the duct and prevents reflux from the nose.; Structure of tear film; Wolff was the first to describe the detailed structure of the; fluid covering the cornea and called it precorneal film. He; described this film to consist of three layers, which from; posterior to anterior are mucus layer, aqueous layer and lipid; or oily layer (Fig. 16.2).; 1. Mucin layer. It is the innermost and about 0.2 μm thick; stratum of the tear film. It consists of mucin (high molecular; weight glycoprotein) secreted by conjunctival goblet cells and; glands of Manz. It converts the hydrophobic corneal surface; into hydrophilic one.; 2. Aqueous layer. The bulk of tear film (7.0 μm) is formed by this; intermediate layer which consists of tears secreted by the main.
+Labels in the figure: TEAR FILM; Lipid layer; 0.1 μm; Aqueous layer; 7.0 μm; Mucin layer; 0.2 μm; Membrane glycoprotein; with microvilli.
 
 [p. 384]
 
@@ -208,11 +232,13 @@ Primary age-related hyposecretion is the most common cause.
 
 - Other causes include congenital alacrima, infiltrations of lacrimal gland, e.g. in sarcoidosis, tumours, post-radiation fibrosis of lacrimal gland and surgical removal.
 
+C
+
 ![FIGURE 16.3](../../images/03-diseases-of-eye-and-ocular-adnexa/ch16_p384_fig16-3.jpg)
 
 **Fig. 16.3 Elimination of tears by lacrimal pump mechanism**
 
-Labels in the figure: A; B; C.
+Labels in the figure: A; B.
 
 [p. 385]
 
@@ -358,7 +384,7 @@ Step 1: For level 1 (Mild) DED
 
 ,
 
-- Hydroxypropyl methylcellulose (HPMC), (0.5% and 1.0%) for wettability
+- Hydroxypropyl methylcellulose (HPMC), (0.5% and 1.0%) for wettability.
 
 - Polyvinyl alcohol (PVA) (1.4%) in mucin deficiency
 
@@ -421,8 +447,6 @@ ii. Improve quality of meibomian gland oily secretion
 - Systemic tetracycline or macrolide antibiotics
 
 iii. Eyelid hygiene
-
-Labels in a figure: .
 
 [p. 387]
 

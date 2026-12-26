@@ -140,17 +140,23 @@ def blocks(n):
     pitch=sorted(L[i+1]['y0']-L[i]['y0'] for i in range(len(L)-1) if 0<L[i+1]['y0']-L[i]['y0']<150)
     pitch=pitch[len(pitch)//2] if pitch else 55
     labs=[]
-    for i,l in enumerate(L):
-        m=cm[col(l)];lab=False
-        if m and not is_caps(l['t']) and not l['t'].startswith('Fig'):
-            d=l['x0']-m[0]
-            if d>110:lab=True
-            elif d>35:
-                pv=L[i-1] if i>0 else None
-                body=pv is not None and not pv.get('lab') and col(pv)==col(l) and 0<l['y0']-pv['y0']<1.8*pitch and pv['x1']>=m[1]-0.1*(m[1]-m[0])
-                lab=not body
-        if len(l['t'].strip())<=1 and l['t'].strip().isalpha():lab=True
-        l['lab']=lab
+    for l in L:l['lab']=False
+    CAPRE=re.compile(r'^Fig\.?\s*\d+\.\d+')
+    for ci,cl in enumerate(L):
+        if not CAPRE.match(cl['t']):continue
+        wide=(cl['x1']-cl['x0'])>0.55*W;cc=col(cl)
+        m=cm[cc] or cm[0] or cm[1]
+        if not m:continue
+        colw=m[1]-m[0];j=ci-1
+        while j>=0:
+            l=L[j]
+            if CAPRE.match(l['t']):break
+            if not wide and col(l)!=cc and not (l['x0']<0.46*W and l['x1']>0.54*W):j-=1;continue
+            width=l['x1']-l['x0']
+            if is_caps(l['t']) and width>0.3*colw:break
+            if width>=0.55*colw and l['x0']<=m[0]+40:break          # a real text line of the body
+            if cl['y0']-l['y0']>2600:break
+            l['lab']=True;j-=1
     B=[];cur=None
     def flush():
         nonlocal cur
@@ -176,7 +182,12 @@ def blocks(n):
             pm=cm[col(prev)]
             pfull=pm and prev['x1']>=pm[1]-0.07*(pm[1]-pm[0])
             gap=l['y0']-prev['y0']
-            if pfull and col(prev)==c and gap<1.7*pitch and not re.match(r'^(\d{1,2}|[A-Za-z]|[ivxIVX]{1,5})[.)]\s',t):newp=False
+            cont=(gap<1.7*pitch and col(prev)==c and not isb and kind=='p' and not re.search(r'[.:;?!)"\u201d]$',prev['t'].rstrip()) and (t2[:1].islower() or re.match(r'^\d+(\.\d+)?\s+[a-z%\u00b0]',t2)) and not re.match(r'^([ivxIVX]{1,5}|[a-z])[.)]\s',t))
+            if cont:newp=False
+            hang=bool(m) and l['x0']>m[0]+22 and col(prev)==c and gap<1.7*pitch and not re.search(r'[.:;?!)"\u201d]$',prev['t'].rstrip()) and not isb and not is_caps(t2) and kind=='p'
+            if cont:pass
+            elif hang and not re.match(r'^(\d{1,2}|[A-Za-z]|[ivxIVX]{1,5})[.)]\s',t):newp=False
+            elif pfull and col(prev)==c and gap<1.7*pitch and not re.match(r'^(\d{1,2}|[A-Za-z]|[ivxIVX]{1,5})[.)]\s',t):newp=False
         if cur and cur['kind']=='cap' and kind=='p' and prev is not None and not isb:
             pm=cm[col(prev)];pfull=pm and prev['x1']>=pm[1]-0.07*(pm[1]-pm[0])
             c0=(L[cur['idx'][0]]['x0']+L[cur['idx'][0]]['x1'])/2;cc=(l['x0']+l['x1'])/2

@@ -4,13 +4,29 @@
 
 [p. 420]
 
+18 Ocular Injuries
+
 ## CHAPTER
 
 ## CHAPTER OUTLINE
 
 ## MECHANICAL INJURIES
 
+- Ocular trauma terminologies
+
+- Extraocular foreign bodies
+
+- Closed-globe injuries
+
+- Open-globe injuries Extraocular injuries
+
+- Sympathetic ophthalmitis
+
 ## NON-MECHANICAL INJURIES CHEMICAL INJURIES
+
+Alkali burns
+
+- Acid burns
 
 Subject Competencies: The student should be able to
 
@@ -20,13 +36,9 @@ Ultraviolet radiations
 
 - Infrared radiations
 
-- lonizing radiational injuries
+- lonizing radiational injuries puss e
 
-OP3.8: Demonstrate correct technique of removal of foreign body from the eye in a simulated environment.
-
-OP4.8
-
-OP9.5
+OP3.8: Demonstrate correct technique of removal of foreign body from the eye in a simulated environment.: Demonstrate technique of removal of foreign body in the cornea in a simulated environment. OP4.8: Describe the evaluation and enumerate the steps involved in the stabilisation, initial management and indication for referral in a OP9.5 patient with ocular injury.
 
 ## MECHANICAL INJURIES
 
@@ -55,36 +67,6 @@ ii. Laceration refers to a full-thickness wound of eyewall caused by a sharp obj
 - Perforating injury refers to two full thickness lacerations (one entry and one exit) of the eyewall caused by a sharp object or missile. The two wounds must have been caused by the same agent (earlier known as double perforation).
 
 Intraocular foreign body injury is technically a penetrating injury associated with retained intraocular foreign body. However, it is grouped separately because of different clinical implications.
-
-Labels in a figure: 18
-
-Labels in a figure: Ocular Injuries
-
-Labels in a figure: • Ocular trauma terminologies
-
-Labels in a figure: • Extraocular foreign bodies
-
-Labels in a figure: • Closed-globe injuries
-
-Labels in a figure: • Open-globe injuries
-
-Labels in a figure: Extraocular injuries
-
-Labels in a figure: • Sympathetic ophthalmitis
-
-Labels in a figure: Alkali burns
-
-Labels in a figure: • Acid burns
-
-Labels in a figure: puss
-
-Labels in a figure: e
-
-Labels in a figure: : Demonstrate technique of removal of foreign body in the cornea in a simulated environment.
-
-Labels in a figure: : Describe the evaluation and enumerate the steps involved in the stabilisation, initial management and indication for referral in a
-
-Labels in a figure: patient with ocular injury.
 
 [p. 421]
 
@@ -116,13 +98,13 @@ Common types of foreign bodies are:
 
 - Common foreign bodies are particles of dust, sand, steel, glass, wood and small insects (mosquitoes).
 
-- Common foreign bodies in industrial workers are particles of iron (especially in lathe and hammer-chisel workers), emery and coal.
+- Common foreign bodies in industrial workers are particles of iron (especially in lathe and hammer-chisel workers),
 
 ![FIGURE 18.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p421_fig18-1.jpg)
 
 **Fig. 18.1 Superficial foreign body; A, On conjunctiva at sulcus subtarsalis; B, On the cornea**
 
-Labels in the figure: B.
+Labels in the figure: emery and coal.; B.
 
 - Common foreign bodies in agriculture workers, these are husk of paddy and wings of insects.
 
@@ -200,7 +182,7 @@ Blunt trauma may occur following:
 
 - Direct blow to the eyeball by fist, a tennis or cricket or another ball or blunt instruments like sticks, and big stones.
 
-- Accidental roadside accidents, automobile accidents, injuries by agricultural and industrial instruments/machines and fall upon the projecting blunt objects.
+- Accidental blunt trauma to eyeball may also occur in roadside accidents, automobile accidents, injuries by agricultural and industrial instruments/machines and fall upon the projecting blunt objects.
 
 Mechanics of forces of blunt trauma
 
@@ -217,6 +199,8 @@ Blunt trauma to eyeball produces damage by different forces as described below:
 5. Indirect force. Ocular damage may also be caused by the indirect forces from the bony walls and elastic contents of the orbit, when globe suddenly strikes against these structures. Mechanisms of damage
 
 The different forces of the blunt trauma described above may cause damage to the structures of the globe by one or more of the following modes:
+
+B A
 
 1. Mechanical tearing of the tissues of eyeball.
 
@@ -236,67 +220,47 @@ The different forces of the blunt trauma described above may cause damage to the
 
 ## LESIONS OF CLOSED-GLOBE INJURY
 
-In closed-globe injury either there is no corneal or scleral wound at all (contusion) or it is only of partial thickness (lamellar laceration). Contusional injuries may vary in severity from a simple corneal abrasion to an extensive intraocular damage. Lesions seen in closed-globe injury are briefly enumerated here structure wise:
-
-I. Cornea
-
-1. Simple corneal abrasions. These are very painful and diagnosed by fluorescein staining. These usually heal up within 24 hours with patching applied after instilling antibiotic ointment.
-
-2. Recurrent corneal erosions (recurrent keratalgia). These may sometimes follow simple abrasions, especially those caused by finger nail trauma. Patient usually gets recurrent attacks of acute pain and lacrimation on opening the eye in the morning. This occurs due to abnormally loose attachment of epithelium to the underlying Bowman's membrane.
-
-Treatment. Loosely attached epithelium should be removed by debridement and 'pad and bandage' applied for 48 hours, so that firm healing is established.
-
-3. Partial corneal tears (lamellar corneal laceration). These may also follow a blunt trauma and are treated by topical antibiotics and patching.
-
-4. Tears in Descemet's membrane are known to occur in birth trauma. These are usually vertical.
-
-5. Acute corneal oedema may occur following traumatic dysfunction of endothelial cells. It may be associated with Descemet's folds and stromal thickening. It, usually, clears up spontaneously; rarely a deep corneal opacity may be the sequelae.
-
-6. Blood staining of cornea. It may occur occasionally from the associated hyphaema and raised intraocular pressure. Cornea
-
 ![FIGURE 18.2](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p422_fig18-2.jpg)
 
 **Fig. 18.2 Mechanics of blunt trauma to eyeball: A, Direct impact; B, Compression wave force: C, Reflected compression wave; D, Rebound compression wave**
 
-Labels in the figure: blunt trauma to eyeball may also occur in; B; A; 1; 0; 0; C; D.
+Labels in the figure: In closed-globe injury either there is no corneal or scleral; wound at all (contusion) or it is only of partial thickness; (lamellar laceration). Contusional injuries may vary in severity; from a simple corneal abrasion to an extensive intraocular; damage. Lesions seen in closed-globe injury are briefly; enumerated here structure wise:; I. Cornea; 1. Simple corneal abrasions. These are very painful and; diagnosed by fluorescein staining. These usually heal up; within 24 hours with patching applied after instilling antibiotic; 1; ointment.; 2. Recurrent corneal erosions (recurrent keratalgia). These may; sometimes follow simple abrasions, especially those caused; by finger nail trauma. Patient usually gets recurrent attacks of; 0; acute pain and lacrimation on opening the eye in the morning.; This occurs due to abnormally loose attachment of epithelium; to the underlying Bowman's membrane.; 0; Treatment. Loosely attached epithelium should be removed; by debridement and 'pad and bandage' applied for 48 hours,; so that firm healing is established.; 3. Partial corneal tears (lamellar corneal laceration). These; may also follow a blunt trauma and are treated by topical; antibiotics and patching.; 4. Tears in Descemet's membrane are known to occur in birth; trauma. These are usually vertical.; 5. Acute corneal oedema may occur following traumatic; dysfunction of endothelial cells. It may be associated with; Descemet's folds and stromal thickening. It, usually, clears; up spontaneously; rarely a deep corneal opacity may be the; sequelae.; 6. Blood staining of cornea. It may occur occasionally from the; associated hyphaema and raised intraocular pressure. Cornea; C; D.
 
 [p. 423]
 
-![FIGURE 18.3](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p423_fig18-3.jpg)
-
-**Fig. 18.3 Blood staining of cornea**
-
-Labels in the figure: IV. Iris, pupil and ciliary body; 1. Traumatic miosis. It initially occurs transiently due to; irritation of ciliary nerves. It may be associated with spasm; of accommodation.; 2. Traumatic mydriasis (Iridoplegia). It is usually permanent; and may be associated with traumatic cycloplegia.; 3. Rupture of the pupillary margin is a common occurrence; in closed-globe injury.; 4. Radiating tears in the iris stroma, sometimes reaching up; to ciliary body, may occur occasionally.; 5. Iridodialysis, i.e. detachment of iris from its root at the ciliary; body occurs frequently. It results in a D-shaped pupil and a; black biconvex area seen at the periphery (Fig. 18.5).; 6. Antiflexion of the iris. It refers to rotation of the detached; portion of iris, in which its posterior surface faces anteriorly.; It occurs following extensive iridodialysis.; 7. Retroflexion of the iris. This term is used when whole of.
-
-becomes reddish brown (Fig. 18.3) or greenish in colour and in later stages simulates dislocation of the clear lens into the anterior chamber. It clears very slowly from the periphery towards the centre, the whole process may take even more than two years.
-
-### II. Sclera
-
-Partial thickness scleral wounds (lamellar scleral lacerations)
-
-may occur alone or in association with other lesions of closed- globe injury.
-
-III. Anterior chamber
-
-1. Traumatic hyphaema (blood in the anterior chamber). It occurs due to injury to the iris or ciliary body vessels (circulus iridis major) (Fig. 18.4). It is the most common manifestation of blunt trauma.
-
-- Treatment includes:
-
-- Conservative treatment is aimed at prevention of rise in
-
-IOP and occurrence of secondary haemorrhage (re-bleed).
-
-Treatment involves head end elevation (45 degrees) and topical steroids.
-
-- Surgical treatment. A small hyphaema usually clears up with conservative treatment. A large non-resolving hyphaema causing raised IOP should be drained to avoid blood staining of the cornea.
-
-2. Exudates. These may collect in the anterior chamber following traumatic uveitis.
+**Fig. 18.3 Blood staining of cornea becomes reddish brown (Fig. 18.3) or greenish in colour and invisible. in later stages simulates dislocation of the clear lens into the anterior chamber. It clears very slowly from the periphery towards the centre, the whole process may take even more than two years. II. Sclera Partial thickness scleral wounds (lamellar scleral lacerations) may occur alone or in association with other lesions of closed- globe injury. III. Anterior chamber 1. Traumatic hyphaema (blood in the anterior chamber). It occurs due to injury to the iris or ciliary body vessels (circulus iridis major) (Fig. 18.4). It is the most common manifestation of blunt trauma. ■Treatment includes: • Conservative treatment is aimed at prevention of rise in V. Lens IOP and occurrence of secondary haemorrhage (re-bleed). Treatment involves head end elevation (45 degrees) and topical steroids. •Surgical treatment. A small hyphaema usually clears up with conservative treatment. A large non-resolving hyphaema causing raised IOP should be drained to avoid blood staining of the cornea. 2. Exudates. These may collect in the anterior chamber following traumatic uveitis.**
 
 ![FIGURE 18.4](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p423_fig18-4.jpg)
 
 **Fig. 18.4 Photograph of a patient with hyphaema**
 
-Labels in the figure: invisible.; V. Lens; the iris is doubled back into the ciliary region and becomes; 8. Traumatic aniridia or iridemia. In this condition, the; completely torn iris (from ciliary body) sinks to the bottom; of anterior chamber in the form of a minute ball.; 9. Angle recession refers to the tear between longitudinal and; circular muscle fibres of the ciliary body. It is characterized; by deepening of the anterior chamber and widening of the; ciliary body band on gonioscopy. Later on, it is complicated; by glaucoma.; 10. Inflammatory changes. These include traumatic; iridocyclitis, haemophthalmitis, post-traumatic iris atrophy; and pigmentary changes.; ■Treatment. It consists of atropine, antibiotics and steroids. In; the presence of ruptures of pupillary margins and subluxation; of lens, atropine is contraindicated.; It may show following changes:; 1. Vossius ring. It is a circular ring of brown pigment seen on; the anterior capsule. It occurs due to striking of the contracted; pupillary margin against the crystalline lens. It is always; smaller than the size of the pupil..
+IV. Iris, pupil and ciliary body
+
+1. Traumatic miosis. It initially occurs transiently due to irritation of ciliary nerves. It may be associated with spasm of accommodation.
+
+2. Traumatic mydriasis (Iridoplegia). It is usually permanent and may be associated with traumatic cycloplegia.
+
+3. Rupture of the pupillary margin is a common occurrence in closed-globe injury.
+
+4. Radiating tears in the iris stroma, sometimes reaching up to ciliary body, may occur occasionally.
+
+5. Iridodialysis, i.e. detachment of iris from its root at the ciliary body occurs frequently. It results in a D-shaped pupil and a black biconvex area seen at the periphery (Fig. 18.5).
+
+6. Antiflexion of the iris. It refers to rotation of the detached portion of iris, in which its posterior surface faces anteriorly. It occurs following extensive iridodialysis.
+
+7. Retroflexion of the iris. This term is used when whole of the iris is doubled back into the ciliary region and becomes
+
+8. Traumatic aniridia or iridemia. In this condition, the completely torn iris (from ciliary body) sinks to the bottom of anterior chamber in the form of a minute ball.
+
+9. Angle recession refers to the tear between longitudinal and circular muscle fibres of the ciliary body. It is characterized by deepening of the anterior chamber and widening of the ciliary body band on gonioscopy. Later on, it is complicated by glaucoma.
+
+10. Inflammatory changes. These include traumatic iridocyclitis, haemophthalmitis, post-traumatic iris atrophy and pigmentary changes.
+
+- Treatment. It consists of atropine, antibiotics and steroids. In the presence of ruptures of pupillary margins and subluxation of lens, atropine is contraindicated.
+
+It may show following changes:
+
+1. Vossius ring. It is a circular ring of brown pigment seen on the anterior capsule. It occurs due to striking of the contracted pupillary margin against the crystalline lens. It is always smaller than the size of the pupil.
 
 ![FIGURE 18.5](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p423_fig18-5.jpg)
 
@@ -364,17 +328,13 @@ VIII. Retina
 
 [p. 425]
 
-![FIGURE 18.8](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p425_fig18-8.jpg)
-
 **Fig. 18.8 Commotio retinae following blunt trauma**
-
-Labels in the figure: effects:; 2. Indirect rupture is more common and occurs because of the; compression force. The impact results in momentary increase; in the intraocular pressure and an inside-out injury at the; weakest part of eyewall, i.e. in the vicinity of canal of Schlemm; concentric to the limbus. The superonasal limbus is the most; common site of globe rupture (contrecoup effect-the lower; temporal quadrant being most exposed to trauma).; Clinical features; Rupture of the globe may be associated with:; Prolapse of uveal tissue, vitreous loss, intraocular haemorrhage; • Intraocular pressure may be raised initially, but ultimately; •Accompanying signs include irregular pupil, hyphaema,; Treatment; • Repair of tear in the eyewall should be done meticulously; •Postoperative treatment should include antibiotics, steroids; •Enucleation may be required in a badly damaged eye where; Globe laceration refers to full-thickness wound of eyewall; caused by sharp objects. It includes:; i. Penetrating injury,; ii. Perforating injury, and; iii. Intraocular foreign bodies.; As mentioned earlier, penetrating injury is defined as a single; full-thickness wound of the eyewall caused by a sharp object.; While perforating injury refers to two full-thickness wounds; (one entry and one exit) of the eyewall caused by a sharp; object or missile.; be treated as serious emergencies.; Modes of injury; 1. Trauma by sharp and pointed instruments like needles,; 2. Trauma by foreign bodies travelling at very high speed such; Mechanisms of damage; Damage to the ocular structures may occur by following.
 
 4. Traumatic proliferative retinopathy (Retinitis proliferans).
 
 It may occur secondary to vitreous haemorrhage, forming tractional bands.
 
-5. Retinal detachment. It may follow retinal tears or vitreo- retinal tractional bands.
+5. Retinal detachment. It may follow retinal tears or vitreo-retinal tractional bands.
 
 6. Concussion changes at macula. Traumatic macular oedema is usually followed by pigmentary degeneration. Sometimes, a macular cyst is formed, which on rupture may be converted into a lamellar or full thickness macular hole.
 

@@ -1,9 +1,5 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 24: Clinical Methods and Skill Exercises in Ophthalmology. Part 2 of 5. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
-## GENERAL PHYSICAL AND SYSTEMIC EXAMINATION
-
-General physical and systemic examination should be carried out in each case. Sometimes it may help in establishing the aetiological diagnosis, e.g. ankylosing spondylitis may be associated with uveitis. Further, it is essential to treat associated diseases like bronchial asthma, hypertension, diabetes and urinary tract problems before taking up the patient for cataract surgery.
-
 ## OCULAR EXAMINATION
 
 - Testing of visual acuity
@@ -18,7 +14,7 @@ General physical and systemic examination should be carried out in each case. So
 
 Visual acuity should be tested in all cases, as it may be affected in numerous ocular disorders. In real sense acuity of vision is a retinal function (to be more precise of the macular area) concerned with the appreciation of form sense.
 
-Students should master the technique of vision testing as a "Skill Exercise".
+Distant and near visual acuity should be tested separately. Students should master the technique of vision testing as a "Skill Exercise".
 
 ### Distant visual acuity
 
@@ -28,33 +24,55 @@ Snellen's test types. The distant central visual acuity is usually tested by Sne
 
 **Fig. 24.1 Principle of Snellen's test types**
 
-Labels in the figure: :; 9. Other ocular symptoms include:; (These specific symptoms have been discussed in the; Distant and near visual acuity should be tested separately.; 5 minutes of arc; D-24 D-12 D-6.
+Labels in the figure: 5 minutes of arc; D-24 D-12 D-6.
 
 [p. 498]
 
+60 FRDUZ A.
+
+0.60 36
+
+6/24
+
+HPUZD O
+
+0.50 24 T V H 0.40 18 U A X 0.30 12 H T O V 0.20 9 0.10
+
 ## X A U M T
+
+0.00
 
 ## V H A I X UY -0.10
 
+6/19
+
 ## DH NUV
+
+6/15
 
 ## HN VHF
 
+6/12 RPFED 6/9.5
+
 ## UZ VHP
+
+6/7.6
 
 ## EVH ZV
 
+6/ 6.0 FRDFN 6/4.8 NFVDE 6/ 3.8
+
 **Fig. 24.2 A, Snellen's test types; B, LogMAR visual acuity chart**
 
-Labels in the figure: 60; FRDUZ; A.; 0.60; 36; 6/24; HPUZD; O; 0.50; 24; T V; H; 0.40; 18; U A; X; 0.30; 12; H T O V 0.20; 9; 0.10; 0.00; 5; -0.20; A A UT H Y M x; B; 6/19; 6/15; 6/12; RPFED; 6/9.5; 6/7.6; 6/ 6.0; FRDFN; 6/4.8; NFVDE; 6/ 3.8; When the patient is able to read up to 6 m line, the visual; Similarly, depending upon the smallest line which the; Each letter is given a score. An observer who can resolve.
+Labels in the figure: 5; -0.20; A A UT H Y M x; B.
 
 chart (Fig. 24.2A) should be read clearly at a distance of 60 m. Similarly, the letters in the subsequent lines should be read from a distance of 36, 24, 18, 12, 9, 6 and 5 m, respectively, by a person with normal vision.
 
 Procedure of testing. For testing distant visual acuity, the patient is seated at a distance of 6 m from the Snellen's chart, so that the rays of light are practically parallel and the patient exerts minimal accommodation. The chart should be properly illuminated (not less than 20 ft candles). The patient is asked to read the chart with each eye separately and the visual acuity is recorded as a fraction, the numerator being the distance of the patient from the letters, and the denominator being the smallest letters accurately read.
 
-acuity is recorded as 6/6, which is normal.
+When the patient is able to read up to 6 m line, the visual acuity is recorded as 6/6, which is normal.
 
-patient can read from the distance of 6 m, his vision is recorded as 6/9, 6/12, 6/18, 6/24, 6/36 and 6/60, respectively. If he cannot see the top line from 6 m, he is asked to slowly walk towards the chart till he can read the top line. Depending upon the distance at which he can read the top line, his vision is recorded as 5/60, 4/60, 3/60, 2/60 and 1/60, respectively. If the patient is unable to read the top line even from 1 m, he is asked to count fingers (CF) of the examiner. His vision is recorded as Counting Fingers (CF), e.g. CF-3; CF- 2; CF-1' or CF close to face, depending upon the distance at which the patient is able to count fingers. When the patient fails to count fingers, the examiner moves his hand close to the patient's face. If he can appreciate the hand movements (HM), visual acuity is recorded as HM +ve. When the patient cannot distinguish the hand movements, the examiner notes whether the patient has perception of light (PL) or not. If yes, vision is recorded as PL +ve and if not it is recorded as PL -ve.
+Similarly, depending upon the smallest line which the patient can read from the distance of 6 m, his vision is recorded as 6/9, 6/12, 6/18, 6/24, 6/36 and 6/60, respectively. If he cannot see the top line from 6 m, he is asked to slowly walk towards the chart till he can read the top line. Depending upon the distance at which he can read the top line, his vision is recorded as 5/60, 4/60, 3/60, 2/60 and 1/60, respectively. If the patient is unable to read the top line even from 1 m, he is asked to count fingers (CF) of the examiner. His vision is recorded as Counting Fingers (CF), e.g. CF-3; CF- 2; CF-1' or CF close to face, depending upon the distance at which the patient is able to count fingers. When the patient fails to count fingers, the examiner moves his hand close to the patient's face. If he can appreciate the hand movements (HM), visual acuity is recorded as HM +ve. When the patient cannot distinguish the hand movements, the examiner notes whether the patient has perception of light (PL) or not. If yes, vision is recorded as PL +ve and if not it is recorded as PL -ve.
 
 Other tests which are based on the same principle as Snellen's test types are as follows:
 
@@ -68,7 +86,7 @@ Other tests which are based on the same principle as Snellen's test types are as
 
 LogMAR stands for Logarithm of the Minimum Angle of Resolution. A LogMAR chart comprises rows of letters and has equal number of letters (5) in each line (Fig. 24.2B). It is used at a distance of 4 meters.
 
-details as small as 1 minute of visual angle scores LogMAR 0, since the base-10 logarithm of 1 is 0; an observer who can resolve details as small as 2 minutes of visual angle (i.e. reduced acuity) scores LogMAR 0.3, since the base-10 logarithm of 2 is 0.3; and so on.
+Each letter is given a score. An observer who can resolve details as small as 1 minute of visual angle scores LogMAR 0, since the base-10 logarithm of 1 is 0; an observer who can resolve details as small as 2 minutes of visual angle (i.e. reduced acuity) scores LogMAR 0.3, since the base-10 logarithm of 2 is 0.3; and so on.
 
 Advantages
 
@@ -96,8 +114,6 @@ Visual acuity equivalents in some common notations are depicted in Table 24.2.
 
 [p. 499]
 
-saw that
-
 **Table 24.1: Commonly used visual assessment tests at various age groups**
 
 ![picture of TABLE 24.1](../../images/06-practical-ophthalmology/ch24_p499_table24-1.jpg)
@@ -110,6 +126,8 @@ saw that
 | 1–3 years | • Cardiff acuity tests<br>• Marble game test<br>• TYCAR ball test<br>• E game test<br>• Boeck candy test | • Resolution + recognition acuity<br>• Detection acuity |
 | 3–5 years | • Broken wheel test<br>• Landolt C test<br>• Isolated hand figure test<br>• Pictorial vision chart tests<br>• Tumbling E test<br>• HOTV test<br>• Snellen's numbers<br>• Snellen's letters | Recognition acuity |
 | Above 5 years | • Snellen's numbers<br>• Snellen's letters chart<br>• LogMAR chart | Recognition acuity |
+
+A
 
 **Table 24.2: Visual acuity equivalents in some common notations**
 
@@ -131,43 +149,31 @@ Pin hole test should be performed if the distant visual acuity is found abnormal
 
 6/24, and after pin hole but it improves, it indicates presence of refractive error. If vision does not improve with pin hole, some other ocular pathology is present. For details of pin hole test See page 584.
 
-As she shoke Moses came shey) on foot, and sweething under the deal you brought us bm the fair M have brought
-
-Five shillings and twopence is no bad day's work, come, let us have itthen have brought back no money" cried Moses again. "I have laidit all out in a bargain and here it is, "pulling out a bundle from mother," cried the boy. "why won't you listen to reason. I had them a na dead b ad bargain, or I should not have brought them. The silver rims alone will sell for double the moneyA fig for
-
-The rims, for they are not worth sixpence; for
-
-I perceivethey are only copper varnished over.
-
-"-"What! Criedmy wife," not silver! the rims not silver?"-"No,"
-
-with copper rims and shagreen cases?
-
-A murrain take such trumpery! The blockhead has been imposed upon, and should have know his
-
-The idiot!" returned she, "to bring me such stuff: if I had them I would throw them in the fire. "-"There again you
-
-By this time the unfortunate
-
-Moseswas undeceived. He now asked the circumstances ofhis
+are wrong, my deception. He sold the
 
 ![FIGURE 24.3](../../images/06-practical-ophthalmology/ch24_p499_fig24-3.jpg)
 
 **Fig. 24.3 Near vision chart: A, Jaeger's chart; B, Roman test types**
 
-Labels in the figure: A; J. 1(Sn. 0.5) N5.; tiger; N 36 9; J. 2 (Sn, 0.6) N6; J. 4 (Sn. 0.8) N9; decade; J.6 (Sn. I) N12; 18 employ; heater; J.8 (Sn. 1.25) N18; endear theft; abide defect; J.10 (Sn. 1.5) N24; heaven mirror; prank party; carrier switch; are wrong, my; VISTE noble receive; J. 12 (SN. 1.75) N36; vision; hinder; chief; elusive; J.14 (Sn. 2.25) N48; throw; porter; N; table; 6 supreme; deception. He sold the; symbol; worthy; B; Visual acuity for near; Near vision is tested by asking the patient to read the near; vision chart (Fig. 24.3), kept at a distance of 35 cm in good; illumination, with each eye separately. In near vision charts,; a series of different sizes of printer type are arranged in; increasing order and marked accordingly. Commonly used; near vision charts are as follows:; accordingly patient's acuity is labelled as Jl to J7 depending; upon the print he can read (Fig. 24.3A).; Tuol ad A; 2. Roman test types. According to this chart, the near vision is; qu; i boirled as.
+Labels in the figure: saw that; J. 1(Sn. 0.5) N5.; tiger; As she shoke Moses came shey) on foot, and sweething under the deal; N 36 9; you brought us bm the fair M have brought; J. 2 (Sn, 0.6) N6; Five shillings and twopence is no bad day's work, come, let us have itthen; have brought back no money" cried Moses again. "I have laidit all out in a; bargain and here it is, "pulling out a bundle from; J. 4 (Sn. 0.8) N9; mother," cried the boy. "why won't you listen to reason. I had; them a na dead b ad bargain, or I should not have brought them. The; decade; silver rims alone will sell for double the moneyA fig for; J.6 (Sn. I) N12; 18 employ; The rims, for they are not worth sixpence; for; I perceivethey are only copper varnished over.; "-"What! Criedmy wife," not silver! the rims not; silver?"-"No,"; heater; J.8 (Sn. 1.25) N18; with copper rims and shagreen cases?; endear theft; A murrain take such trumpery! The; abide defect; blockhead has been imposed upon, and; should have know his; J.10 (Sn. 1.5) N24; heaven mirror; The idiot!" returned she, "to bring me; prank party; such stuff: if I had them I would throw; carrier switch; them in the fire. "-"There again you; VISTE noble receive; J. 12 (SN. 1.75) N36; By this time the unfortunate; vision; hinder; Moseswas undeceived. He now; chief; elusive; J.14 (Sn. 2.25) N48; throw; porter; asked the circumstances ofhis; N; table; 6 supreme; symbol; worthy; B.
 
-1. Jaeger's chart. In this chart, prints are marked from 1 to 7 and recorded as N5, N8, N10, N12 and N18 (Printer's point system)
+Visual acuity for near Near vision is tested by asking the patient to read the near vision chart (Fig. 24.3), kept at a distance of 35 cm in good illumination, with each eye separately. In near vision charts, a series of different sizes of printer type are arranged in increasing order and marked accordingly. Commonly used near vision charts are as follows:
+
+1. Jaeger's chart. In this chart, prints are marked from 1 to 7 and accordingly patient's acuity is labelled as Jl to J7 depending upon the print he can read (Fig. 24.3A).
+
+Tuol ad A
+
+2. Roman test types. According to this chart, the near vision is recorded as N5, N8, N10, N12 and N18 (Printer's point system)
 
 (Fig. 24.3B).
 
 3. Snellen's near vision test types, prepared by reducing, thickness of Snellen's distance vision chart.
 
-Test for contrast sensitivity
+Test for contrast sensitivity qu
 
 Chapter 2 page 18.
 
-blorydi lo 29a
+i boirled as blorydi lo 29a
 
 II. External Ocular Examination
 
@@ -183,7 +189,7 @@ Scheme of external ocular examination
 
 Scheme of external ocular examination is described here (For details of the examination techniques See pages 511- 517). Scheme of examination includes the structures to [p. 500] be examined and the signs to be looked for. Further, the important causes of the common signs are also listed to fulfill the prerequisite that 'the eyes see what the mind knows. Both eyes should be examined in each case.
 
-following order:
+The external ocular examination should proceed in the following order:
 
 1. Examination for the head posture
 
@@ -269,9 +275,7 @@ v. Palpebral aperture. The exposed space between the two lid margins is called p
 
 - Inflammatory conditions of conjunctiva, cornea and uvea due to blepharospasm
 
-Ptosis (drooping) of upper eyelid
-
-Enophthalmos (sunken eyeball)
+Ptosis (drooping) of upper eyelid Enophthalmos (sunken eyeball)
 
 ### Anophthalmos (absent eyeball)
 
@@ -279,9 +283,7 @@ Microphthalmos (congenital small eyeball)
 
 - Phthisis bulbi
 
-- Atrophic bulbi
-
-Vertically wide palpebral fissure may be noted in patients with:
+- Atrophic bulbi Vertically wide palpebral fissure may be noted in patients with:
 
 - Proptosis
 
@@ -304,8 +306,6 @@ Regurgitation test. It is performed by pressing over the lacrimal sac area just 
 Lacrimal syringing. It is done to locate the probable site of blockage in patients with epiphora.
 
 - Other tests such as Jone's dye test I and II, dacryocystography, etc. can be performed when indicated.
-
-Labels in a figure: The external ocular examination should proceed in the
 
 [p. 501]
 
@@ -373,9 +373,13 @@ a. Versions, also known as conjugate movements, are synchronous (simultaneous) s
 
 b. Vergences, also called disconjugate movements, are synchronous and symmetric movements of both eyes in opposite directions, for example:
 
+A
+
 1. Convergence
 
-2. Divergence movements as a "Skill Exercise".
+2. Divergence
+
+Students should master the technique of testing of ocular movements as a "Skill Exercise".
 
 7. Examination of conjunctiva
 
@@ -395,13 +399,13 @@ iv. Examination of superior fornix requires double eversion of upper lid using D
 
 **Fig. 24.4 Examination of the lower fornix and lower palpebral conjunctiva**
 
-Labels in the figure: Students should master the technique of testing of ocular; on for corne.
+Labels in the figure: on for corne.
 
 ![FIGURE 24.5](../../images/06-practical-ophthalmology/ch24_p501_fig24-5.jpg)
 
 **Fig. 24.5 Two-hand technique of upper lid eversion**
 
-Labels in the figure: A; B.
+Labels in the figure: B.
 
 [p. 502]
 
@@ -425,7 +429,7 @@ Normal conjunctiva is a thin semi-transparent structure. A fine network of vesse
 
 . Acute follicular conjunctivitis
 
-. Chronic follicular conjunctivitis
+. Chronic follicular conjunctivitis.
 
 - Papillae are seen as reddish raised areas with flat tops and velvety appearance. These represent areas of vascular and epithelial hyperplasia. Papillae are seen in the following conditions:
 
@@ -487,8 +491,6 @@ While examining the cornea, a note of following points should be made:
 
 i. Size. The anterior surface of normal cornea is elliptical with an average horizontal diameter of 11.7 mm and vertical diameter of 11 mm. Abnormalities of corneal size can be:
 
-Labels in a figure: .
-
 **Table 24.3: Differences between conjunctival and ciliary congestion**
 
 ![picture of TABLE 24.3](../../images/06-practical-ophthalmology/ch24_p502_table24-3.jpg)
@@ -527,37 +529,31 @@ Window reflex test. In this test, patient is asked to sit in front of the window
 
 iv. Sheen. Normal cornea is a bright shining structure. Sheen of corneal surface is lost in 'dry eye' conditions. A loss of the normal polish of the corneal surface causes loss in the
 
+A
+
 ![FIGURE 24.6](../../images/06-practical-ophthalmology/ch24_p503_fig24-6.jpg)
 
 **Fig. 24.6 Placido's disc**
 
 Labels in the figure: O.
 
-sharpness of the outline of the image of circles on Placido's disc test.
-
-v. Transparency of cornea is lost in corneal oedema, opacity, ulceration, dystrophies, degenerations, vascularization and due to deposits in the cornea.
-
-Examination for corneal ulcer. Once corneal ulcer is suspected, a thorough biomicroscopic examination before and after fluorescein staining should be performed to note the site, size, shape, depth, floor and edges of the corneal ulcer. Examination for corneal opacity is best done with the help of a slit-lamp. Note the number, site, size, shape, density (nebular, macular or leucomatous) and surface of the opacity.
-
-vi. Corneal vascularization. The cornea is an avascular structure but its vascularization may occur in many diseases. When vessels are present, an exact note of their position, whether superficial or deep and their distribution whether localised, general, or peripheral should be made.
-
 ![FIGURE 24.7](../../images/06-practical-ophthalmology/ch24_p503_fig24-7.jpg)
 
 **Fig. 24.7 Placido's disc reflex from: A, Normal cornea; B, From irregular corneal surface**
 
-Labels in the figure: B; A.
+Labels in the figure: B; sharpness of the outline of the image of circles on Placido's; disc test.; v. Transparency of cornea is lost in corneal oedema, opacity,; ulceration, dystrophies, degenerations, vascularization and; due to deposits in the cornea.; Examination for corneal ulcer. Once corneal ulcer is; suspected, a thorough biomicroscopic examination before; and after fluorescein staining should be performed to note the; site, size, shape, depth, floor and edges of the corneal ulcer.; Examination for corneal opacity is best done with the help of a; slit-lamp. Note the number, site, size, shape, density (nebular,; macular or leucomatous) and surface of the opacity.; vi. Corneal vascularization. The cornea is an avascular structure; but its vascularization may occur in many diseases. When; vessels are present, an exact note of their position, whether; superficial or deep and their distribution whether localised,; general, or peripheral should be made..
 
 [p. 504]
 
-of cornea are shown in Table 24.4.
+Differences between superficial and deep vascularization of cornea are shown in Table 24.4.
 
 vii. Corneal sensations. Cornea is a very sensitive structure, being richly supplied by the nerves. The sensitivity of cornea is diminished in many affections of the cornea, viz., herpetic keratitis, neuroparalytic keratitis, leprosy, diabetes mellitus, trigeminal block for postherpetic neuralgia and absolute glaucoma.
 
 Testing corneal sensations (students must learn this clinical "Skill Exercise"). Patient is asked to look ahead; the examiner touches the corneal surface with a fine twisted cotton wisp (which is brought from the side to avoid menace reflex) and observes the blinking response. Normally, there is a brisk reflex closure of lids. Always compare the effect with that on the opposite side. The exact qualitative measurement of corneal sensations is made with the help of an aesthesiometer.
 
-variations in physiological and environmental factors. Corneal sensitivity decreases steadily with age. In addition, the corneas of brown eyed individuals are generally less sensitive than those in blue eyed individuals.
+Alterations in corneal sensitivity occur normally with variations in physiological and environmental factors. Corneal sensitivity decreases steadily with age. In addition, the corneas of brown eyed individuals are generally less sensitive than those in blue eyed individuals.
 
-Important causes of reduced corneal sensitivity
+Important causes of reduced corneal sensitivity are:
 
 I. Congenital conditions and syndromes
 
@@ -578,6 +574,17 @@ II. Iatrogenic causes
 III. Acquired eye diseases and neuropathies
 
 - Infections. Herpes simplex keratitis (dendritic ulcer), Leprosy, Herpes zoster, syphilic (leutic neuropathy).
+
+**Table 24.4: Differences between superficial and deep corneal vascularization**
+
+![picture of TABLE 24.4](../../images/06-practical-ophthalmology/ch24_p504_table24-4.jpg)
+
+| Superficial corneal vascularization | Deep corneal vascularization |
+|---|---|
+| 1. Corneal vessels can be traced over the limbus into the conjunctiva | Corneal vessels abruptly end at the limbus |
+| 2. Vessels are bright red and well-defined | Vessels are ill-defined and cause only a diffuse reddish blush |
+| 3. Superficial vessels branch in an arborescent manner | Deep vessels run parallel to each other in a radial fashion |
+| 4. Superficial vessels raise the epithelium and make the corneal surface irregular | Deep vessels do not disturb the corneal surface |
 
 - Scleritis
 
@@ -617,34 +624,13 @@ Corneal decompensation occurs when more than 75% of adult age cells are lost (<5
 
 Alteration in cell morphology-variation in cell size, i.e. polymegathism and cell shape, i.e. pleomorphism (decrease in hexagonality by 70-80% are indices of endothelial stress and occur as compensatory mechanisms to decompensation. Biomicroscopic examination after staining of cornea with vital stains
 
-1. Fluorescein staining of cornea should be learnt as "Skill Exercise". It is carried out with a disposable autoclaved filter paper strip impregnated with the dye. The area denuded of epithelium due to abrasions or corneal ulcer when stained
-
-Labels in a figure: Differences between superficial and deep vascularization
-
-Labels in a figure: Alterations in corneal sensitivity occur normally with
-
-Labels in a figure: are:
-
-**Table 24.4: Differences between superficial and deep corneal vascularization**
-
-![picture of TABLE 24.4](../../images/06-practical-ophthalmology/ch24_p504_table24-4.jpg)
-
-| Superficial corneal vascularization | Deep corneal vascularization |
-|---|---|
-| 1. Corneal vessels can be traced over the limbus into the conjunctiva | Corneal vessels abruptly end at the limbus |
-| 2. Vessels are bright red and well-defined | Vessels are ill-defined and cause only a diffuse reddish blush |
-| 3. Superficial vessels branch in an arborescent manner | Deep vessels run parallel to each other in a radial fashion |
-| 4. Superficial vessels raise the epithelium and make the corneal surface irregular | Deep vessels do not disturb the corneal surface |
-
-[p. 505]
-
-i.
+1. Fluorescein staining of cornea should be learnt as "Skill Exercise". It is carried out with a disposable autoclaved filter paper strip impregnated with the dye. The area denuded of epithelium due to abrasions or corneal ulcer when stained [p. 505] i.
 
 ![FIGURE 24.8](../../images/06-practical-ophthalmology/ch24_p505_fig24-8.jpg)
 
 **Fig. 24.8 Corneal endothelium as seen with specular microscope: A, Normal; B, Decompensation.**
 
-Labels in the figure: B; anterior chamber; anterior chamber; Normal depth of; f; f; ..
+Labels in the figure: B.
 
 with fluorescein appear brilliant green. When examined using cobalt blue light, the stained area appears opaque green.
 
@@ -656,7 +642,7 @@ Documentation and drawing of corneal signs
 
 Usually, corneal pathologies are documented in a frontal and cross-sectional view (Fig. 24.9).
 
-of anterior segment:
+Following colour coding is used to document the findings of anterior segment:
 
 Black colour
 
@@ -682,13 +668,15 @@ Blue colour
 
 - Small circles for epithelial edema
 
-- Wavy lines to document folds in Descemet's membrane Corneal vascularization
+- Wavy lines to document folds in Descemet's membrane
 
 ![FIGURE 24.9](../../images/06-practical-ophthalmology/ch24_p505_fig24-9.jpg)
 
-**Fig. 24.9 Documentation and drawing of corneal signs: A. Frontal view; B, Cross-section.**
+**Fig. 24.9 Documentation and drawing of corneal signs:**
 
-Labels in the figure: Following colour coding is used to document the findings; Epithelial edema; Pigments-; Corneal scar; -Keratic precipitates; -Hemorrhage in hypopyon- B; A; synechiae; 0 = no aqueous flare.; +1 = faint, i.e. just detectable.; +2 moderate flare with clear iris and lens details.; +3 = marked flare (iris and lens details hazy).; +4 = intense flare (Fibrin or plastic aqueous)..
+Labels in the figure: Corneal; vascularization; Epithelial edema; Pigments-; Corneal scar; -Keratic precipitates; -Hemorrhage in hypopyon- B; A.
+
+A. Frontal view; B, Cross-section.
 
 Brown colour
 
@@ -696,9 +684,7 @@ Brown colour
 
 - Pupil and iris
 
-Red colour
-
-Blood vessels
+Red colour Blood vessels
 
 - Rose Bengal staining
 
@@ -708,13 +694,13 @@ Blood vessels
 
 It is best done with the help of a slit-lamp.
 
-Depth o is about 2.5 mm in the centre (slightly shallow in childhood and in old age). On slit-lamp biomicroscopy, an estimate of depth is made from the position of iris. Anterior chamber may be normal, shallow, deep or irregular in depth.
+anterior chamber anterior chamber Normal depth of Depth o f f.
+
+is about 2.5 mm in the centre (slightly shallow in childhood and in old age). On slit-lamp biomicroscopy, an estimate of depth is made from the position of iris. Anterior chamber may be normal, shallow, deep or irregular in depth.
 
 Causes of shallow anterior chamber
 
-- Primary narrow angle glaucoma
-
-Hypermetropia
+- Primary narrow angle glaucoma Hypermetropia
 
 - Postoperative shallow anterior chamber (after intraocular surgery due to wound leak or ciliochoroidal detachment)
 
@@ -748,13 +734,23 @@ Causes of irregular anterior chamber
 
 - Adherent leucoma
 
-Iris bombe formation due to annular
+Iris bombe formation due to annular synechiae
 
 - Tilting of lens in subluxation.
 
 - Iris cyst.
 
 ii. Contents of anterior chamber: Anterior chamber contains transparent watery fluid-the aqueous humour. Any of the following abnormal contents may be detected on examination: Aqueous flare in anterior chamber occurs due to collection of inflammatory cells and protein particles in patients with iridocyclitis. Aqueous flare is demonstrated in fine beam of slit-lamp light as fine moving (Brownian movements) suspended particles. It is based on the Tyndall phenomenon. The flare is graded from 0 to +4 grade as per SUN working group grading scheme:
+
+0 = no aqueous flare.
+
++1 = faint, i.e. just detectable.
+
++2 moderate flare with clear iris and lens details.
+
++3 = marked flare (iris and lens details hazy).
+
++4 = intense flare (Fibrin or plastic aqueous).
 
 Hypopyon, i.e. Pus in the anterior chamber may be seen in cases of infectious corneal ulcer, iridocyclitis, toxic anterior segment syndrome (TASS), endophthalmitis and panophthalmitis.
 
@@ -794,6 +790,8 @@ iii. Persistent pupillary membrane (PPM) is seen sometimes as abnormal congenita
 
 iv. Synechiae, i.e. adhesions of iris to other intraocular structures may be seen. Synechiae may be anterior (in adherent leucoma) or posterior (in iridocyclitis). Posterior synechiae may be total, annular (ring), or segmental.
 
+observed when
+
 v. Iridodonesis (tremulousness of the iris). It is its posterior support is lost as in aphakia and subluxation of lens.
 
 vi. Nodules on the iris surface. These are observed in granulomatous uveitis (Koeppe's and Busacca's nodules), melanoma, tuberculoma and gumma of the iris.
@@ -825,6 +823,8 @@ Causes of miosis
 - Iridocyclitis (narrow, irregular, nonreacting pupil).
 
 Horner's syndrome.
+
+).
 
 - Senile rigid miotic pupil.
 
@@ -858,61 +858,103 @@ Evaluation of anisocoria.
 
 - Anisocoria greater in dim illumination is suggestive of sympathetic palsy (i.e. Horner's syndrome) and the smaller pupil is normal. Physiological anisocoria also sometimes behaves in this manner.
 
-Labels in a figure: observed when
-
-Labels in a figure: ).
-
 [p. 507]
 
-2. Pupillary light reflex should be tested after noting the pupil size.
+and a narrow beam of light is shown to other pupil and its
 
-- Poor light reaction indicates defect in parasympathetic system (3rd nerve palsy, tonic pupil, anticholinergic drugs).
+2. Pupillary light reflex should be tested after noting the pupil response is noted. The procedure is repeated for the second size.
 
-- Normal light reaction (constriction) followed by dilation lag indicates Horner's syndrome (in physiological anisocoria there is no dilation lag).
+eye. A normal pupil reacts briskly and its constriction to light
 
-3. Pharmacological tests are conducted after noting the pupillary light reaction.
+- Poor light reaction indicates defect in parasympathetic is well maintained.
 
-Pharmacological tests for suspected parasympathetic palsy.
+system (3rd nerve palsy, tonic pupil, anticholinergic drugs).
 
-Pilocarpine test is used to determine if a dilated pupil is due to 3rd nerve palsy, pharmacological mydriasis, or tonic pupil.
+- Consensual light reflex. To determine consensual reaction to
 
-- Pupil constricts to low concentration of pilocarpine
+- Normal light reaction (constriction) followed by dilation lag light, patient is seated in a dimly lit room and the two eyes are indicates Horner's syndrome (in physiological anisocoria there is no dilation lag).
+
+separated from each other by an opaque curtain kept at the
+
+3. Pharmacological tests are conducted after noting the level of nose (either hand of examiner or a piece of cardboard). pupillary light reaction.
+
+Then one eye is exposed to a beam of light and pupillary response is observed in the other eye. The same procedure is Pharmacological tests for suspected parasympathetic palsy.
+
+repeated for the second eye. Normally, the contralateral pupil Pilocarpine test is used to determine if a dilated pupil is due should also constrict when light is thrown on to one pupil. to 3rd nerve palsy, pharmacological mydriasis, or tonic pupil.
+
+- Swinging flash light test. It is performed when relative afferent - Pupil constricts to low concentration of pilocarpine (0.125%): Adie's tonic pupil.
+
+pathway defect is suspected in one eye (unilateral optic Pupil constricts to usual concentration of pilocarpine (1 to nerve lesion with good vision). To perform this test, a bright 2%): 3rd nerve palsy.
+
+flash light is shone on to one pupil and constriction is noted. Pupil does not constrict with pilocarpine: Mydriasis due to Then the flash light is quickly moved to the contralateral parasympathetic drugs. Other conditions where dilated pupil and response is noted. This swinging to-and-fro of pupil does not constrict with pilocarpine are traumatic flash light is repeated several times while observing the mydriasis and fixed pupil in irits.
+
+pupillary response. Normally, both pupils constrict equally
 
 - Pharmacological tests for suspected sympathetic palsy include:
 
-- Cocaine test (2-4%). Small pupil fails to dilate in Horner's
+and the pupil to which light is transferred remains tightly - Cocaine test (2-4%). Small pupil fails to dilate in Horner's constricted. In the presence of relative afferent pathway syndrome.
 
-- Hydroxyamphetamine test (1%). Small pupil dilates in
+defect in one eye, the affected pupil will dilate when the flash - Hydroxyamphetamine test (1%). Small pupil dilates in light is moved from the normal eye to the abnormal eye. central and pre-ganglionic and does not dilate in post- This response is called 'Marcus Gunn pupil' or a relative ganglionic Horner's syndrome.
+
+afferent pupillary defect (RAPD). It is the earliest indication
 
 iv. Shape. Normal pupil is circular in shape.
 
-Irregular narrow, pupil is seen in iridocyclitis.
+of optic nerve disease even in the presence of normal visual Irregular narrow, pupil is seen in iridocyclitis.
 
-- Festooned pupil is the name given to irregular pupil obtained after patchy dilatation (effect of mydriatics in the presence of segmental posterior synechiae).
+acuity.
+
+- Festooned pupil is the name given to irregular pupil obtained
+
+- Near reflex. In it, pupil constricts while looking at a near after patchy dilatation (effect of mydriatics in the presence object. This reflex is largely determined by the reaction to of segmental posterior synechiae).
+
+convergence but accommodation also plays a part.
 
 - Vertically oval pupil (pear-shaped pupil or updrawn pupil)
 
 may occur postoperatively due to incarceration of iris or
 
-To determine the near reflex, patient is asked to focus on a vitreous in the wound at 12 O'clock position.
+To determine the near reflex, patient is asked to focus on a far object and then instructed suddenly to focus at an object vitreous in the wound at 12 O'clock position.
 
-v. Colour. Of course, pupil is a hole in the iris, but the pupillary area does exhibit colour depending upon the condition of the structures located behind it. Pupil looks:
+(pencil or tip of index finger) held about 15 cm from patient's
+
+v. Colour. Of course, pupil is a hole in the iris, but the pupillary eye. While the patient's eye converges and focuses the near area does exhibit colour depending upon the condition of the object, observe the constriction of pupil.
+
+structures located behind it. Pupil looks:
+
+Abnormal pupillary reactions include:
 
 - Greyish black normally,
 
 - Jet black in aphakia;
 
+cataract;
+
 - Greyish white in immature senile cortical
+
+- Amaurotic pupil
+
+- Efferent pathway defect
+
+- Wernicke's hemianopic pupil
 
 - Pearly white in mature cortical cataract;
 
 - Milky white in hypermature cataract;
 
+- Marcus Gunn pupil
+
+- Argyll Robertson pupil
+
 - Brown in cataracta brunescens, and
 
 - Brownish black in cataracta nigra.
 
-Leucocoria (white reflex in pupil) in children is seen in congenital cataract, retinoblastoma, retrolental fibroplasia
+Leucocoria (white reflex in pupil) in children is seen in
+
+- The tonic pupil
+
+13. Examination of the lens Athorough examination of the lens can be accomplished with congenital cataract, retinoblastoma, retrolental fibroplasia
 
 (retinopathy of prematurity), persistent primary hyperplastic vitreous and toxocara endophthalmitis. The yellowish white, semidilated, non-reacting pupil seen in retinoblastoma and pseudogliomas is also called as amaurotic cat's eye reflex.
 
@@ -922,141 +964,11 @@ Leucocoria (white reflex in pupil) in children is seen in congenital cataract, r
 
 vi. Pupillary reflexes. Examination of pupillary reflexes should be mastered as "Skill Exercise". Elicit following reflexes:
 
-- Direct light reflex. To elicit this reflex the patient is seated in a dimly lit room. With the help of a palm one eye is closed
+- Direct light reflex. To elicit this reflex the patient is seated in a dimly lit room. With the help of a palm one eye is closed the help of oblique illumination, slit-lamp biomicroscopy and distant direct ophthalmoscopy with fully-dilated pupils. Following points should be noted:
 
-Labels in a figure: and a narrow beam of light is shown to other pupil and its
+i. Position. A normal lens is positioned in the patellar fossa (space between the vitreous and back of iris) by the zonules. Abnormalities of position may be:
 
-Labels in a figure: response is noted. The procedure is repeated for the second
-
-Labels in a figure: eye. A normal pupil reacts briskly and its constriction to light
-
-Labels in a figure: is well maintained.
-
-Labels in a figure: ■Consensual light reflex. To determine consensual reaction to
-
-Labels in a figure: light, patient is seated in a dimly lit room and the two eyes are
-
-Labels in a figure: separated from each other by an opaque curtain kept at the
-
-Labels in a figure: level of nose (either hand of examiner or a piece of cardboard).
-
-Labels in a figure: Then one eye is exposed to a beam of light and pupillary
-
-Labels in a figure: response is observed in the other eye. The same procedure is
-
-Labels in a figure: repeated for the second eye. Normally, the contralateral pupil
-
-Labels in a figure: should also constrict when light is thrown on to one pupil.
-
-Labels in a figure: ■Swinging flash light test. It is performed when relative afferent
-
-Labels in a figure: (0.125%): Adie's tonic pupil.
-
-Labels in a figure: pathway defect is suspected in one eye (unilateral optic
-
-Labels in a figure: Pupil constricts to usual concentration of pilocarpine (1 to
-
-Labels in a figure: nerve lesion with good vision). To perform this test, a bright
-
-Labels in a figure: 2%): 3rd nerve palsy.
-
-Labels in a figure: flash light is shone on to one pupil and constriction is noted.
-
-Labels in a figure: Pupil does not constrict with pilocarpine: Mydriasis due to
-
-Labels in a figure: Then the flash light is quickly moved to the contralateral
-
-Labels in a figure: parasympathetic drugs. Other conditions where dilated
-
-Labels in a figure: pupil and response is noted. This swinging to-and-fro of
-
-Labels in a figure: pupil does not constrict with pilocarpine are traumatic
-
-Labels in a figure: flash light is repeated several times while observing the
-
-Labels in a figure: mydriasis and fixed pupil in irits.
-
-Labels in a figure: pupillary response. Normally, both pupils constrict equally
-
-Labels in a figure: and the pupil to which light is transferred remains tightly
-
-Labels in a figure: constricted. In the presence of relative afferent pathway
-
-Labels in a figure: syndrome.
-
-Labels in a figure: defect in one eye, the affected pupil will dilate when the flash
-
-Labels in a figure: light is moved from the normal eye to the abnormal eye.
-
-Labels in a figure: central and pre-ganglionic and does not dilate in post-
-
-Labels in a figure: This response is called 'Marcus Gunn pupil' or a relative
-
-Labels in a figure: ganglionic Horner's syndrome.
-
-Labels in a figure: afferent pupillary defect (RAPD). It is the earliest indication
-
-Labels in a figure: of optic nerve disease even in the presence of normal visual
-
-Labels in a figure: acuity.
-
-Labels in a figure: ■Near reflex. In it, pupil constricts while looking at a near
-
-Labels in a figure: object. This reflex is largely determined by the reaction to
-
-Labels in a figure: convergence but accommodation also plays a part.
-
-Labels in a figure: far object and then instructed suddenly to focus at an object
-
-Labels in a figure: (pencil or tip of index finger) held about 15 cm from patient's
-
-Labels in a figure: eye. While the patient's eye converges and focuses the near
-
-Labels in a figure: object, observe the constriction of pupil.
-
-Labels in a figure: Abnormal pupillary reactions include:
-
-Labels in a figure: cataract;
-
-Labels in a figure: • Amaurotic pupil
-
-Labels in a figure: • Efferent pathway defect
-
-Labels in a figure: •Wernicke's hemianopic pupil
-
-Labels in a figure: • Marcus Gunn pupil
-
-Labels in a figure: ⚫Argyll Robertson pupil
-
-Labels in a figure: ⚫ The tonic pupil
-
-Labels in a figure: 13. Examination of the lens
-
-Labels in a figure: Athorough examination of the lens can be accomplished with
-
-Labels in a figure: the help of oblique illumination, slit-lamp biomicroscopy
-
-Labels in a figure: and distant direct ophthalmoscopy with fully-dilated pupils.
-
-Labels in a figure: Following points should be noted:
-
-Labels in a figure: i. Position. A normal lens is positioned in the patellar fossa
-
-Labels in a figure: (space between the vitreous and back of iris) by the zonules.
-
-Labels in a figure: Abnormalities of position may be:
-
-Labels in a figure: Dislocation of lens, i.e. lens is not present in its normal position
-
-Labels in a figure: (i.e. patellar fossa) and all its supporting zonules are broken.
-
-Labels in a figure: In anterior dislocation the intact lens (clear or cataractous) is
-
-Labels in a figure: present in the anterior chamber. While in posterior dislocation
-
-Labels in a figure: the lens is present in vitreous cavity where it might be floating
-
-Labels in a figure: (lensa nutans) or fixed to the retina (lensa fixata).
+Dislocation of lens, i.e. lens is not present in its normal position (i.e. patellar fossa) and all its supporting zonules are broken. In anterior dislocation the intact lens (clear or cataractous) is present in the anterior chamber. While in posterior dislocation the lens is present in vitreous cavity where it might be floating (lensa nutans) or fixed to the retina (lensa fixata).
 
 [p. 508]
 
@@ -1080,11 +992,13 @@ Abnormalities of the lens shape include:
 
 iii. Colour. On focal illumination the normal lens in young age appears almost clear or gives a faint blue hue.
 
-- In old age even the clear lens gives greyish white, hue due to marked scattering of light as a result of increased refractive index of the lens with advancing age. It is usually mistaken for cataract.
+- In old age even the clear lens gives greyish white, hue due to marked scattering of light as a result of increased refractive index of the lens with advancing age. It is usually mistaken
 
 ![FIGURE 24.10](../../images/06-practical-ophthalmology/ch24_p508_fig24-10.jpg)
 
 **Fig. 24.10 Optical section of the cornea and adult lens as seen on slit-lamp examination**
+
+Labels in the figure: for cataract..
 
 - In cortical cataract lens may be greyish white, pearly white or milky white in colour in immature, mature and hypermature cataracts, respectively.
 
@@ -1146,7 +1060,9 @@ Causes of opacities in media are: corneal opacity, lenticular opacity, vitreous 
 
 2. Optic disc
 
-- Size (diameter) of the optic disc is 1.5 mm which looks
+- Size (diameter) of the optic disc is 1.5 mm which looks myopes.
+
+roughly 15 times magnified during direct ophthalmoscopy. Disc is slightly smaller in hypermetropes and larger in
 
 - Shape of the normal disc is circular. In very high astigmatism, disc looks oblong.
 
@@ -1158,15 +1074,13 @@ Colour. Normal disc is pinkish with central pallor area. (i) Hyperaemia of disc 
 
 **Fig. 24.12 Technique of digital tonometry using fingers**
 
-Labels in the figure: myopes.; roughly 15 times magnified during direct ophthalmoscopy.; Disc is slightly smaller in hypermetropes and larger in; be physiological or glaucomatous. (ii) Cup becomes full in; papilloedema and papillitis.; open angle glaucoma, normal tension glaucoma and; papilloedema.; retinopathy, CRVO and sickle-cell retinopathy.; versus small blood vessels on the disc. Normal ratio is 4:16.; This ratio is decreased in patients with optic atrophy and; interested in papilloedema..
+feels the fluctuation produced by indentation of globe by be physiological or glaucomatous. (ii) Cup becomes full in papilloedema and papillitis.
 
-feels the fluctuation produced by indentation of globe by
-
-- Splinter haemorrhages on the disc may be seen in primary the other finger (Fig. 24.12). It is a subjective method and needs experience. When IOP is raised, fluctuation produced is feeble or absent and the eyeball feels firm to hard. When
+- Splinter haemorrhages on the disc may be seen in primary the other finger (Fig. 24.12). It is a subjective method and needs experience. When IOP is raised, fluctuation produced is feeble or absent and the eyeball feels firm to hard. When open angle glaucoma, normal tension glaucoma and papilloedema.
 
 - Neovascularization of the disc may occur in diabetic IOP is very low eye feels soft like a partially filled water bag.
 
-The exact measurement of IOP is done by an instrument
+The exact measurement of IOP is done by an instrument retinopathy, CRVO and sickle-cell retinopathy.
 
 Opticociliary shunt is a sign of orbital meningioma.
 
@@ -1178,7 +1092,7 @@ called tonometer. Indentation (Schiotz tonometer) and
 
 - Normal IOP range is 10-21 mm of Hg with an average tension of 16 ± 5.0 mm of Hg.
 
-Hypotony is labelled when IOP is less than 10 mm Hg. Causes
+Hypotony is labelled when IOP is less than 10 mm Hg. Causes versus small blood vessels on the disc. Normal ratio is 4:16. This ratio is decreased in patients with optic atrophy and interested in papilloedema.
 
 3. Macula. The macula is situated at the posterior pole with of hypotony include ruptured globe, phthisis bulbi, retinal/ its centre (foveola) being about 2 disc diameters lateral to choroidal detachment, iridocyclitis, ocular ischaemia, temporal margin of disc. Normal macula is slightly darker [p. 510] than the surrounding retina. Its centre imparts a bright reflex (foveal reflex). Following abnormalities may be seen on the macula:
 
@@ -1240,7 +1154,7 @@ Tumours of fundus include retinoblastoma, astrocytoma and melanomas.
 
 - Proliferative retinopathy is seen as disorganized mass of fibrovascular tissue in patients with proliferative diabetic retinopathy, sickle cell retinopathy, following trauma, in Eales' disease and retinopathy of prematurity.
 
-- Retinal detachment: Retina looks grey, raised and folded. Documentation and drawing
+- Retinal detachment: Retina looks grey, raised and folded. Documentation and drawing of retinal signs
 
 Documentation and drawing of retinal signs is done on Amsler Dubois fundus drawing chart, as shown in Figure 24.13.
 
@@ -1260,6 +1174,16 @@ Common types of field defects and their causes are mentioned below:
 
 Homonymous hemianopia: Lesion of the optic tract, lateral geniculate body, optic radiations in temporal, parietal or occipital lobe lesions of the brain such as stroke, tumours, aneurysm and trauma.
 
-Labels in a figure: of retinal signs
-
 [p. 511]
+
+![FIGURE 24.13](../../images/06-practical-ophthalmology/ch24_p511_fig24-13.jpg)
+
+**Fig. 24.13 Documentation and drawing of retinal signs on Amsler-Dubois fundus drawing chart.**
+
+Labels in the figure: Ciliary process region; Peas flana; Ora serata; Peripheral retinan; Equator; 00; 90; 00; XX; xx; XXXXXXX; X; XXXXX; Modified Amsler-Dubois fundus drawing chart; Attached retina • Hole; OD Born/Backle; Detached retina; HST T Retied Operculated hole; Latice stork; flap; HST Pigments; Latice; HST E flap Paving stone; Thinned out retina; Paving stone Prertinal membrane/; ERM (green); Store Fack; Circumferential; XXXX; Raised NVE; WWOP; fold; XXXXX Di use fold Retinoschisis; Flat NVG; Star fold; Sheathing; .... Occluded vein; XXXX PVR with; displacement Chocalal foud; ....Occluded arteries; VH; Subretinal band.
+
+Bitemporal hemianopia: Lesions involving optic chiasma, such as pituitary adenoma, meningioma, craniopharyngioma and glioma.
+
+- Binasal field defects: Tumours or aneurysm compressing both optic nerves, or chiasma, chiasmatic arachnoiditis, bilateral occipital disease, bitemporal retinal disease (e.g. retinitis pigmentosa) and glaucoma.
+
+Arcuate scotoma: Glaucoma, optic disc drusen, high myopia, ischaemic optic neuropathy and optic neuritis.

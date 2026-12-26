@@ -16,7 +16,7 @@ Major global initiatives taken for prevention of blindness are:
 
 Universal Eye Health: Global Action Plan
 
-- Global Eye Health: Vision Beyond 2020
+- Global Eye Health: Vision Beyond 2020.
 
 ## WHO: PREVENTION OF BLINDNESS PROGRAMME
 
@@ -36,10 +36,6 @@ Control strategies suggested by WHO, include:
 
 'Vision 2020: The Right to Sight, was a global initiative launched by WHO in Geneva on February 18, 1999 in a broad coalition with a 'Task Force of International Non- Governmental Organisations (NGOs)' to combat the gigantic problem of blindness in the world.
 
-Labels in a figure: ,
-
-Labels in a figure: .
-
 [p. 485]
 
 Partners of Vision 2020: Right to Sight
@@ -50,11 +46,19 @@ II. Task Force of International NGOs, which has following
 
 ## VISION FOR THE FUTURE
 
+Vision for the future (VFTF): International Ophthalmology Strategic Plan to Preserve and Restore Vision, launched in members:
+
+February 2001, was another global initiative (in addition to
+
 - International Agency for Prevention of Blindness (IAPB)
+
+Vision 2020) for prevention of blindness.18
 
 - Christopher Blindness Mission (CBM)
 
-- Helen Keller International
+Implementation of this programme was done by International
+
+- Helen Keller International Council of Ophthalmology (ICO).
 
 - Orbis International
 
@@ -78,13 +82,21 @@ Objective of this global initiative was to eliminate avoidable blindness by the 
 
 Vision 2020 was implemented through four phases of five year plans, the first one started in 2000, second in 2005, third in 2010, and fourth in 2015. This initiative culminated in 2020.
 
-particularly by encouraging national ophthalmologic societies to support the initiative and become involved.
+Top priorities for action of this programme were:
 
-effective organizations.
+- Enhancement of ophthalmology residency training around the world, particularly through definition of principles, guidelines and curricula.
+
+Development of model guidelines and recommendations for ophthalmic clinical care in critical disease areas.
+
+- Dissemination of sample curricula for training of medical students and allied health personnel.
+
+- Advocacy and support for 'Vision 2020: Right to Sight, particularly by encouraging national ophthalmologic societies to support the initiative and become involved.
+
+- Helping national ophthalmologic societies develop more effective organizations.
 
 ## GLOBAL EYE HEALTH: VISION BEYOND 2020
 
-Strategic Approaches: Global Perspective, Strategic approaches of Vision 2020: Right to Sight (Global perspective) were:
+The year 2020 marks the culmination of the global initiative Vision 2020: Right to Sight to eliminate avoidable blindness,. Strategic Approaches: Global Perspective, Strategic approaches of Vision 2020: Right to Sight (Global perspective) were:
 
 - Disease prevention and control,
 
@@ -96,9 +108,11 @@ Strategic Approaches: Global Perspective, Strategic approaches of Vision 2020: R
 
 Mobilization of resources.
 
-Disease prevention and control
+Disease prevention and control,
 
 Globally, WHO identified major blinding eye conditions for immediate attention to achieve the goals of Vision 2020 which were:
+
+,
 
 - Cataract,
 
@@ -124,103 +138,25 @@ Monitoring of progress. To monitor progress a small number of key indicators wer
 
 - Numbers of ophthalmologists, optometrists and allied ophthalmic personnel, and
 
-- Cataract surgical rate (CSR) and cataract surgical coverage
+- Cataract surgical rate (CSR) and cataract surgical coverage (CSC).
 
-(CSC).
+This initiative provided the framework for national programmes to address the eye health care over the last 20 years. In 2019, WHO published the World report on vision,² which was endorsed by the 73rd World Health Assembly in 2020. Looking beyond 2020, the emphasis is on approach to enable delivery of eye health services within the framework of universal health coverage.
 
-to provide recommendations on feasible global targets for the implementation of the recommendations of the world report on vision countries to assess the provision of eye care services.
+The key proposal of the WHO World report on vision is to make integrated people-centred eye care (IPEC) the care model of choice and to ensure its widespread implementation. It is expected that by such efforts it will be possible to reduce the burden of eye conditions and vision impairment and achieve the Sustainable Development Goals (SDGs), particularly SDG target 3.8 on universal health coverage.
+
+Some of WHO's key areas of work and activities in the prevention of blindness, Vision Beyond 2020 include:
+
+- Working with member states and other partners in the field to provide recommendations on feasible global targets for 2030 on integrated people-centred eye care;
+
+- Observing and promoting World Sight Day as an annual advocacy event;
+
+- The ongoing development of technical tools to support the implementation of the recommendations of the world report on vision
+
+- The development and implementation tools to support countries to assess the provision of eye care services.
 
 ## VISION FOR EVERYONE: A UNITED NATIONS RESOLUTION
 
-Labels in a figure: Vision for the future (VFTF): International Ophthalmology
-
-Labels in a figure: Strategic Plan to Preserve and Restore Vision, launched in
-
-Labels in a figure: members:
-
-Labels in a figure: February 2001, was another global initiative (in addition to
-
-Labels in a figure: Vision 2020) for prevention of blindness.18
-
-Labels in a figure: Implementation of this programme was done by International
-
-Labels in a figure: Council of Ophthalmology (ICO).
-
-Labels in a figure: Top priorities for action of this programme were:
-
-Labels in a figure: • Enhancement of ophthalmology residency training around
-
-Labels in a figure: the world, particularly through definition of principles,
-
-Labels in a figure: guidelines and curricula.
-
-Labels in a figure: Development of model guidelines and recommendations for
-
-Labels in a figure: ophthalmic clinical care in critical disease areas.
-
-Labels in a figure: • Dissemination of sample curricula for training of medical
-
-Labels in a figure: students and allied health personnel.
-
-Labels in a figure: •Advocacy and support for 'Vision 2020: Right to Sight,
-
-Labels in a figure: • Helping national ophthalmologic societies develop more
-
-Labels in a figure: The year 2020 marks the culmination of the global initiative
-
-Labels in a figure: Vision 2020: Right to Sight to eliminate avoidable blindness,.
-
-Labels in a figure: ,
-
-Labels in a figure: ,
-
-Labels in a figure: This initiative provided the framework for national
-
-Labels in a figure: programmes to address the eye health care over the last 20
-
-Labels in a figure: years. In 2019, WHO published the World report on vision,²
-
-Labels in a figure: which was endorsed by the 73rd World Health Assembly in
-
-Labels in a figure: 2020. Looking beyond 2020, the emphasis is on approach to
-
-Labels in a figure: enable delivery of eye health services within the framework
-
-Labels in a figure: of universal health coverage.
-
-Labels in a figure: The key proposal of the WHO World report on vision is to make
-
-Labels in a figure: integrated people-centred eye care (IPEC) the care model
-
-Labels in a figure: of choice and to ensure its widespread implementation. It is
-
-Labels in a figure: expected that by such efforts it will be possible to reduce the
-
-Labels in a figure: burden of eye conditions and vision impairment and achieve
-
-Labels in a figure: the Sustainable Development Goals (SDGs), particularly
-
-Labels in a figure: SDG target 3.8 on universal health coverage.
-
-Labels in a figure: Some of WHO's key areas of work and activities in the prevention
-
-Labels in a figure: of blindness, Vision Beyond 2020 include:
-
-Labels in a figure: • Working with member states and other partners in the field
-
-Labels in a figure: 2030 on integrated people-centred eye care;
-
-Labels in a figure: •Observing and promoting World Sight Day as an annual
-
-Labels in a figure: advocacy event;
-
-Labels in a figure: •The ongoing development of technical tools to support
-
-Labels in a figure: •The development and implementation tools to support
-
-Labels in a figure: 'Vision for Everyone, is a new first-ever resolution on vision
-
-Labels in a figure: adopted by the United Nations (UN) General Assembly on July
+'Vision for Everyone, is a new first-ever resolution on vision adopted by the United Nations (UN) General Assembly on July
 
 [p. 486]
 
@@ -269,6 +205,8 @@ The approach to achieving the goals of 2030 in Sight centres around these three 
 - Unlocking political will and financing.
 
 - Setting new targets and holding government to account for reaching them.
+
+.
 
 - Targeting employers.
 
@@ -326,23 +264,23 @@ The approach to achieving the goals of 2030 in Sight centres around these three 
 
 15. Vision 2020: The Right to Sight India, Strategic Plan April 2021 to March 2026, Board of Management, Vision 2020 India, 1st July 2021.
 
-Labels in a figure: .
-
 [p. 487]
 
 16. Strategic plan for Vision 2020: The Right to Sight WHO Report.
 
 SEA-Ophthal. 2000;177.
 
-17. WHO (2013), Universal Eye Health: A Global Action Plan
+17. WHO (2013), Universal Eye Health: A Global Action Plan 2014-2019 (Resolution WHA 66.4).
 
-2014-2019 (Resolution WHA 66.4).
+Review Questions
 
 Short Answer Questions
 
 1. Describe briefly about causes of avoidable blindness in India..
 
-plan to Preserve and Restore Vision; 2001.
+18. Vision for the Future, International ophthalmology strategic plan to Preserve and Restore Vision; 2001.
+
+19. United Nations targets vision for everyone: https:www.healio.
 
 com720210723
 
@@ -355,9 +293,3 @@ com720210723
 5. Briefly describe role of eye camps in prevention of blindness.
 
 6. Briefly describe eye donation and eye banking in India.
-
-Labels in a figure: Review Questions
-
-Labels in a figure: 18. Vision for the Future, International ophthalmology strategic
-
-Labels in a figure: 19. United Nations targets vision for everyone: https:www.healio.

@@ -10,6 +10,8 @@ The procedure of determining and correcting refractive errors is termed as clini
 
 ## OBJECTIVE REFRACTION
 
+include:
+
 The objective methods of refraction
 
 - Retinoscopy,
@@ -42,19 +44,19 @@ Prerequisites for retinoscopy
 
 a. Mirror retinoscopes are cheap and the most commonly employed. A source of light is required when using mirror retinoscope, which is kept above and behind the head of the patient. A mirror retinoscope may consist of a single plane mirror (Fig. 26.10A) or a combination of plane and concave mirrors (Priestley-Smith mirror-Fig. 26.10B).
 
-b. Self-illuminated retinoscopes are costly but handy. Two types of self-illuminated retinoscopes available are: a spot retinoscope and a streak retinoscope (Fig. 26.11). The streak retinoscope is more popular. In it the usual circular beam of light is modified to produce a linear streak of light by using a planocylindrical retinoscopy mirror. The streak retinoscopy is more sensitive than spot retinoscopy in detecting astigmatism.
+b. Self-illuminated retinoscopes are costly but handy. Two
 
 ![FIGURE 26.8](../../images/06-practical-ophthalmology/ch26_p577_fig26-8.jpg)
 
 **Fig. 26.8 Trial frame**
 
-Labels in the figure: 070 80 90 100 110 1.
+Labels in the figure: types of self-illuminated retinoscopes available are: a spot; retinoscope and a streak retinoscope (Fig. 26.11). The; streak retinoscope is more popular. In it the usual circular; beam of light is modified to produce a linear streak of light; by using a planocylindrical retinoscopy mirror. The streak; retinoscopy is more sensitive than spot retinoscopy in; detecting astigmatism.; 070 80 90 100 110 1.
 
 ![FIGURE 26.9](../../images/06-practical-ophthalmology/ch26_p577_fig26-9.jpg)
 
 **Fig. 26.9 Snellen's vision box**
 
-Labels in the figure: include:; A; a; 0 OX; HVT; mon; XAU; VOTH; TMUAX; зя.
+Labels in the figure: A; a; 0 OX; HVT; mon; XAU; VOTH; TMUAX; зя.
 
 [p. 578]
 
@@ -132,17 +134,9 @@ Depending upon the movement of the red reflex (Fig. 26.13) when a plane mirror r
 
 ![FIGURE 26.14](../../images/06-practical-ophthalmology/ch26_p579_fig26-14.jpg)
 
-**Fig. 26.14. Neutralization When the red reflex moves with or against the movement of**
+**Fig. 26.14. Neutralization When the red reflex moves with or against the movement of retinoscope we do not exactly know the amount of refractive error. However, when the red glow in the pupil does not move then we know for certain that patient has myopia of 1D. Therefore, to estimate the degree of refractive error, the movement of red reflex is neutralized by addition of increasingly convex (+) spherical lenses (when the red reflex was moving with the movement of plane mirror) or concave (-) spherical lenses (when the red reflex was moving against the movement of plane mirror). When a simple spherical error alone is present, the movements of red reflex will be neutralized in both vertical as well as the horizontal meridia. i. In the presence of an astigmatic refractive error, one meridian is neutralized by adding appropriate cylindrical lens with its axis at right angle to the meridian to be neutralized. ii. It is important to note that sometimes, especially, when pupil is dilated, two light reflexes-one central and other**
 
 Labels in the figure: Above assertions can be easily remembered from the.
-
-retinoscope we do not exactly know the amount of refractive error. However, when the red glow in the pupil does not move then we know for certain that patient has myopia of 1D. Therefore, to estimate the degree of refractive error, the movement of red reflex is neutralized by addition of increasingly convex (+) spherical lenses (when the red reflex was moving with the movement of plane mirror) or concave (-) spherical lenses (when the red reflex was moving against the movement of plane mirror).
-
-When a simple spherical error alone is present, the movements of red reflex will be neutralized in both vertical as well as the horizontal meridia.
-
-i. In the presence of an astigmatic refractive error, one meridian is neutralized by adding appropriate cylindrical lens with its axis at right angle to the meridian to be neutralized.
-
-ii. It is important to note that sometimes, especially, when pupil is dilated, two light reflexes-one central and other
 
 ![FIGURE 26.13](../../images/06-practical-ophthalmology/ch26_p579_fig26-13.jpg)
 
@@ -152,13 +146,11 @@ Labels in the figure: 000; B; A.
 
 [p. 580]
 
-0
-
 ![FIGURE 26.14](../../images/06-practical-ophthalmology/ch26_p580_fig26-14.jpg)
 
 **Fig. 26.14 Diagrammatic depiction of the relation of movement of pupillary red reflex with the error of refraction**
 
-Labels in the figure: No cycloplegic used; Distance 1 m; Mirror Plane; Movement of retinoscope's light; Movement of pupillary red reflex Opposite; Retinoscopy; Lens to neutralize; -2 -1; Refractive error; -3 -2; Same; 0 +1 +2 +3 +4; -1 0 +1 +2 +3; ind; It is customary to do retinoscopy both vertically and; n; dis; n; res; the; au; Ph; Ph; dis; Ph; S; વે.
+Labels in the figure: No cycloplegic used; Distance 1 m; Mirror Plane; Movement of retinoscope's light; Movement of pupillary red reflex Opposite; 0; Retinoscopy; Lens to neutralize; -2 -1; Refractive error; -3 -2; Same; 0 +1 +2 +3 +4; -1 0 +1 +2 +3.
 
 peripheral-may be seen. Under such circumstances one should neutralize the central glow because the central parts of cornea and lens are more important in forming the image on the retina.
 
@@ -188,22 +180,50 @@ Static retinoscopy refers to the procedure performed without active use of accom
 
 Fig. However, usefulness of performing dynamic retinoscopy has not yet been established in refraction.
 
-Rough estimate of refractive error after retinoscopy
+ind Rough estimate of refractive error after retinoscopy
 
 Objectively, a rough estimate of error of refraction is made by taking into account the retinoscopic findings, deductions for distance (e.g. 1D for 1 m and 1.5D when retinoscopy is performed at 2/3rd m distance) and deduction for the cycloplegic (tonus allowance) when used (e.g. 1D for atropine, 0.5D for homatropine and 0.75D for cyclopentolate). Amount of refractive error is equal to the retinoscopic findings minus deduction for the distance and deduction for tonus allowance for the cycloplegic drug used.
 
-horizontally and note the values separately (Fig. 26.15). In Figure 26.15A, X denotes retinoscopy value along vertical meridian and Y denotes the value along the horizontal meridian.
+It is customary to do retinoscopy both vertically and horizontally and note the values separately (Fig. 26.15). In Figure 26.15A, X denotes retinoscopy value along vertical meridian and Y denotes the value along the horizontal meridian.
 
 - When retinoscopy values along horizontal and vertical meridia are equal then there is no astigmatism and a spherical lens is required to correct the refractive error. For example, when retinoscopic finding is 7D with the procedure preformed at 1 m distance using atropine as cycloplegic than appropriate refractive error will be: 7D-1D (for distance) -1D (tonus allowance for atroprine) = 5D (Fig. 26.15B).
 
-- When retinoscopy values along horizontal and vertical meridia are unequal, then it denotes presence of astigmatism which is corrected by a cylindrical lens alone and the refractive error in simple astigmatism (Fig. 26.15C) in combination with a spherical lens and the refractive error in compound astigmatism (Fig. 26.15D).
+n
+
+- When retinoscopy values along horizontal and vertical dis meridia are unequal, then it denotes presence of astigmatism n which is corrected by a cylindrical lens alone and the res refractive error in simple astigmatism (Fig. 26.15C) in the combination with a spherical lens and the refractive error au in compound astigmatism (Fig. 26.15D).
+
+Ph
 
 ## AUTOREFRACTOMETRY
 
-The refractometry (optometry) is an objective method of finding out the error of refraction by use of an equipment called refractometer (optometer). Presently, the computerized autorefractometers (Fig. 26.16) are being used increasingly.
-
-Principle. Most of the autorefractometers are essentially based on either the Scheiner principle or the optometer principle.
-
-Features. The computerized, autorefractometer quickly gives information about the refractive error of the patient
+Ph The refractometry (optometry) is an objective method of finding out the error of refraction by use of an equipment dis called refractometer (optometer). Presently, the computerized Ph autorefractometers (Fig. 26.16) are being used increasingly. S Principle. Most of the autorefractometers are essentially based on either the Scheiner principle or the optometer principle. વે Features. The computerized, autorefractometer quickly gives information about the refractive error of the patient
 
 [p. 581]
+
+![FIGURE 26.15](../../images/06-practical-ophthalmology/ch26_p581_fig26-15.jpg)
+
+**Fig. 26.15 A, Customary way of writing retinoscopic findings; B to D, Calculation for rough estimate of refractive error: (1) Retinoscopic findings,**
+
+Labels in the figure: ✗; A +; Y; +7; +7-1-1; B; +7; +7-1-1; +4; +4-1-1; C +; +2 +; +2-1-1; +7 +7-1-1; +; D; +9; +9-1-1; (1); (11); +5; +5 +5DS; +2; 0 +2DC 180°; +5; +; +7 +5DS/+2DC 90°; (III) (IV).
+
+when performed at 1 m distance under atropine cycloplegia; (II) Deduction of -1D for distance and -1D for the atropine from the retinoscopic findings; (III) Rough estimate of refractive error along horizontal and vertical meridian; and (IV) Prescription required
+
+**Fig. 26.16 Computerized autorefractometer**
+
+Labels in the figure: reflexes..
+
+in terms of sphere, cylinder with axis and interpupillary distance. This method is a good alternative to retinoscopy in busy practice. It is also advantageous for mass screening, research programs and epidemiological studies. However, the subjective verification of refraction is a must even after autorefractometry.
+
+### Photorefraction
+
+Photorefraction technology allows measurement of refraction in both eyes simultaneously using an infrared camera from a distance of 1 meter.
+
+Photorefractometer of one type commercially available is an infrared device (Plusoptix Vision Screener, GmbH,
+
+Nuremberg, Germany). In it, the acquisition time is as quick as 0.8 seconds.
+
+Procedure. The camera is started by pressing a button trigger, which also produces a sound to attract attention of the subject. Measurement can be performed in undilated pupil. The device performs real time video retinoscopy of reflected infrared light in three meridia.
+
+Results. Once the refraction is complete, measurement results are displayed on the screen immediately. The refractive data provided as final output are the median of frames of the acquired video sequence on which the software recognizes both pupils. The readings include full refraction, pupil size, interpupillary distance (IPD), and the symmetry of corneal
+
+Advantages. Photorefractor vision screener is portable, hand held, and thus especially useful for refraction among infants and children. The results are not influenced by accommodation. So cycloplegia with atropine is not required in infants and preschool children.

@@ -34,11 +34,13 @@ As sequelae to acute inflammation;
 
 - In association with chronic inflammations of conjunctiva and;
 
-- Due to systemic diseases such as tuberculosis, syphilis and sarcoidosis.
+- Due to systemic diseases such as tuberculosis, syphilis and
 
 ![FIGURE 16.17](../../images/03-diseases-of-eye-and-ocular-adnexa/ch16_p394_fig16-17.jpg)
 
 **Fig. 16.17 A patient with bilateral dacryoadenitis: note, S-shaped curve of upper eyelid**
+
+Labels in the figure: sarcoidosis..
 
 [p. 395]
 
@@ -76,43 +78,25 @@ These constitute approximately 50% of all cases and include:
 
 1. Lymphoproliferative tumours (See page 415) and
 
-2. Inflammatory conditions such as idiopathic orbital inflammatory disease (See page 407), sarcoidosis, and Mikulicz's syndrome.
+A B
 
-Epithelial tumours of lacrimal gland
-
-### Pleomorphic adenoma
-
-Also known as benign mixed tumour, is the commonest benign lacrimal gland tumour and occurs predominantly in young adult males.
-
-Clinically, it presents as a slowly progressive painless swelling in the upper-outer quadrant of the orbit displacing the eyeball downwards and inwards (Fig. 16.18). It is locally invasive and may infiltrate its own pseudocapsule to involve the adjacent periosteum.
-
-Histologically, it is characterised by presence of pleomorphic myxomatous tissue, just like benign mixed tumour of salivary
-
-Treatment consists of complete surgical removal with the capsule. Recurrences are very common following incomplete removal.
-
-### Lacrimal gland carcinoma
-
-Lacrimal gland malignancies, occurring in 4th-5th decade of life are comparatively rare but have a high mortality. In order of the frequency, the main histological types are:
-
-- Adenoid cystic carcinoma,
-
-- Pleomorphic adenocarcinoma,
-
-- Mucoepidermoid carcinoma, and
-
-- Squamous cell carcinoma.
-
-Clinical features. Lacrimal gland malignancies present as a painful mass of short duration in superotemporal quadrant of the orbit causing inferonasal dystopia. There may be associated sensory loss and paraesthesia in the region supplied by lacrimal nerve.
-
-CT scan often shows an infiltrative tumour moulding the globe. Treatment includes complete macroscopic excision and high-dose radiotherapy to the orbit.
+2. Inflammatory conditions such as idiopathic orbital
 
 ![FIGURE 16.18](../../images/03-diseases-of-eye-and-ocular-adnexa/ch16_p395_fig16-18.jpg)
 
-**Fig. 16.18 A, Down and in displacement of left eyeball in a patient with benign mixed tumour; B, CT scan coronal view showing well defined mass in superotemporal quadrant; C, Well circumscribed benign mixed tumour removed by lateral orbitotomy Review Questions**
+**Fig. 16.18 A, Down and in displacement of left eyeball in a patient with benign mixed tumour; B, CT scan coronal view showing well defined mass in superotemporal quadrant; C, Well circumscribed benign mixed tumour removed by lateral orbitotomy**
 
-Labels in the figure: A; B; 1; Cms. 2 3; 1. Describe etiology, clinical features, and treatment of congenital dacryocystitis.; 2. Describe etiology, clinical features, and treatment of acquired dacryocystitis.; 3. Describe causes, clinical features, and management of dry eye..
+Labels in the figure: inflammatory disease (See page 407), sarcoidosis, and; Mikulicz's syndrome.; Epithelial tumours of lacrimal gland; Pleomorphic adenoma; Also known as benign mixed tumour, is the commonest; benign lacrimal gland tumour and occurs predominantly in; young adult males.; Clinically, it presents as a slowly progressive painless swelling; in the upper-outer quadrant of the orbit displacing the eyeball; downwards and inwards (Fig. 16.18). It is locally invasive and; may infiltrate its own pseudocapsule to involve the adjacent; periosteum.; Histologically, it is characterised by presence of pleomorphic; myxomatous tissue, just like benign mixed tumour of salivary; Treatment consists of complete surgical removal with the; capsule. Recurrences are very common following incomplete; removal.; Lacrimal gland carcinoma; Lacrimal gland malignancies, occurring in 4th-5th decade of; life are comparatively rare but have a high mortality. In order; of the frequency, the main histological types are:; •Adenoid cystic carcinoma,; ⚫Pleomorphic adenocarcinoma,; •Mucoepidermoid carcinoma, and; ⚫Squamous cell carcinoma.; Clinical features. Lacrimal gland malignancies present as a; painful mass of short duration in superotemporal quadrant; of the orbit causing inferonasal dystopia. There may be; associated sensory loss and paraesthesia in the region; supplied by lacrimal nerve.; CT scan often shows an infiltrative tumour moulding the globe.; Treatment includes complete macroscopic excision and high-; dose radiotherapy to the orbit.; 1; Cms. 2 3.
+
+Review Questions
 
 Short Answer Questions
+
+1. Describe etiology, clinical features, and treatment of congenital dacryocystitis.
+
+2. Describe etiology, clinical features, and treatment of acquired dacryocystitis.
+
+3. Describe causes, clinical features, and management of dry eye.
 
 4. Enumerate causes of watering from eye in a 60-year-old female patient.
 

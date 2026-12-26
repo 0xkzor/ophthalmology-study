@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 10 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 10 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## ECTATIC CONDITIONS OF CORNEA
 
@@ -122,55 +122,75 @@ Treatment modalities include:
 
 1. Spectacle correction may improve vision in early cases.
 
-2. Contact lenses (rigid gas permeable) usually improve the
+However, later in the course of disease the falling vision may not be corrected by glasses due to irregular astigmatism.
+
+2. Contact lenses (rigid gas permeable) usually improve the vision in early cases. In early to moderate cases, a specially scleral contact lens (Rose-K) may be useful. designed
 
 3. Corneal collagen cross linking with riboflavin (CXL or C3R)
 
-- It increases biochemical strength and rigidity of the cornea by inducing new chemical bonds. It is reported to halt progression of the keratoconus in 60-70% of the cases.
-
-- Procedure. Corneal epithelium is debrided in the central
-
-8 mm zone and riboflavin 0.1% drops are instilled every
-
-2 minutes for about 30 minutes. The riboflavin saturated cornea is then exposed to UVA radiations. A bandage soft contact lens is then applied till epithelium heals.
-
-4. Intracorneal ring segments (Intacs) are reported to be
-
-5. Toric phakic IOL's are useful in correcting the stable high
-
-6. Topography guided photorefractive keratectomy (PRK)
-
-7. Keratoplasty may be required in later stages. Deep anterior
-
-## KERATOGLOBUS
-
-It is a familial and hereditary bilateral congenital disorder characterised by thinning and hemispherical protrusion of the entire cornea (Fig. 6.30). It is non-progressive and inherited as an autosomal recessive trait. It must be differentiated from congenital buphthalmos, where increased corneal size is associated with raised intraocular pressure, angle anomaly and/or cupping of optic disc.
-
-## KERATOCONUS POSTERIOR
-
-In this extremely rare condition, there is slight cone-like bulging of the posterior surface of the cornea. It is non-progressive.
+and UV-A rays may slow the progression of disease.
 
 **Fig. 6.30 Keratoglobus**
 
-Labels in the figure: However, later in the course of disease the falling vision may; not be corrected by glasses due to irregular astigmatism.; vision in early cases. In early to moderate cases, a specially; scleral contact lens (Rose-K) may be useful. designed; and UV-A rays may slow the progression of disease.; useful in early to moderate cases by the flattening affect.; myopia and astigmatism.; combined with collagen cross-linking (C3R), may be useful; in a few selected cases.; lamellar keratoplasty (DALK) or penetrating keratoplasty; (PK) may be performed.; Normal cornea is a transparent structure. Any condition; which upsets its anatomy or physiology causes loss of its; transparency to some degree.; Common causes of loss of corneal transparency are:; Corneal oedema; •Drying of cornea; ⚫Depositions on cornea; .Inflammations of cornea; ⚫ Corneal degenerations; Dystrophies of cornea; • Vascularization of cornea; ⚫ Scarring of cornea (corneal opacities).; Most of the conditions responsible for decreased transparency; of cornea have been described earlier.; the cornea such as corneal oedema, corneal opacity and; vascularization of cornea are described here.; The water content of normal cornea is 78%. It is kept constant; by a balance of factors which draw water in the cornea (e.g.; intraocular pressure and swelling pressure of the stromal; matrix = 60 mm of Hg) and the factors which draw water; out of cornea (viz. the active pumping action of corneal; endothelium, and the mechanical barrier action of epithelium; and endothelium).; oedema, wherein its hydration becomes above 78%, central; thickness increases and transparency reduces.; Causes of corneal oedema; 1. Raised intraocular pressure; 2. Endothelial damage; • Due to injuries, such as birth trauma (forceps delivery),; • Endothelial damage associated with corneal dystrophies; • Endothelial damage secondary to inflammations such as; 3. Epithelial damage due to:; • Mechanical injuries,; . Chemical burns,; .Radiational injuries,; •Thermal injuries,; Clinical features; .This is associated with marked loss of vision, pain, discomfort.
+Labels in the figure: • It increases biochemical strength and rigidity of the cornea; by inducing new chemical bonds. It is reported to halt; progression of the keratoconus in 60-70% of the cases.; •Procedure. Corneal epithelium is debrided in the central; 8 mm zone and riboflavin 0.1% drops are instilled every; 2 minutes for about 30 minutes. The riboflavin saturated; cornea is then exposed to UVA radiations. A bandage soft; contact lens is then applied till epithelium heals.; 4. Intracorneal ring segments (Intacs) are reported to be; useful in early to moderate cases by the flattening affect.; 5. Toric phakic IOL's are useful in correcting the stable high; myopia and astigmatism.; 6. Topography guided photorefractive keratectomy (PRK); combined with collagen cross-linking (C3R), may be useful; in a few selected cases.; 7. Keratoplasty may be required in later stages. Deep anterior; lamellar keratoplasty (DALK) or penetrating keratoplasty; (PK) may be performed.; KERATOGLOBUS; It is a familial and hereditary bilateral congenital disorder; characterised by thinning and hemispherical protrusion of the; entire cornea (Fig. 6.30). It is non-progressive and inherited; as an autosomal recessive trait. It must be differentiated from; congenital buphthalmos, where increased corneal size is; associated with raised intraocular pressure, angle anomaly; and/or cupping of optic disc.; KERATOCONUS POSTERIOR; In this extremely rare condition, there is slight cone-like bulging; of the posterior surface of the cornea. It is non-progressive..
 
 ## ABNORMALITIES OF CORNEAL TRANSPARENCY
 
-However, some important symptomatic conditions of
+Normal cornea is a transparent structure. Any condition which upsets its anatomy or physiology causes loss of its transparency to some degree.
+
+Common causes of loss of corneal transparency are:
+
+Corneal oedema
+
+- Drying of cornea
+
+- Depositions on cornea
+
+- Inflammations of cornea
+
+- Corneal degenerations Dystrophies of cornea
+
+- Vascularization of cornea
+
+- Scarring of cornea (corneal opacities).
+
+Most of the conditions responsible for decreased transparency of cornea have been described earlier.
+
+However, some important symptomatic conditions of the cornea such as corneal oedema, corneal opacity and vascularization of cornea are described here.
 
 ## CORNEAL OEDEMA
 
-Disturbance of any of the above factors leads to corneal surgical trauma during intraocular operation, contusion injuries and penetrating injuries.
+The water content of normal cornea is 78%. It is kept constant by a balance of factors which draw water in the cornea (e.g. intraocular pressure and swelling pressure of the stromal matrix = 60 mm of Hg) and the factors which draw water out of cornea (viz. the active pumping action of corneal endothelium, and the mechanical barrier action of epithelium and endothelium).
 
-such as, Fuchs dystrophy, congenital hereditary endothelial dystrophy and posterior polymorphous dystrophy.
+Disturbance of any of the above factors leads to corneal oedema, wherein its hydration becomes above 78%, central thickness increases and transparency reduces.
 
-uveitis, endophthalmitis and corneal graft infection.
+Causes of corneal oedema
+
+1. Raised intraocular pressure
+
+2. Endothelial damage
+
+- Due to injuries, such as birth trauma (forceps delivery), surgical trauma during intraocular operation, contusion injuries and penetrating injuries.
+
+- Endothelial damage associated with corneal dystrophies such as, Fuchs dystrophy, congenital hereditary endothelial dystrophy and posterior polymorphous dystrophy.
+
+- Endothelial damage secondary to inflammations such as uveitis, endophthalmitis and corneal graft infection.
+
+3. Epithelial damage due to:
+
+- Mechanical injuries,. Chemical burns,
+
+- Radiational injuries,
+
+- Thermal injuries,
 
 Inflammation and infections.
 
+Clinical features
+
 Initially, there occurs stromal haze with reduced vision. In long-standing cases with chronic endothelial failure there occurs permanent oedema with epithelial vesicles and bullae formation (bullous keratopathy).
 
-and photophobia, due to periodic rupture of bullae.
+- This is associated with marked loss of vision, pain, discomfort and photophobia, due to periodic rupture of bullae.
 
 [p. 130]
 
@@ -263,3 +283,19 @@ Treatment
 **Fig. 6.32 Clinical photographs of corneal opacity: A, Nebular; B, Macular; C, Leucomatous; D, Adherent leucoma**
 
 Labels in the figure: B; C; D.
+
+![FIGURE 6.33](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p131_fig6-33.jpg)
+
+**Fig. 6.33 Anterior staphyloma: A, Diagrammatic cross-section; B, Clinical photograph**
+
+Labels in the figure: YTEAJROTAR; comeal graft; A; B.
+
+patched after instilling antibiotic and atropine eye ointment.
+
+- It is also seen in patients with Fabry disease and its
+
+Epithelium grows over the pigmented area.
+
+carrier state.
+
+- The whorl-like pattern shows the direction of migration of

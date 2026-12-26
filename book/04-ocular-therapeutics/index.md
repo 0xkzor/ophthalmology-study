@@ -21,7 +21,7 @@ PDF pages 463–467, printed pages 456–460.
 | File | Headings in the file | Printed pages |
 |---|---|---|
 | ch20_01_lasers-and-cryotherapy-in-ophthalmology.md | CHAPTER; CHAPTER OUTLINE; LASERS IN OPHTHALMOLOGY; CRYOTHERAPY IN OPHTHALMOLOGY; LASERS IN OPHTHALMOLOGY; PROPERTIES OF LASER LIGHT | 456–458 |
-| ch20_02_laser-safety.md | LASER SAFETY; CRYOTHERAPY IN OPHTHALMOLOGY; COTO SUPER DELUZE AAS | 460–460 |
+| ch20_02_laser-safety.md | LASER SAFETY; CRYOTHERAPY IN OPHTHALMOLOGY | 460–460 |
 
 ## Section IV: Ocular Therapeutics (section title page and chapter list)
 PDF pages 443–443, printed pages 435–435.

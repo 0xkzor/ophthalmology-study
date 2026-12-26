@@ -30,6 +30,8 @@ iii. It may extend out through sclera along the vessels, presenting as an epibul
 
 These are similar to that of choroidal melanoma.
 
+:
+
 - B-scan ultrasonography,
 
 CT scan, and
@@ -48,7 +50,7 @@ Treatment
 
 It is the most common lesion of the iris. It presents as a flat, pigmented, circumscribed lesion of variable size.
 
-observed.
+Rarely malignant change may occur in it, so it should be observed.
 
 Naevoxantho endothelioma/Juvenile xanthogranuloma It is a rare fleshy vascular lesion seen in babies. It may cause recurrent hyphaema. It is treated with X-rays or steroids. Malignant melanoma
 
@@ -58,19 +60,11 @@ Clinical features
 
 2. Other features of iris melanoma include:
 
-Pupillary distortion,
-
-Ectropion iridis, and
-
-Iris splinting, i.e., failure to dilate fully in the zone of involvement
+Pupillary distortion, Ectropion iridis, and Iris splinting, i.e., failure to dilate fully in the zone of involvement
 
 3. Glaucoma frequently develops due to:
 
 - Involvement of angle by direct spread of tumour, or
-
-Labels in a figure: :
-
-Labels in a figure: Rarely malignant change may occur in it, so it should be
 
 [p. 174]
 
@@ -82,7 +76,15 @@ Labels in a figure: Rarely malignant change may occur in it, so it should be
 
 Pathological features are similar to as described in choroidal melanoma. Iris melanoma are mainly composed of spindle cells, so generally prognosis is better than melanoma of ciliary body and choroid.
 
+Review Questions
+
 Short Answer Questions
+
+1. Acute anterior uveitis.
+
+2. Complications of anterior uveitis.
+
+3. Identify and distinguish acute iridocyclitis from chronic iridocyclitis.
 
 Investigations include anterior segment photography and biopsy.
 
@@ -94,18 +96,10 @@ Treatment
 
 3. Enucleation. It should be performed when iris melanoma is associated with secondary glaucoma.
 
-Labels in a figure: Review Questions
+4. Enumerate systemic conditions that can present as iridocyclitis and describe their ocular manifestations.
 
-Labels in a figure: 1. Acute anterior uveitis.
+5. Enumerate and choose the appropriate investigations for a patient presenting with acute anterior uveitis.
 
-Labels in a figure: 2. Complications of anterior uveitis.
+6. Describe the clinical features of granulomatous versus non-granulomatous uveitis.
 
-Labels in a figure: 3. Identify and distinguish acute iridocyclitis from chronic iridocyclitis.
-
-Labels in a figure: 4. Enumerate systemic conditions that can present as iridocyclitis and describe their ocular manifestations.
-
-Labels in a figure: 5. Enumerate and choose the appropriate investigations for a patient presenting with acute anterior uveitis.
-
-Labels in a figure: 6. Describe the clinical features of granulomatous versus non-granulomatous uveitis.
-
-Labels in a figure: Join for me @mbbsbookstreasury
+Join for me @mbbsbookstreasury

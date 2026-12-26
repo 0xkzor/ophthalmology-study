@@ -4,15 +4,25 @@
 
 [p. 23]
 
+3 Elementary and
+
+Physiological Optics
+
 ## CHAPTER
 
 ## CHAPTER OUTLINE
 
 ## ELEMENTARY OPTICS
 
+Light Nature of light Properties of light Physical optics
+
+- Wave optics Quantum optics Geometrical optics Reflection of light Laws of reflection
+
+- Mirrors
+
 Subject Competencies: The student should be able to
 
-Refraction of light
+Refraction of light Laws of refraction Total internal reflection
 
 - Prism
 
@@ -20,13 +30,13 @@ Refraction of light
 
 ## PHYSIOLOGICAL OPTICS (OPTICS OF THE EYE)
 
-- Eye as an optical instrument
+- Eye as an optical instrument Schematic eye Reduced eye
 
 - Axes and visual angles of the eye
 
 - Optical aberrations of the normal eye
 
-PY10.17: Describe and discuss functional anatomy of eye, physiology of image formation, physiology of vision including colour vision, refrac-
+PY10.17: Describe and discuss functional anatomy of eye, physiology of image formation, physiology of vision including colour vision, refractive errors, colour blindness, physiology of pupil and light reflex.
 
 ## ELEMENTARY OPTICS
 
@@ -52,13 +62,13 @@ Various theories have been put forward from time to time to explain the nature o
 
 Propagated as electromagnetic wave, i.e. it does not require medium for its propagation.
 
-Cosmic Y-rays X-rays Ultraviolet Light Infrared Micro Radio waves rays rays rays waves Short Long
+Cosmic Y-rays X-rays Ultraviolet Light Infrared Micro Radio waves
 
 ![FIGURE 3.1](../../images/02-optics-and-refraction/ch03_p023_fig3-1.jpg)
 
 **Fig. 3.1 Spectrum of electromagnetic radiation. Note the very small portion occupied by visible light**
 
-Labels in the figure: 3 Elementary and; Physiological Optics; Light; Nature of light; Properties of light; Physical optics; • Wave optics; Quantum optics; Geometrical optics; Reflection of light; Laws of reflection; • Mirrors; Laws of refraction; Total internal reflection; Schematic eye; Reduced eye; tive errors, colour blindness, physiology of pupil and light reflex.; Invisible Invisible; Violet Indigo Blue Green Yellow Orange Red; 700; 455 492 575 585 647 nm 400 424.
+Labels in the figure: rays rays rays waves Short Long; Invisible Invisible; Violet Indigo Blue Green Yellow Orange Red; 700; 455 492 575 585 647 nm 400 424.
 
 [p. 24]
 
@@ -80,21 +90,17 @@ Visible light and the eye
 
 - Eye is most sensitive to yellow-green light (wavelength 550 nm). The sensitivity decreases on both sides of this wavelength, so it is minimum for violet and red light (Fig. 3.2).
 
-nm 400
-
 ![FIGURE 3.2](../../images/02-optics-and-refraction/ch03_p024_fig3-2.jpg)
 
 **Fig. 3.2 Sensitivity of eye to visible spectrum of light**
 
-Labels in the figure: e; y; e; o; f; S; e; n; s; i; t; i; v; i; t; y; 424 455 492 575 585 647; 700; wave from the base line..
+Labels in the figure: e; y; e; o; f; S; e; n; s; i; t; i; v; i; t; y; nm 400; 424 455 492 575 585 647; 700.
 
 ## PHYSICAL OPTICS
 
 Physical optics takes into consideration the basic dual nature of light, the waveform and the particle (photon or quantum) form, and thus includes:
 
-- Wave optics, and
-
-Quantum optics.
+- Wave optics, and Quantum optics.
 
 ## WAVE OPTICS
 
@@ -102,7 +108,9 @@ Characteristics: In its waveform, the light is treated as a wave with following 
 
 Wavelength (L) of a light wave is defined as the distance between two symmetrical parts of the wave motion.
 
-Amplitude (A) of light wave is maximum displacement of an imaginary particle on the
+Amplitude (A) of light wave is maximum displacement of an wave from the base line.
+
+imaginary particle on the
 
 Phase. One complete oscillation of light is called a wave. Any portion of the cycle is called a phase.
 
@@ -110,13 +118,13 @@ Phenomena based on wave optics are: Interference, diffraction, and polarization.
 
 Interference. Modification in intensity of light in the region of superimposition.
 
+Maxima A Base line A
+
 Minima Wavelength (1)
 
 ![FIGURE 3.3](../../images/02-optics-and-refraction/ch03_p024_fig3-3.jpg)
 
 **Fig. 3.3 Light as a waveform depicting basic characteristics**
-
-Labels in the figure: Maxima; A; Base; line; A.
 
 Applications include:
 
@@ -224,13 +232,13 @@ Images formed by plane mirrors. Features of an image formed by a plane mirror (F
 
 **Fig. 3.4 Laws of reflection**
 
-Labels in the figure: (r) (i); Incident ray; Reflected ray; Normal; test).; P; F C.
+Labels in the figure: (r) (i); Incident ray; Reflected ray; Normal; P; F C.
 
 ![FIGURE 3.5](../../images/02-optics-and-refraction/ch03_p025_fig3-5.jpg)
 
 **Fig. 3.5 Image formation with a plane mirror**
 
-- Laterally inverted, and
+- Laterally inverted, and test).
 
 2. Spherical mirror
 
@@ -273,13 +281,11 @@ Cardinal data of a spherical mirror include (Fig. 3.6):
 | 5. | At F | At infinity | Real, very large and inverted | Fig. 3.7 (E) |
 | 6. | Between pole of the mirror (P) and focus (F) | Behind the mirror | Virtual, enlarged and erect | Fig. 3.7 (F) |
 
-P F C
-
 ![FIGURE 3.7](../../images/02-optics-and-refraction/ch03_p026_fig3-7.jpg)
 
 **Fig. 3.7 Images formed by a concave mirror for different positions of the object: (A) at infinity; (B) beyond the centre of curvature; (C) at C; (D) between C and F; (E) at F; (F) between F and P**
 
-Labels in the figure: C; P; A; B; C; C; P; C; D; E; F.
+Labels in the figure: C; P; A; B; C; C; P; C; D; E; P F C; F.
 
 Images formed by concave mirror. As a summary, Table 3.1 gives the position, size and nature of images formed by a concave mirror for different positions of the object and
 
@@ -299,15 +305,9 @@ Image formed by convex mirror. The image formed by convex mirror, irrespective o
 
 Refraction of light is the phenomenon of change in the path of light, when it goes from one medium to another. The basic
 
-B P B' F
-
-Object
-
-Image
-
 **Fig. 3.8 Image formed by a convex mirror**
 
-Labels in the figure: C; M.
+Labels in the figure: C; B P B' F; Object; Image; M.
 
 [p. 27]
 
@@ -327,6 +327,8 @@ When a ray of light travelling from an optically-denser medium to an optically-r
 
 Application. The principle of total internal reflection is utilized in many optical equipments; such as fibroptic lights, applanation tonometer, and gonioscope.
 
+PRISM
+
 A prism (Fig. 3.11) is a refracting medium, having two plane surfaces, inclined at an angle.
 
 - Apical angle (refracting angle) of a prism is the angle between two surfaces (x in Fig. 3.11). The greater the angle
@@ -335,9 +337,9 @@ A prism (Fig. 3.11) is a refracting medium, having two plane surfaces, inclined 
 
 **Fig. 3.9 Laws of refraction. N, and N2 (normals); I (incident ray); i**
 
-Labels in the figure: E; Air; Glass; N₂; N₁; R; an): E (emergent ray, bent from the normal).
+Labels in the figure: E; Air; Glass; N₂; N₁; R.
 
-(angle of incidence); R (refracted ray, bent towards normal); r (angle
+(angle of incidence); R (refracted ray, bent towards normal); r (angle an): E (emergent ray, bent from the normal)
 
 ![FIGURE 3.10](../../images/02-optics-and-refraction/ch03_p027_fig3-10.jpg)
 
@@ -345,13 +347,11 @@ Labels in the figure: E; Air; Glass; N₂; N₁; R; an): E (emergent ray, bent f
 
 Labels in the figure: 2'; 2.
 
-Penal edo gilid Axis
-
 ![FIGURE 3.11](../../images/02-optics-and-refraction/ch03_p027_fig3-11.jpg)
 
 **Fig. 3.11 Refraction through a prism**
 
-Labels in the figure: PRISM; at me in; ลมวย; atol but evilang in mod.
+Labels in the figure: at me in; ลมวย; Penal edo gilid Axis; atol but evilang in mod.
 
 formed by two surfaces at the apex, the stronger is the prismatic effect.
 
@@ -385,6 +385,8 @@ Uses in ophthalmology
 
 - For exercises to develop fusional reserve.
 
+LENSES
+
 A lens is a transparent refracting medium, bounded by two surfaces which form a part of a sphere (spherical lens) or a cylinder (cylindrical or toric lens).
 
 ### Cardinal data of a lens
@@ -407,9 +409,9 @@ Cardinal data of a lens include (Fig. 3.12):
 
 ### Types of lenses
 
-Lenses are of two types: the spherical and cylindrical (toric or astigmatic).
+Lenses are of two types: the spherical and cylindrical (toric
 
-A-
+B
 
 ![FIGURE 3.12](../../images/02-optics-and-refraction/ch03_p028_fig3-12.jpg)
 
@@ -449,9 +451,11 @@ Concave lens or minus lens is a diverging lens. It is of three types: biconcave,
 
 ![FIGURE 3.13](../../images/02-optics-and-refraction/ch03_p028_fig3-13.jpg)
 
-**Fig. 3.13 Basic forms of a convex lens: A, Biconvex; B, Plano-convex; C, Concavo-convex**
+**Fig. 3.13 Basic forms of a convex lens: A, Biconvex;**
 
-Labels in the figure: LENSES; C; B; C; C B; A.
+Labels in the figure: or astigmatic).; C; A-; C; C B; A.
+
+B, Plano-convex; C, Concavo-convex
 
 **Table 3.2: Images formed by a convex lens for various positions of object**
 

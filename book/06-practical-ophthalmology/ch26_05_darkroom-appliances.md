@@ -1,183 +1,5 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 26: Darkroom Procedures. Part 5 of 6. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
-## I ACCOMMODATION AND ITS ANOMALIES
-
-Accommodation is a mechanism by which the eyes can focus the diverging rays coming from a near object on the retina. In it, there occurs increase in the power of crystalline lens.
-
-What is presbyopia?
-
-Presbyopia is not an error of refraction but a condition of physiological insufficiency of accommodation resulting from the decreased elasticity and plasticity of the lens due to advancing age (usually after the age of 40 years) leading to failing vision for near.
-
-What is near point of the eye?
-
-The nearest point at which small objects can be seen clearly is called near point or punctum proximum. Its value varies with age; being about 7 cm at 10 years of age and about 25 cm at about 40 years of age.
-
-What is far point of the eye?
-
-The farthest point from where objects can be seen by the eye is called far point or punctum remotum. In an emmetropic eye, far point is at infinity.
-
-Enumerate the causes of premature presbyopia.
-
-1. Uncorrected hypermetropia
-
-2. Premature hardening of the lens
-
-3. General debility causing premature senile weakness of the ciliary muscles
-
-4. Chronic simple glaucoma.
-
-What is range of accommodation?
-
-Range of accommodation is the distance between the near point and far point of the eye.
-
-What is amplitude of accommodation?
-
-Amplitude of accommodation is the difference between the dioptric power needed to focus at near and far point.
-
-What do you mean by insufficiency of accommodation? Enumerate its causes.
-
-Insufficiency of accommodation refers to a significant decrease in accommodation power than the normal physiological limit for the patient's age. Common causes of insufficiency of accommodation are:
-
-- Premature sclerosis of the lens.
-
-- Weakness of ciliary muscles associated with chronic debilitating disease, anaemia, malnutrition, pregnancy, stress and so on.
-
-- Primary open-angle glaucoma.
-
-## DETERMINATION AND CORRECTION OF REFRACTIVE ERRORS
-
-Enumerate objective methods of refraction.
-
-- Retinoscopy
-
-- Autorefractometry
-
-- Keratometry.
-
-Name some subjective methods of refraction.
-
-- Trial and error method
-
-- Fogging method
-
-- Tests for confirming refraction subjectively
-
-- Astigmatic fan test
-
-- Jackson's cross cylinder test
-
-Labels in a figure: .
-
-Labels in a figure: Duochrome test
-
-Labels in a figure: Pin-hole test.
-
-[p. 589]
-
-Define retinoscopy (skiascopy or shadow test).
-
-Retinoscopy is an objective method of finding out the error of refraction by the method of neutralization. The end point of neutralization is either no movement or just reversal of the movement of the pupillary shadow.
-
-What is the principle of retinoscopy?
-
-Retinoscopy is based on the fact that when light is reflected from a mirror into the eye, the direction in which light will travel across the pupil will depend upon the refractive state of the eye. What are the prerequisites for retinoscopy?
-
-1. A darkroom preferably 6-m long or which can be converted into 6 meters by the use of a plane mirror.
-
-2. A trial box containing spherical and cylindrical lenses of variable plus and minus powers, a pin-hole, an occluder and prisms.
-
-3. A trial frame.
-
-4. A Snellen's self-illuminated vision box.
-
-5. A retinoscope.
-
-What are the common types of retinoscopes?
-
-1. Mirror retinoscopes, which may consist of a simple plane mirror or a combination of a plane mirror (on one end) and a concave mirror (on the other end), e.g. Priestley-Smith's mirror.
-
-2. Self-illuminated streak retinoscope.
-
-What are the advantages of a streak retinoscope over a simple plane mirror retinoscope?
-
-The streak retinoscope is more sensitive than the spot retinoscope in detecting astigmatism.
-
-Name the conditions where concave mirror retinoscopy is more useful.
-
-1. Patient with hazy media.
-
-2. Patient with very high degree of refractive error.
-
-What are the indications of using cycloplegic drugs for retinoscopy?
-
-Cycloplegics are used before retinoscopy in patients where the examiner suspects that accommodation is abnormally active and will hinder the exact retinoscopy. Such a situation is encountered in young children especially hypermetropes. What do you mean by wet retinoscopy and dry retinoscopy?
-
-When retinoscopy is performed after instilling a cycloplegic, it is termed 'wet-retinoscopy' in converse to dry retinoscopy (without cycloplegic).
-
-Name the commonly used cycloplegics.
-
-1. Atropine
-
-2. Homatropine
-
-3. Cyclopentolate.
-
-At what distance retinoscopy is performed?
-
-One meter or two-third meter.
-
-When retinoscopy is performed with a plane mirror at a distance of 1 m; what inferences are drawn?
-
-Depending upon the movement of the red reflex vis-a-vis movement of the plane mirror, following inferences are drawn:
-
-1. No movement of the red reflex indicates myopia of 1D.
-
-2. With movement of the red reflex indicates either emmetropia or hypermetropia or myopia of less than 1D.
-
-3. Against movement indicates myopia of more than 1D.
-
-What inferences are drawn from the movement of the red reflex when concave mirror retinoscope is used? The inferences drawn while using a concave mirror are reverse to that of plane mirror.
-
-What is the point of neutralization while using a simple plane mirror retinoscope?
-
-The end point of neutralization is either no movement or just reversal of the movement of the pupillary shadow.
-
-What is the end point of neutralization while using a streak retinoscope?
-
-At the end point, the streak disappears and the pupil appears completely illuminated or completely dark.
-
-While performing retinoscopy, if the shadow appears to swirl around, what does it indicate?
-
-Astigmatism.
-
-While performing retinoscopy with dilated pupil, one central and another peripheral shadow may be seen. It is important to neutralize which shadow?
-
-Central shadow.
-
-When a cycloplegic retinoscopy has been performed, how many dioptres should be deducted to compensate for the ciliary tone?
-
-1D for atropine
-
-- 0.75D for cyclopentolate
-
-- 0.5D for homatropine.
-
-What is an autorefractometer?
-
-It is a computerized refractometer which quickly estimates the refractive error of the patient objectively in terms of sphere, cylinder with its axis and interpupillary distance. The subjective verification is a must even after autorefractometry. What is a duochrome test?
-
-Duochrome test is based on the principle of chromatic aberrations. It helps in verifying the spherical correction subjectively. In it, the patient is asked to tell the clarity of the letters with red background vis-a-vis green background. To an emmetropic patient, letters of both the colours look equally sharp; while to a slightly myopic patient the red letters appear sharper and to a slightly hypermetropic patient the green letters look sharper.
-
-Name common problems which can arise while performing retinoscopy.
-
-Red reflex may not be visible. It occurs in:
-
-1. Small pupil,
-
-2. Hazy media, and
-
-3. High degree of refractive errors.
-
 ## DARKROOM APPLIANCES
 
 What is a prism and what are its uses in ophthalmology? Prism is a refracting medium, having two plane surfaces inclined at an angle. Its uses are:
@@ -242,7 +64,7 @@ Cylindrical lens is prescribed to: (i) correct astigmatic refractive error, (ii)
 
 The Jackson's cross cylinder is a combination of two cylindrical lenses of equal strength but with opposite sign placed with their axis at right angles to each other and mounted in a handle. The cross cylinder effect is obtained by combining a spherical lens with a cylindrical lens (double the power of spherical lens) with opposite sign -0.25D spherical and +0.5D cylindrical. Commonly used cross cylinders are a combination of 0.25D and 0.5D.
 
-the cylinder subjectively.
+A cross cylinder is used to verify the strength and axis of the cylinder subjectively.
 
 What are the uses of red and green glasses or filters? These are used for:
 
@@ -252,7 +74,7 @@ What are the uses of red and green glasses or filters? These are used for:
 
 3. Malingering test.
 
-and the green glass is kept in front of the left eye.
+While testing, the red glass is kept in front of the right eye and the green glass is kept in front of the left eye.
 
 Which glass is used most commonly for making spectacles?
 
@@ -296,7 +118,7 @@ Techniques of fundus examination include:
 
 ### A. Ophthalmoscopy, and
 
-B. Slit-lamp biomicroscopic examination of the fundus by:
+B. Slit-lamp biomicroscopic examination of the fundus by: Fundus biomicroscopy using +78D/+90D lens Hruby lens biomicroscopy Contact lens biomicroscopy.
 
 ## A. OPHTHALMOSCOPY
 
@@ -310,21 +132,7 @@ Ophthalmoscopy is a clinical examination of the interior of the eye by means of 
 
 1. Distant Direct Ophthalmoscopy
 
-It should be performed routinely before the direct ophthalmoscopy, as it gives a lot of useful information (vide
-
-Labels in a figure: A cross cylinder is used to verify the strength and axis of
-
-Labels in a figure: While testing, the red glass is kept in front of the right eye
-
-Labels in a figure: Fundus biomicroscopy using +78D/+90D lens
-
-Labels in a figure: Hruby lens biomicroscopy
-
-Labels in a figure: Contact lens biomicroscopy.
-
-[p. 591]
-
-infra). It can be performed with the help of a self-illuminated ophthalmoscope or a simple plain mirror with a hole at the centre.
+It should be performed routinely before the direct ophthalmoscopy, as it gives a lot of useful information (vide [p. 591] infra). It can be performed with the help of a self-illuminated ophthalmoscope or a simple plain mirror with a hole at the centre.
 
 5
 
@@ -337,6 +145,8 @@ i. To diagnose opacities in the refractive media. Any opacity in the refractive 
 - Opacities in the pupillary plane remain stationary (2 in
 
 **Fig. 26.27),**
+
+Labels in the figure: 4 3.
 
 - Opacities in front of the pupillary plane move in the direction of the movement of the eye (1 in Fig. 26.27), and
 
@@ -352,29 +162,17 @@ It is the most commonly practised method for routine fundus examination.
 
 Optics. The modern direct ophthalmoscope (Fig. 26.28) works on the basic optical principle of glass plate ophthalmoscope introduced by von Helmholtz. Optics of direct ophthalmoscopy is depicted in Fig. 26.29.
 
-pupil (Fig. 26.29, dotted lines). The emergent rays from any point on the patient's fundus reach the observer's retina through the viewing hole in the ophthalmoscope (Fig. 26.29, continuous lines). The emergent rays from the patient's eye are parallel and brought to focus on the retina of the emmetropic observer when accommodation is relaxed. However, if the patient or/and the observer is/are ametropic, a correcting lens (equivalent to the sum of the patient's and observer's refractive error) must be interposed (from the system of plus and minus lenses, inbuilt in the modern ophthalmoscopes). Characteristics of image formed. In direct ophthalmoscopy, the image is erect, virtual and about 15 times magnified in emmetropes (more in myopes and less in hypermetropes). Technique. Direct ophthalmoscopy should be performed in a semi-darkroom with the patient seated and looking straight ahead, while the observer standing or seated slightly over to the side of the eye to be examined (Fig. 26.30). Patient's right eye should be examined by the observer with his or her right eye and left with the left eye.
+A convergent beam of light is reflected into the patient's pupil (Fig. 26.29, dotted lines). The emergent rays from any point on the patient's fundus reach the observer's retina through the viewing hole in the ophthalmoscope (Fig. 26.29, continuous lines). The emergent rays from the patient's eye are parallel and brought to focus on the retina of the emmetropic observer when accommodation is relaxed. However, if the patient or/and the observer is/are ametropic, a correcting lens (equivalent to the sum of the patient's and observer's refractive error) must be interposed (from the system of plus and minus lenses, inbuilt in the modern ophthalmoscopes). Characteristics of image formed. In direct ophthalmoscopy, the image is erect, virtual and about 15 times magnified in emmetropes (more in myopes and less in hypermetropes). Technique. Direct ophthalmoscopy should be performed in a semi-darkroom with the patient seated and looking straight ahead, while the observer standing or seated slightly over to the side of the eye to be examined (Fig. 26.30). Patient's right eye should be examined by the observer with his or her right eye and left with the left eye.
 
-ophthalmoscope into patient's pupil. Once the red reflex is
+The observer should reflect beam of light from the ophthalmoscope into patient's pupil. Once the red reflex is
 
-4 3
-
-**Fig. 26.27 Parallactic displacement on distant direct**
-
-ophthalmoscopy
+**Fig. 26.27 Parallactic displacement on distant direct ophthalmoscopy**
 
 **Fig. 26.28 Direct ophthalmoscope**
 
-Labels in the figure: A convergent beam of light is reflected into the patient's.
-
-Observer
-
-Emmetropic eye
-
-Light source
-
 **Fig. 26.29 Optics of direct ophthalmoscopy**
 
-Labels in the figure: The observer should reflect beam of light from the.
+Labels in the figure: Observer; Emmetropic eye; Light source.
 
 [p. 592]
 
@@ -445,3 +243,17 @@ Advantages of the binocular indirect ophthalmoscope are:
 5. Visualization of fundus in very high refractive error is also possible, where it may not be possible to focus the lesion with direct ophthalmoscope.
 
 Direct versus indirect ophthalmoscopy (Table 26.4).
+
+## B. SLIT-LAMP BIOMICROSCOPIC EXAMINATION OF THE FUNDUS
+
+Biomicroscopic examination of the fundus can be performed after full mydriasis using a slit-lamp and anyone of the following lenses:
+
+1. Fundus biomicroscopy. Using +78D or +90D small diameter lens (Fig. 26.33A) is presently the most commonly employed technique for biomicroscopic examination of the posterior pole of fundus. Similar to binocular indirect ophthalmoscopy, the image formed is inverted, real and magnified. This technique (Fig. 26.34) is being considered a better alternative to all the below discussed techniques for slit-lamp biomicroscopy of the fundus.
+
+2. Hruby lens biomicroscopy. Hruby lens is a planoconcave lens with dioptric power 58.6D (Fig. 26.33B). This lens provides a small field with low magnification and cannot visualize the fundus beyond equator.
+
+3. Contant lens biomicroscopy can be performed by following lenses:
+
+- Posterior fundus contact lens is a modified Koeppe's lens (Fig. 26.33C). The image produced by it is virtual and erect.. Goldmann's three-mirror contact lens consists of a central contact lens and three mirrors placed in the cone, each with different angles of inclination (Fig. 26.33D). With this the central as well as peripheral parts of the fundus can be visualized with 3 mirrors as below:
+
+- At 73° to visualize angle of anterior chamber - At 67° to visualize retina anterior to equator - At 59° to visualize retina posterior to equator

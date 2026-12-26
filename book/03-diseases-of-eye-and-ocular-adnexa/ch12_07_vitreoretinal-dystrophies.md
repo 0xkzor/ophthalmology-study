@@ -84,11 +84,7 @@ X-linked juvenile retinoschisis is thought to be due to Muller cell dysfunction 
 
 Characteristic features include:
 
-Labels in a figure: Gradual progressive loss of vision during first or second
-
-Labels in a figure: decade of life; which may remain then stable until the fifth
-
-Labels in a figure: or sixth decade.
+Gradual progressive loss of vision during first or second decade of life; which may remain then stable until the fifth or sixth decade.
 
 [p. 280]
 
@@ -138,7 +134,9 @@ Fundus autofluorescence shows intense hyperautofluorescence of the yellowish les
 
 ![FIGURE 12.20](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p280_fig12-20.jpg)
 
-**Fig. 12.20 Best disease: vitelliform disease (egg yolk lesion at macula)**
+**Fig. 12.20 Best disease: vitelliform disease**
+
+(egg yolk lesion at macula)
 
 ### Stargardt's disease
 
@@ -174,19 +172,21 @@ Stargardt's disease, butterfly-shaped dystrophy, bull's eye dystrophy and centra
 
 C. Acquired maculopathies include:
 
-1. Traumatic lesions. These include traumatic macular
+1. Traumatic lesions. These include traumatic macular appear.
+
+oedema, traumatic macular degeneration, macular haemorrhage and macular hole (See page 425).
 
 2. Inflammations, i.e. central chorioretinitis (See page 158).
 
 3. Solar retinopathy, i.e. photoretinitis.
 
-4. Degenerations. Important conditions are age-related
+4. Degenerations. Important conditions are age-related macular degeneration (ARMD), and myopic degeneration.
 
-5. Metabolic disorders include: diabetic maculopathy and
+5. Metabolic disorders include: diabetic maculopathy and sphingolipidosis.
 
-6. Toxic maculopathies include: chloroquine and
+6. Toxic maculopathies include: chloroquine and phenothiazine-induced maculopathy.
 
-7. Miscellaneous acquired maculopathies. A few common
+7. Miscellaneous acquired maculopathies. A few common conditions are:
 
 - Central serous chorioretinopathy (CSCR),
 
@@ -228,127 +228,49 @@ Symptoms. These include:
 
 - Decreased vision (6/12-6/60) (unilateral or bilateral) which develops within 1 to 4 hours after solar exposure, usually improves to 6/6-6/12 within six months.
 
-Signs. Initially, the fundus may appear normal. Shortly after exposure a small yellow spot with grey margin may be noted in the foveolar and parafoveolar region. The typical lesion,
+Signs. Initially, the fundus may appear normal. Shortly after exposure a small yellow spot with grey margin may be noted in the foveolar and parafoveolar region. The typical lesion, which appears later, consists of a central burnt-out hole in the pigment epithelium surrounded by aggregation of mottled pigment. Ophthalmoscopically, it appears as a bean- or kidney-shaped pigmented spot with yellowish white centre in the foveal region. In worst cases, typical macular hole may
+
+Treatment No effective treatment is known for photoretinitis, so emphasis should be on prevention. Eclipse viewing should be discouraged unless there is proper use of protective eye wear filters (which absorb UV and infrared wavelengths). Prognosis is guarded, since some scotoma and loss in visual acuity by one or two lines mostly persists.
 
 ## CENTRAL SEROUS CHORIORETINOPATHY
 
-adult (20-50 years), males more than females,
+Central serous chorioretinopathy (CSCR) or also known as central serous choroidopathy (CSC) or earlier known as central serous retinopathy (CSR) is characterised by spontaneous serous detachment of neurosensory retina in the macular region, with or without retinal pigment epithelium detachment.
+
+Etiopathogenesis Risk factors include:
+
+- Age and sex. The idiopathic disease affects typically young adult (20-50 years), males more than females,
+
+- Personality. Type A personality individuals are more prone,
+
+- Steroid intake is an important risk factor,
+
+- Emotional stress, may also predispose
 
 Systemic lupus atheromatosis (SLE)
 
-ring reflex.
+- Pregnancy (usually 3rd trimester), and
+
+- Cushing's disease are also reported as risk factors
+
+- Helicobacter pylori infection.
+
+Pathogenesis is not known exactly. Various theories have been postulated. Presently, the most accepted theory is of 'choroidal vascular hyperpermeability'. This theory correlates the clinical findings with indocyanine green (ICG) angiography findings. It proposes that sympathetic drive, sympathomimetics and corticosteroids alter the choroidal vascular permeability either directly or indirectly by affecting its autoregulation. This, in turn, increases the tissue hydrostatic pressure in the choroid causing pigment epithelial defect (PED) resulting in a breach in the outer blood retinal barrier. Leakage of fluid across this area results in development of localized serous detachment of neurosensory retina.
+
+Clinical features Symptoms. Patient may present with:
+
+- Sudden painless loss of vision (6/9-6/24)
+
+- Relative positive scotoma, micropsia and metamorphopsia. Signs. Biomicroscopic fundus examination reveals:
+
+- Mild elevation of macular area, demarcated by a circular ring reflex.
 
 Small yellow grey elevations may be seen due to RPE detachment.
 
-Labels in a figure: appear.
+- Foveal reflex is absent or distorted (Fig. 12.21).
 
-Labels in a figure: oedema, traumatic macular degeneration, macular
+- Subretinal deposits may be seen.
 
-Labels in a figure: haemorrhage and macular hole (See page 425).
-
-Labels in a figure: macular degeneration (ARMD), and myopic degeneration.
-
-Labels in a figure: sphingolipidosis.
-
-Labels in a figure: phenothiazine-induced maculopathy.
-
-Labels in a figure: conditions are:
-
-Labels in a figure: which appears later, consists of a central burnt-out hole in the
-
-Labels in a figure: pigment epithelium surrounded by aggregation of mottled
-
-Labels in a figure: pigment. Ophthalmoscopically, it appears as a bean- or
-
-Labels in a figure: kidney-shaped pigmented spot with yellowish white centre
-
-Labels in a figure: in the foveal region. In worst cases, typical macular hole may
-
-Labels in a figure: Treatment
-
-Labels in a figure: No effective treatment is known for photoretinitis, so
-
-Labels in a figure: emphasis should be on prevention. Eclipse viewing should be
-
-Labels in a figure: discouraged unless there is proper use of protective eye wear
-
-Labels in a figure: filters (which absorb UV and infrared wavelengths).
-
-Labels in a figure: Prognosis is guarded, since some scotoma and loss in visual
-
-Labels in a figure: acuity by one or two lines mostly persists.
-
-Labels in a figure: Central serous chorioretinopathy (CSCR) or also known
-
-Labels in a figure: as central serous choroidopathy (CSC) or earlier known
-
-Labels in a figure: as central serous retinopathy (CSR) is characterised by
-
-Labels in a figure: spontaneous serous detachment of neurosensory retina in the
-
-Labels in a figure: macular region, with or without retinal pigment epithelium
-
-Labels in a figure: detachment.
-
-Labels in a figure: Etiopathogenesis
-
-Labels in a figure: Risk factors include:
-
-Labels in a figure: • Age and sex. The idiopathic disease affects typically young
-
-Labels in a figure: •Personality. Type A personality individuals are more prone,
-
-Labels in a figure: • Steroid intake is an important risk factor,
-
-Labels in a figure: •Emotional stress, may also predispose
-
-Labels in a figure: •Pregnancy (usually 3rd trimester), and
-
-Labels in a figure: • Cushing's disease are also reported as risk factors
-
-Labels in a figure: •Helicobacter pylori infection.
-
-Labels in a figure: Pathogenesis is not known exactly. Various theories have been
-
-Labels in a figure: postulated. Presently, the most accepted theory is of 'choroidal
-
-Labels in a figure: vascular hyperpermeability'. This theory correlates the clinical
-
-Labels in a figure: findings with indocyanine green (ICG) angiography findings.
-
-Labels in a figure: It proposes that sympathetic drive, sympathomimetics and
-
-Labels in a figure: corticosteroids alter the choroidal vascular permeability either
-
-Labels in a figure: directly or indirectly by affecting its autoregulation. This, in
-
-Labels in a figure: turn, increases the tissue hydrostatic pressure in the choroid
-
-Labels in a figure: causing pigment epithelial defect (PED) resulting in a breach
-
-Labels in a figure: in the outer blood retinal barrier. Leakage of fluid across this
-
-Labels in a figure: area results in development of localized serous detachment
-
-Labels in a figure: of neurosensory retina.
-
-Labels in a figure: Clinical features
-
-Labels in a figure: Symptoms. Patient may present with:
-
-Labels in a figure: • Sudden painless loss of vision (6/9-6/24)
-
-Labels in a figure: •Relative positive scotoma, micropsia and metamorphopsia.
-
-Labels in a figure: Signs. Biomicroscopic fundus examination reveals:
-
-Labels in a figure: • Mild elevation of macular area, demarcated by a circular
-
-Labels in a figure: • Foveal reflex is absent or distorted (Fig. 12.21).
-
-Labels in a figure: •Subretinal deposits may be seen.
-
-Labels in a figure: •Multifocal pigmentary changes suggest chronicity.
+- Multifocal pigmentary changes suggest chronicity.
 
 [p. 282]
 

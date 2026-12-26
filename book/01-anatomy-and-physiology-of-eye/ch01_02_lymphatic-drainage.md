@@ -6,13 +6,15 @@ Lymphatics draining the eyelids and conjunctival tissues are arranged in two gro
 
 1. Medial group of lymphatics drain into the submandibular lymph nodes, and
 
-2. Lateral group of lymphatics drain into the sub-auricular lymph nodes.
+2. Lateral group of lymphatics drain into the sub-auricular
 
 ![FIGURE 1.12](../../images/01-anatomy-and-physiology-of-eye/ch01_p008_fig1-12.jpg)
 
-**Fig. 1.12 Lymphatic drainage of eyelids, conjunctiva and orbital tissues**
+**Fig. 1.12 Lymphatic drainage of eyelids,**
 
-Labels in the figure: ***; Gasserian ganglion; Ophthalmic division; of V nerve; Nasociliary nerve; sympathetic; Long ciliary nerve; centre; Cerebellum; Cavernous plexus; Carotid plexus; Superior cervical ganglion; Middle cervical ganglion; Cilio-spinal-; Inferior cervical ganglion; centre; Annulus of Vieussens; Pre-auricular; lymph node; Sub-mandibular; lymph node.
+Labels in the figure: Gasserian ganglion; Ophthalmic division; of V nerve; Hypothalamic; Nasociliary nerve; sympathetic; Long ciliary nerve; centre; Cerebellum; Cavernous plexus; Carotid plexus; Superior cervical ganglion; Middle cervical ganglion; Cilio-spinal-; Inferior cervical ganglion; centre; Annulus of Vieussens; lymph nodes.; Pre-auricular; lymph node; Sub-mandibular; lymph node.
+
+conjunctiva and orbital tissues
 
 [p. 9]
 
@@ -34,7 +36,7 @@ Primordia from which eyeball and its related structures are derived include:
 
 .
 
-it will be helpful to understand the formation of optic vesicle, lens placode, optic cup and changes in the surrounding mesenchyme, which play a major role in the development of the eye and its related structures.
+Before going into the development of individual structure, it will be helpful to understand the formation of optic vesicle, lens placode, optic cup and changes in the surrounding mesenchyme, which play a major role in the development of the eye and its related structures.
 
 ## FORMATION OF OPTIC VESICLE AND OPTIC
 
@@ -48,13 +50,17 @@ The optic vesicle grows laterally and comes in contact with the surface ectoderm
 
 ## I FORMATION OF OPTIC CUP
 
-The optic vesicle is converted into a double-layered optic cup. It appears from Fig. 1.15 that this has happened because
+The optic vesicle is converted into a double-layered optic cup. It appears from Fig. 1.15 that this has happened because Optic vesicle
+
+Lens placode
+
+B A
 
 ![FIGURE 1.13](../../images/01-anatomy-and-physiology-of-eye/ch01_p009_fig1-13.jpg)
 
 **Fig. 1.13 Formation of the optic vesicle and optic stalk**
 
-Labels in the figure: Before going into the development of individual structure,; Neural plate; A; Thickening; (optic plate); B; Optic sulcus; C; Optic vesicle; Prosencephalon; F; E; Optic vesicle; Lens; Optic stalk.; placode.; Optic; Mesenchyme; vesicle; H; G.
+Labels in the figure: Neural plate; A; Thickening; (optic plate); B; Optic sulcus; C; Optic vesicle; Prosencephalon; F; E; Optic vesicle; Lens; Optic stalk.; placode.; Optic; Mesenchyme; vesicle; H; G.
 
 the developing lens has invaginated itself into the optic vesicle. In fact conversion of the optic vesicle to the optic cup is due to differential growth of the walls of the vesicle. The margins of optic cup grow over the upper and lateral sides of the lens to enclose it. However, such a growth does not take place over the inferior part of the lens, and therefore, the walls of the cup show deficiency in this part. This deficiency extends to some distance along the inferior surface of the optic stalk and is called the choroidal or fetal fissure (Fig. 1.15).
 
@@ -64,23 +70,23 @@ Mesenchyme is a type of undifferentiated connective tissue. It is derived from t
 
 Optic cup Surface ectoderm
 
+Lens
+
 ### C D
 
 ![FIGURE 1.14](../../images/01-anatomy-and-physiology-of-eye/ch01_p009_fig1-14.jpg)
 
 **Fig. 1.14 Formation of lens vesicle and optic cup**
 
-Labels in the figure: Optic vesicle; Lens; placode; B; A; Lens.
-
 [p. 10]
 
 ![FIGURE 1.15](../../images/01-anatomy-and-physiology-of-eye/ch01_p010_fig1-15.jpg)
 
-**Fig. 1.15 Optic cup and stalk seen from below to show the choroidal fissure**
+**Fig. 1.15 Optic cup and stalk seen from below to show**
 
-neuroectodermal structure formed between the developing neural tube and the surface ectoderm.
+the choroidal fissure neuroectodermal structure formed between the developing neural tube and the surface ectoderm.
 
-system develops) is surrounded by mesenchyme, which subsequently condenses to form meninges. An extension of this mesenchyme also covers the optic vesicle. Later, this mesenchyme differentiates to form a superficial fibrous layer (corresponding to dura) and a deeper vascular layer (corresponding to pia-arachnoid) (Fig. 1.16).
+The developing neural tube (from which central nervous system develops) is surrounded by mesenchyme, which subsequently condenses to form meninges. An extension of this mesenchyme also covers the optic vesicle. Later, this mesenchyme differentiates to form a superficial fibrous layer (corresponding to dura) and a deeper vascular layer (corresponding to pia-arachnoid) (Fig. 1.16).
 
 Fibrous layer of mesenchyme forms (Fig. 1.17):
 
@@ -98,15 +104,13 @@ Vascular layer of mesenchyme forms (Fig. 1.17):
 
 **Fig. 1.16 Developing optic cup surrounded by mesenchyme**
 
-Labels in the figure: The developing neural tube (from which central nervous; Pia-arachnoid; Dura mater; Diencephalon; At 8 months, all layers of retina are seen histologically,; Thin outer wall of optic; cup forms pigmented; layer of retina; Thick inner wall forms; nervous layer of retina; This part forms; epithelial layers; of iris and ciliary body; Optical part of retina.
-
-Ciliary body
+Labels in the figure: Pia-arachnoid; Dura mater; Diencephalon; epithelium.; Thin outer wall of optic; cup forms pigmented; layer of retina; Thick inner wall forms; nervous layer of retina; This part forms; epithelial layers; of iris and ciliary body; Optical part of retina.
 
 ![FIGURE 1.17](../../images/01-anatomy-and-physiology-of-eye/ch01_p010_fig1-17.jpg)
 
 **Fig. 1.17 Derivation of various structures of the eyeball**
 
-Labels in the figure: Cornea; Iris; Anterior chamber; Lens; Hyaloid; Choroid-; Hyaloid artery; Sclera; Optic nerve; Dura.
+Labels in the figure: Cornea; Iris; Anterior chamber; Ciliary body; Lens; Hyaloid; Choroid-; Hyaloid artery; Sclera; Optic nerve; Dura.
 
 - Choroid and ciliary body are formed from the posterior part of the vascular layer of mesenchyme.
 
@@ -124,9 +128,9 @@ Matrix cell layer. Cells of this layer form the rods and cones.
 
 - Marginal layer. This layer forms the ganglion cells, axons of which form the nerve fibre layer.
 
-but maturation of the photoreceptors continues after birth. It explains why visual acuity of baby improves as child grows
+At 8 months, all layers of retina are seen histologically, but maturation of the photoreceptors continues after birth. It explains why visual acuity of baby improves as child grows
 
-Pigment epithelial layer. Cells of the outer wall of the optic cup become pigmented. Its posterior part forms the pigmented epithelium of retina and the anterior part continues forward in ciliary body and iris as their anterior pigmented epithelium.
+Pigment epithelial layer. Cells of the outer wall of the optic cup become pigmented. Its posterior part forms the pigmented epithelium of retina and the anterior part continues forward in ciliary body and iris as their anterior pigmented
 
 ![FIGURE 1.18](../../images/01-anatomy-and-physiology-of-eye/ch01_p010_fig1-18.jpg)
 
@@ -214,9 +218,9 @@ Eyelids are formed by reduplication of surface ectoderm above and below the corn
 
 ![FIGURE 1.20](../../images/01-anatomy-and-physiology-of-eye/ch01_p012_fig1-20.jpg)
 
-**Fig. 1.20 Development of the eyelids, conjunctiva and lacrimal gland**
+**Fig. 1.20 Development of the eyelids, conjunctiva**
 
-called the conjunctival sac. The folds thus formed contain some mesoderm which would form the muscles of the lid and the tarsal plate. The lids separate after the seventh month of intrauterine life.
+and lacrimal gland called the conjunctival sac. The folds thus formed contain some mesoderm which would form the muscles of the lid and the tarsal plate. The lids separate after the seventh month of intrauterine life.
 
 - Tarsal glands are formed by ingrowth of a regular row of solid columns of ectodermal cells from the lid margins.
 
@@ -248,9 +252,7 @@ Based on the above description, the various structures derived from the embryoni
 
 1. Surface ectoderm
 
-- The crystalline lens
-
-Epithelium of the cornea
+- The crystalline lens Epithelium of the cornea
 
 Epithelium of the conjunctiva
 

@@ -1,11 +1,11 @@
 unit,chapter,title,section,folder,pdf_first,pdf_last,printed_first,printed_last,files
-front,0,Front matter and CBME competency contents,0,book/00-front-matter/,1,14,(PDF 1),(PDF 14),3
+front,0,Front matter and CBME competency contents,0,book/00-front-matter/,1,14,(PDF 1),(PDF 14),2
 ch01,1,Anatomy and Development of Eye,I,book/01-anatomy-and-physiology-of-eye/,15,25,3,13,3
 ch02,2,Physiology of Eye and Vision,I,book/01-anatomy-and-physiology-of-eye/,26,31,14,19,2
 ch03,3,Elementary and Physiological Optics,II,book/02-optics-and-refraction/,33,43,23,33,2
 ch04,4,"Errors of Refraction, Accommodation and Asthenopia",II,book/02-optics-and-refraction/,44,65,34,55,6
 ch05,5,Diseases of Conjunctiva,III,book/03-diseases-of-eye-and-ocular-adnexa/,67,100,59,92,8
-ch06,6,Diseases of Cornea,III,book/03-diseases-of-eye-and-ocular-adnexa/,101,144,93,136,12
+ch06,6,Diseases of Cornea,III,book/03-diseases-of-eye-and-ocular-adnexa/,101,144,93,136,11
 ch07,7,Diseases of Sclera,III,book/03-diseases-of-eye-and-ocular-adnexa/,145,150,137,142,2
 ch08,8,Diseases of Uveal Tract,III,book/03-diseases-of-eye-and-ocular-adnexa/,151,182,143,174,9
 ch09,9,Diseases of Lens,III,book/03-diseases-of-eye-and-ocular-adnexa/,183,222,175,214,9
@@ -24,10 +24,10 @@ ch21,21,Systemic Ophthalmology,V,book/05-systemic-and-community-ophthalmology/,4
 ch22,22,Community Ophthalmology,V,book/05-systemic-and-community-ophthalmology/,479,493,473,487,4
 ch23,23,Practical Ophthalmology and Related AETCOM Modules,VI,book/06-practical-ophthalmology/,495,497,491,493,1
 ch24,24,Clinical Methods and Skill Exercises in Ophthalmology,VI,book/06-practical-ophthalmology/,498,531,494,527,5
-ch25,25,"Clinical Ophthalmic Cases, OSCE and Viva Questions",VI,book/06-practical-ophthalmology/,532,576,528,572,11
+ch25,25,"Clinical Ophthalmic Cases, OSCE and Viva Questions",VI,book/06-practical-ophthalmology/,532,576,528,572,10
 ch26,26,Darkroom Procedures,VI,book/06-practical-ophthalmology/,577,598,573,594,6
-ch27,27,Ophthalmic Instruments and Operative Ophthalmology,VI,book/06-practical-ophthalmology/,599,618,595,614,4
-ch28,28,Ophthalmology Logbook: Concepts and Templates,VI,book/06-practical-ophthalmology/,619,625,615,621,2
+ch27,27,Ophthalmic Instruments and Operative Ophthalmology,VI,book/06-practical-ophthalmology/,599,618,595,614,3
+ch28,28,Ophthalmology Logbook: Concepts and Templates,VI,book/06-practical-ophthalmology/,619,625,615,621,1
 section-II,,Section II: Optics and Refraction (section title page and chapter list),II,book/02-optics-and-refraction/,32,32,21,21,1
 section-III,,Section III: Diseases of Eye and Ocular Adnexa (section title page and chapter list),III,book/03-diseases-of-eye-and-ocular-adnexa/,66,66,57,57,1
 section-IV,,Section IV: Ocular Therapeutics (section title page and chapter list),IV,book/04-ocular-therapeutics/,443,443,435,435,1

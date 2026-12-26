@@ -4,13 +4,23 @@
 
 [p. 437]
 
+19 Ocular Pharmacology
+
 ## CHAPTER
 
 ## CHAPTER OUTLINE
 
 ## MODES OF ADMINISTRATION
 
+- Topical instillation into the conjunctival sac Periocular injections Intraocular injections and implants
+
+- Systemic administration
+
 ## COMMON PHARMACOLOGICAL AGENTS USED IN OPHTHALMOLOGY
+
+- Anti-infective agents
+
+- Anti-glaucoma drugs
 
 Subject Competencies: The student should be able to
 
@@ -62,22 +72,6 @@ These form a system of drug delivery through a membrane. These can be placed in 
 
 These are very good for delivering higher concentrations of drugs in emergency treatment. A pre-soaked soft contact lens in 1% pilocarpine has been found as effective as 4% pilocarpine eye drops in patients with acute angle-closure glaucoma. Soft contact lenses are also used to deliver antibiotics and antiviral drugs in patients with corneal ulcers.
 
-Labels in a figure: 19
-
-Labels in a figure: Ocular Pharmacology
-
-Labels in a figure: ⚫ Topical instillation into the conjunctival sac
-
-Labels in a figure: Periocular injections
-
-Labels in a figure: Intraocular injections and implants
-
-Labels in a figure: • Systemic administration
-
-Labels in a figure: • Anti-infective agents
-
-Labels in a figure: • Anti-glaucoma drugs
-
 [p. 438]
 
 Intraocular penetration of topically instilled drugs
@@ -92,7 +86,7 @@ Agents that reduce surface tension increase corneal wetting and therefore presen
 
 Rate and extent of ocular absorption
 
-Many factors have a profound effect on rate and extent ocular absorption. The most important of these are:
+Many factors have a profound effect on rate and extent of ocular absorption. The most important of these are:
 
 - Precorneal factors such as tear volume (7-30 μL)
 
@@ -172,7 +166,7 @@ Suprachoroidal injection (injection between the sclera and the choroid). It is u
 
 The systemic routes include oral intake, intramuscular and intravenous injections. The intraocular penetration of systemically administered drugs mainly depends upon the blood-aqueous barrier. The passage through blood-aqueous barrier in turn is influenced by the molecular weight and the lipid solubility of the drug.
 
-aqueous barrier. No passage is allowed to large-sized molecules, such as penicillin. Out of the borderline molecular weight drugs, those with high lipid solubility can pass easily, e.g. sulphonamides have the same molecular weight as sucrose but are 16 times more permeable due to their lipid solubility. Similarly, chloramphenicol being lipid soluble also enters the eye easily.
+Only low molecular weight drugs can cross this blood-aqueous barrier. No passage is allowed to large-sized molecules, such as penicillin. Out of the borderline molecular weight drugs, those with high lipid solubility can pass easily, e.g. sulphonamides have the same molecular weight as sucrose but are 16 times more permeable due to their lipid solubility. Similarly, chloramphenicol being lipid soluble also enters the eye easily.
 
 ## COMMON PHARMACOLOGICAL AGENTS USED IN OPHTHALMOLOGY
 
@@ -186,13 +180,9 @@ Antiviral drugs
 
 - Antifungal agents
 
-Labels in a figure: of
-
-Labels in a figure: Only low molecular weight drugs can cross this blood-
-
 [p. 439]
 
-2. Mydriatics and cycloplegics agents (See Practical
+2. Mydriatics and cycloplegics agents (See Practical Ophthalmology, Section 4)
 
 3. Anti-glaucoma drugs
 
@@ -216,6 +206,8 @@ Labels in a figure: Only low molecular weight drugs can cross this blood-
 
 10. Dyes used in ophthalmology.
 
+orally.
+
 ## ANTI-INFECTIVE AGENTS
 
 ## ANTIBACTERIAL AGENTS
@@ -230,7 +222,7 @@ These are bacteriostatic agents that act by competing with
 
 PABA (para-aminobenzoic acid) which is essential for the bacterial cell nutrition. Thus, they prevent susceptible microorganisms from synthesizing folic acid.
 
-systemically in the treatment of chlamydial infections, viz., trachoma and inclusion conjunctivitis. They are also helpful as an adjunct to pyrimethamine in the treatment of toxoplasmosis.
+In ophthalmic practice, these are used topically and systemically in the treatment of chlamydial infections, viz., trachoma and inclusion conjunctivitis. They are also helpful as an adjunct to pyrimethamine in the treatment of toxoplasmosis.
 
 ### Beta-lactam antibiotics
 
@@ -238,7 +230,7 @@ These antibiotics have a beta-lactam ring. The two important groups are penicill
 
 A. Penicillins. These are produced by growing one of the penicillium moulds in deep tanks. These may be categorised as: natural penicillins and semisynthetic penicillins.
 
-is given parenterally. In superficial inflammations of the conjunctiva and cornea it is administered locally as drops or ointments. In intraocular infections, it is given as subconjunctival injections. Commonly used preparations are as follows:
+In deep-seated inflammations of the orbit or lids, penicillin is given parenterally. In superficial inflammations of the conjunctiva and cornea it is administered locally as drops or ointments. In intraocular infections, it is given as subconjunctival injections. Commonly used preparations are as follows:
 
 1. Benzyl penicillin. A dose of 500,000 units twice daily is sufficient for sensitive infections and produces high levels in all tissues except CNS and eye.
 
@@ -246,125 +238,31 @@ is given parenterally. In superficial inflammations of the conjunctiva and corne
 
 3. Methicillin, cloxacillin and flucloxacillin. These penicillins are not affected by penicillinase and are, therefore, used for staphylococcal infections which are resistant to other penicillins.
 
-Its dosage is 0.25-2 g oral/IM/IV depending upon the
+4. Carbenicillin. It is resistant to the penicillinase produced by some strains of Proteus, Pseudomonas and coliform organisms. It is ineffective by mouth.
 
-Labels in a figure: Ophthalmology, Section 4)
+5. Ampicillin. It is a broad-spectrum penicillinase-sensitive penicillin. It is acid resistant and usually administered orally.
 
-Labels in a figure: orally.
+Its dosage is 0.25-2 g oral/IM/IV depending upon the severity of infection every 6 hours. Paediatric dose is 25-50 mg/kg/day.
 
-Labels in a figure: In ophthalmic practice, these are used topically and
+6. Amoxicillin. Its spectrum is similar to ampicillin except that it is less effective against Shigella and H. influenzae. Its oral absorption is better than ampicillin and thus higher and more sustained blood levels are produced. Incidence of diarrhoea is less with it than with ampicillin and is thus better tolerated
 
-Labels in a figure: In deep-seated inflammations of the orbit or lids, penicillin
+B. Cephalosporins. These drugs have a similar structure and mode of action as penicillin. All the cephalosporins have a bactericidal action against a wide range of organisms. By convention these have been categorised into three generations of broadly similar antibacterial and pharmacokinetic properties:
 
-Labels in a figure: 4. Carbenicillin. It is resistant to the penicillinase produced
+1. First-generation (narrow spectrum) cephalosporins. These are very active against Gram-positive cocci and thus have useful antistaphylococcal activity. These include cefazolin, cephradine, cephalexin and cephadroxil.
 
-Labels in a figure: by some strains of Proteus, Pseudomonas and coliform
+2. Second-generation (intermediate spectrum) cephalosporins. These have anti-staphylococcal activity and are also effective against certain Gram-negative organisms. They comprise cefuroxime, cefamandole and cefoxitin.
 
-Labels in a figure: organisms. It is ineffective by mouth.
+3. Third-generation (wide spectrum) cephalosporins. These are mainly effective against Gram-negative organisms but not against Staphylococci. These include: cefotaxime, cefixime and cefotetan.
 
-Labels in a figure: 5. Ampicillin. It is a broad-spectrum penicillinase-sensitive
+Side-effects. Cephalosporins have a low frequency of adverse effects in comparison to antimicrobials in general. The most usual are allergic reactions of the penicillin type. If these are continued for more than 2 weeks, thrombocytopenia, neutropenia, interstitial nephritis or abnormal liver function tests may occur. These resolve on stopping the drug. Aminoglycosides These are bactericidal and act primarily against Gram-negative bacilli. These are not absorbed orally, distributed mainly extracellularly and are excreted unchanged in the urine. These are ototoxic and nephrotoxic. Certain aminoglycosides are too toxic for systemic use and hence used only topically. Commonly used preparations are as follows:
 
-Labels in a figure: penicillin. It is acid resistant and usually administered orally.
+1. Streptomycin. It is used mainly in tuberculosis.
 
-Labels in a figure: severity of infection every 6 hours. Paediatric dose is 25-50
+2. Gentamicin. It has a broader spectrum of action and is effective against Pseudomonas aeruginosa. It is nephrotoxic, therefore, its dose must be precisely calculated according to body weight and renal function. For an average adult with normal renal function, the dose is 1-1.5 mg/kg intramuscularly, 8 hourly. Topically, it is used as 0.3% eye drops.
 
-Labels in a figure: mg/kg/day.
+3. Tobramycin. It is 2-4 times more active against Pseudomonas aeruginosa and Proteus as compared to gentamicin. Topically, it is used as 1% eye drops.
 
-Labels in a figure: 6. Amoxicillin. Its spectrum is similar to ampicillin except that
-
-Labels in a figure: it is less effective against Shigella and H. influenzae. Its oral
-
-Labels in a figure: absorption is better than ampicillin and thus higher and more
-
-Labels in a figure: sustained blood levels are produced. Incidence of diarrhoea
-
-Labels in a figure: is less with it than with ampicillin and is thus better tolerated
-
-Labels in a figure: B. Cephalosporins. These drugs have a similar structure and
-
-Labels in a figure: mode of action as penicillin. All the cephalosporins have a
-
-Labels in a figure: bactericidal action against a wide range of organisms. By
-
-Labels in a figure: convention these have been categorised into three generations
-
-Labels in a figure: of broadly similar antibacterial and pharmacokinetic
-
-Labels in a figure: properties:
-
-Labels in a figure: 1. First-generation (narrow spectrum) cephalosporins. These
-
-Labels in a figure: are very active against Gram-positive cocci and thus have
-
-Labels in a figure: useful antistaphylococcal activity. These include cefazolin,
-
-Labels in a figure: cephradine, cephalexin and cephadroxil.
-
-Labels in a figure: 2. Second-generation (intermediate spectrum) cephalosporins.
-
-Labels in a figure: These have anti-staphylococcal activity and are also effective
-
-Labels in a figure: against certain Gram-negative organisms. They comprise
-
-Labels in a figure: cefuroxime, cefamandole and cefoxitin.
-
-Labels in a figure: 3. Third-generation (wide spectrum) cephalosporins. These are
-
-Labels in a figure: mainly effective against Gram-negative organisms but not
-
-Labels in a figure: against Staphylococci. These include: cefotaxime, cefixime
-
-Labels in a figure: and cefotetan.
-
-Labels in a figure: Side-effects. Cephalosporins have a low frequency of adverse
-
-Labels in a figure: effects in comparison to antimicrobials in general. The most
-
-Labels in a figure: usual are allergic reactions of the penicillin type. If these
-
-Labels in a figure: are continued for more than 2 weeks, thrombocytopenia,
-
-Labels in a figure: neutropenia, interstitial nephritis or abnormal liver function
-
-Labels in a figure: tests may occur. These resolve on stopping the drug.
-
-Labels in a figure: Aminoglycosides
-
-Labels in a figure: These are bactericidal and act primarily against Gram-
-
-Labels in a figure: negative bacilli. These are not absorbed orally, distributed
-
-Labels in a figure: mainly extracellularly and are excreted unchanged in
-
-Labels in a figure: the urine. These are ototoxic and nephrotoxic. Certain
-
-Labels in a figure: aminoglycosides are too toxic for systemic use and hence used
-
-Labels in a figure: only topically. Commonly used preparations are as follows:
-
-Labels in a figure: 1. Streptomycin. It is used mainly in tuberculosis.
-
-Labels in a figure: 2. Gentamicin. It has a broader spectrum of action and is
-
-Labels in a figure: effective against Pseudomonas aeruginosa. It is nephrotoxic,
-
-Labels in a figure: therefore, its dose must be precisely calculated according to
-
-Labels in a figure: body weight and renal function. For an average adult with
-
-Labels in a figure: normal renal function, the dose is 1-1.5 mg/kg intramuscularly,
-
-Labels in a figure: 8 hourly. Topically, it is used as 0.3% eye drops.
-
-Labels in a figure: 3. Tobramycin. It is 2-4 times more active against Pseudomonas
-
-Labels in a figure: aeruginosa and Proteus as compared to gentamicin. Topically,
-
-Labels in a figure: it is used as 1% eye drops.
-
-Labels in a figure: 4. Amikacin. Amikacin is the preferred aminoglycoside at
-
-Labels in a figure: present time because it is active against gentamicin resistant [p. 440] and tobramycin resistant organisms. It has a low resistance potential and superior pharmacokinetic profile.
+4. Amikacin. Amikacin is the preferred aminoglycoside at present time because it is active against gentamicin resistant [p. 440] and tobramycin resistant organisms. It has a low resistance potential and superior pharmacokinetic profile.
 
 5. Neomycin. It is a wide spectrum aminoglycoside, active against most Gram-negative bacilli and some Gram-positive cocci. However, Pseudomonas and Streptococcus pyogenes are not sensitive to it. It is highly toxic to internal ear and kidney and hence used only topically (0.3-0.5%).
 
@@ -378,7 +276,7 @@ These are broad-spectrum bacteriostatic agents with a considerable action agains
 
 It is also a broad-spectrum antibiotic, primarily bacteriostatic, effective against Gram-positive as well as Gram-negative bacteria, Rickettsiae, Chlamydiae and Mycoplasma.
 
-on systemic administration, it enters the eye in therapeutic concentration. Topically, it is used as 0.5% eye drops.
+Its molecule is relatively small and lipid soluble. Therefore, on systemic administration, it enters the eye in therapeutic concentration. Topically, it is used as 0.5% eye drops.
 
 ### Polypeptides
 

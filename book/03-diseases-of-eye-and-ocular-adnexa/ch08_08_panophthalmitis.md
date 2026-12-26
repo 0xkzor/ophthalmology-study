@@ -14,8 +14,6 @@ It is an intense purulent inflammation of the whole eyeball including the Tenon'
 
 **Fig. 8.21 Panophthalmitis**
 
-Labels in the figure: Cornea cloudy and oedematous.; (See page 300). capsule are similar to enucleation.
-
 Clinical features
 
 Symptoms include:
@@ -37,6 +35,8 @@ Symptoms include:
 2. Eyeball is slightly proptosed, ocular movements are limited and painful.
 
 3. Conjunctiva shows marked chemosis and ciliary as well as conjunctival congestion.
+
+Cornea cloudy and oedematous.
 
 4. is
 
@@ -80,7 +80,7 @@ For panophthalmitis, Frill evisceration is preferred over simple evisceration. I
 
 Surgical steps of frill evisceration (Fig. 8.22).
 
-Initial steps up to separation of the conjunctiva and Tenon's
+Initial steps up to separation of the conjunctiva and Tenon's (See page 300). capsule are similar to enucleation
 
 Removal of cornea. A cut at the limbus is made with a razor blade fragment or with a No. 11 scalpel blade and then the cornea is excised with corneoscleral scissors.
 
@@ -126,9 +126,41 @@ Secondary choroidal degeneration occurs following inflammatory lesions of the fu
 
 I. Tumours of choroid
 
+a. Benign:
+
+1. Naevus
+
+2. Haemangioma
+
+3. Melanocytoma
+
+4. Choroidal osteoma
+
+1. Melanoma
+
+b. Malignant:
+
 II. Tumours of ciliary body
 
+a. Benign: 1. Hyperplasia
+
+2. Benign cyst
+
+3. Medulloepithelioma
+
+b. Malignant: 1. Melanoma
+
 III. Tumours of iris
+
+a. Benign: 1. Naevus
+
+2. Benign cyst
+
+3. Naevoxantho-endothelioma or Juvenile xanthogranuloma
+
+1. Melanoma
+
+b. Malignant:
 
 ## TUMOURS OF CHOROID
 
@@ -162,7 +194,7 @@ Treatment. Choroidal naevus does not need any treatment but a regular follow-up.
 
 It occurs in two forms:
 
-1. Localised choroidal haemangioma. It present as a raised, dome-shaped, salmon pink swelling usually situated at the posterior pole of the eye. Overlying retina may show serous detachment, cystoid degeneration and pigment epithelial mottling. Fluorescein angiography is usually
+1. Localised choroidal haemangioma. It present as a raised, dome-shaped, salmon pink swelling usually situated at the posterior pole of the eye. Overlying retina may show serous detachment, cystoid degeneration and pigment epithelial diagnostic. mottling. Fluorescein angiography is usually
 
 2. Diffuse choroidal haemangioma. It is seen in association with Sturge-Weber syndrome and causes diffuse deep red discoloration of the fundus (Tomato ketchup fundus)
 
@@ -174,7 +206,7 @@ Complications. Choroidal hemangioma may cause:
 
 Investigations for choroidal hemangioma include:
 
-- B-scan ultrasonography, and
+- B-scan ultrasonography, and (ICG)
 
 - Indocyanine green angiography
 
@@ -187,44 +219,6 @@ It is a rare tumour which presents as a jet black lesion around the optic disc.
 ## CHOROIDAL OSTEOMA
 
 It is a very rare benign tumour which presents as elevated, yellowish-orange lesion in the posterior pole. It typically affects the young women.
-
-Labels in a figure: a. Benign:
-
-Labels in a figure: 1. Naevus
-
-Labels in a figure: 2. Haemangioma
-
-Labels in a figure: 3. Melanocytoma
-
-Labels in a figure: 4. Choroidal osteoma
-
-Labels in a figure: 1. Melanoma
-
-Labels in a figure: b. Malignant:
-
-Labels in a figure: a. Benign: 1. Hyperplasia
-
-Labels in a figure: 2. Benign cyst
-
-Labels in a figure: 3. Medulloepithelioma
-
-Labels in a figure: b. Malignant: 1. Melanoma
-
-Labels in a figure: a. Benign: 1. Naevus
-
-Labels in a figure: 2. Benign cyst
-
-Labels in a figure: 3. Naevoxantho-endothelioma or
-
-Labels in a figure: Juvenile xanthogranuloma
-
-Labels in a figure: 1. Melanoma
-
-Labels in a figure: b. Malignant:
-
-Labels in a figure: diagnostic.
-
-Labels in a figure: (ICG)
 
 [p. 171]
 
@@ -250,7 +244,7 @@ Gross pathology. The tumour may arise from a pre-existing naevus or denovo from 
 
 ### Clinical features
 
-For the purpose of description only the clinical features can be divided into four stages (not always occur in chronological order).
+For the purpose of description only the clinical features can A be divided into four stages (not always occur in chronological order).
 
 1. Quiescent stage. Symptoms during this stage, depend upon the location and size of tumour:
 
@@ -262,7 +256,7 @@ Tumours arising from the posterior pole present with early visual loss.
 
 Signs. Fundus examination during quiescent stage may reveal following signs:
 
-- A small tumour limited to the choroid appears as an elevated pigmented oval mass (Fig. 8.23). Rarely the tumour may be amelanotic. The earliest pathognomic sign at this stage is appearance of orange patches in the pigment epithelium due to accumulation of the lipofuscin.
+- A small tumour limited to the choroid appears as an elevated pigmented oval mass (Fig. 8.23). Rarely the tumour may be amelanotic. The earliest pathognomic sign at this stage is appearance of orange patches in the pigment epithelium B due to accumulation of the lipofuscin.
 
 - A large tumour which penetrates through the Bruch's membrane and grows in the subretinal space as a
 
@@ -272,11 +266,15 @@ Signs. Fundus examination during quiescent stage may reveal following signs:
 
 dome-shaped mass and is characterised by a large exudative retinal detachment (Fig. 8.24). At the central summit, the retina is in contact with the tumour. Ribbon-like wide vessels are seen coursing over the tumour surface in the area.
 
+ges yd bewollo
+
+Home A
+
 ![FIGURE 8.24](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p171_fig8-24.jpg)
 
-**Fig. 8.24 Malignant melanoma of the choroid causing exudative retinal detachment: A, Diagrammatic depiction in cut section; B, Fundus photograph**
+**Fig. 8.24 Malignant melanoma of the choroid causing exudative retinal detachment: A, Diagrammatic depiction in cut section;**
 
-Labels in the figure: A; B; ges yd bewollo; Home A.
+B, Fundus photograph
 
 [p. 172]
 
@@ -312,11 +310,13 @@ Differential diagnosis
 
 i. A small tumour without an overlying exudative retinal detachment should be differentiated from a naevus, melanocytoma and hyperplasia of the pigment epithelium.
 
-ii. A tumour with overlying exudative retinal detachment should be differentiated from simple retinal detachment
+ii. A tumour with overlying exudative retinal detachment
 
 ![FIGURE 8.25](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p172_fig8-25.jpg)
 
-**Fig. 8.25 Extensive malignant melanoma of the choroid involving orbit**
+**Fig. 8.25 Extensive malignant melanoma of the**
+
+choroid involving orbit and other causes of exudative detachment especially choroidal haemangioma and secondary deposits.
 
 2. During glaucomatous stage differentiation is to be made from other causes of acute glaucoma.
 
@@ -330,9 +330,9 @@ Investigations
 
 4. Fundus indocyanine green angiography (ICG) is more useful than fluorescein angiography, in differentiating early flat melanoma from choroid naevus, by detecting presence of prominent blood vessels in the tumour (seen in melanoma).
 
-5. Radioactive tracer. It is based on the fact that the neoplastic tissue has an increased rate of phosphate (32p) uptake. MRI. Choroidal melanomas are hyperintense in T1- 6
+5. Radioactive tracer. It is based on the fact that the neoplastic tissue has an increased rate of phosphate (32p) uptake. MRI. Choroidal melanomas are hyperintense in T1- 6 hypointense weighted images
 
-. weighted a
+. weighted a T n in d 2 -n.
 
 ### Treatment
 
@@ -354,13 +354,11 @@ II. Conservative treatment to salvage the eyeball should be instituted when ther
 
 ![FIGURE 8.26](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p172_fig8-26.jpg)
 
-**Fig. 8.26 B-scan of a patient with choroidal melanoma showing dome-shaped tumour**
+**Fig. 8.26 B-scan of a patient with choroidal melanoma**
 
-Labels in the figure: and other causes of exudative detachment especially; choroidal haemangioma and secondary deposits.; hypointense; weighted images; T; n; in; d; 2 -; n; ..
+Labels in the figure: should be differentiated from simple retinal detachment.
 
-[p. 173]
-
-tumour is not very large. Methods used for conservative treatment and their indications are:
+showing dome-shaped tumour [p. 173] tumour is not very large. Methods used for conservative treatment and their indications are:
 
 1. Plaque brachytherapy using cobalt-60 or ruthenium-106 or iodine-125 plaques surgically placed externally on the sclera is usually the treatment of choice in tumours less than 10 mm in elevation and less than 16 mm in basal diameter. Supplemental transpupillary thermotherapy may be required to enhance the results.
 

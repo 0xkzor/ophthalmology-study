@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 9 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 9 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## II. BOWMAN LAYER DYSTROPHIES
 
@@ -56,13 +56,11 @@ Signs. The disease is characterised by branching spider-like amyloid deposits (s
 
 **Fig. 6.24 Lattice corneal dystrophy**
 
-Labels in the figure: and the gene involved is Gelsolin GSN..
-
 lattice work in the corneal stroma, sparing the periphery (Fig. 6.24). The number of lattice lines may differ between the 2 eyes and the dystrophy may be difficult to diagnose in some younger patients.
 
 ii. Lattice corneal dystrophy, Gelsolin Type (LCD2) Lattice corneal dystrophy, Gelsolin type is also known as Familial amyloidosis of Finnish (FAF) or Meretoja syndrome.
 
-Genetic locus is 9q34
+and the gene involved is Gelsolin GSN. Genetic locus is 9q34
 
 Inheritance is autosomal dominant.
 

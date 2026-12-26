@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 3 of 12. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 3 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## CLINICAL FEATURES
 
@@ -6,13 +6,9 @@ In bacterial infections, the outcome depends upon the virulence of organism, its
 
 Broadly bacterial corneal ulcers may manifest as:
 
-- Purulent corneal ulcer without hypopyon; or
+- Purulent corneal ulcer without hypopyon; or Hypopyon corneal ulcer.
 
-Hypopyon corneal ulcer.
-
-- 
-
-Symptoms
+- In general, following symptoms and signs may be present: Symptoms
 
 1. Pain and foreign body sensation occurs due to mechanical effects of lids and chemical effects of toxins on the exposed nerve endings.
 
@@ -24,11 +20,13 @@ Symptoms
 
 [p. 100]
 
+B
+
 ![FIGURE 6.5](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p100_fig6-5.jpg)
 
 **Fig. 6.5 Bacterial corneal ulcer: A, Oval ulcer; B, Ring-shaped ulcer**
 
-Labels in the figure: B; A.
+Labels in the figure: A.
 
 5. Redness of eyes occurs due to congestion of circumcorneal conjunctival vessels.
 
@@ -90,7 +88,7 @@ Violent iridocyclitis is commonly associated with a definite hypopyon.
 
 **Fig. 6.6 Hypopyon corneal ulcer: A, Diagrammatic depiction; B, Clinical photograph**
 
-Labels in the figure: A; B; ULCER.
+Labels in the figure: A; B.
 
 Nocardia causes wreath pattern appearance/cracked wind shield appearance, characterized by pin size infiltrates, brushfield border and satellite lesions. Nocardia can resemble fungal keratitis clinically.
 
@@ -130,6 +128,8 @@ Sequelae of corneal perforation include:
 
 ## MANAGEMENT OF A CASE OF CORNEAL
 
+ULCER
+
 Since corneal ulcer is sight threatening, it needs urgent treatment by identification and eradication of causative bacteria. Preferably such patients should be hospitalized. The management includes:
 
 - Clinical evaluation,
@@ -168,7 +168,7 @@ B. Laboratory investigations
 
 - Culture on blood agar medium for aerobic organisms.
 
-anaerobic bacteria, Neisseria haemophilus and Moraxella. Thioglycolate broth for aerobic bacteria and anaerobic
+bacteria, facultative •Chocolate agar plate, for aerobic anaerobic bacteria, Neisseria haemophilus and Moraxella. Thioglycolate broth for aerobic bacteria and anaerobic
 
 - bacteria.
 
@@ -198,7 +198,7 @@ Initial therapy (before results of culture and sensitivity are available) should
 
 - Fortified Cefazoline, 5% i.e. 50 mg/mL freshly prepared by adding sterile water to 500 mg powder to make 10 mL solution, and
 
-- Fortified tobramycin, 1.3%, i.e. 13.6 mg/mL prepared by adding 2 mL of tobramycin injection (40 mg/mL in 5 mL bottle of commercially available 0.3% tobramycin drops).
+- Fortified tobramycin, 1.3%, i.e. 13.6 mg/mL prepared by adding 2 mL of tobramycin injection (40 mg/mL in 5 mL bottle of commercially available 0.3% tobramycin drops). or
 
 - Freshly prepared fortified vancomycin 5%, i.e. 50 mg/mL (prepared by adding sterile water to 500 mg vancomycin powder to form 10 mL solution) and one of commercially available fluoroquinolones eye drops (0.3% ciprofloxacin, or 0.3% ofloxacin or 0.3% gatifloxacin or 0.5% moxifloxacin).
 
@@ -257,10 +257,6 @@ If the ulcer progresses despite the above therapy the following additional measu
 Common causes of non-healing ulcers are as under:
 
 - Local causes. Associated raised intraocular pressure, concretions, misdirected cilia, impacted foreign body, dacryocystitis, inadequate therapy, wrong diagnosis, lagophthalmos and excessive vascularization of ulcer.
-
-Labels in a figure: bacteria, facultative •Chocolate agar plate, for aerobic
-
-Labels in a figure: or
 
 [p. 103]
 

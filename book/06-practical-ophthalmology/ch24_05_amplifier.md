@@ -1,40 +1,14 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 24: Clinical Methods and Skill Exercises in Ophthalmology. Part 5 of 5. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
-## VISUALLY EVOKED RESPONSE (VER)
-
-As we know when light falls on the retina, a series of nerve impulses are generated and passed on to the visual cortex via the visual pathway. The changes produced in the visual cortex by these impulses can be recorded by electroencephalography (EEG) (Fig. 24.30). Thus, visually-evoked response (VER) is nothing but the EEG recorded at the occipital lobe. VER is the only clinically objective technique available to assess the functional state of the visual system beyond the retinal ganglion cells. Since there is disproportionately large projection of the macular area in the occipital cortex, the VER represents the macula-dominated response.
-
-### Techniques of VER
-
-VER is of two types depending upon the techniques used:
-
-1. Flash VER. It is recorded by using an intense flash stimulation. It merely indicates that light has been perceived by the visual cortex. It is not affected by the opacities in the lens and cornea.
-
-[p. 521]
-
-Clinical uses include:
-
-- To assess the integrity of macula and visual pathway in infants, mentally retarded and aphasic patients.
-
-- To distinguish between cases of organic and psychological blindness (e.g. malingering and hysterical blindness).
-
-- To detect visual potentials in eyes with opaque media.
-
-2. Pattern reversal VER. It is recorded using some patterned stimulus, as in the checker board. In it the pattern of the stimulus is changed (e.g. black squares go white and white become black) but the overall illumination remains same. The pattern reversal VER depends on form sense and thus may give a rough estimate of the visual acuity.
-
-Normal versus abnormal record of VER
-
-Flash VEP consists of series of negative and positive peaks
-
 ## AMPLIFIER
 
 designated in numerical sequence as N,,P,,N,,P,N, and P3 (Fig. 24.30B). The significant component includes N2 and P₂ 15 recorded at 90 and 120 m sec, respectively.
 
-Pattern-reversal VEP consists mainly of a positive wave (P100) 10
-
-10 and two negative waves (N75 and N135) (Fig. 24.30C). The)
+Pattern-reversal VEP consists mainly of a positive wave (P100) 10 10 and two negative waves (N75 and N135) (Fig. 24.30C). The)
 
 commonest wave used for clinical cases is P, since it is a very (µ
+
+V
 
 100' robust measure with minimal interocular and intra-subject 5
 
@@ -44,21 +18,19 @@ In the lesions affecting the conduction of the nerve impulse by visual pathway (
 
 50 100 150 200
 
-0
-
-250 should not be considered pathognomic of optic nerve disease. Time (msec)
+0 250 should not be considered pathognomic of optic nerve disease. Time (msec)
 
 ### Flash VEP
 
 ## OCULAR ULTRASONOGRAPHY
 
-Ultrasonography has become a very useful diagnostic tool in 10 μV- ophthalmology. The diagnostic ophthalmic ultrasound is based P2 P3 upon pulse-echo' technique. Ultrasonic frequencies in the range of 10 MHz are used for ophthalmic diagnosis. Rapidly repeating short bursts of ultrasonic energy are beamed into the ocular and P1 orbital structures. A portion of this signal is returned back to the examining probe (transducer) from areas of reflectivity. The echoes detected by the transducer are amplified and converted N1
+Ultrasonography has become a very useful diagnostic tool in 10 μV-ophthalmology. The diagnostic ophthalmic ultrasound is based P2 P3 upon pulse-echo' technique. Ultrasonic frequencies in the range of 10 MHz are used for ophthalmic diagnosis. Rapidly repeating short bursts of ultrasonic energy are beamed into the ocular and P1 orbital structures. A portion of this signal is returned back to the examining probe (transducer) from areas of reflectivity. The echoes detected by the transducer are amplified and converted N1
 
 N2 into display form. The processed signal is displayed on cathode ray tubes in one of the two modes: A-scan or B-scan (Fig. 24.31). -10-
 
 ### N3
 
-A-scan (Time amplitude). The A-scan produces a unidimensional image and echoes are plotted as spikes.
+A-scan (Time amplitude). The A-scan produces a unidimensional B image and echoes are plotted as spikes.
 
 200 300
 
@@ -84,19 +56,13 @@ N75
 
 A-scan is used for measurement of:
 
-100
-
-200
-
-300
-
-0
-
 **Fig. 24.30 Technique of recording visually evoked response (A)**
 
-Labels in the figure: V; B; C; and.
+Labels in the figure: C; 100; 200; 300; 0.
 
 and normal records of flash VEP (B) and pattern-reversal VEP (C)
+
+and
 
 - Axial length, mainly for IOL power calculation (biometry),
 
@@ -108,7 +74,7 @@ and normal records of flash VEP (B) and pattern-reversal VEP (C)
 
 **Fig. 24.31 Ophthalmic ultrasonic A and B scan machine (A) and**
 
-Labels in the figure: A-scan; B-scan; boda; B; segment OCT machine,; ,.
+Labels in the figure: A-scan; B-scan; boda; B.
 
 diagrammatic depiction of echoes produced by normal ocular structures with 'A' and 'B' scan ultrasonography (B)
 
@@ -136,6 +102,8 @@ Labels in the figure: A.
 
 OCT machine is available as:
 
+segment OCT machine,
+
 - Anterior Posterior segment OCT machine, and
 
 Combined anterior segment and posterior segment OCT machine.
@@ -156,7 +124,7 @@ Colour coding: Red: high reflectivity structures, Green- Yellow: intermediate re
 
 ### Clinical applications of OCT
 
-I. Applications of anterior segment OCT
+I. Applications of anterior segment OCT,
 
 - Pachymetry,
 
@@ -184,11 +152,11 @@ See page 495
 
 Labels in the figure: B.
 
-eyes.
-
 ![FIGURE 24.34](../../images/06-practical-ophthalmology/ch24_p523_fig24-34.jpg)
 
 **Fig. 24.34 Cystoid macular oedema: A, Fundus photograph showing**
+
+Labels in the figure: eyes..
 
 honey-comb appearance; B, Fundus fluorescein angiogram showing flower petal appearance; C, OCT picture showing cystoid spaces
 
@@ -254,7 +222,7 @@ Acute glaucomas
 
 **Fig. 24.35 Age-related macular degeneration: A, Non-exudative;**
 
-Labels in the figure: B; C; D.
+Labels in the figure: B; C; D; •.
 
 B, Exudative; C, FFA showing leakage and lacy pattern in CNV; D, OCT picture of CNV
 
@@ -265,8 +233,6 @@ B, Exudative; C, FFA showing leakage and lacy pattern in CNV; D, OCT picture of 
 What are the common causes of pain in eyes?
 
 - Inflammatory conditions of lids, conjunctiva, cornea, uvea, sclera, endophthalmitis, panophthalmitis
-
-- 
 
 ![FIGURE 24.36](../../images/06-practical-ophthalmology/ch24_p524_fig24-36.jpg)
 
@@ -374,6 +340,8 @@ Enumerate the causes of circumcorneal congestion.
 
 - Acute iridocyclitis.
 
+- Myopia
+
 Enumerate the causes of conjunctival follicles.
 
 - Trachoma
@@ -438,113 +406,105 @@ Enumerate the causes of deep corneal vascularization.
 
 - After keratoplasty.
 
+Enumerate the causes of increased corneal thickness. Corneal oedema.
+
+Enumerate the causes of abnormal corneal surface.
+
+- Corneal abrasion
+
+- Corneal ulcer
+
+- Keratoconus.
+
+Enumerate the causes of shallow anterior chamber.
+
+- Primary angle-closure glaucoma
+
 Hypermetropia
+
+- Malignant glaucoma
+
+- Postoperative shallow anterior chamber due to
 
 - Leaking wound
 
 - Ciliochoroidal detachment
 
+- Corneal perforation
+
+- Intumescent (swollen cataractous) lens
+
+- Iris bombe formation
+
+- Adherent leucoma.
+
+Enumerate the causes of deep anterior chamber.
+
+- Aphakia
+
+- Total posterior synechiae
+
+- Keratoglobus
+
+- Keratoconus Anterior dislocation of lens in the anterior chamber
+
+- Posterior perforation of the globe
+
+- Buphthalmos.
+
+Enumerate the causes of nodules on the iris surface.
+
+- Granulomatous uveitis (Koeppe's and Busacca's nodules)
+
+- Melanoma of the iris
+
+- Tuberculoma
+
+- Gumma.
+
+Enumerate the causes of rubeosis iridis (neovascularization of iris).
+
+- Diabetes mellitus
+
+- Central retinal vein occlusion
+
+- Chronic iridocyclitis
+
+- Sickle-cell retinopathy
+
+- Retinoblastoma.
+
+Enumerate the causes of iridodonesis.
+
+- Dislocation of lens
+
+- Aphakia
+
+- Hypermature shrunken cataract
+
+- Buphthalmos.
+
+Enumerate the causes of hyphaema.
+
+- Ocular injuries
+
+- Postoperative
+
+- Herpes zoster iritis
+
 Gonococcal iritis
+
+- Intraocular tumour
 
 Spontaneous (from rubeosis iridis).
 
+Enumerate the causes of hypopyon.
+
+. Corneal ulcer
+
 Iridocyclitis
 
-Labels in a figure: • Myopia
-
-Labels in a figure: Enumerate the causes of increased corneal thickness.
-
-Labels in a figure: Corneal oedema.
-
-Labels in a figure: Enumerate the causes of abnormal corneal surface.
-
-Labels in a figure: •Corneal abrasion
-
-Labels in a figure: • Corneal ulcer
-
-Labels in a figure: .Keratoconus.
-
-Labels in a figure: Enumerate the causes of shallow anterior chamber.
-
-Labels in a figure: •Primary angle-closure glaucoma
-
-Labels in a figure: • Malignant glaucoma
-
-Labels in a figure: .Postoperative shallow anterior chamber due to
-
-Labels in a figure: ⚫ Corneal perforation
-
-Labels in a figure: •Intumescent (swollen cataractous) lens
-
-Labels in a figure: .Iris bombe formation
-
-Labels in a figure: .Adherent leucoma.
-
-Labels in a figure: Enumerate the causes of deep anterior chamber.
-
-Labels in a figure: • Aphakia
-
-Labels in a figure: ⚫Total posterior synechiae
-
-Labels in a figure: • Keratoglobus
-
-Labels in a figure: • Keratoconus
-
-Labels in a figure: Anterior dislocation of lens in the anterior chamber
-
-Labels in a figure: ⚫ Posterior perforation of the globe
-
-Labels in a figure: • Buphthalmos.
-
-Labels in a figure: Enumerate the causes of nodules on the iris surface.
-
-Labels in a figure: • Granulomatous uveitis (Koeppe's and Busacca's nodules)
-
-Labels in a figure: .Melanoma of the iris
-
-Labels in a figure: ⚫Tuberculoma
-
-Labels in a figure: • Gumma.
-
-Labels in a figure: Enumerate the causes of rubeosis iridis (neova-
-
-Labels in a figure: scularization of iris).
-
-Labels in a figure: .Diabetes mellitus
-
-Labels in a figure: • Central retinal vein occlusion
-
-Labels in a figure: .Chronic iridocyclitis
-
-Labels in a figure: • Sickle-cell retinopathy
-
-Labels in a figure: .Retinoblastoma.
-
-Labels in a figure: Enumerate the causes of iridodonesis.
-
-Labels in a figure: • Dislocation of lens
-
-Labels in a figure: ⚫ Aphakia
-
-Labels in a figure: ⚫Hypermature shrunken cataract
-
-Labels in a figure: • Buphthalmos.
-
-Labels in a figure: Enumerate the causes of hyphaema.
-
-Labels in a figure: ⚫Ocular injuries
-
-Labels in a figure: ⚫ Postoperative
-
-Labels in a figure: ⚫Herpes zoster iritis
-
-Labels in a figure: • Intraocular tumour
-
-Labels in a figure: Enumerate the causes of hypopyon.
-
-Labels in a figure: . Corneal ulcer
-
-Labels in a figure: •Retinoblastoma (pseudohypopyon)
+- Retinoblastoma (pseudohypopyon)
 
 [p. 526]
 
@@ -562,7 +522,7 @@ In infancy pupil is smaller than at birth
 
 Enumerate the causes of miosis.
 
-- Effect of miotic drugs (parasympathomimetic pilocarpine)
+- Effect of miotic drugs (parasympathomimetic drugs, e.g. pilocarpine)
 
 - Effect of systemic morphine
 
@@ -576,15 +536,7 @@ Enumerate the causes of miosis.
 
 - Argyll Robertson pupil
 
-- Poisonings
-
-- Alcohol
-
-- Barbiturates
-
-- Morphine
-
-- Carbolic acid
+- Poisonings - Alcohol - Barbiturates Organophosphorus compounds - Morphine - Carbolic acid
 
 - Нурегругехіа.
 
@@ -610,15 +562,7 @@ Retinal detachment
 
 - Coma
 
-- Sympathetic stimulation
-
-- Aortic aneurysm
-
-- Cervical rib
-
-- Mediastinal sarcoma, lymphosarcoma,
-
-- Emotional excitement
+- Sympathetic stimulation - Aortic aneurysm - Cervical rib - Mediastinal sarcoma, lymphosarcoma, Hodgkin's disease and pulmonary carcinoma - Emotional excitement
 
 - Severe anaemia
 
@@ -746,12 +690,6 @@ Enumerate the causes of proliferative retinopathy.
 
 - Proliferative diabetic retinopathy
 
-Labels in a figure: drugs, e.g.
-
-Labels in a figure: Organophosphorus compounds
-
-Labels in a figure: Hodgkin's disease and pulmonary carcinoma
-
 [p. 527]
 
 Sickle cell retinopathy
@@ -778,15 +716,11 @@ Enumerate the causes of arterial pulsations at the disc.
 
 - True pulse waves are seen in:
 
-- Aortic regurgitation
-
-- Aneurysm
+- Aortic regurgitation - Aneurysm Exophthalmic goitre
 
 - Pressure pulse is seen in:
 
-- Glaucoma
-
-- Orbital tumours.
+- Glaucoma - Orbital tumours.
 
 What is the significance of venous pulsations at the disc?
 
@@ -798,54 +732,50 @@ In which condition capillary pulsations of the optic disc are seen?
 
 - Are seen in aortic regurgitation as a systolic reddening and diastolic paling of the disc.
 
+Enumerate the causes of enlargement of blind spot.
+
+- Primary open-angle glaucoma
+
+- Papilloedema
+
+- Medullated nerve fibres
+
+- Drusen of the optic nerve
+
 Juxtapapillary choroiditis.
+
+Enumerate the causes of tubular vision.
+
+- Terminal stage of advanced glaucomatous field defect
+
+- Advanced stage of retinitis pigmentosa. Enumerate the causes of ring scotoma.
+
+- Glaucoma
+
+- Retinitis pigmentosa.
+
+Enumerate the causes of central scotoma.
+
+- Optic neuritis
+
+- Tobacco amblyopia
 
 - Macular hole, cyst, degeneration.
 
 Enumerate the causes of bitemporal hemianopia.
 
+Central lesions of chiasma:
+
 - Pituitary tumours (common)
+
+- Suprasellar aneurysms
+
+- Craniopharyngioma
 
 - Glioma of third ventricle
 
 - Meningiomas at tuberculum sellae.
 
-Labels in a figure: Exophthalmic goitre
+Enumerate the causes of homonymous hemianopia.
 
-Labels in a figure: Enumerate the causes of enlargement of blind spot.
-
-Labels in a figure: • Primary open-angle glaucoma
-
-Labels in a figure: • Papilloedema
-
-Labels in a figure: • Medullated nerve fibres
-
-Labels in a figure: •Drusen of the optic nerve
-
-Labels in a figure: Enumerate the causes of tubular vision.
-
-Labels in a figure: •Terminal stage of advanced glaucomatous field defect
-
-Labels in a figure: • Advanced stage of retinitis pigmentosa.
-
-Labels in a figure: Enumerate the causes of ring scotoma.
-
-Labels in a figure: • Glaucoma
-
-Labels in a figure: •Retinitis pigmentosa.
-
-Labels in a figure: Enumerate the causes of central scotoma.
-
-Labels in a figure: • Optic neuritis
-
-Labels in a figure: •Tobacco amblyopia
-
-Labels in a figure: Central lesions of chiasma:
-
-Labels in a figure: • Suprasellar aneurysms
-
-Labels in a figure: • Craniopharyngioma
-
-Labels in a figure: Enumerate the causes of homonymous hemianopia.
-
-Labels in a figure: .Optic tract lesions.
+- Optic tract lesions.

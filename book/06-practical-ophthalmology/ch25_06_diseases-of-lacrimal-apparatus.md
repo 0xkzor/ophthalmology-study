@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 25: Clinical Ophthalmic Cases, OSCE and Viva Questions. Part 6 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 25: Clinical Ophthalmic Cases, OSCE and Viva Questions. Part 6 of 10. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## DISEASES OF LACRIMAL APPARATUS
 
@@ -18,62 +18,6 @@ A swelling may be seen at the medial canthus (See Fig. 16.12). Milky or gelatino
 
 - Sometimes, a swelling is seen at the inner canthus with a negative regurgitation test (encysted mucocele).
 
-Labels in a figure: 1. Simple congenital ptosis (not associated with any other
-
-Labels in a figure: anomaly) (See Fig. 15.38A).
-
-Labels in a figure: 2. Congenital ptosis with associated weakness of the
-
-Labels in a figure: superior rectus muscle.
-
-Labels in a figure: 3. As a part of blepharophimosis syndrome (See Fig.
-
-Labels in a figure: 15.38B).
-
-Labels in a figure: 4. Congenital synkinetic ptosis (Marcus Gunn jaw winking
-
-Labels in a figure: ptosis).
-
-Labels in a figure: 1. Neurogenic ptosis
-
-Labels in a figure: 2. Myogenic ptosis
-
-Labels in a figure: 3. Aponeurotic ptosis
-
-Labels in a figure: 4. Mechanical ptosis.
-
-Labels in a figure: 15 mm
-
-Labels in a figure: 8 mm or more
-
-Labels in a figure: :
-
-Labels in a figure: 5-7 mm
-
-Labels in a figure: 4 mm or less
-
-Labels in a figure: 1. Simple papilloma
-
-Labels in a figure: 2. Naevus
-
-Labels in a figure: 3. Haemangioma
-
-Labels in a figure: 4. Neurofibroma.
-
-Labels in a figure: 1. Solar keratosis
-
-Labels in a figure: 2. Carcinoma in-situ
-
-Labels in a figure: 3. Xeroderma pigmentosa.
-
-Labels in a figure: 1. Squamous-cell carcinoma
-
-Labels in a figure: 2. Basal-cell carcinoma
-
-Labels in a figure: 3. Malignant melanoma
-
-Labels in a figure: 4. Sebaceous gland carcinoma.
-
 [p. 553]
 
 Related Questions
@@ -84,7 +28,7 @@ Watering from the eyes may occur either due to excessive lacrimation or may resu
 
 Name the tests which you would like to carry out to evaluate a case of watering eye.
 
-1. Examination with diffuse illumination under magnification
+1. Examination with diffuse illumination under magnification to rule out causes of hyperlacrimation and punctal causes of epiphora
 
 2. Regurgitation test for chronic dacryocystitis
 
@@ -98,9 +42,13 @@ Name the tests which you would like to carry out to evaluate a case of watering 
 
 7. Lacrimal scintillography.
 
+NLD).
+
 What is regurgitation test?
 
-In regurgitation test, a steady pressure with index finger is applied over the lacrimal sac area above the medial palpebral ligament. Reflux of mucopurulent discharge (a positive regurgitation test) indicates chronic dacryocystitis with obstruction at the lower end of sac or nasolacrimal duct.
+In regurgitation test, a steady pressure with index finger is applied over the lacrimal sac area above the medial palpebral brought.
+
+ligament. Reflux of mucopurulent discharge (a positive regurgitation test) indicates chronic dacryocystitis with obstruction at the lower end of sac or nasolacrimal duct.
 
 What are the causes of a negative regurgitation test?
 
@@ -118,19 +66,27 @@ Causes of a negative regurgitation test are:
 
 Name the indications of lacrimal syringing.
 
-1. Diagnostic sac.
+indications:
+
+1. Diagnostic Epiphora sac.
+
+For dacryocystography
 
 2. Therapeutic indications:
 
+Congenital dacryocystitis Early cases of chronic catarrhal dacryocystitis
+
 3. Prognostic:
+
+After DCR operation.
 
 Describe the procedure and interpretations of the results of lacrimal syringing.
 
-1. Topical anaesthesia is obtained by instilling 4% Xylocaine
+1. Topical anaesthesia is obtained by instilling 4% Xylocaine in the conjunctival sac.
 
 2. Lower punctum is dilated with a punctum dilator.
 
-3. Normal saline is pushed into the lacrimal sac through the
+3. Normal saline is pushed into the lacrimal sac through the lower punctum with the help of a syringe and lacrimal cannula (See Fig. 16.6) and results are interpreted as follows:
 
 - A free passage of saline through lacrimal passages into the nose indicates either no obstruction or partial obstruction.
 
@@ -142,113 +98,51 @@ When obstruction is in the nasolacrimal duct, the sac fills with the normal sali
 
 Under these circumstances, the procedure should be repeated through the upper punctum. A free passage of saline into the nose will confirm the blockage in the lower canaliculus while regurgitation back through the same punctum will indicate block at the level of common canaliculus.
 
-Its treatment, depends upon the age at which child is a patient.
+What is dacryocystitis, how will you classify it?
 
-is always better than a badly done 'DCR film. It consists of mucin secreted by the conjunctival goblet cells. It converts the hydrophobic corneal surface into a hydrophilic one.
+Dacryocystitis is inflammation of the lacrimal sac. It can be classified as follows:
 
-accessory lacrimal glands and forms the main bulk of the tear film.
+1. Congenital dacryocystitis
 
-Labels in a figure: to rule out causes of hyperlacrimation and punctal causes
+2. Adult dacryocystitis which may occur as:
 
-Labels in a figure: of epiphora
+Chronic dacryocystitis, and Acute dacryocystitis.
 
-Labels in a figure: NLD).
+What is the etiology of congenital dacryocystitis? How will you treat it?
 
-Labels in a figure: brought.
+Congenital dacryocystitis follows stasis of secretions in the lacrimal sac due to congenital blockage in the nasolacrimal duct (usually a membranous occlusion at the lower end of
 
-Labels in a figure: indications:
+Its treatment, depends upon the age at which child is
 
-Labels in a figure: Epiphora
+What is the treatment of choice in adulthood chronic dacryocystitis?
 
-Labels in a figure: For dacryocystography
+Dacryocystorhinostomy (DCR) operation is the operation of choice since it re-establishes the lacrimal drainage. When DCR is contraindictated, dacryocystectomy may be performed. What is dacryocystectomy? Enumerate its indications. Dacryocystectomy is the excision of the lacrimal sac. It should be performed only when DCR is contraindicated as in following conditions:
 
-Labels in a figure: Congenital dacryocystitis
+1. Too young (less than 4 years) or too old (more than 60 years)
 
-Labels in a figure: Early cases of chronic catarrhal dacryocystitis
+a patient.
 
-Labels in a figure: After DCR operation.
+2. Markedly shrunken and fibrosed sac.
 
-Labels in a figure: in the conjunctival sac.
+3. Tuberculosis, syphilis, leprosy or mycotic infection of the
 
-Labels in a figure: lower punctum with the help of a syringe and lacrimal
+4. Tumours of the sac.
 
-Labels in a figure: cannula (See Fig. 16.6) and results are interpreted as follows:
+5. Gross nasal diseases like atrophic rhinitis.
 
-Labels in a figure: What is dacryocystitis, how will you classify it?
+6. An unskilled surgeon, because it is said that a good 'DCT' is always better than a badly done 'DCR
 
-Labels in a figure: Dacryocystitis is inflammation of the lacrimal sac. It can be
+What are tears?
 
-Labels in a figure: classified as follows:
+Tears form the aqueous layer of tear film and are secreted by the accessory and main lacrimal glands. Tears mainly comprise water and small quantities of salts such as sodium chloride, sugar, urea and proteins. Therefore, it is alkaline and saltish in taste. It also contains antibacterial substances like lysozyme, betalysin and lactoferrin.
 
-Labels in a figure: 1. Congenital dacryocystitis
+What are the layers of tear film?
 
-Labels in a figure: 2. Adult dacryocystitis which may occur as:
+Wolf described the following three layers of tear film:
 
-Labels in a figure: Chronic dacryocystitis, and
+1. Mucous layer: It is the innermost and thinnest layer of tear film. It consists of mucin secreted by the conjunctival goblet cells. It converts the hydrophobic corneal surface into a hydrophilic one.
 
-Labels in a figure: Acute dacryocystitis.
-
-Labels in a figure: What is the etiology of congenital dacryocystitis? How
-
-Labels in a figure: will you treat it?
-
-Labels in a figure: Congenital dacryocystitis follows stasis of secretions in the
-
-Labels in a figure: lacrimal sac due to congenital blockage in the nasolacrimal
-
-Labels in a figure: duct (usually a membranous occlusion at the lower end of
-
-Labels in a figure: What is the treatment of choice in adulthood chronic
-
-Labels in a figure: dacryocystitis?
-
-Labels in a figure: Dacryocystorhinostomy (DCR) operation is the operation of
-
-Labels in a figure: choice since it re-establishes the lacrimal drainage. When DCR
-
-Labels in a figure: is contraindictated, dacryocystectomy may be performed.
-
-Labels in a figure: What is dacryocystectomy? Enumerate its indications.
-
-Labels in a figure: Dacryocystectomy is the excision of the lacrimal sac. It
-
-Labels in a figure: should be performed only when DCR is contraindicated as
-
-Labels in a figure: in following conditions:
-
-Labels in a figure: 1. Too young (less than 4 years) or too old (more than 60 years)
-
-Labels in a figure: 2. Markedly shrunken and fibrosed sac.
-
-Labels in a figure: 3. Tuberculosis, syphilis, leprosy or mycotic infection of the
-
-Labels in a figure: 4. Tumours of the sac.
-
-Labels in a figure: 5. Gross nasal diseases like atrophic rhinitis.
-
-Labels in a figure: 6. An unskilled surgeon, because it is said that a good 'DCT'
-
-Labels in a figure: What are tears?
-
-Labels in a figure: Tears form the aqueous layer of tear film and are secreted
-
-Labels in a figure: by the accessory and main lacrimal glands. Tears mainly
-
-Labels in a figure: comprise water and small quantities of salts such as sodium
-
-Labels in a figure: chloride, sugar, urea and proteins. Therefore, it is alkaline and
-
-Labels in a figure: saltish in taste. It also contains antibacterial substances like
-
-Labels in a figure: lysozyme, betalysin and lactoferrin.
-
-Labels in a figure: What are the layers of tear film?
-
-Labels in a figure: Wolf described the following three layers of tear film:
-
-Labels in a figure: 1. Mucous layer: It is the innermost and thinnest layer of tear
-
-Labels in a figure: 2. Aqueous layer: It consists of tears secreted by the main and
+2. Aqueous layer: It consists of tears secreted by the main and accessory lacrimal glands and forms the main bulk of the tear film.
 
 [p. 554]
 
@@ -256,7 +150,7 @@ Labels in a figure: 2. Aqueous layer: It consists of tears secreted by the main 
 
 What are the functions of tear film?
 
-1. It keeps the cornea and conjunctiva
+1. It keeps the cornea and conjunctiva moist.
 
 2. Provides oxygen to the corneal epithelium.
 
@@ -272,13 +166,15 @@ Dry eye per se is not a disease entity but a symptom complex occurring as a sequ
 
 What are the causes of dry eye?
 
-1. Aqueous deficiency dry eye (keratoconjunctivitis sicca-KCS)
+1. Aqueous deficiency dry eye (keratoconjunctivitis sicca-KCS) Congenital alacrimia Sjogren's syndrome Riley-Day syndrome Idiopathic hyposecretion.
 
-2. Mucin deficiency dry eye
+2. Mucin deficiency dry eye Hypovitaminosis A (xerophthalmia)
 
-3. Lipid abnormalities
+Stevens-Johnson syndrome Trachoma - - Chemical burns.
 
-4. Impaired eyelid function
+3. Lipid abnormalities Chronic blepharitis Chronic meibomitis.
+
+4. Impaired eyelid function Bell's palsy Exposure keratitis Ectropion.
 
 5. Epitheliopathies of corneal surface.
 
@@ -310,11 +206,15 @@ Sjogren's syndrome is an autoimmune disease usually occurring in women between 4
 
 What is the treatment of dry eye?
 
-1. Supplementation by artificial tear solution such as: 0.7% methylcellulose, 0.3% hypromellose or 1.4% polyvinyl
+1. Supplementation by artificial tear solution such as: 0.7% methylcellulose, 0.3% hypromellose or 1.4% polyvinyl E alcohol.
+
+1
 
 2. Preservation of existing tears by punctal occlusions with collagen implants or electrocauterization.
 
 3. Mucolytics such as 5% acetylcysteine help by dispersing the mucous threads.
+
+3
 
 ## DISEASES OF ORBIT
 
@@ -344,99 +244,53 @@ Proptosis refers to forward displacement of the eyeball beyond the orbital margi
 
 What are the causes of unilateral proptosis?
 
-1. Congenital conditions
+1. Congenital conditions Dermoid cyst Congenital cystic eyeball Teratoma.
 
-2. Traumatic lesions
+2. Traumatic lesions Orbital haemorrhage Retained intraorbital foreign body Traumatic aneurysm.
 
 3.
 
-4. Circulatory disturbances and vascular lesions
+Inflammatory lesions Orbital cellulitis or abscess Panophthalmitis Cavernous sinus thrombosis Pseudotumour.
 
-5. Cysts of the orbit
+4. Circulatory disturbances and vascular lesions - Orbital varix Aneurysm.
 
-Labels in a figure: moist.
-
-Labels in a figure: Congenital alacrimia
-
-Labels in a figure: Sjogren's syndrome
-
-Labels in a figure: Riley-Day syndrome
-
-Labels in a figure: Idiopathic hyposecretion.
-
-Labels in a figure: Hypovitaminosis A (xerophthalmia)
-
-Labels in a figure: Stevens-Johnson syndrome
-
-Labels in a figure: Trachoma
-
-Labels in a figure: -
-
-Labels in a figure: - Chemical burns.
-
-Labels in a figure: Chronic blepharitis
-
-Labels in a figure: Chronic meibomitis.
-
-Labels in a figure: Bell's palsy
-
-Labels in a figure: Exposure keratitis
-
-Labels in a figure: Ectropion.
-
-Labels in a figure: E
-
-Labels in a figure: alcohol.
-
-Labels in a figure: 1
-
-Labels in a figure: 3
-
-Labels in a figure: Dermoid cyst
-
-Labels in a figure: Congenital cystic eyeball
-
-Labels in a figure: Teratoma.
-
-Labels in a figure: Orbital haemorrhage
-
-Labels in a figure: Retained intraorbital foreign body
-
-Labels in a figure: Traumatic aneurysm.
-
-Labels in a figure: Inflammatory lesions
-
-Labels in a figure: Orbital cellulitis or abscess
-
-Labels in a figure: Panophthalmitis
-
-Labels in a figure: Cavernous sinus thrombosis
-
-Labels in a figure: Pseudotumour.
-
-Labels in a figure: - Orbital varix
-
-Labels in a figure: Aneurysm.
-
-Labels in a figure: Implantation cyst
-
-Labels in a figure: -
+5. Cysts of the orbit Implantation cyst -
 
 [p. 555]
 
-6. Tumours of the orbit, which may be
+Hydatid cyst Cysticercus cellulosae.
+
+6. Tumours of the orbit, which may be Primary tumours (arising from the various intraorbital structures)
+
+Secondary tumours (invading from the surrounding structures)
+
+Metastatic tumours from the distant primary tumours.
 
 Enumerate the causes of bilateral proptosis.
 
 1. Developmental anomalies of the skull:
 
+Oxycephaly
+
 2. Inflammatory conditions:
+
+- Mikulicz's syndrome Late stage of cavernous sinus thrombosis
 
 3. Endocrine exophthalmos (most common cause) (See Fig.
 
+17.11)
+
 4. Orbital tumours, e.g.:
 
+- Lymphoma or lymphosarcoma.
+
+Secondaries from:
+
+- Neuroblastoma Nephroblastoma Ewing's sarcoma - Leukaemic infiltration.
+
 5. Systemic diseases, e.g:
+
+Histiocytosis-X Systemic amyloidosis - Xanthomatosis Wegener's granulomatosis.
 
 What are the causes of acute proptosis?
 
@@ -454,6 +308,8 @@ What are the causes of intermittent proptosis?
 
 3. Highly vascular tumour.
 
+III. Roentgen examination
+
 1. Plain radiograph of orbit
 
 2. CT Scanning
@@ -464,193 +320,99 @@ What are the causes of intermittent proptosis?
 
 5. Carotid angiography.
 
+IV. Histopathological studies
+
 1. Fine-needle aspiration biopsy (FNAB)
 
 2. Incisional biopsy
 
 3. Excisional biopsy.
 
-as in pseudotumour syndromes.
+What is enophthalmos? Enumerate its causes.
 
-fat, atrophy following irradiation of malignant tumours.
+Enophthalmos is the inward displacement of the eyeball. Its common causes are:
+
+1. Congenital microphthalmos.
+
+2. Congenital maxillary hypoplasia.
+
+3. Traumatic blow-out fractures of the orbital floor.
+
+4. Post-inflammatory cicatrization of the extraocular muscles as in pseudotumour syndromes.
+
+5. Paralytic enophthalmos as seen in Horner's syndrome.
+
+6. Atrophy of the orbital contents, e.g. senile atrophy of orbital fat, atrophy following irradiation of malignant tumours.
+
+What is Graves' ophthalmopathy?
+
+This is a term coined to denote typical ocular changes which include: lid retraction, lid lag and proptosis (See Fig. 17.11). These changes are also known as endocrine exophthalmos, dysthyroid ophthalmopathy, thyroid ophthalmopathy and ocular Graves' disease (OGD).
+
+Name the extraocular muscle most frequently affected in Graves' ophthalmopathy.
+
+- Inferior rectus.
+
+What is American Thyroid Association classification of Graves' ophthalmopathy?
+
+American Thyroid Association (ATA) has classified Graves' ophthalmopathy irrespective of the hormonal status into the following classes; characterized by the acronym
 
 ## 'NOSPECS':
+
+Class 0 No signs and symptoms.
 
 What are the causes of pulsatile proptosis?
 
 1. Caroticocavernous fistula (most common cause)
 
+Class 1
+
 2. Saccular aneurysm of ophthalmic artery
 
 3. Congenital orbital encephalocele
 
-4. Hiatus in the orbital roof due to trauma, operation or that
+. Signs are limited to lid retraction with or without lid lag and mild proptosis.
+
+Class 2 Soft tissue involvement with signs of class I and
+
+4. Hiatus in the orbital roof due to trauma, operation or that associated with neurofibromatosis.
+
+Class 3
 
 How will you investigate a case of proptosis?
 
+Class 4
+
 Evaluation of a case of proptosis includes the following:
 
-I. Clinical evaluation
+I. Clinical evaluation Class 5
 
-II. Laboratory investigations form, a mild exophthalmos is associated with lid signs and all signs of thyrotoxicosis which include: tachycardia, muscle tremors and raised basal metabolism.
+a. History
 
-plegia): In this marked exophthalmos and an
+b. Local examination: (1) Inspection; (2) palpation;
 
-Labels in a figure: Hydatid cyst
+(3) auscultation; (4) transillumination; (5) visual acuity;
 
-Labels in a figure: Cysticercus cellulosae.
+(6) papillary reactions; (7) fundoscopy; (8) ocular motility; (9) exophthalmometry mopathy?
 
-Labels in a figure: Primary tumours (arising from the various intraorbital
+c. Systemic examination.
 
-Labels in a figure: structures)
+II. Laboratory investigations Thyroid function tests Haematological tests Stool examination for cysts and ova Urine analysis.
 
-Labels in a figure: Secondary tumours (invading from the surrounding
+symptoms including lacrimation, photophobia, lid or conjunctival swelling.
 
-Labels in a figure: structures)
+Proptosis is well established.
 
-Labels in a figure: Metastatic tumours from the distant primary tumours.
+Extraocular muscle involvement (limitation of movements and diplopia).
 
-Labels in a figure: Oxycephaly
+Corneal involvement (exposure keratitis)
 
-Labels in a figure: - Mikulicz's syndrome
+Class 6: Sight loss due to optic nerve involvement with disc pallor or papilloedema.
 
-Labels in a figure: Late stage of cavernous sinus thrombosis
+What are the two clinical types of Graves' ophthal-
 
-Labels in a figure: 17.11)
+1. Thyrotoxic exophthalmos (exophthalmic goitre): In this form, a mild exophthalmos is associated with lid signs and all signs of thyrotoxicosis which include: tachycardia, muscle tremors and raised basal metabolism.
 
-Labels in a figure: - Lymphoma or lymphosarcoma.
-
-Labels in a figure: Secondaries from:
-
-Labels in a figure: - Neuroblastoma
-
-Labels in a figure: Nephroblastoma
-
-Labels in a figure: Ewing's sarcoma
-
-Labels in a figure: - Leukaemic infiltration.
-
-Labels in a figure: Histiocytosis-X
-
-Labels in a figure: Systemic amyloidosis
-
-Labels in a figure: - Xanthomatosis
-
-Labels in a figure: Wegener's granulomatosis.
-
-Labels in a figure: III. Roentgen examination
-
-Labels in a figure: IV. Histopathological studies
-
-Labels in a figure: What is enophthalmos? Enumerate its causes.
-
-Labels in a figure: Enophthalmos is the inward displacement of the eyeball. Its
-
-Labels in a figure: common causes are:
-
-Labels in a figure: 1. Congenital microphthalmos.
-
-Labels in a figure: 2. Congenital maxillary hypoplasia.
-
-Labels in a figure: 3. Traumatic blow-out fractures of the orbital floor.
-
-Labels in a figure: 4. Post-inflammatory cicatrization of the extraocular muscles
-
-Labels in a figure: 5. Paralytic enophthalmos as seen in Horner's syndrome.
-
-Labels in a figure: 6. Atrophy of the orbital contents, e.g. senile atrophy of orbital
-
-Labels in a figure: What is Graves' ophthalmopathy?
-
-Labels in a figure: This is a term coined to denote typical ocular changes which
-
-Labels in a figure: include: lid retraction, lid lag and proptosis (See Fig. 17.11).
-
-Labels in a figure: These changes are also known as endocrine exophthalmos,
-
-Labels in a figure: dysthyroid ophthalmopathy, thyroid ophthalmopathy and
-
-Labels in a figure: ocular Graves' disease (OGD).
-
-Labels in a figure: Name the extraocular muscle most frequently affected
-
-Labels in a figure: in Graves' ophthalmopathy.
-
-Labels in a figure: .Inferior rectus.
-
-Labels in a figure: What is American Thyroid Association classification of
-
-Labels in a figure: Graves' ophthalmopathy?
-
-Labels in a figure: American Thyroid Association (ATA) has classified Graves'
-
-Labels in a figure: ophthalmopathy irrespective of the hormonal status
-
-Labels in a figure: into the following classes; characterized by the acronym
-
-Labels in a figure: Class 0 No signs and symptoms.
-
-Labels in a figure: Class 1
-
-Labels in a figure: . Signs are limited to lid
-
-Labels in a figure: retraction with or without lid lag and mild proptosis.
-
-Labels in a figure: Class 2 Soft tissue involvement with signs of class I and
-
-Labels in a figure: associated with neurofibromatosis.
-
-Labels in a figure: Class 3
-
-Labels in a figure: Class 4
-
-Labels in a figure: Class 5
-
-Labels in a figure: a. History
-
-Labels in a figure: b. Local examination: (1) Inspection; (2) palpation;
-
-Labels in a figure: (3) auscultation; (4) transillumination; (5) visual acuity;
-
-Labels in a figure: (6) papillary reactions; (7) fundoscopy; (8) ocular
-
-Labels in a figure: motility; (9) exophthalmometry
-
-Labels in a figure: mopathy?
-
-Labels in a figure: c. Systemic examination.
-
-Labels in a figure: Thyroid function tests
-
-Labels in a figure: Haematological tests
-
-Labels in a figure: Stool examination for cysts and ova
-
-Labels in a figure: Urine analysis.
-
-Labels in a figure: symptoms including lacrimation, photophobia, lid
-
-Labels in a figure: or conjunctival swelling.
-
-Labels in a figure: Proptosis is well established.
-
-Labels in a figure: Extraocular muscle involvement (limitation of
-
-Labels in a figure: movements and diplopia).
-
-Labels in a figure: Corneal involvement (exposure keratitis)
-
-Labels in a figure: Class 6: Sight loss due to optic nerve involvement with disc
-
-Labels in a figure: pallor or papilloedema.
-
-Labels in a figure: What are the two clinical types of Graves' ophthal-
-
-Labels in a figure: 1. Thyrotoxic exophthalmos (exophthalmic goitre): In this
-
-Labels in a figure: 2. Thyrotropic exophthalmos (exophthalmic ophthalmo-
-
-[p. 556]
+2. Thyrotropic exophthalmos (exophthalmic ophthalmo- plegia): In this marked exophthalmos and an [p. 556] infiltrative ophthalmoplegia is associated with euthyroidism or hypothyroidism.
 
 What are the causes of pseudoproptosis?
 

@@ -2,7 +2,9 @@
 
 ## SJOGREN'S SYNDROME
 
-Etiology: It is an autoimmune chronic inflammatory disease with multisystem involvement. It typically occurs in women between 40 and 50 years of age.
+Etiology: It is an autoimmune chronic inflammatory disease duct.
+
+with multisystem involvement. It typically occurs in women between 40 and 50 years of age.
 
 Characteristic feature is an aqueous deficiency dry eye-the keratoconjunctivitis sicca (KCS), with symptoms and signs of dry eye disease described on page 384
 
@@ -32,119 +34,63 @@ A. Causes of hyperlacrimation
 
 - Affections of the sclera: Episcleritis and scleritis.
 
+Affections of uveal tissue: Iritis, cyclitis, iridocyclitis. Acute glaucomas.
+
+- Endophthalmitis and panophthalmitis.
+
+- Orbital cellulitis.
+
+3. Central lacrimation (psychical lacrimation). The exact area concerned with central lacrimation is still not known. It is seen in emotional states, voluntary lacrimation and hysterical lacrimation.
+
+4. Gustatory hyperlacrimation/crocodile tears. Abnormal regeneration of seventh nerve fibres, which get misdirected from the lacrimal gland to the salivary gland, leading to lacrimation with mastication.
+
+B. Causes of epiphora Inadequate drainage of tears may occur due to physiological or anatomical (mechanical) causes.
+
+I. Physiological cause is 'lacrimal pump' failure due to lower lid laxity or weakness of orbicularis muscle.
+
+II. Mechanical obstruction in lacrimal passages may lie at the level of punctum, canaliculus, lacrimal sac or nasolacrimal
+
+1. Punctal causes (See page 389).
+
+2. Causes in the canaliculi (See page 389).
+
+:
+
 Congenital mucous membrane folds,
 
 Traumatic strictures,
 
-Dacryolithiasis, and canalization or imperforated membranous valves.
+- Dacryocystitis,
 
-inflammatory strictures, idiopathic stenosis, tumours and diseases of the surrounding bones.
+,
 
-in conjunctival sac indicates inadequate drainage which may be due to atonia of sac or mechanical obstruction.
+### Dacryolithiasis, and
 
-anaesthesia with 0.5% proparacaine (Fig. 16.6). Normal saline is pushed into the lacrimal sac from lower punctum with the help of a syringe and lacrimal cannula.
+Tumours (Atonia of the sac is a physiological cause).
 
-Labels in a figure: duct.
+4. Causes in the nasolacrimal duct.
 
-Labels in a figure: Affections of uveal tissue: Iritis, cyclitis, iridocyclitis.
+- Congenital lesions include noncanalization, partial canalization or imperforated membranous valves.
 
-Labels in a figure: Acute glaucomas.
+- Acquired causes of obstruction are traumatic strictures, inflammatory strictures, idiopathic stenosis, tumours and diseases of the surrounding bones.
 
-Labels in a figure: • Endophthalmitis and panophthalmitis.
+Clinical evaluation of a case of Watering eye'
 
-Labels in a figure: •Orbital cellulitis.
+1. Ocular examination with diffuse illumination using magnification should be carried to rule out any cause of reflex hypersecretion located in lids, conjunctiva, cornea, sclera, anterior chamber, uveal tract and so on. This examination should also exclude punctal causes of epiphora and any swelling in the sac area.
 
-Labels in a figure: 3. Central lacrimation (psychical lacrimation). The exact area
+(Regurgitation On Pressure Over
 
-Labels in a figure: concerned with central lacrimation is still not known. It is
+2. Regurgitation test [ROPLAS Lacrimal Sac) test]. A steady pressure with index finger is applied over the lacrimal sac area above the medial palpebral ligament. Reflux of mucopurulent discharge indicates chronic dacryocystitis with obstruction at lower end of the sac or the nasolacrimal duct.
 
-Labels in a figure: seen in emotional states, voluntary lacrimation and hysterical
+3. Fluorescein dye disappearance test (FDDT). In this test, 2 drops of fluorescein dye are instilled in both the conjunctival sacs and observations are made after 2 minutes. Normally, no dye is seen in the conjunctival sac. A prolonged retention of dye in conjunctival sac indicates inadequate drainage which may be due to atonia of sac or mechanical obstruction.
 
-Labels in a figure: lacrimation.
-
-Labels in a figure: 4. Gustatory hyperlacrimation/crocodile tears. Abnormal
-
-Labels in a figure: regeneration of seventh nerve fibres, which get misdirected
-
-Labels in a figure: from the lacrimal gland to the salivary gland, leading to
-
-Labels in a figure: lacrimation with mastication.
-
-Labels in a figure: B. Causes of epiphora
-
-Labels in a figure: Inadequate drainage of tears may occur due to physiological
-
-Labels in a figure: or anatomical (mechanical) causes.
-
-Labels in a figure: I. Physiological cause is 'lacrimal pump' failure due to lower lid
-
-Labels in a figure: laxity or weakness of orbicularis muscle.
-
-Labels in a figure: II. Mechanical obstruction in lacrimal passages may lie at the
-
-Labels in a figure: level of punctum, canaliculus, lacrimal sac or nasolacrimal
-
-Labels in a figure: 1. Punctal causes (See page 389).
-
-Labels in a figure: 2. Causes in the canaliculi (See page 389).
-
-Labels in a figure: :
-
-Labels in a figure: •Dacryocystitis,
-
-Labels in a figure: ,
-
-Labels in a figure: Tumours (Atonia of the sac is a physiological cause).
-
-Labels in a figure: 4. Causes in the nasolacrimal duct.
-
-Labels in a figure: • Congenital lesions include noncanalization, partial
-
-Labels in a figure: •Acquired causes of obstruction are traumatic strictures,
-
-Labels in a figure: Clinical evaluation of a case of Watering eye'
-
-Labels in a figure: 1. Ocular examination with diffuse illumination using magnification
-
-Labels in a figure: should be carried to rule out any cause of reflex hypersecretion
-
-Labels in a figure: located in lids, conjunctiva, cornea, sclera, anterior chamber,
-
-Labels in a figure: uveal tract and so on. This examination should also exclude
-
-Labels in a figure: punctal causes of epiphora and any swelling in the sac area.
-
-Labels in a figure: (Regurgitation On Pressure Over
-
-Labels in a figure: 2. Regurgitation test [ROPLAS
-
-Labels in a figure: Lacrimal Sac) test]. A steady pressure with index finger is
-
-Labels in a figure: applied over the lacrimal sac area above the medial palpebral
-
-Labels in a figure: ligament. Reflux of mucopurulent discharge indicates chronic
-
-Labels in a figure: dacryocystitis with obstruction at lower end of the sac or the
-
-Labels in a figure: nasolacrimal duct.
-
-Labels in a figure: 3. Fluorescein dye disappearance test (FDDT). In this test, 2 drops
-
-Labels in a figure: of fluorescein dye are instilled in both the conjunctival sacs
-
-Labels in a figure: and observations are made after 2 minutes. Normally, no dye
-
-Labels in a figure: is seen in the conjunctival sac. A prolonged retention of dye
-
-Labels in a figure: 4. Lacrimal syringing test. It is performed after topical
+4. Lacrimal syringing test. It is performed after topical anaesthesia with 0.5% proparacaine (Fig. 16.6). Normal saline is pushed into the lacrimal sac from lower punctum with the help of a syringe and lacrimal cannula.
 
 [p. 388]
 
 ![FIGURE 16.6](../../images/03-diseases-of-eye-and-ocular-adnexa/ch16_p388_fig16-6.jpg)
 
 **Fig. 16.6 Technique of lacrimal syringing**
-
-Labels in the figure: Positive Negative; 177; Fluorescein; green; A; 3; 2; Positive Negative; 77; B; 2; 1.
 
 - A free passage of saline through lacrimal passages into the nose rules out any mechanical obstruction (Fig. 16.7A).
 
@@ -162,17 +108,25 @@ ii. Jones secondary test (Jones test II) (Fig. 16.8B). When primary test is nega
 
 **Fig. 16.7 Lacrimal syringing test interpretation: A, Free flow of fluid**
 
-Labels in the figure: C; A B; . 16.8 Jones primary test: A, Jones test I; B, Jones test II.; To perform it a radiopaque material such as lipiodol,.
+Labels in the figure: C; A B.
 
 in the nasal cavity, no mechanical obstruction; B, Reflux of fluid from same punctum in canalicular obstruction; C, Reflux of fluid through opposite punctum in obstruction at lower end of sac or NLD
 
-Fig(For explanation see text)
+Positive Negative 177
+
+Fluorescein green
+
+A 3 2
+
+Positive Negative 77
+
+B 2 1. 16.8 Jones primary test: A, Jones test I; B, Jones test II. Fig(For explanation see text)
 
 meatus and lacrimal syringing is performed. A positive test (Fig. 16.8B1) suggests that dye was present in the sac but could not reach the nose due to partial obstruction. A negative test (Fig. 16.8B2) indicates presence of lacrimal pump failure.
 
 6. Dacryocystography. It is valuable in patients with mechanical obstruction. It tells the exact site, nature and extent of block (Fig. 16.9). In addition, it also gives information about mucosa of the sac, presence of any fistulae, diverticulae, stone, or tumour in the sac.
 
-pantopaque, dianosil or condray-280 is pushed in the sac with the help of a lacrimal cannula and X-rays are taken after 5 minutes and 30 minutes to visualize the entire passage. For better anatomical visualization, the modified technique known as subtraction macrodacryocystography with canalicular catheterisation should be preferred.
+To perform it a radiopaque material such as lipiodol, pantopaque, dianosil or condray-280 is pushed in the sac with the help of a lacrimal cannula and X-rays are taken after 5 minutes and 30 minutes to visualize the entire passage. For better anatomical visualization, the modified technique known as subtraction macrodacryocystography with canalicular catheterisation should be preferred.
 
 7. Radionucleotide dacryocystography (lacrimal scintillography). It is a noninvasive technique to assess the functional efficiency of lacrimal drainage apparatus. A radioactive tracer (sulphur colloid or technetium) is instilled into the conjunctival sac and its passage through the lacrimal drainage system is visualised with an Anger gamma camera (Fig. 16.10). It is very useful for confirming diagnosis of lacrimal pump failure or atonic sac.
 
@@ -192,35 +146,45 @@ excretory system on right side; B, Obstruction at the junction of lacrimal sac a
 
 ## DISORDERS OF PUNCTA AND CANALICULI
 
-**Fig. 16.11 Child having congenital dacryocystitis infants after birth; and thus also known as dacryocystitis neonatorum or infantile dacryocystitis.**
+**Fig. 16.11 Child having congenital dacryocystitis**
 
-Labels in the figure: Etiology; It follows stasis of secretions in the lacrimal sac due to; congenital blockage in the nasolacrimal duct. It is of very; common occurrence. As many as 30% of newborn infants are; believed to have closure of nasolacrimal duct at birth.; • Membranous occlusion, at its lower end, near the valve of; Hasner is the commonest cause.; •Other causes of congenital NLD block are: presence of; epithelial debris, membranous occlusion at its upper end; near lacrimal sac, complete noncanalisation and rarely; bony occlusion.; •Common bacteria associated with congenital dacryo-; cystitis are Staphylococci, Pneumococci and Streptococci,; Haemophilus influenzae and enterobacteriaceae species.; Clinical features; Congenital dacryocystitis usually presents as a mild grade; chronic inflammation. It is characterised by:; 1. Epiphora, usually developing after seven days of birth. It is; followed by mucopurulent discharge from the eyes.; 2. Regurgitation test is usually positive, i.e. when pressure is; Treatment; applied over the lacrimal sac area, mucopurulent discharge; regurgitates from the lower punctum.; 3. Swelling on the sac area may appear eventually (Fig. 16.11).; Differential diagnosis; Congenital dacryocystitis needs to be differentiated from; other causes of watering in early childhood especially:; Ophthalmia neonatorum, and; ■Congenital glaucoma.; Complications; When not treated in time, congenital dacryocystitis may be; complicated by recurrent conjunctivitis, acute on chronic; dacryocystitis, lacrimal abscess and fistulae formation.; It depends upon the age at which the child is brought. The; treatment modalities employed are as follows:; 1. Massage over the lacrimal sac area and topical antibiotics; constitute the mainstay of treatment of congenital NLD block.; Criggler lacrimal sac massage increases the hydrostatic pressure; in the sac and helps to open up the membranous occlusions.; It should be carried out at least 10 strokes, 4 times a day to be; followed by instillation of antibiotic drops. This conservative; treatment coupled with spontaneous recanalization cures; obstruction in about 90% of the infants up to 6-9 months..
+infants after birth; and thus also known as dacryocystitis neonatorum or infantile dacryocystitis.
 
-Disorders of puncta
+Disorders of puncta Etiology
 
-Eversion of lower punctum: It is commonly seen in old age due to laxity of the lids. It may also occur following chronic conjunctivitis, chronic blepharitis and due to any cause of ectropion.
+Eversion of lower punctum: It is commonly seen in old age It follows stasis of secretions in the lacrimal sac due to due to laxity of the lids. It may also occur following chronic congenital blockage in the nasolacrimal duct. It is of very conjunctivitis, chronic blepharitis and due to any cause of common occurrence. As many as 30% of newborn infants are ectropion.
 
-Treatment includes:
+believed to have closure of nasolacrimal duct at birth. Treatment includes:
 
-- Retropunctal cautery to cause inward pull of punctum by inducing shrinkage
+- Membranous occlusion, at its lower end, near the valve of
+
+- Retropunctal cautery to cause inward pull of punctum by inducing shrinkage Hasner is the commonest cause.
+
+- Other causes of congenital NLD block are: presence of
 
 - Medial conjunctivoplasty (See page 370)
 
 Punctal obstruction: There may be congenital absence of puncta or cicatricial closure following injuries, burns or infections.
 
-Rarely, a small foreign body, concretion or cilia may also block the punctum. Prolonged use of drugs like idoxuridine and pilocarpine is also associated with punctal stenosis.
+Rarely, a small foreign body, concretion or cilia may also block epithelial debris, membranous occlusion at its upper end near lacrimal sac, complete noncanalisation and rarely bony occlusion.
+
+- Common bacteria associated with congenital dacryo-the punctum. Prolonged use of drugs like idoxuridine and pilocarpine is also associated with punctal stenosis.
 
 Treatment includes:
 
-●Punctal dilatation with the help of Nettleship punctum dilator in mild cases.
+●Punctal dilatation with the help of Nettleship punctum cystitis are Staphylococci, Pneumococci and Streptococci, Haemophilus influenzae and enterobacteriaceae species. Clinical features dilator in mild cases.
 
-Punctoplasty by three snip operation is done, if dilatation doesn't help.
+Congenital dacryocystitis usually presents as a mild grade Punctoplasty by three snip operation is done, if dilatation chronic inflammation. It is characterised by:
+
+doesn't help.
 
 Punctoplasty with monocanalicular intubation such as Mini
 
 Monoka stent.
 
-Canalicular obstruction
+1. Epiphora, usually developing after seven days of birth. It is followed by mucopurulent discharge from the eyes.
+
+2. Regurgitation test is usually positive, i.e. when pressure is Canalicular obstruction
 
 Canalicular obstruction may be congenital or acquired due to:
 
@@ -234,11 +198,9 @@ Treatment with antibiotics and manual removal of concretions is rarely effective
 
 Treatment includes:
 
-- Canalicular trephining and canalicular intubation with Mini
+- Canalicular trephining and canalicular intubation with Mini Monoka may be useful
 
-Monoka may be useful
-
-- Canaliculodacryocystorhinostomy (CDCR). Lester Jones tube insertion from inner canthus into the nose through a DCR opening may be helpful when trephining fails.
+- Canaliculodacryocystorhinostomy (CDCR). Lester Jones tube Treatment insertion from inner canthus into the nose through a DCR opening may be helpful when trephining fails.
 
 ## DACRYOCYSTITIS
 
@@ -248,7 +210,17 @@ It may occur in two forms: congenital and adult dacryocystitis.
 
 ## CONGENITAL DACRYOCYSTITIS
 
-The term congenital dacryocystitis is a misnomer since the infection and inflammation of lacrimal sac occur in newborn
+The term congenital dacryocystitis is a misnomer since the infection and inflammation of lacrimal sac occur in newborn applied over the lacrimal sac area, mucopurulent discharge regurgitates from the lower punctum.
+
+3. Swelling on the sac area may appear eventually (Fig. 16.11). Differential diagnosis Congenital dacryocystitis needs to be differentiated from other causes of watering in early childhood especially: Ophthalmia neonatorum, and
+
+- Congenital glaucoma.
+
+Complications When not treated in time, congenital dacryocystitis may be complicated by recurrent conjunctivitis, acute on chronic dacryocystitis, lacrimal abscess and fistulae formation.
+
+It depends upon the age at which the child is brought. The treatment modalities employed are as follows:
+
+1. Massage over the lacrimal sac area and topical antibiotics constitute the mainstay of treatment of congenital NLD block. Criggler lacrimal sac massage increases the hydrostatic pressure in the sac and helps to open up the membranous occlusions. It should be carried out at least 10 strokes, 4 times a day to be followed by instillation of antibiotic drops. This conservative treatment coupled with spontaneous recanalization cures obstruction in about 90% of the infants up to 6-9 months.
 
 [p. 390]
 

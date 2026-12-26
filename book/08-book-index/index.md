@@ -8,7 +8,7 @@ PDF pages 630–659, printed pages 627–656.
 
 | File | Headings in the file | Printed pages |
 |---|---|---|
-| index_01_index-of-the-book.md |  | 627–633 |
+| index_01_index-of-the-book.md |  | 627–632 |
 | index_02_covid-19-405.md | COVID-19 405 | 634–656 |
 
 ## Back cover

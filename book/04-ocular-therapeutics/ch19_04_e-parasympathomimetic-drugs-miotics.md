@@ -74,19 +74,57 @@ These are used as additive therapy for rapidly lowering the
 
 IOP in emergency situations, such as acute angle-closure glaucoma or secondary glaucomas with very high IOP. They are also used as a prophylactic measure prior to intraocular surgery.
 
+19.4.
+
 Preparations and doses
 
 1. Glycerol. It is a frequently used oral hyperosmotic agent. Its recommended dose is 1-1.5 gm/kg body weight. It is used as a 50% solution. So, glycerol (50 to 80 mL in adults) is mixed with equal amount of lemon juice (preferably) or water before administering orally. Its action starts in 10 minutes, peaks in 30 minutes and lasts for about 5-6 hours. It can be given repeatedly. It is metabolised to glucose in the body. Thus, its repeated use in diabetics is not recommended.
 
-2. Mannitol. It is the most widely used intravenous hyperosmotic agent. It is indicated when the oral agents are felt to be insufficient or when they cannot be taken for reasons such as nausea. Its recommended dose is 1-2 gm/kg body weight. It is used as a 20% solution. It should be administered very rapidly over 20-30 minutes. Its action peaks in 30 minutes and lasts for
+2. Mannitol. It is the most widely used intravenous hyperosmotic agent. It is indicated when the oral agents are felt to be insufficient or when they cannot be taken for reasons such as nausea. Its recommended dose is 1-2 gm/kg body weight. It is used as a 20% solution. It should be administered very rapidly over 20-30 minutes. Its action peaks in 30 minutes and lasts for about 6 hours. It does not enter the glucose metabolism and thus is safe in diabetics. However, it should be used cautiously in hypertensive patients.
+
+3. Urea. When administered intravenously it also lowers the IOP. However, because of lower efficacy and more side-effects than mannitol, it is not recommended for routine use.
+
+4. Isosorbide. It is an oral hyperosmotic agent, similar to glycerol in action and doses. However, metabolically, it is inert and thus can be used repeatedly in diabetics.
 
 ## H. OMIDENEPAG ISOPROPYL
 
+Omidenepag isopropyl (ODP) is a prodrug. It is activated by corneal esterases into a free form omindenepag isopropyl which binds to EP2 receptors.
+
+Mechanism of action It binds to EP2 receptors and increases both trabecular and uveoscleral outflow by modulation of ECM and MMP. It also improves deep superior sulcus.
+
 ## ANTIGLAUCOMA DRUGS: MECHANISM OF LOWERING IOP AT A GLANCE
+
+Drugs which increase trabecular outflow Miotics (e.g. pilocarpine)
+
+- Epinephrine, Dipivefrine
+
+- Bimatoprost.
+
+Ripasudil and Netarsudil Drugs which increase uveoscleral outflow
+
+- Prostaglandins (latanoprost)
 
 Epinephrine, Dipivefrine
 
+- Brimonidine
+
+- Apraclonidine.
+
+Drugs which decrease aqueous production
+
 Carbonic anhydrase inhibitors (e.g. acetazolamide, dorzolamide).
+
+,
+
+- Alpha receptor stimulators in ciliary process (e.g.
+
+epinephrine dipivefrine, clonidine, brimonidine, apraclonidine.
+
+- Beta blockers (e.g. timolol, betaxolol, levobunolol).
+
+glycerol, mannitol, urea).
+
+Hyperosmotic agents (e.g.
 
 ## CYCLOPLEGIC DRUGS
 
@@ -101,73 +139,7 @@ Carbonic anhydrase inhibitors (e.g. acetazolamide, dorzolamide).
 | Cyclopentolate | 0.5% and 1% solution | • Cycloplegia<br>• Mydriasis | • Photosensitivity<br>• Blurred vision |
 | Tropicamide | 0.5% and 1% solution | • Cycloplegia<br>• Mydriasis | • Photosensitivity<br>• Blurred vision |
 
-Labels in a figure: 19.4.
-
-Labels in a figure: about 6 hours. It does not enter the glucose metabolism and
-
-Labels in a figure: thus is safe in diabetics. However, it should be used cautiously
-
-Labels in a figure: in hypertensive patients.
-
-Labels in a figure: 3. Urea. When administered intravenously it also lowers the
-
-Labels in a figure: IOP. However, because of lower efficacy and more side-effects
-
-Labels in a figure: than mannitol, it is not recommended for routine use.
-
-Labels in a figure: 4. Isosorbide. It is an oral hyperosmotic agent, similar to
-
-Labels in a figure: glycerol in action and doses. However, metabolically, it is inert
-
-Labels in a figure: and thus can be used repeatedly in diabetics.
-
-Labels in a figure: Omidenepag isopropyl (ODP) is a prodrug. It is activated by
-
-Labels in a figure: corneal esterases into a free form omindenepag isopropyl
-
-Labels in a figure: which binds to EP2 receptors.
-
-Labels in a figure: Mechanism of action
-
-Labels in a figure: It binds to EP2 receptors and increases both trabecular and
-
-Labels in a figure: uveoscleral outflow by modulation of ECM and MMP. It also
-
-Labels in a figure: improves deep superior sulcus.
-
-Labels in a figure: Drugs which increase trabecular outflow
-
-Labels in a figure: Miotics (e.g. pilocarpine)
-
-Labels in a figure: ⚫ Epinephrine, Dipivefrine
-
-Labels in a figure: • Bimatoprost.
-
-Labels in a figure: Ripasudil and Netarsudil
-
-Labels in a figure: Drugs which increase uveoscleral outflow
-
-Labels in a figure: • Prostaglandins (latanoprost)
-
-Labels in a figure: • Brimonidine
-
-Labels in a figure: • Apraclonidine.
-
-Labels in a figure: Drugs which decrease aqueous production
-
-Labels in a figure: ,
-
-Labels in a figure: •Alpha receptor stimulators in ciliary process (e.g.
-
-Labels in a figure: epinephrine dipivefrine, clonidine, brimonidine, apraclonidine.
-
-Labels in a figure: •Beta blockers (e.g. timolol, betaxolol, levobunolol).
-
-Labels in a figure: glycerol, mannitol, urea).
-
-Labels in a figure: Hyperosmotic agents (e.g.
-
-Labels in a figure: Commonly used cycloplegic drugs are summarised in Table
+Commonly used cycloplegic drugs are summarised in Table
 
 [p. 448]
 
@@ -177,7 +149,7 @@ Labels in a figure: Commonly used cycloplegic drugs are summarised in Table
 
 These are 21-C compounds secreted by the adrenal cortex. They have potent anti-inflammatory, anti-allergic and antifibrotic actions. Corticosteroids reduce inflammation by reduction of leukocytic and plasma exudation, maintenance of cellular membrane integrity with inhibition of tissue swelling, inhibition of lysosome release from granulocytes, increased stabilisation of intracellular lysosomal membranes and suppression of circulating lymphocytes.
 
-the lipophilicity of the formulation and the integrity of the corneal epithelium.
+The corneal penetrance of topical steroids depends on the lipophilicity of the formulation and the integrity of the corneal epithelium.
 
 Classification and relative anti-inflammatory drug potency
 
@@ -189,33 +161,57 @@ Corticosteroids may be administered locally in the form of drops, ointments or i
 
 A. Topical ophthalmic preparations used commonly are as follows:
 
-Cortisone acetate As 0.5% suspension and 1.5%
+Cortisone acetate As 0.5% suspension and 1.5% ointment As 0.5% suspension acetate and
 
-- Hydrocortisone
+- Hydrocortisone 0.2% ointment As 0.1% solution and sodium.
 
-- Dexamethasone
+- Dexamethasone phosphate 0.5% ointment
 
-- Betamethasone As 0.1% solution and sodium
+- Betamethasone As 0.1% solution and sodium phosphate 0.1% ointment 1% suspension
 
-- Medrysone
+- Medrysone: 0.1% suspension
 
 - Fluorometholone
 
-- Loteprednol
+**Table 19.5: Corticosteroids: equivalent anti-inflammatory oral dose (mg) and relative anti-inflammatory potency**
+
+![picture of TABLE 19.5](../../images/04-ocular-therapeutics/ch19_p448_table19-5.jpg)
+
+| Drug | Equivalent anti-inflammatory oral dose (mg) | Relative anti-inflammatory potency |
+|---|---|---|
+| **I. Glucocorticoids** | | |
+| *1. Short-acting* | | |
+| Hydrocortisone (Cortisol) | 20 | 1 |
+| Cortisone | 25 | 0.8 |
+| Prednisolone | 5 | 4 |
+| Prednisone | 5 | 4 |
+| Methylprednisolone | 4 | 5 |
+| *2. Intermediate-acting* | | |
+| Triamcinolone | 4 | 5 |
+| Fluprednisolone | 1.5 | 15 |
+| *3. Long-acting* | | |
+| Dexamethasone | 0.75 | 26 |
+| Betamethasone | 0.60 | 33 |
+| **II. Mineralocorticoids** | | |
+| Fludrocortisone | 2 | 10 |
+
+: 0.5% suspension
+
+- Loteprednol: 1% suspension
 
 - Prednisolone acetate
 
 - Difluprednate: 0.05% solution
 
-B. Systemic corticosteroid preparations used commonly are:
+B. Systemic corticosteroid preparations used commonly are: As 5 mg, 10 mg tab and solution for
 
-- Prednisolone
+- Prednisolone injection in the strength of 20 mg/mL
 
-- Dexamethasone
+- Dexamethasone As 0.5 mg tab and solution for injection in the strength of 4 mg/mL
 
-- Betamethasone
+- Betamethasone: 0.5 mg and 1 mg tab
 
-Methylprednisolone: As 2 mg, 4 mg, 8 mg, 16 mg, 32 mg
+Methylprednisolone: As 2 mg, 4 mg, 8 mg, 16 mg, 32 mg tablets and injectable suspension in the dose of 20 mg/mL
 
 Ocular indications
 
@@ -249,75 +245,19 @@ A. NSAIDS available for systemic use can be grouped as follows:
 
 2. Pyrazolone derivatives, e.g. phenylbutazone, oxyphenbutazone, aminopyrine and apazone.
 
-Labels in a figure: The corneal penetrance of topical steroids depends on
-
-Labels in a figure: ointment
-
-Labels in a figure: As 0.5% suspension acetate and
-
-Labels in a figure: 0.2% ointment
-
-Labels in a figure: As 0.1% solution and sodium.
-
-Labels in a figure: phosphate 0.5% ointment
-
-Labels in a figure: phosphate 0.1% ointment
-
-Labels in a figure: 1% suspension
-
-Labels in a figure: : 0.1% suspension
-
-Labels in a figure: : 0.5% suspension
-
-Labels in a figure: : 1% suspension
-
-Labels in a figure: As 5 mg, 10 mg tab and solution for
-
-Labels in a figure: injection in the strength of 20 mg/mL
-
-Labels in a figure: As 0.5 mg tab and solution for
-
-Labels in a figure: injection in the strength of 4 mg/mL
-
-Labels in a figure: : 0.5 mg and 1 mg tab
-
-Labels in a figure: tablets and injectable suspension in
-
-Labels in a figure: the dose of 20 mg/mL
-
-**Table 19.5: Corticosteroids: equivalent anti-inflammatory oral dose (mg) and relative anti-inflammatory potency**
-
-![picture of TABLE 19.5](../../images/04-ocular-therapeutics/ch19_p448_table19-5.jpg)
-
-| Drug | Equivalent anti-inflammatory oral dose (mg) | Relative anti-inflammatory potency |
-|---|---|---|
-| **I. Glucocorticoids** | | |
-| *1. Short-acting* | | |
-| Hydrocortisone (Cortisol) | 20 | 1 |
-| Cortisone | 25 | 0.8 |
-| Prednisolone | 5 | 4 |
-| Prednisone | 5 | 4 |
-| Methylprednisolone | 4 | 5 |
-| *2. Intermediate-acting* | | |
-| Triamcinolone | 4 | 5 |
-| Fluprednisolone | 1.5 | 15 |
-| *3. Long-acting* | | |
-| Dexamethasone | 0.75 | 26 |
-| Betamethasone | 0.60 | 33 |
-| **II. Mineralocorticoids** | | |
-| Fludrocortisone | 2 | 10 |
-
 [p. 449]
 
-3. Para-aminophenol derivatives, e.g. phenacetin and
+3. Para-aminophenol derivatives, e.g. phenacetin and acetaminophen.
 
 4. Indole derivatives, e.g. indomethacin and sulindac.
 
-5. Propionic acid derivatives, e.g. ibuprofen, naproxen and
+5. Propionic acid derivatives, e.g. ibuprofen, naproxen and flurbiprofen.
 
 6. Anthranilic acid derivatives, e.g. mefenamic acid and
 
-7. Other newer NSAIDS, e.g. ketorolac tromethamine,
+6. Scleritis flufenamic acid.
+
+7. Other newer NSAIDS, e.g. ketorolac tromethamine, carprofen and diclofenac.
 
 B. Topical ophthalmic NSAIDS preparations available include:
 
@@ -335,11 +275,9 @@ B. Topical ophthalmic NSAIDS preparations available include:
 
 Ophthalmic indications of NSAIDS
 
-1. Episcleritis and scleritis. Recalcitrant cases of episcleritis may be treated with systemic NSAIDs such as oxyphenbutazone
+1. Episcleritis and scleritis. Recalcitrant cases of episcleritis may be treated with systemic NSAIDs such as oxyphenbutazone 100 mg TDS or indomethacin 25 mg BD.
 
-100 mg TDS or indomethacin 25 mg BD.
-
-nodular varieties of scleritis, but are not likely to control the necrotizing form.
+NSAIDS may also suppress the inflammation in diffuse and nodular varieties of scleritis, but are not likely to control the necrotizing form.
 
 2. Uveitis. NSAIDs are usually not used as the primary agents in therapy of uveitis. They are, however, useful in the long-term therapy of recurrent anterior uveitis, initially controlled by steroid therapy. Phenylbutazone is of use in uveitis associated with ankylosing spondylitis.
 

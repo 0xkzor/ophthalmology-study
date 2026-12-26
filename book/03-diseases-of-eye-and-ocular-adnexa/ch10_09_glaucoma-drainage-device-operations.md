@@ -12,13 +12,15 @@ Indications of artificial drainage shunts include:
 
 - Glaucoma with aniridia, and
 
-- Intractable cases of primary and secondary glaucoma where even trabeculectomy with adjunct antimetabolite therapy fails.
+- Intractable cases of primary and secondary glaucoma where even trabeculectomy with adjunct antimetabolite therapy
 
 ![FIGURE 10.26](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p246_fig10-26.jpg)
 
-**Fig. 10.26 Artificial drainage shunt operation using Molteno implant**
+**Fig. 10.26 Artificial drainage shunt operation**
 
-Labels in the figure: Implanted (Ab interno insertion into Schlemm's canal); through 1.5 mm corneal incision; Complications are-obstruction (4%) and malpositioning; (3%).
+Labels in the figure: fails..
+
+using Molteno implant
 
 [p. 247]
 
@@ -50,7 +52,25 @@ Technique of cyclocryotherapy
 
 3. Cryoapplications. Cryo is applied with a retinal probe placed 3 mm from the limbus. A freezing at -80°C for 1 minute is done in an area of 180° of the globe (Fig. 10.27).
 
+Review Questions
+
 Short Answer Questions
+
+1. Briefly describe anatomy of aqueous outflow system.
+
+2. Write short note on acute primary angle closure.
+
+3. Describe visual field defects in primary open angle glaucoma.
+
+4. Write short note on steroid-induced glaucoma.
+
+5. Briefly describe beta blocker antiglaucoma drugs.
+
+6. Write short note on normal tension glaucoma.
+
+7. Describe medical management of primary open angle glaucoma.
+
+8. Write short note on primary angle closure suspect (PACS).
 
 Long Answer Questions
 
@@ -58,8 +78,14 @@ Long Answer Questions
 
 **Fig. 10.27 Site of cyclocryopexy**
 
-Labels in the figure: Review Questions; 1. Briefly describe anatomy of aqueous outflow system.; 2. Write short note on acute primary angle closure.; 3. Describe visual field defects in primary open angle glaucoma.; 4. Write short note on steroid-induced glaucoma.; 5. Briefly describe beta blocker antiglaucoma drugs.; 6. Write short note on normal tension glaucoma.; 7. Describe medical management of primary open angle glaucoma.; 8. Write short note on primary angle closure suspect (PACS).; 1. A 65-year-old emotionally labile female presents with sudden spontaneous painful red eye and loss of vision. Discuss clinical features; and treatment of the most probable diagnosis.; 2. A 55-year-old male presents with history of frequent change of reading glasses. Describe differential diagnosis and investigations; required to manage such a case.; 3. Describe anatomy of the angle of anterior chamber and briefly discuss angle recession glaucoma.; 4. Describe etiology, clinical features and treatment of angle closure disease..
-
 If ineffective, the procedure may be repeated in the same area after 3 weeks. If still ineffective, then the remaining 180° should be treated.
 
 Mechanism. IOP is lowered due to destruction of the secretory ciliary epithelium. The cells are destroyed by intracellular freezing.
+
+1. A 65-year-old emotionally labile female presents with sudden spontaneous painful red eye and loss of vision. Discuss clinical features and treatment of the most probable diagnosis.
+
+2. A 55-year-old male presents with history of frequent change of reading glasses. Describe differential diagnosis and investigations required to manage such a case.
+
+3. Describe anatomy of the angle of anterior chamber and briefly discuss angle recession glaucoma.
+
+4. Describe etiology, clinical features and treatment of angle closure disease.

@@ -4,6 +4,8 @@
 
 [p. 461]
 
+V
+
 ## SECTION
 
 ## SYSTEMIC AND COMMUNITY
@@ -12,8 +14,6 @@
 
 ## SECTION OUTLINE
 
-Labels in a figure: V
+21. Systemic Ophthalmology
 
-Labels in a figure: 21. Systemic Ophthalmology
-
-Labels in a figure: 22. Community Ophthalmology
+22. Community Ophthalmology

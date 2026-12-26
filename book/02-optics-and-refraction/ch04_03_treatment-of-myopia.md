@@ -74,13 +74,11 @@ Optics of regular astigmatism can be understood from the configuration of a Stur
 
 In regular astigmatism the parallel rays of light are not focused on a point but form two focal lines. The configuration of rays refracted through a toric surface is called the Sturm's conoid. The shape of bundle of the light rays at different levels in Sturm's conoid (Fig. 4.10) is as follows:
 
-Horizontal
-
 ![FIGURE 4.10](../../images/02-optics-and-refraction/ch04_p042_fig4-10.jpg)
 
 **Fig. 4.10 Sturm's conoid**
 
-Labels in the figure: Focus 2; Focus 1; Cornea; -Focal interval-; Vertical; of Sturm; meridian; -Retina; Circle; of least; diffusion; meridian; F G; BCD E; A.
+Labels in the figure: Focus 2; Focus 1; Cornea; -Focal interval-; Vertical; of Sturm; meridian; -Retina; Circle; of least; diffusion; Horizontal; meridian; F G; BCD E; A.
 
 - At point A, the vertical rays (V) are converging more than the horizontal rays (H); so the section here is a horizontal oval or an oblate ellipse.
 
@@ -122,7 +120,7 @@ Depending upon the axis and the angle between the two principal meridians, regul
 
 **Fig. 4.11 Types of astigmatism: A, Simple myopic; B, Simple hyper-**
 
-Labels in the figure: A; B; >>; differently; D; E; These tests are useful; (See Chapter 26) and; in confirming the; power and axis of; cylindrical lenses.; (See Chapter 26).; "With-the-rule" astigmatism is corrected with concave; cylinder at 180° or convex cylinder at 90°; "Against-the-rule" astigmatism is corrected with convex; cylinder at 180° or concave cylinder at 90°..
+Labels in the figure: A; B; >>; differently; D; E.
 
 metropic; C, Compound myopic; D, Compound hypermetropic; E, Mixed normally rendered 0.25 D more convex than the horizontal meridian probably by the pressure of eyelids).
 
@@ -156,15 +154,19 @@ Diagnosis
 
 2. Keratometry. Keratometry and computerized corneal topography reveal different corneal curvature in two different meridians in corneal astigmatism.
 
-3. Astigmatic fan test
+3. Astigmatic fan test These tests are useful (See Chapter 26) and in confirming the power and axis of
 
-4. Jackson's cross cylinder test
+4. Jackson's cross cylinder test cylindrical lenses.
+
+(See Chapter 26).
 
 Treatment
 
 1. Optical treatment of regular astigmatism comprises the prescription of appropriate cylindrical lens, discovered after accurate refraction.
 
 - Spectacles with full correction of cylindrical power and appropriate axis should be used for distance and near vision.
+
+"With-the-rule" astigmatism is corrected with concave cylinder at 180° or convex cylinder at 90° "Against-the-rule" astigmatism is corrected with convex cylinder at 180° or concave cylinder at 90°.
 
 - Contact lenses. Spherical rigid contact lenses may correct up to 2-3D of regular astigmatism, while spherical soft contact lenses can correct only little astigmatism. For higher degrees of astigmatism toric contact lenses are needed. In order to maintain the correct axis of toric lenses, ballasting or truncation is required.
 
@@ -220,7 +222,7 @@ The optical state with equal refraction in the two eyes is termed isometropia. W
 
 Clinical types
 
-1. Simple anisometropia. In this, one eye is normal (emmetropic) and the other either myopic (simple myopic
+1. Simple anisometropia. In this, one eye is normal (emmetropic) and the other either myopic (simple myopic anisometropia) or hypermetropic (simple hypermetropic anisometropia).
 
 2. Compound anisometropia. Wherein both eyes are either hypermetropic (compound hypermetropic anisometropia) or myopic (compound myopic anisometropia), but one eye is having higher refractive error than the other.
 
@@ -230,7 +232,7 @@ Clinical types
 
 5. Compound astigmatic anisometropia. When both eyes are astigmatic but of unequal degree.
 
-Status of binocular vision in anisometropia
+Status of binocular vision in anisometropia are as follows:
 
 Three possibilities
 

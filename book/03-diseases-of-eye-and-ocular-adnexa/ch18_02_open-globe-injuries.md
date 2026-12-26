@@ -10,6 +10,8 @@ Open-globe injury is defined as a full thickness wound of the eyewall (sclera or
 
 ## A. GLOBE RUPTURE
 
+effects:
+
 Globe rupture is a full-thickness wound of the eyewall (sclera, cornea or both) caused by a blunt object.
 
 Mode of trauma
@@ -22,31 +24,51 @@ Globe rupture may occur in two ways:
 
 1. Direct rupture may occur, though rarely, at the site of injury.
 
-and dislocation of the lens.
+2. Indirect rupture is more common and occurs because of the compression force. The impact results in momentary increase in the intraocular pressure and an inside-out injury at the weakest part of eyewall, i.e. in the vicinity of canal of Schlemm concentric to the limbus. The superonasal limbus is the most common site of globe rupture (contrecoup effect-the lower temporal quadrant being most exposed to trauma).
 
-it is decreased.
+Clinical features Rupture of the globe may be associated with:
 
-commotio retinae, choroidal rupture, and retinal tears.
+Prolapse of uveal tissue, vitreous loss, intraocular haemorrhage and dislocation of the lens.
 
-under general anaesthesia to save the eyeball whenever possible.
+- Intraocular pressure may be raised initially, but ultimately it is decreased.
 
-and atropine.
+- Accompanying signs include irregular pupil, hyphaema, commotio retinae, choroidal rupture, and retinal tears.
 
-salvation is not possible.
+Treatment
+
+- Repair of tear in the eyewall should be done meticulously under general anaesthesia to save the eyeball whenever possible.
+
+- Postoperative treatment should include antibiotics, steroids and atropine.
+
+- Enucleation may be required in a badly damaged eye where salvation is not possible.
 
 ## B. GLOBE LACERATION
 
+Globe laceration refers to full-thickness wound of eyewall caused by sharp objects. It includes:
+
+i. Penetrating injury,
+
+ii. Perforating injury, and
+
+iii. Intraocular foreign bodies.
+
 ## PENETRATING AND PERFORATING INJURIES
 
-These can cause severe damage to the eye and so should knives, nails, arrows, screw-drivers, pens, pencils, compasses, glass pieces and so on.
+As mentioned earlier, penetrating injury is defined as a single full-thickness wound of the eyewall caused by a sharp object. While perforating injury refers to two full-thickness wounds (one entry and one exit) of the eyewall caused by a sharp object or missile.
 
-as bullet injuries and iron foreign bodies in lathe workers.
+These can cause severe damage to the eye and so should be treated as serious emergencies.
+
+Modes of injury
+
+1. Trauma by sharp and pointed instruments like needles, knives, nails, arrows, screw-drivers, pens, pencils, compasses, glass pieces and so on.
+
+2. Trauma by foreign bodies travelling at very high speed such as bullet injuries and iron foreign bodies in lathe workers.
+
+Mechanisms of damage Damage to the ocular structures may occur by following
 
 1. Mechanical effects of the trauma or physical changes. These are discussed later in detail.
 
-2. Introduction of infection. Sometimes, pyogenic organisms enter the eye during open globe injuries, multiply there and can cause varying degree of infection depending upon the virulence and host defence mechanism. These include: ring abscess of the cornea, sloughing of the cornea,
-
-[p. 426]
+2. Introduction of infection. Sometimes, pyogenic organisms enter the eye during open globe injuries, multiply there and can cause varying degree of infection depending upon the virulence and host defence mechanism. These include: ring abscess of the cornea, sloughing of the cornea, [p. 426] purulent iridocyclitis, endophthalmitis or panophthalmitis (See pages 166-169). Rarely tetanus and infection by gas-forming organisms (Clostridium welchii) may also occur.
 
 3. Post-traumatic iridocyclitis. It is of frequent occurrence and if not treated properly can cause devastating damage, a rare but most dangerous complication of a perforating injury. It is described separately (See page 423).
 
@@ -75,8 +97,6 @@ ii. Complicated corneal wounds. These are associated with prolapse of iris (Fig.
 ![FIGURE 18.9](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p426_fig18-9.jpg)
 
 **Fig. 18.9 Corneal tear with iris prolapse**
-
-Labels in the figure: purulent iridocyclitis, endophthalmitis or panophthalmitis; (See pages 166-169). Rarely tetanus and infection by gas-; forming organisms (Clostridium welchii) may also occur..
 
 capsule may seal and lead on to traumatic cataract; which may be in the form of a localised stationary cataract, early or late rosette cataract, or complete (total) cataract. These should be treated on general lines (See pages 192-206).
 
@@ -132,47 +152,15 @@ Locations of IOFB. Having entered the eye through the cornea or sclera a foreign
 
 [p. 427]
 
-4
-
 **Fig. 18.10 Common sites for retention of an intraocular foreign body:**
+
+Labels in the figure: 4.
 
 1. anterior chamber; 2, iris; 3, lens; 4, vitreous; 5, retina; 6, choroid;
 
-7, sclera; 8, orbital cavity
-
-F.B.
-
-Sclera
-
-Cornea
-
-4
-
-Pupil
-
-Choroid
-
-Iris
-
-3
-
-2
-
-Zonules Retina
-
-Lens
-
-Vitreous cavity
-
-1
-
-2
-
-3
-
 **Fig. 18.11 Logarithmic (A) and diagrammatic (B) depiction of routes of**
 
-Labels in the figure: A; B.
+Labels in the figure: 7, sclera; 8, orbital cavity; F.B.; Sclera; Cornea; 4; Pupil; Choroid; Iris; 3; 2; Zonules Retina; Lens; Vitreous cavity; A; 1; 2; 3; B.
 
 access of a foreign body in the vitreous, through: 1, cornea, iris, lens;
 
@@ -232,6 +220,8 @@ Clinical features include:
 
 2. Sunflower cataract. It is produced by deposition of copper under the posterior capsule of the lens.
 
+It is brilliant golden green in colour and arranged like the petals of a sunflower.
+
 3. Retina. It may show deposition of golden plaques at the posterior pole which reflect the light with a metallic sheen.
 
 II. Reaction of organic foreign bodies
@@ -268,21 +258,21 @@ It is a matter of extreme importance particularly as the patient is often unawar
 
 ![FIGURE 18.12](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p428_fig18-12.jpg)
 
-**Fig. 18.12 Fundus photograph depicting intravitreal foreign body**
+**Fig. 18.12 Fundus photograph depicting**
 
-exact localization is mandatory to plan the proper removal. Following techniques may be used:
+intravitreal foreign body exact localization is mandatory to plan the proper removal. Following techniques may be used:
 
 i. Radiographic localization. Before the advent of ultrasonography and CT scan, different specialized radiographic techniques were used to localize IOFBS; which are now obsolete. However, a simple limbal ring method which was used in past is described below:
 
 - Limbal ring method. It is simple but nowadays, sparingly employed technique. A metallic ring of the corneal diameter (Fig. 18.13) is stitched at the limbus and X-rays are taken. One exposure is taken in the anteroposterior view. In the lateral view, three exposures are made one each while the patient is looking straight, upwards and downwards, respectively. The position of the foreign body is estimated from its relationship with the metallic ring in different positions (Fig. 18.14).
 
-ii. Ultrasonographic (B-scan) localization. It is being used increasingly these days. It can tell the position of base metalic and non-metalic (non-radioopaque) foreign bodies. Further, USB also helps in noting the associated conditions such as retinal detachment, vitreous and suprachoroidal haemorrhages, and vitreous incarceration in coats of eyeball at the site of perforation.
+ii. Ultrasonographic (B-scan) localization. It is being used increasingly these days. It can tell the position of base metalic and non-metalic (non-radioopaque) foreign bodies. Further, USB also helps in noting the associated conditions such as retinal detachment, vitreous and suprachoroidal haemorrhages, and vitreous incarceration in coats of eyeball
 
 ![FIGURE 18.13](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p428_fig18-13.jpg)
 
 **Fig. 18.13 Limbal ring used for localization of an intraocular foreign body seen in anteroposterior view of X-ray**
 
-Labels in the figure: It is brilliant golden green in colour and arranged like the; petals of a sunflower..
+Labels in the figure: at the site of perforation..
 
 ![FIGURE 18.14](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p428_fig18-14.jpg)
 
@@ -290,47 +280,39 @@ Labels in the figure: It is brilliant golden green in colour and arranged like t
 
 [p. 429]
 
-iii. CT scan. With axial and coronal cuts, CT scan is presently the best method of IOFB localization. It provides cross-sectional images with a sensitivity and specificity that are superior to plain radiography and ultrasonography.
-
-iv. Magnetic resonance imaging (MRI) is not recommended as a general screening tool, since it can cause further damage by producing movement of a magnetic IO foreign body. So,
-
-MRI is contraindicated in the presence of metallic Intraocular ocular foreign body. However, after the CT has excluded the presence of a metallic IO foreign body; MRI has a special role in localizing small plastic or wooden IO foreign bodies.
-
-Treatment
-
-IOFB should always be removed, except:
-
-- When it is inert and probably sterile
-
-- When little damage has been done to the vision and the process of removal may be risky and destroy sight (e.g.
-
-minute FB in the retina).
-
-Removal of magnetic IOFB is easier than the removal of non- magnetic FB. Usually a hand-held electromagnet (Fig. 18.15)
-
-is used for the removal of magnetic foreign body. Method of removal depends upon the site (location) of the IOFB as follows:
-
-1. Foreign body in the anterior chamber. It is removed through a corresponding corneal incision directed straight towards the foreign body. It should be 3 mm internal to the limbus and in the quadrant of the cornea lying over the foreign body
-
-(Fig. 18.16).
-
 ![FIGURE 18.15](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p429_fig18-15.jpg)
 
 **Fig. 18.15 Hand-held magnet**
 
-Labels in the figure: 0990 275; ⚫Magnetic foreign body is removed with a hand-held magnet.; Non-magnetic foreign body is picked up with toothless; 2. Foreign body entangled in the iris tissue (magnetic as well as; non-magnetic) is removed by performing sector iridectomy; of the part containing foreign body.; 3. Foreign body in the lens. Magnet extraction is usually difficult; for intralenticular foreign bodies. Therefore, magnetic foreign; body should also be treated as non-magnetic foreign body. An; extracapsular cataract extraction (ECCE) with intraocular lens; implantation should be performed. The foreign body may be; evacuated itself along with the lens matter or may be removed; with the help of forceps.; 4. Foreign body in the vitreous and the retina is removed by the; posterior route as follows:; safely with a powerful magnet without causing much damage; to the intraocular structures.; ■ An intravitreal foreign body is preferably removed through; a pars plana sclerotomy (5 mm from the limbus) (Fig. 18.17; position 'A'). At the site chosen for incision, conjunctiva is; reflected and the incision is given in the sclera concentric to; the limbus. A preplaced suture is passed and lips of the wound; are retracted. A nick is given in the underlying pars plana part; of the ciliary body. And the foreign body is removed with the; help of a powerful hand-held electromagnet. Preplaced suture; is tied to close the scleral wound. Conjunctiva is stitched with; one or two interrupted sutures.; ■ For an intraretinal foreign body, the site of incision should; be as close to the foreign body as possible (Fig. 18.17 position; 'B'). A trapdoor scleral flap is created, the choroidal bed is; treated with diathermy, choroid is incised and foreign body; is removed with either forceps or external magnet.; ii. Forceps removal with pars plana vitrectomy. This technique; is used to remove all non-magnetic foreign bodies and those; B.
+Labels in the figure: iii. CT scan. With axial and coronal cuts, CT scan is presently the; best method of IOFB localization. It provides cross-sectional; images with a sensitivity and specificity that are superior to; plain radiography and ultrasonography.; iv. Magnetic resonance imaging (MRI) is not recommended as; a general screening tool, since it can cause further damage; by producing movement of a magnetic IO foreign body. So,; MRI is contraindicated in the presence of metallic Intraocular; ocular foreign body. However, after the CT has excluded the; presence of a metallic IO foreign body; MRI has a special role; in localizing small plastic or wooden IO foreign bodies.; Treatment; IOFB should always be removed, except:; ⚫When it is inert and probably sterile; ⚫When little damage has been done to the vision and the; process of removal may be risky and destroy sight (e.g.; minute FB in the retina).; Removal of magnetic IOFB is easier than the removal of non-; magnetic FB. Usually a hand-held electromagnet (Fig. 18.15); is used for the removal of magnetic foreign body. Method; of removal depends upon the site (location) of the IOFB as; follows:; 1. Foreign body in the anterior chamber. It is removed through; a corresponding corneal incision directed straight towards; the foreign body. It should be 3 mm internal to the limbus; and in the quadrant of the cornea lying over the foreign body; (Fig. 18.16).; 0990 275; B.
 
 ![FIGURE 18.16](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p429_fig18-16.jpg)
 
-**Fig. 18.16 Removal of a magnetic intraocular foreign body from the anterior chamber: A, The wrong incision; B, Correct incision**
+**Fig. 18.16 Removal of a magnetic intraocular foreign body from the**
 
 Labels in the figure: EE; A; B.
 
+anterior chamber: A, The wrong incision; B, Correct incision
+
+- Magnetic foreign body is removed with a hand-held magnet.
+
 It may come out with a gush of aqueous.
 
-forceps.
+Non-magnetic foreign body is picked up with toothless forceps.
 
-i. Magnetic removal. This technique is used to remove a magnetic foreign body that can be well localized and removed
+2. Foreign body entangled in the iris tissue (magnetic as well as non-magnetic) is removed by performing sector iridectomy of the part containing foreign body.
+
+3. Foreign body in the lens. Magnet extraction is usually difficult for intralenticular foreign bodies. Therefore, magnetic foreign body should also be treated as non-magnetic foreign body. An extracapsular cataract extraction (ECCE) with intraocular lens implantation should be performed. The foreign body may be evacuated itself along with the lens matter or may be removed with the help of forceps.
+
+4. Foreign body in the vitreous and the retina is removed by the posterior route as follows:
+
+i. Magnetic removal. This technique is used to remove a magnetic foreign body that can be well localized and removed safely with a powerful magnet without causing much damage to the intraocular structures.
+
+- An intravitreal foreign body is preferably removed through a pars plana sclerotomy (5 mm from the limbus) (Fig. 18.17 position 'A'). At the site chosen for incision, conjunctiva is reflected and the incision is given in the sclera concentric to the limbus. A preplaced suture is passed and lips of the wound are retracted. A nick is given in the underlying pars plana part of the ciliary body. And the foreign body is removed with the help of a powerful hand-held electromagnet. Preplaced suture is tied to close the scleral wound. Conjunctiva is stitched with one or two interrupted sutures.
+
+- For an intraretinal foreign body, the site of incision should be as close to the foreign body as possible (Fig. 18.17 position 'B'). A trapdoor scleral flap is created, the choroidal bed is treated with diathermy, choroid is incised and foreign body is removed with either forceps or external magnet.
+
+ii. Forceps removal with pars plana vitrectomy. This technique is used to remove all non-magnetic foreign bodies and those
 
 ![FIGURE 18.17](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p429_fig18-17.jpg)
 
@@ -340,8 +322,6 @@ i. Magnetic removal. This technique is used to remove a magnetic foreign body th
 
 ![FIGURE 18.18](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p430_fig18-18.jpg)
 
-**Fig. 18.18 Removal of a non-magnetic foreign body through pars plana**
+**Fig. 18.18 Removal of a non-magnetic foreign body**
 
-Labels in the figure: 11; A; It; sl; 1; 3; capsule are more vulnerable..
-
-magnetic foreign bodies that cannot be safely removed with a magnet. In this technique, the foreign body is removed with vitreous forceps after performing three-pore pars plana vitrectomy under direct visualization using an operating microscope (Fig. 18.18).
+through pars plana magnetic foreign bodies that cannot be safely removed with a magnet. In this technique, the foreign body is removed with vitreous forceps after performing three-pore pars plana vitrectomy under direct visualization using an operating microscope (Fig. 18.18).

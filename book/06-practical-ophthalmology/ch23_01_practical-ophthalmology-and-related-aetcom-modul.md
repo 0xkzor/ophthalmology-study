@@ -4,17 +4,23 @@
 
 [p. 491]
 
+Practical Ophthalmology 23 and Related AETCOM
+
 ## CHAPTER
+
+Modules
 
 ## CHAPTER OUTLINE
 
 ## PRACTICAL OPHTHALMOLOGY
 
-Introduction
+Skill demonstration exercises
 
-Components of practical ophthalmology
+- Viva questions Introduction AETCOM Components of practical ophthalmology
 
 - Clinical case presentation
+
+- Introduction
 
 - Darkroom procedures
 
@@ -22,9 +28,15 @@ Modules related to clinical training
 
 ## OPHTHALMOLOGY LOGBOOK
 
+Ophthalmic instruments and operative ophthalmology
+
 - 
 
+- Essentiality and utility
+
 - Objectively structured practical examination (OSPE)
+
+- Templates for logbook
 
 - Objectively structured clinical examination (OSCE)
 
@@ -58,7 +70,9 @@ Medical graduates have to apply the knowledge gained during their five and a hal
 
 Therefore, it is imperative for them to learn and practice the art of medicine. Consequently, the practical examinations have been given equal importance to that of theory examinations during the entire study course. Practical (clinical) training is thus supplementary and complementary to the lecture course.
 
-Practical (clinical) training in ophthalmology is imparted during the clinical postings as below:
+Practical (clinical) training in ophthalmology is imparted during below:
+
+the clinical postings as below:
 
 - Four weeks during second phase
 
@@ -66,59 +80,19 @@ Practical (clinical) training in ophthalmology is imparted during the clinical p
 
 Practical examinations in ophthalmology are conducted with the main aims to evaluate a student for his or her capability:
 
-- To identify and diagnose common eye diseases, level services to the eye hospitals as per the indications.
+- To identify and diagnose common eye diseases,
+
+- To provide primary eye care, and
+
+- To timely refer the patients needing secondary and tertiary level services to the eye hospitals as per the indications.
+
+Note. To assess the students for the above-mentioned capabilities, the clinical training is imparted and practical examinations are conducted in different components described below.
 
 ## COMPONENTS OF PRACTICAL OPHTHALMOLOGY
 
-Labels in a figure: Practical Ophthalmology
+Commonly employed components of clinical training and evaluation (practical ophthalmology examinations) are as
 
-Labels in a figure: 23
-
-Labels in a figure: and Related AETCOM
-
-Labels in a figure: Modules
-
-Labels in a figure: Skill demonstration exercises
-
-Labels in a figure: • Viva questions
-
-Labels in a figure: AETCOM
-
-Labels in a figure: • Introduction
-
-Labels in a figure: Ophthalmic instruments and operative ophthalmology
-
-Labels in a figure: • Essentiality and utility
-
-Labels in a figure: •Templates for logbook
-
-Labels in a figure: below:
-
-Labels in a figure: • To provide primary eye care, and
-
-Labels in a figure: •To timely refer the patients needing secondary and tertiary
-
-Labels in a figure: Note. To assess the students for the above-mentioned
-
-Labels in a figure: capabilities, the clinical training is imparted and practical
-
-Labels in a figure: examinations are conducted in different components
-
-Labels in a figure: described below.
-
-Labels in a figure: Commonly employed components of clinical training and
-
-Labels in a figure: evaluation (practical ophthalmology examinations) are as
-
-Labels in a figure: 1. Clinical case presentation
-
-Labels in a figure: Under this section, students are trained during their clinical
-
-Labels in a figure: postings and then are assessed during practical examinations
-
-Labels in a figure: for their knowledge and art of a meticulous history taking,
-
-Labels in a figure: methods of examination, diagnostic skills and plan of [p. 492] management of an ophthalmic patient. For this purpose in the examinations, the students are supposed to work up a long case and/or 2 to 3 short cases with common eye disorders.
+1. Clinical case presentation Under this section, students are trained during their clinical postings and then are assessed during practical examinations for their knowledge and art of a meticulous history taking, methods of examination, diagnostic skills and plan of [p. 492] management of an ophthalmic patient. For this purpose in the examinations, the students are supposed to work up a long case and/or 2 to 3 short cases with common eye disorders.
 
 - The approach to clinical work up of an ophthalmic patient is given in Chapter 24.
 
@@ -152,7 +126,9 @@ Questions planned are:
 
 - Enumerate its uses
 
-- Common complications in the surgical steps where this instrument is used and their management ophthalmology is described in Chapter 27.
+- Common complications in the surgical steps where this instrument is used and their management or store this instrument?
+
+Subject matter relevant to this part of practical ophthalmology is described in Chapter 27.
 
 ii. Any appliance from dark room procedures such as:
 
@@ -188,7 +164,7 @@ Any alternate device to it
 
 Specific questions for each device.
 
-- ophthalmology examination is described in Chapter 26.
+- The subject matter related to this part of practical ophthalmology examination is described in Chapter 26.
 
 5. Objectively structured clinical examination (OSCE) A trend for OSCE is increasing, as the students are judged for their ability to make spot diagnosis of various common eye diseases from the clinical photographs. OSCE becomes especially relevant in the event of lack of clinical material and compulsion to hold online examinations (e.g. as it occurred during COVID-19 pandemic).
 
@@ -236,15 +212,7 @@ Other skills to be learnt
 
 - Colour vision testing
 
-- Demonstration of blink and menace reflexes
-
-Testing of unilateral ocular movement
-
-Labels in a figure: or store this instrument?
-
-Labels in a figure: Subject matter relevant to this part of practical
-
-Labels in a figure: The subject matter related to this part of practical
+- Demonstration of blink and menace reflexes Testing of unilateral ocular movement
 
 [p. 493]
 
@@ -284,9 +252,7 @@ AETCOM learning modules related to clinical training, i.e. history taking and cl
 
 - Module 1.3: The doctor patient relationship
 
-- Module 1.4, 2.1, 3.1, 3.3, and 4.1: the Foundation of
-
-Communication-1, 2, 3, 4, and 5, respectively
+- Module 1.4, 2.1, 3.1, 3.3, and 4.1: the Foundation of Communication-1, 2, 3, 4, and 5, respectively
 
 - Module 2.3: Health care as a right.
 
@@ -306,76 +272,28 @@ After attaining competency, the student should be able to:
 
 - Demonstrate ability to communicate to patients in a patient, respectful, non-threatening, non-judgmental and empathetic manner
 
-- Identify, discuss and defend, medico-legal, socio-cultural and ethical issues as they pertain to consent for surgical procedures patient queries to a patient undergoing a surgical procedure in a simulated environment and family in a simulated environment knowledge, technical skills, clinical reasoning, emotions, values and reflections in daily practice for the benefit of the individual patients and the community being served with patients and families that are positive, understanding, humane, ethical, empathetic, and trustworthy colleagues and families in a manner that encourages participation and shared decision-making.
+- Identify, discuss and defend, medico-legal, socio-cultural and ethical issues as they pertain to consent for surgical procedures
 
-in patient care.
+- Administer informed consent and appropriately address patient queries to a patient undergoing a surgical procedure in a simulated environment
+
+- Communicate diagnostic and therapeutic options to patient and family in a simulated environment
+
+- Able to habitually and judiciously use the communication, knowledge, technical skills, clinical reasoning, emotions, values and reflections in daily practice for the benefit of the individual patients and the community being served
+
+- Demonstrate ability to establish professional relationships with patients and families that are positive, understanding, humane, ethical, empathetic, and trustworthy
+
+- Demonstrate ability to communicate with patients, colleagues and families in a manner that encourages participation and shared decision-making.
+
+Module 2.3: Health care as a right After attaining competency, the student should be able to:
+
+- Describe and discuss the role of justice as a guiding principle in patient care.
+
+Assessment of skills related to attitude, ethics and communication (AETCOM)
+
+Assessment is a vital component of competency-based education. In addition to making the pass/fail decisions, a very important role of assessment is to provide feedback to the learner and help him/her to improve learning. The assessment in AETCOM module has been designed with this purpose. The teachers should use this opportunity to observe the performance and provide feedback based on their observations. In case a student has demonstrated a performance, which is considered below expectation, corrective action including counseling should be initiated. Many of the tools in this module may appear subjective but coupled with the experience of the assessor, they will serve a very useful purpose.
 
 ## OPHTHALMOLOGY LOGBOOK
 
-Labels in a figure: ⚫Administer informed consent and appropriately address
+Essentiality and utility As per new CBME curriculum the students are supposed to maintain the record of the acquisition of competencies and essential skills including the Attitude, Ethics and Communications skills (AETCOM) during practical as well as clinical training. So, it is mandatory for each student to maintain a logbook, which will be checked by the examiners during final practical examination.
 
-Labels in a figure: ⚫ Communicate diagnostic and therapeutic options to patient
-
-Labels in a figure: •Able to habitually and judiciously use the communication,
-
-Labels in a figure: •Demonstrate ability to establish professional relationships
-
-Labels in a figure: •Demonstrate ability to communicate with patients,
-
-Labels in a figure: Module 2.3: Health care as a right
-
-Labels in a figure: After attaining competency, the student should be able to:
-
-Labels in a figure: •Describe and discuss the role of justice as a guiding principle
-
-Labels in a figure: Assessment of skills related to attitude, ethics and
-
-Labels in a figure: communication (AETCOM)
-
-Labels in a figure: Assessment is a vital component of competency-based
-
-Labels in a figure: education. In addition to making the pass/fail decisions,
-
-Labels in a figure: a very important role of assessment is to provide feedback
-
-Labels in a figure: to the learner and help him/her to improve learning. The
-
-Labels in a figure: assessment in AETCOM module has been designed with
-
-Labels in a figure: this purpose. The teachers should use this opportunity to
-
-Labels in a figure: observe the performance and provide feedback based on
-
-Labels in a figure: their observations. In case a student has demonstrated
-
-Labels in a figure: a performance, which is considered below expectation,
-
-Labels in a figure: corrective action including counseling should be initiated.
-
-Labels in a figure: Many of the tools in this module may appear subjective but
-
-Labels in a figure: coupled with the experience of the assessor, they will serve a
-
-Labels in a figure: very useful purpose.
-
-Labels in a figure: Essentiality and utility
-
-Labels in a figure: As per new CBME curriculum the students are supposed
-
-Labels in a figure: to maintain the record of the acquisition of competencies
-
-Labels in a figure: and essential skills including the Attitude, Ethics and
-
-Labels in a figure: Communications skills (AETCOM) during practical as well
-
-Labels in a figure: as clinical training. So, it is mandatory for each student to
-
-Labels in a figure: maintain a logbook, which will be checked by the examiners
-
-Labels in a figure: during final practical examination.
-
-Labels in a figure: Templates for logbook
-
-Labels in a figure: Templates for maintaining the logbook have been described
-
-Labels in a figure: in Chapter 28.
+Templates for logbook Templates for maintaining the logbook have been described in Chapter 28.

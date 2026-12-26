@@ -58,6 +58,8 @@ in ocular neovascular disorders, e.g. wet ARMD have shown its effectivity.
 
 Mechanism of action. It binds to all isoforms of VEGF-A and inhibits their activity.
 
+bacteria.
+
 Intravitreal dose. It is available as 4 mL vial containing 100 mg of the drug. Its intravitreal dose is 1.25 mg (0.05 mL).
 
 ### Brolucizumab
@@ -68,17 +70,21 @@ Available in India under the trade name of Pagenax (120 mg/ mL) vial.
 
 Advantages of brolucizumab are its small molecular weight size, prolonged duration of action (about 3 months), better prevention and relatively guide clearance.
 
+ulcer.
+
 Adverse effects include cataract formation, intraocular inflammation, vitreous hemorrhage.
 
 ### Aflibercept
 
-Aflibercept is a fusion protein and act as soluble decoy receptor that binds VEGF-A and VEGF-B and precentral growth factor with a greater affinity than the body's native receptor and thus reduces growth of new blood vessels.
+Aflibercept is a fusion protein and act as soluble decoy receptor that binds VEGF-A and VEGF-B and precentral growth factor with a greater affinity than the body's native
+
+- receptor and thus reduces growth of new blood vessels.
 
 Available under trade name. Eylea and Zaltrap.
 
 Dose. Its intravitreal dose is 2 mg/0.05 mL every 2 months.
 
-Uses of anti-VEGF agents
+Uses of anti-VEGF agents Uses
 
 Uses of anti-VEGF agents include neovascular age-related macular degeneration (common indication), diabetic retinopathy, retinal vein occlusion, neovascular glaucoma, myopic CNV, inflammatory CNV, choroidal osteoma, juxtafoveal telangiectasia, ROP, idiopathic polypoidal choroidopathy, pseudophakic cystoid oedema and central serous retinopathy.
 
@@ -91,6 +97,8 @@ cataract, glaucoma, vitreous haemorrhage, endophthalmitis, retinal detachment, e
 ## DYES USED IN OPHTHALMOLOGY
 
 Ophthalmic dyes commonly used as a helping tool in the diagnosis and management of ocular disease include:
+
+Uses
 
 - Fluorescein sodium
 
@@ -108,7 +116,7 @@ Verteporfin, and
 
 Methylene blue
 
-- 
+- .
 
 - 
 
@@ -116,101 +124,47 @@ Methylene blue
 
 Fluorescein sodium, a water soluble dibasic acid dye, is the most essential and commonly use in ophthalmology. It is orange red in powder form and yellow in solution.
 
-defect of cornea stain bright green in white light and opaque
+Uses and preparations Topical formulations include 2% aqueous solution and fluorescein impregnated strips. Presently, use of strips is preferred as the solution may harbor Pseudomonas pyocyanea
+
+Uses include:
+
+- Corneal staining to detect abrasion and ulcers. Epithelial defect of cornea stain bright green in white light and opaque green with cobalt blue light and thus are easily visualized
 
 (also See Practical Ophthalmology, Section 2).
 
+- Applanation tonometry is the most frequent procedure in which tear film is stained.
+
+- Lacrimal tests includes tear film break up time (TBUT) for any eye and Jane's test for watering eye.
+
+- Seidel's test. Tear film is stained to detect leakage of aqueous from the anterior chamber in postoperative shallow anterior chamber, perforating trauma and perforation of corneal
+
+Rigid contact lens fitting is best judged with fluorescein pattern of tear film.
+
+Intravenous fluorescein (10% and 25%) is used for:
+
+Fundus fluorescein angiography (See Chapter 24)
+
+- Iris angiography for evaluation of vasculature
+
 Vitreous fluorophotometry.
 
-contact lenses useful for disorders involving choroidal vasculature, e.g. neovascularization (age-related macular degeneration), idiopathic polypoidal choroidal vasculopathy (IPCV), pigmented choroidal melanomas, choroidal haemangioma, central serous chorioretinopathy, and various types of choroiditis.
+Fluorexone It is a high molecular weight fluorescent solution (N-bis-aminomethyl fluorescein tetrasodium).
 
-useful in childhood cataracts and adulthood cataract with no fundus glow.
+Fluorexone does not stain most of the soft contact lenses and is thus used in eyes when fluorescein is contraindicated to avoid staining of soft contact lenses:
 
-is useful in childhood cataracts.
+- Evaluation of corneal integrity of patients wearing hydrogel contact lenses
 
-Labels in a figure: bacteria.
+- Tear film BUT test Applanation tonometry without removing soft contact
 
-Labels in a figure: ulcer.
+. For detecting lathe-cut index marking of toric soft contact
 
-Labels in a figure: •
+Indocyanine green Indocyanine green (ICG) has a high protein binding capacity, near infrared fluorescence and peak spectral absorption of 800-810 nm in blood.
 
-Labels in a figure: Uses
+- ICG fundus angiography (dose 25 mg in 2 mL) is particularly useful for disorders involving choroidal vasculature, e.g. neovascularization (age-related macular degeneration), idiopathic polypoidal choroidal vasculopathy (IPCV), pigmented choroidal melanomas, choroidal haemangioma, central serous chorioretinopathy, and various types of choroiditis.
 
-Labels in a figure: Uses
+ICG-enhanced anterior capsulorrhexis using 0.5% solution is useful in childhood cataracts and adulthood cataract with no fundus glow.
 
-Labels in a figure: .
-
-Labels in a figure: Uses and preparations
-
-Labels in a figure: Topical formulations include 2% aqueous solution and
-
-Labels in a figure: fluorescein impregnated strips. Presently, use of strips is
-
-Labels in a figure: preferred as the solution may harbor Pseudomonas pyocyanea
-
-Labels in a figure: Uses include:
-
-Labels in a figure: •Corneal staining to detect abrasion and ulcers. Epithelial
-
-Labels in a figure: green with cobalt blue light and thus are easily visualized
-
-Labels in a figure: •Applanation tonometry is the most frequent procedure in
-
-Labels in a figure: which tear film is stained.
-
-Labels in a figure: • Lacrimal tests includes tear film break up time (TBUT) for
-
-Labels in a figure: any eye and Jane's test for watering eye.
-
-Labels in a figure: • Seidel's test. Tear film is stained to detect leakage of aqueous
-
-Labels in a figure: from the anterior chamber in postoperative shallow anterior
-
-Labels in a figure: chamber, perforating trauma and perforation of corneal
-
-Labels in a figure: Rigid contact lens fitting is best judged with fluorescein
-
-Labels in a figure: pattern of tear film.
-
-Labels in a figure: Intravenous fluorescein (10% and 25%) is used for:
-
-Labels in a figure: Fundus fluorescein angiography (See Chapter 24)
-
-Labels in a figure: • Iris angiography for evaluation of vasculature
-
-Labels in a figure: Fluorexone
-
-Labels in a figure: It is a high molecular weight fluorescent solution (N-bis-
-
-Labels in a figure: aminomethyl fluorescein tetrasodium).
-
-Labels in a figure: Fluorexone does not stain most of the soft contact lenses and
-
-Labels in a figure: is thus used in eyes when fluorescein is contraindicated to
-
-Labels in a figure: avoid staining of soft contact lenses:
-
-Labels in a figure: • Evaluation of corneal integrity of patients wearing hydrogel
-
-Labels in a figure: •Tear film BUT test
-
-Labels in a figure: Applanation tonometry without removing soft contact
-
-Labels in a figure: . For detecting lathe-cut index marking of toric soft contact
-
-Labels in a figure: Indocyanine green
-
-Labels in a figure: Indocyanine green (ICG) has a high protein binding capacity,
-
-Labels in a figure: near infrared fluorescence and peak spectral absorption of
-
-Labels in a figure: 800-810 nm in blood.
-
-Labels in a figure: • ICG fundus angiography (dose 25 mg in 2 mL) is particularly
-
-Labels in a figure: ICG-enhanced anterior capsulorrhexis using 0.5% solution is
-
-Labels in a figure: ⚫ICG-enhanced posterior capsulorrhexis using 0.5% solution
+- ICG-enhanced posterior capsulorrhexis using 0.5% solution is useful in childhood cataracts.
 
 [p. 454]
 
@@ -222,7 +176,7 @@ Uses. These dyes stain the devitalized, (degenerated and dead cells of conjuncti
 
 Trypan blue is a commonly used dye to enhance the visualization of the anterior lens capsule before performing anterior capsulotomy/capsulorrhexis during cataract surgery. Special feature of trypan blue is that it stain the anterior lens capsule without affecting the corneal endothelium.
 
-Administration and doses. It is available as 1 mL mL vial. Each mL of solution contain 0.6 mg trypan blue. It is used in diluted form in a concentration range of 0.01 to 0%.. Indications. It is specially indicated in mature and hypermature cataracts when red reflex is not visible. However, some surgeons use it routinely.
+Administration and doses. It is available as 1 mL ampule and 2 mL vial. Each mL of solution contain 0.6 mg trypan blue. It is used in diluted form in a concentration range of 0.01 to 0%.. Indications. It is specially indicated in mature and hypermature cataracts when red reflex is not visible. However, some surgeons use it routinely.
 
 Precaution. By and large trypan blue is very safe without side effect. However, some cases of post-inflammatory reactions and some cases of bullous keratopathy have been reported. Therefore, it should be used cautiously, when needed and effects should be made to avoid contact with endothelium by using air bubble. Further, it should be washed off immediately with viscoelastic and balanced salt solution.
 
@@ -238,6 +192,12 @@ Dosage and mechanism of action. Verteporfin is injected as intravenous infusion 
 
 1. Vortex keratopathy or cornea verticillata. Quinolones, Amiodarone, Indomethacin, Tamoxifen, Phenothiazines, Atovaquone and Tilorone.
 
+Review Questions
+
+Short Answer Questions
+
+Fabry's disease. It presents with golden brown deposits in a whorl like pattern (arborizing horizontal lines) in the inferior corneal epithelium. It occurs due to intralysosomal accumulation of lipids. This configuration occurs due to growth and repair process of corneal epithelium.
+
 2. White punctate corneal opacities. Amantadine.
 
 3. Grey-blue scleral pigmentation. Minocycline (irreversible, starts at limbus).
@@ -250,7 +210,9 @@ Dosage and mechanism of action. Verteporfin is injected as intravenous infusion 
 
 7. Floppy iris syndrome (intraoperative). Tamsulosin.
 
-8. Angle closure glaucoma. Loratidine
+and fexofenadine (anti
+
+8. Angle closure glaucoma. Loratidine allergic drugs) and Topiramate (anti-epileptic) cause forward displacement of iris-lens diaphragm due to uveal effusion/ciliary oedema, loading to angle closure glaucoma.
 
 9. Uveitis. Latanoprost-(topical), Metipranolol (topical), Pilocarpine (topical), Rifabutin, Terbinafine, Trime-thoprim, Bisphosphonates, Diethylcarbamazine, Oral contraceptive pills, Cidofovir, and Urokinase.
 
@@ -272,37 +234,11 @@ Dosage and mechanism of action. Verteporfin is injected as intravenous infusion 
 
 18. Pseudotumour cerebri hypervitaminosis A (leads to papilloedema).
 
-Labels in a figure: ampule and 2
+1. Classify antiglaucoma drugs and describe mechanism of action and side-effects of latanoprost.
 
-Labels in a figure: Review Questions
+2. Enumerate beta-blocker antiglaucoma drugs and describe mechanism of action and side-effects of timolol maleate.
 
-Labels in a figure: Short Answer Questions
-
-Labels in a figure: Fabry's disease. It presents with golden brown deposits
-
-Labels in a figure: in a whorl like pattern (arborizing horizontal lines) in the
-
-Labels in a figure: inferior corneal epithelium. It occurs due to intralysosomal
-
-Labels in a figure: accumulation of lipids. This configuration occurs due to
-
-Labels in a figure: growth and repair process of corneal epithelium.
-
-Labels in a figure: and fexofenadine (anti
-
-Labels in a figure: allergic drugs) and Topiramate (anti-epileptic) cause
-
-Labels in a figure: forward displacement of iris-lens diaphragm due to
-
-Labels in a figure: uveal effusion/ciliary oedema, loading to angle closure
-
-Labels in a figure: glaucoma.
-
-Labels in a figure: 1. Classify antiglaucoma drugs and describe mechanism of action and side-effects of latanoprost.
-
-Labels in a figure: 2. Enumerate beta-blocker antiglaucoma drugs and describe mechanism of action and side-effects of timolol maleate.
-
-Labels in a figure: 3. Classify antiglaucoma drugs and describe mechanism of action and side-effects of carbonic anhydrase inhibitors.
+3. Classify antiglaucoma drugs and describe mechanism of action and side-effects of carbonic anhydrase inhibitors.
 
 [p. 455]
 

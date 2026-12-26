@@ -4,6 +4,8 @@
 
 [p. 463]
 
+21 Systemic Ophthalmology
+
 ## CHAPTER
 
 ## CHAPTER OUTLINE
@@ -12,11 +14,17 @@
 
 - Ocular manifestations of nutritional deficiencies
 
+- Ocular manifestations of systemic infections
+
+- Ocular manifestations of common endocrinal and metabolic disorders
+
+- Ocular changes in pregnancy
+
 Learning Objectives: The student should be able to
 
 - Enumerate ocular manifestations of common systemic diseases
 
-- Enumerate ocular changes in pregnancy
+- Enumerate ocular changes in pregnancy Enumerate ocular changes in trisomies
 
 - Enumerate ocular effects of common systemic drugs
 
@@ -24,7 +32,7 @@ Learning Objectives: The student should be able to
 
 Ocular involvement in systemic disorders is quite frequent. It is imperative for the ophthalmologists as well as physicians to be well conversant with these. Many a time, the ocular manifestations may be the presenting signs and the ophthalmologist will refer the patient to the concerned specialist for diagnosis and/or management of the systemic disease. While, in other cases the opinion for ocular involvement may be sought for by the physician who knows to look for it.
 
-enumerated and a few important ones are described here.
+Ocular lesions of the common systemic disorders are enumerated and a few important ones are described here.
 
 ## OCULAR MANIFESTATIONS OF NUTRITIONAL DEFICIENCIES
 
@@ -38,9 +46,13 @@ It occurs either due to dietary deficiency of vitamin A or its defective absorpt
 
 Ocular manifestations of common disorders of skin and mucous membranes
 
+- Ocular manifestations of haematological diseases
+
+- Ocular abnormalities in trisomies
+
 ## ADVERSE OCULAR EFFECTS OF COMMON SYSTEMIC DRUGS
 
-problem but is almost invariably accompanied by protein-energy malnutrition (PEM) and infections especially measles and respiratory tract infections.
+that vitamin A deficiency does not occur as an isolated problem but is almost invariably accompanied by protein-energy malnutrition (PEM) and infections especially measles and respiratory tract infections.
 
 ## MANIFESTATIONS OF VITAMIN A DEFICIENCY
 
@@ -66,26 +78,6 @@ Squamous metaplasia and alteration in mucosa of respiratory tract may be altered
 
 - Risk of cancer development is increased in lungs, oral cavity and prostate.
 
-Labels in a figure: 21 Systemic Ophthalmology
-
-Labels in a figure: • Ocular manifestations of systemic infections
-
-Labels in a figure: • Ocular manifestations of common endocrinal and metabolic
-
-Labels in a figure: disorders
-
-Labels in a figure: • Ocular changes in pregnancy
-
-Labels in a figure: Enumerate ocular changes in trisomies
-
-Labels in a figure: Ocular lesions of the common systemic disorders are
-
-Labels in a figure: • Ocular manifestations of haematological diseases
-
-Labels in a figure: ⚫ Ocular abnormalities in trisomies
-
-Labels in a figure: that vitamin A deficiency does not occur as an isolated
-
 [p. 464]
 
 ### Xerophthalmia
@@ -108,11 +100,11 @@ X1B Bitot's spots
 
 ### X2 Corneal xerosis
 
-X3A Corneal ulceration/keratomalacia affecting less than
+X3A Corneal ulceration/keratomalacia affecting less than one-third corneal surface
 
-X3B Corneal ulceration/keratomalacia affecting more than
+X3B Corneal ulceration/keratomalacia affecting more than one-third corneal surface Corneal scar due to xerophthalmia
 
-XS
+XS Xerophthalmic fundus.
 
 XF
 
@@ -136,8 +128,6 @@ Clinical features
 
 **Fig. 21.2 Xerophthalmia, stage X1B: Bitot's spots**
 
-Labels in the figure: one-third corneal surface; one-third corneal surface; Corneal scar due to xerophthalmia; Xerophthalmic fundus..
-
 ![FIGURE 21.3](../../images/05-systemic-and-community-ophthalmology/ch21_p464_fig21-3.jpg)
 
 **Fig. 21.3 Xerophthalmia, stage X2: Corneal xerosis**
@@ -152,9 +142,9 @@ take several forms. Small ulcers (1-3 mm) occur peripherally; they are character
 
 ![FIGURE 21.5](../../images/05-systemic-and-community-ophthalmology/ch21_p465_fig21-5.jpg)
 
-**Fig. 21.5 Xerophthalmia, stage X3B: Keratomalacia involving more than one-third of corneal surface**
+**Fig. 21.5 Xerophthalmia, stage X3B: Keratomalacia involving more**
 
-heal, leaving some useful vision. However, larger stromal defects (X3B) (Fig. 21.5) commonly result in blindness.
+than one-third of corneal surface heal, leaving some useful vision. However, larger stromal defects (X3B) (Fig. 21.5) commonly result in blindness.
 
 6. XS (Corneal scars). Healing of stromal defects results in corneal scars of different densities and sizes which may or may not cover the pupillary area (Fig. 21.6). A detailed history is required to ascertain the cause of corneal opacity.
 
@@ -162,7 +152,9 @@ heal, leaving some useful vision. However, larger stromal defects (X3B) (Fig. 21
 
 ### Diagnosis of vitamin A deficiency
 
-Clinical diagnosis is made from the typically symptoms and signs of xerophthalmia and other associated clinical manifestations.
+Clinical diagnosis is made from the typically symptoms X3B.
+
+and signs of xerophthalmia and other associated clinical manifestations.
 
 Confirmation of diagnosis is made from the serum retinol levels.
 
@@ -184,17 +176,21 @@ It includes local ocular therapy, vitamin A therapy and treatment of underlying 
 
 **Fig. 21.7 Xerophthalmia stage XF: Xerophthalmic fundus**
 
-Labels in the figure: X3B.; 1. Local ocular therapy.; • For conjunctival xerosis, artificial tears (0.7% hydroxypropyl; •In the stage of keratomalacia, full-fledged treatment of; 2. Vitamin A therapy. Treatment schedules apply to all stages; of active xerophthalmia viz. XN, XIA, XIB, X2, X3A and; •Oral administration is the recommended method of; • Intramuscular injections of water-miscible preparation; WHO recommended schedule is as given below:; i. All patients above the age of 1 year (except women of.
+1. Local ocular therapy.
 
-methyl cellulose or 0.3% hypromellose) should be instilled every 3-4 hours.
+- For conjunctival xerosis, artificial tears (0.7% hydroxypropyl methyl cellulose or 0.3% hypromellose) should be instilled every 3-4 hours.
 
-bacterial corneal ulcer should be instituted (See pages 100-103).
+- In the stage of keratomalacia, full-fledged treatment of bacterial corneal ulcer should be instituted (See pages 100-103).
 
-treatment.
+2. Vitamin A therapy. Treatment schedules apply to all stages of active xerophthalmia viz. XN, XIA, XIB, X2, X3A and
 
-should be preferred in the presence of repeated vomiting and severe diarrhoea.
+- Oral administration is the recommended method of treatment.
 
-reproductive age): 200,000 IU of vitamin A orally or 100,000 IU by intramuscular injection should be given immediately on diagnosis and repeated the following day and 4 weeks later.
+- Intramuscular injections of water-miscible preparation should be preferred in the presence of repeated vomiting and severe diarrhoea.
+
+WHO recommended schedule is as given below:
+
+i. All patients above the age of 1 year (except women of reproductive age): 200,000 IU of vitamin A orally or 100,000 IU by intramuscular injection should be given immediately on diagnosis and repeated the following day and 4 weeks later.
 
 [p. 466]
 
@@ -238,13 +234,11 @@ Note. The short-term approach has been mostly in vogue especially in Asia. The b
 
 Ocular lesions caused by deficiency of various B vitamins are enumerated below:
 
-## VITAMINA SOLUTION
-
 ![FIGURE 21.8](../../images/05-systemic-and-community-ophthalmology/ch21_p466_fig21-8.jpg)
 
 **Fig. 21.8 Rich sources of vitamin A**
 
-Labels in the figure: CONCIN; IP.
+Labels in the figure: CONCIN; VITAMINA; SOLUTION; IP.
 
 Vitamin B1 (Thiamine) deficiency. Thiamine deficiency produces dry or wet beri-beri. Wet beri-beri mainly causes cardiovascular lesions.
 
@@ -320,17 +314,25 @@ Band keratopathy due to calcium deposition on the cornea.
 
 [p. 467]
 
+2. Tumors-Kaposi's sarcoma, non-Hodgkin's B-cell
+
 ## OCULAR MANIFESTATIONS OF SYSTEMIC INFECTIONS
 
 lymphoma, squamous cell carcinoma of cervix
 
+3. HIV encephalopathy.
+
 ## VIRAL INFECTIONS
 
-Measles. It is caused by myxovirus, which is a RNA virus.
+Clinical diagnostic criteria for AIDS-as per WHO recommendations, is presence of at least 2 major or one minor Measles. It is caused by myxovirus, which is a RNA virus.
 
-Ocular lesions are: catarrhal conjunctivitis, Koplik's spots on conjunctiva, corneal ulceration, optic neuritis, predisposition to xerophthalmia and retinitis.
+systemic manifestation:
 
-Mumps. It is caused by a paramyxovirus. Its main systemic features are inflammation of bilateral parotid glands, epidid- ymo-orchitis (in adults) and meningitis. Ocular involvement may occur as conjunctivitis, keratitis, acute dacryoadenitis and uveitis.
+Ocular lesions are: catarrhal conjunctivitis, Koplik's spots on Major signs include-loss of body weight, chronic diarrhea conjunctiva, corneal ulceration, optic neuritis, predisposition and chronic fever.
+
+to xerophthalmia and retinitis.
+
+Minor signs include-chronic cough, itchy dermatitis, Mumps. It is caused by a paramyxovirus. Its main systemic oropharyngeal candidiasis, chronic progressive herpes features are inflammation of bilateral parotid glands, epidid- ymo-orchitis (in adults) and meningitis. Ocular involvement may occur as conjunctivitis, keratitis, acute dacryoadenitis and uveitis.
 
 Rubella. Also known as German measles, caused by rubella virus. The infection is transmitted from infected mother to the foetus through the placenta, usually during first trimester of pregnancy. Ocular lesions seen in rubella are congenital microphthalmos, cataract, glaucoma, chorioretinitis (salt and peppe) and optic atrophy.
 
@@ -340,7 +342,7 @@ COVID-19, i.e. corona virus disease is caused by Novel corona virus SARS-CoV-2. 
 
 Ocular lesions reported in COVID-19 include:
 
-- Conjunctivitis (acute follicular, haemorrhagic pseudo- membranous
+- Conjunctivitis (acute follicular, haemorrhagic pseudo-cases, and membranous
 
 - Blepharitis and meibomitis
 
@@ -350,17 +352,23 @@ Ocular lesions reported in COVID-19 include:
 
 - Accentuation of diabetic retinopathy
 
+- Herpes zoster ophthalmicus,
+
 - Branch retinal vein and central retinal vein occlusions
 
 - Central retinal artery occlusion
 
 Neuro-ophthalmological complications.
 
+- Ocular tuberculosis, syphilis and fungal corneal ulcers.
+
 Ocular involvement in AIDS
 
 Etiopathogenesis
 
-Acquired immunodeficiency syndrome (AIDS) is caused by human immunodeficiency virus (HIV) which is an RNA retrovirus.
+Acquired immunodeficiency syndrome (AIDS) is caused include:
+
+by human immunodeficiency virus (HIV) which is an RNA retrovirus.
 
 Modes of spread include:
 
@@ -376,7 +384,7 @@ Pathogenesis of AIDS. The HIV infects CD4+ T-lymphocytes,
 
 CD4+ T-helper lymphocytes, macrophages and B-cells and thus interferes with the mechanism of production of immune bodies thereby causing immunodeficiency.
 
-infections and tumours, which involve multiple systems and finally cause death.
+Immunodeficiency renders the individuals prone to various infections and tumours, which involve multiple systems and finally cause death.
 
 Clinical features
 
@@ -384,11 +392,13 @@ Clinical features
 
 1. Opportunistic infections
 
+- Cytomegalovirus (CMV) retinitis (See page 259 Fig. 12.5),
+
 ![FIGURE 21.9](../../images/05-systemic-and-community-ophthalmology/ch21_p467_fig21-9.jpg)
 
 **Fig. 21.9 Retinopathy in AIDS**
 
-Labels in the figure: 2. Tumors-Kaposi's sarcoma, non-Hodgkin's B-cell; 3. HIV encephalopathy.; Clinical diagnostic criteria for AIDS-as per WHO recomm-; endations, is presence of at least 2 major or one minor; systemic manifestation:; Major signs include-loss of body weight, chronic diarrhea; and chronic fever.; Minor signs include-chronic cough, itchy dermatitis,; oropharyngeal candidiasis, chronic progressive herpes; simplex infection, recurrent herpes zoster, generalised; lymphadenopathy.; Ocular manifestations; These occur in about 75% of patients and sometimes may be the; presenting features of AIDS in an otherwise healthy person or; the patient may be a known case of AIDS when his eye problems; occur. Ocular lesions of AIDS may be classified as follows:; 1. Retinal microvasculopathy. It develops from vasoocclusive; process which may be either due to direct toxic effects of virus; on the vascular endothelium or immune complex deposits in; the precapillary arterioles. It is characterised by nonspecific; lesions (Fig. 21.9):; • Multiple 'cotton wool spots' occur in 50% cases,; • Superficial and deep retinal haemorrhages occur in 15-40%; cases, and; • Microaneurysms and telangiectasia may also be seen rarely.; 2. Usual ocular infections. These are also seen in healthy people,; but occur with greater frequency and produce more severe; infections in patients with AIDS. These include:; ⚫ Herpes zoster ophthalmicus,; •Herpes simplex infections,; •Toxoplasmosis (chorioretinitis), and; • Ocular tuberculosis, syphilis and fungal corneal ulcers.; 3. Opportunistic infections of the eye. These are caused by; micro-organisms which do not affect normal patients. They; can infect someone whose cellular immunity is suppressed; by HIV infection or by other causes such as leukaemia. These; include:; Immunodeficiency renders the individuals prone to various; ⚫Cytomegalovirus (CMV) retinitis (See page 259 Fig. 12.5),.
+Labels in the figure: simplex infection, recurrent herpes zoster, generalised; lymphadenopathy.; Ocular manifestations; These occur in about 75% of patients and sometimes may be the; presenting features of AIDS in an otherwise healthy person or; the patient may be a known case of AIDS when his eye problems; occur. Ocular lesions of AIDS may be classified as follows:; 1. Retinal microvasculopathy. It develops from vasoocclusive; process which may be either due to direct toxic effects of virus; on the vascular endothelium or immune complex deposits in; the precapillary arterioles. It is characterised by nonspecific; lesions (Fig. 21.9):; • Multiple 'cotton wool spots' occur in 50% cases,; • Superficial and deep retinal haemorrhages occur in 15-40%; • Microaneurysms and telangiectasia may also be seen rarely.; 2. Usual ocular infections. These are also seen in healthy people,; but occur with greater frequency and produce more severe; infections in patients with AIDS. These include:; •Herpes simplex infections,; •Toxoplasmosis (chorioretinitis), and; 3. Opportunistic infections of the eye. These are caused by; micro-organisms which do not affect normal patients. They; can infect someone whose cellular immunity is suppressed; by HIV infection or by other causes such as leukaemia. These.
 
 [p. 468]
 

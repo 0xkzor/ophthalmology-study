@@ -58,7 +58,11 @@ D. Treatment of diabetic retinopathy
 
 I. Treatment of NPDR
 
-1. Metabolic control of DM and associated risk factors, like and very severe NPDR associated with:
+1. Metabolic control of DM and associated risk factors, like hypertension and others.
+
+2. Regular and timely screening as described above
+
+3. Pan retinal photocoagulation PRP may be required in severe and very severe NPDR associated with:
 
 - Poor compliance for follow-up,
 
@@ -69,6 +73,8 @@ I. Treatment of NPDR
 - One eyed patient, and
 
 - Pregnancy.
+
+)
 
 a. Non-tractional DME
 
@@ -91,14 +97,6 @@ Macular photocoagulation. It is of two types:
 - Focal photocoagulation (Fig. 12.15A). It is the treatment of choice for focal DME not involving the centre of fovea.
 
 - Grid photocoagulation (Fig. 12.15B). It is no more the treatment of choice for diffuse DME. It may be considered
-
-Labels in a figure: hypertension and others.
-
-Labels in a figure: 2. Regular and timely screening as described above
-
-Labels in a figure: 3. Pan retinal photocoagulation PRP may be required in severe
-
-Labels in a figure: )
 
 [p. 272]
 
@@ -258,7 +256,7 @@ Similarly, the severity of ROP is inversely proportional to gestational age.
 
 Pathogenesis. In the normal development of retina, the vascularization progresses in-utero from the disc margin (at 16 weeks of gestation), reaches the nasal ora serrata by 32-36 weeks and then up to temporal ora by another 4 weeks after birth, by the effect of VEGF.
 
-and vessel migration is halted. Thus, in premature infants-retina remains incompletely vascularized in the peripheral region. However, with growing age, because of increased metabolic demands, the oxygen regulated vasculo-endothelial growth factors (VEGFS) and non-oxygen regulated insulin like growth factors (IGF-1) are produced in excess resulting in neovascularization and fibrous proliferation progressively resulting in different stages of retinopathy of prematurity described below.
+In premature birth, the production of VEGF is downregulated and vessel migration is halted. Thus, in premature infants-retina remains incompletely vascularized in the peripheral region. However, with growing age, because of increased metabolic demands, the oxygen regulated vasculo-endothelial growth factors (VEGFS) and non-oxygen regulated insulin like growth factors (IGF-1) are produced in excess resulting in neovascularization and fibrous proliferation progressively resulting in different stages of retinopathy of prematurity described below.
 
 ### Clinical features
 
@@ -290,8 +288,6 @@ A circle drawn on the posterior pole, with the optic disc as the centre and twic
 
 A circle is drawn with the optic disc as the centre and the distance from the centre of disc to nasal ora serrata as the radius. The area between zone I and this boundary constitutes zone II
 
-Labels in a figure: In premature birth, the production of VEGF is downregulated
-
 [p. 274]
 
 ![FIGURE 12.16](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p274_fig12-16.jpg)
@@ -300,9 +296,11 @@ Labels in a figure: In premature birth, the production of VEGF is downregulated
 
 Labels in the figure: B; D; C.
 
-**Fig. 12.17 Division of retina into zones (I, II, III) and clock hour positions to depict involvement in retinopathy of prematurity.**
+**Fig. 12.17 Division of retina into zones (I, II, III) and clock hour**
 
 Labels in the figure: 12; 11; 1; 10; 2; 9 Zone I; 3; Zone II; Zone III; 7; 5; 6.
+
+positions to depict involvement in retinopathy of prematurity.
 
 ### Zone III
 
@@ -344,11 +342,11 @@ Indication of screening include:
 
 - Birth weight <2,000 g or,
 
-- Gestational age <34 weeks
+- Gestational age <34 weeks or,
 
-- Gestational age between 34 and 36 weeks but with one
+- Gestational age between 34 and 36 weeks but with one or more risk factors such as: Cardiorespiratory support, Prolonged oxygen therapy, Respiratory distress syndrome, Chronic lung disease, Fetal hemorrhage, Blood transfusion, Neonatal sepsis, Exchange transfusion, Intraventricular hemorrhage, Apneas, and Poor postnatal weight gain.
 
-- Infants with an unstable clinical course who are at high risk
+- Infants with an unstable clinical course who are at high risk (as determined by the neonatologist or pediatrician).
 
 Screening by indirect ophthalmoscopy, should always be done in a neonatal ICU, as low birth weight babies are highly prone to infection:
 
@@ -384,14 +382,16 @@ Type 2 or low-risk prethreshold disease which requires weekly follow-up. It incl
 
 After ETROP groups recommendations. Laser ablation of avascular peripheral retina has largely replaced cryotherapy because of better visual and anatomical outcome.
 
-1. Laser treatment. Laser photocoagulation using diode laser
-
-810 nm or frequency doubled Nd:YAG (532 nm) with LIO
+1. Laser treatment. Laser photocoagulation using diode laser 810 nm or frequency doubled Nd:YAG (532 nm) with LIO
 
 (laser indirect ophthalmoscope) delivery should be carried out in all type I patients with high-risk pre-threshold, threshold, and aggressive posterior ROP.
 
-Post-laser treatment and follow-up. Antibiotic and steroid eye drops should be prescribed for a week. Post-laser treatment follow-up should be done weekly for 3 weeks and if required retreatment should be done. Subsequent follow- up examination should be continued at 3, 6 and 12 weeks after treatment. Long-term follow-up is must for timely management of complications if any.
+Post-laser treatment and follow-up. Antibiotic and steroid eye drops should be prescribed for a week. Post-laser treatment follow-up should be done weekly for 3 weeks and if required retreatment should be done. Subsequent follow-up examination should be continued at 3, 6 and 12 weeks after treatment. Long-term follow-up is must for timely management of complications if any.
 
-without the destruction integral to laser ablation.
+2. Role of intravitreal anti-VEGF agents. After the BEAT ROP and RAINBOW trial, intravitreal anti-VEGF agents are being considered for treatment of Type 1 ROP, especially for Zone 1 disease.
 
-cases and not known long-term effects/complications are disadvantages.
+- Advantage is that retinal development will be normal without the destruction integral to laser ablation.
+
+- Disadvantages include recurrence of disease in 20% of cases and not known long-term effects/complications are disadvantages.
+
+3. Surgical treatment. Patients with stage IV a, IV b, and V require lens sparing vitrectomy along with endolaser photocoagulation, and retinal reattachment measures.

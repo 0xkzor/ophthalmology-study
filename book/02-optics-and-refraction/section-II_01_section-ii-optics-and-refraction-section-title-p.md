@@ -14,6 +14,6 @@ II
 
 ## SECTION OUTLINE
 
-Labels in a figure: 3. Elementary and Physiological Optics
+3. Elementary and Physiological Optics
 
-Labels in a figure: 4. Errors of Refraction, Accommodation and Asthenopia
+4. Errors of Refraction, Accommodation and Asthenopia

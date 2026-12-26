@@ -4,13 +4,21 @@
 
 [p. 143]
 
+8 Diseases of Uveal Tract
+
 ## CHAPTER
 
+gniwollot to malanga ybod visilla abiswal modil mond quille beinergiq to atalanos be smore Isblood ms or dil CHAPTER OUTLINE odelli si to 2
+
 ## APPLIED ANATOMY
+
+alasidozdů bns nogallo
 
 - Iris
 
 - Ciliary body
+
+- Choroid Blood supply of uveal tract shall note bed
 
 ## CONGENITAL ANOMALIES OF UVEAL TRACT
 
@@ -24,11 +32,19 @@
 
 General considerations
 
+- Definition
+
+- Classification
+
+- Etiology bre Pathology has got vis
+
 - Of iris
 
-Subject Competencies: The student should be able to
+Non-suppurative uveitis
 
-OP6.1
+- Anterior uveitis (Iridocyclitis)
+
+Subject Competencies: The student should be able to OP6.1
 
 - Intermediate uveitis
 
@@ -38,15 +54,9 @@ OP6.1
 
 Specific clinico-etiological types of non-suppurative uveitis
 
-- Infectious uveitis
+- Infectious uveitis Non-infectious uveitis
 
-Non-infectious uveitis
-
-Purulent uveitis
-
-Endophthalmitis
-
-Panophthalmitis
+Purulent uveitis Endophthalmitis Panophthalmitis
 
 ## DEGENERATIVE CONDITIONS OF UVEAL TRACT
 
@@ -56,19 +66,21 @@ Panophthalmitis
 
 ## TUMOURS
 
-- Of choroid
+- Of choroid Of ciliary body
 
-Of ciliary body
+: Describe clinical signs of intraocular inflammation and enumerate the features that distinguish granulomatous from non-granulomatous inflammation. Identify acute iridocyclitis from chronic condition.
 
 OP6.2: Identify and distinguish acute iridocyclitis from chronic iridocyclitis.
 
-OP6.3: Enumerate systemic conditions that can present as iridocyclitis and describe their ocular manifestations. OP6.8: Enumerate and choose the appropriate investigation for patients with conditions affecting the uvea. OP6.10 Counsel patients with conditions of the iris and anterior chamber about their diagnosis, therapy and
+OP6.3: Enumerate systemic conditions that can present as iridocyclitis and describe their ocular manifestations. OP6.8: Enumerate and choose the appropriate investigation for patients with conditions affecting the uvea. OP6.10 Counsel patients with conditions of the iris and anterior chamber about their diagnosis, therapy and manner in a simulated environment.
 
 ## APPLIED ANATOMY
 
 Uveal tissue constitutes the middle vascular coat of the eyeball. From anterior to posterior, it can be divided into three parts, namely, iris, ciliary body and choroid. However, the entire uveal tract is developmentally, structurally and functionally one indivisible structure.
 
-Iris is the anterior most part of the uveal tract. It is a thin circular disc corresponding to the diaphragm of a camera. In its centre is an aperture of about 4 mm diameter called pupil which regulates the amount of light reaching the retina. At periphery, the iris is attached to the middle of anterior surface of the ciliary body. It divides the space between the cornea and lens into anterior and posterior chambers. Root of iris is the thinnest part and, thus, most common site for traumatic detachment (iridodialysis).
+IRIS
+
+Iris is the anterior most part of the uveal tract. It is a thin circular disc corresponding to the diaphragm of a camera. In its centre is an aperture of about 4 mm diameter called pupil which regulates the amount of light reaching the retina. At periphery, the iris is attached to the middle of anterior surface prognosis in an empathetic of the ciliary body. It divides the space between the cornea and lens into anterior and posterior chambers. Root of iris is the thinnest part and, thus, most common site for traumatic detachment (iridodialysis).
 
 ### Macroscopic appearance
 
@@ -76,59 +88,15 @@ Anterior surface of the iris can be divided into a ciliary zone and a pupillary 
 
 1. Ciliary zone. It presents series of radial streaks due to underlying radial blood vessels and crypts which are depressions where superficial layer of iris is missing. Crypts are arranged in two rows-the peripheral present near the iris root and the central present near the collarette.
 
-Labels in a figure: 8
-
-Labels in a figure: Diseases of Uveal Tract
-
-Labels in a figure: gniwollot to malanga ybod visilla abiswal modil mond
-
-Labels in a figure: quille beinergiq to atalanos be smore
-
-Labels in a figure: Isblood
-
-Labels in a figure: ms or dil CHAPTER OUTLINE
-
-Labels in a figure: odelli si to 2
-
-Labels in a figure: alasidozdů bns nogallo
-
-Labels in a figure: ⚫ Choroid
-
-Labels in a figure: Blood supply of uveal tract
-
-Labels in a figure: shall note bed
-
-Labels in a figure: • Definition
-
-Labels in a figure: • Classification
-
-Labels in a figure: • Etiology bre
-
-Labels in a figure: Pathology has got vis
-
-Labels in a figure: Non-suppurative uveitis
-
-Labels in a figure: • Anterior uveitis (Iridocyclitis)
-
-Labels in a figure: : Describe clinical signs of intraocular inflammation and enumerate the features that distinguish granulomatous from non-granuloma-
-
-Labels in a figure: tous inflammation. Identify acute iridocyclitis from chronic condition.
-
-Labels in a figure: manner in a simulated environment.
-
-Labels in a figure: IRIS
-
-Labels in a figure: prognosis in an empathetic
-
 [p. 144]
-
-Ciliary zone
 
 ![FIGURE 8.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p144_fig8-1.jpg)
 
-**Fig. 8.1 Macroscopic appearance of anterior surface of iris**
+**Fig. 8.1 Macroscopic appearance of anterior**
 
-Labels in the figure: Peripheral crypt; Contraction furrow; Central crypt; Collarette; Pupillary zone; Pigment frill.
+Labels in the figure: Peripheral crypt; Contraction furrow; Ciliary zone; Central crypt; Collarette; Pupillary zone; Pigment frill.
+
+surface of iris
 
 2. Pupillary zone. This part of the iris lies between the collarette and pigmented pupillary frill and is relatively smooth and flat.
 
@@ -184,6 +152,12 @@ Core of ciliary processes contains blood vessels, i.e., an arteriole and venule 
 
 [p. 145]
 
+Dilator pupillae Sphincter pupillae Anterior limiting layer Iris Stroma Anterior epithelial layer Posterior epithelial layer
+
+Lens
+
+Ciliary body
+
 Arteriole
 
 Venule
@@ -202,7 +176,7 @@ Internal limiting membrane
 
 **Fig. 8.2 Microscopic structure of: A, Iris and ciliary body; B, Ciliary process**
 
-Labels in the figure: Cornea; Limbus; Canal of Schlemm; Sclera; Trabecular meshwork; Dilator pupillae; Sphincter pupillae; Anterior limiting layer; Iris; Stroma; Anterior epithelial layer; Posterior epithelial layer; Lens; -Internal limiting membrane; Non-pigmented epithelium; Stroma; Ciliary body; Pigmented epithelium; Supraciliary lamina; A; B.
+Labels in the figure: Cornea; Limbus; Canal of Schlemm; Sclera; Trabecular meshwork; -Internal limiting membrane; Non-pigmented epithelium; Stroma; Pigmented epithelium; Supraciliary lamina; A; B.
 
 - Inner non-pigmented epithelial layer cells are connected through tight junctions and form part of the inner blood aqueous-barrier
 
@@ -261,3 +235,15 @@ pierce the sclera near the limbus to enter the ciliary muscle; where they anasto
 ### Venous drainage
 
 A series of small veins which drain blood from the iris, ciliary body and choroid join to form the vortex veins. The vortex veins are four in number-superior temporal, inferior temporal, superior nasal and inferior nasal. They pierce the sclera behind the equator and drain into superior and inferior ophthalmic veins, which in turn, drain into the cavernous sinus (See Fig. 1.7, page 6).
+
+## CONGENITAL ANOMALIES OF UVEAL TRACT
+
+## HETEROCHROMIA OF IRIS
+
+It refers to variations in the iris colour and is a common congenital anomaly.
+
+- Heterochromia iridis, colour of one iris differs from the other.
+
+- Heterochromia iridium, one sector of the iris differs from the remainder of iris.
+
+Congenital heterochromia must be differentiated from the acquired heterochromia as seen in heterochromic cyclitis, siderosis, Horner's syndrome, pigmentary glaucoma and malignant melanoma of iris.

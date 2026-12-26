@@ -18,11 +18,15 @@ These may arise from the following structures:
 
 These involve the orbit by haematogenous spread from a distant primary focus and include the following:
 
-I. Metastatic tumours in children
+C
 
-1. Neuroblastoma-from adrenals and sympathetic chain
+I. Metastatic tumours in children 1.
+
+1. Neuroblastoma-from adrenals and sympathetic chain 01 (most common).
 
 2. Nephroblastoma-from kidneys.
+
+2.
 
 3. Ewing's sarcoma-from the bones.
 
@@ -30,41 +34,39 @@ I. Metastatic tumours in children
 
 5. Testicular embryonal sarcoma and ovarian sarcoma.
 
+3.
+
 II. Metastatic tumours in adults
 
-1. Carcinoma-from lungs (most common in males), breast
-
-(most common in females), prostate, thyroid and rectum.
+1. Carcinoma-from lungs (most common in males), breast re (most common in females), prostate, thyroid and rectum.
 
 2. Malignant melanoma-from skin.
 
-Note. Most common orbital tumours are as below:
+si Note. Most common orbital tumours are as below:
 
-Tumour
+5. be Children
 
-Primary benign
+Tumour Adult 6. Dermoid cyst
 
-Primary malignant
+Primary benign Cavernous haemangioma as Lymphoma
 
-Secondary tumour Retinoblastoma Squamous cell carcinoma Metastatic tumour Neuroblastoma Carcinoma breast (females)
+Primary malignant Rhabdomyo-al sarcoma m Secondary tumour Retinoblastoma Squamous cell carcinoma Metastatic tumour Neuroblastoma Carcinoma breast (females) and carcinoma lungs (males)
 
 ## ORBITAL BLOW-OUT FRACTURES
 
-Blow-out fractures are isolated comminuted fractures which occur when the orbital walls are pressed indirectly. These mainly involve orbital floor and medial wall.
+Blow-out fractures are isolated comminuted fractures which occur when the orbital walls are pressed indirectly. These It mainly involve orbital floor and medial wall.
 
-Etiology
-
-Blow-out orbital fractures generally result from trauma to the orbit by a relatively large, often rounded object, such as tennis ball, cricket ball, human fist (Fig. 17.19) or part of an automobile. The force of the blow causes a backward displacement of the eyeball and an increase in the intraorbital pressure; with a resultant fracture at the weakest point of the orbital wall. Usually, this point is the orbital floor, but this may be the medial wall also.
+di Etiology bl Blow-out orbital fractures generally result from trauma to CX the orbit by a relatively large, often rounded object, such & as tennis ball, cricket ball, human fist (Fig. 17.19) or part 72 of an automobile. The force of the blow causes a backward displacement of the eyeball and an increase in the intraorbital b pressure; with a resultant fracture at the weakest point of the orbital wall. Usually, this point is the orbital floor, but this may be the medial wall also.
 
 Classification
 
-1. Pure blow-out fractures: These are not associated with involvement of the orbital rim.
+1. Pure blow-out fractures: These are not associated with
 
 ![FIGURE 17.19](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p416_fig17-19.jpg)
 
 **Fig. 17.19 Mechanism of blow-out fracture of the orbital floor**
 
-Labels in the figure: Usually unilateral, but bilateral involvement may occur in; 25% cases.; C; 1.; 01; (most common).; 2.; 3.; re; si; 5.; be; Children; Adult; 6.; Dermoid cyst; Cavernous haemangioma; as; Lymphoma; Rhabdomyo-; al; sarcoma; m; and carcinoma lungs (males); It; di; bl; CX; &; 72; b.
+Labels in the figure: involvement of the orbital rim..
 
 [p. 417]
 
@@ -102,17 +104,17 @@ Orbital imaging
 
 **Fig. 17.20 Enophthalmos and mechanical ptosis in a patient with blow-out fracture of orbit**
 
-Labels in the figure: herniation of contents into maxillary antrum (hanging drop.
-
 ![FIGURE 17.21](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p417_fig17-21.jpg)
 
 **Fig. 17.21 Plain X-ray orbit (AP view) showing herniated orbital contents (arrow) with blow-out fracture of the orbital floor**
 
 ![FIGURE 17.22](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p417_fig17-22.jpg)
 
-**Fig. 17.22 CT scan coronal section of orbit showing fracture floor with herniation of orbital contents and 'hanging drop' opacity of the superior maxillary antrum from orbital contents herniating through the floor (Fig. 17.21). 2. Computerised tomography scanning and magnetic resonance imaging (MRI). These are of greater value for detailed visualisation of soft tissues. Coronal sections (Fig. 17.22) are**
+**Fig. 17.22 CT scan coronal section of orbit showing fracture floor with herniation of orbital contents**
 
-particularly useful in evaluating the extent of the fracture and or tear drop sign).
+and 'hanging drop' opacity of the superior maxillary antrum from orbital contents herniating through the floor (Fig. 17.21).
+
+2. Computerised tomography scanning and magnetic resonance imaging (MRI). These are of greater value for detailed visualisation of soft tissues. Coronal sections (Fig. 17.22) are particularly useful in evaluating the extent of the fracture and herniation of contents into maxillary antrum (hanging drop or tear drop sign).
 
 ### Management
 
@@ -140,7 +142,7 @@ Indications of surgical intervention include:
 
 4. Enophthalmos greater than 3 mm.
 
-that early orbital repair is necessary.
+Any of these factors, alone or combinedly could indicate that early orbital repair is necessary.
 
 ## ORBITAL SURGERY
 
@@ -176,11 +178,13 @@ iv. Lateral approach is performed through a lateral canthotomy incision (Fig. 17
 
 2. Lateral orbitotomy. In this approach, lateral half of the supraorbital margin with the quadrilateral piece of bone forming the lateral orbital wall is temporarily removed. This approach provides an adequate exposure to the orbital contents and is particularly valuable for the retrobulbar lesions.
 
+B A
+
 ![FIGURE 17.23](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p418_fig17-23.jpg)
 
 **Fig. 17.23 Incision site for: Anterior orbitotomy. (A. Superior approach,**
 
-Labels in the figure: Any of these factors, alone or combinedly could indicate; G; E; B.
+Labels in the figure: G; E; B.
 
 upper eyelid crease incision; B. Inferior approach, subciliary incision;
 
@@ -200,15 +204,15 @@ The classical technique of lateral orbitotomy using S-shaped brow skin incision 
 
 ## EXENTERATION
 
-It is a mutilating surgery in which all the contents of the orbits along with the periorbita are removed through an incision made along the orbital margins (Fig. 17.24). Exenteration is indicated for malignant tumours arising from the orbital structures or spreading from the eyeball or for fulminant infections such as orbital mucormycosis. Nowadays, debulking of the orbit is preferred over exenteration.
-
 ![FIGURE 17.24](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p418_fig17-24.jpg)
 
 **Fig. 17.24 Exenteration of the orbit: A, Skin incision; B, Periosteal reflection; C, Amputation of the orbital contents**
 
-Labels in the figure: B; A; C.
+Labels in the figure: It is a mutilating surgery in which all the contents of the orbits; along with the periorbita are removed through an incision; made along the orbital margins (Fig. 17.24). Exenteration; is indicated for malignant tumours arising from the orbital; structures or spreading from the eyeball or for fulminant; infections such as orbital mucormycosis. Nowadays,; debulking of the orbit is preferred over exenteration.; C.
 
 [p. 419]
+
+Review Questions
 
 Short Answer Questions
 
@@ -223,5 +227,3 @@ Short Answer Questions
 5. Describe etiology, clinical features, and management of cavernous sinus thrombosis.
 
 6. Describe etiology, clinical features, and management of thyroid eye disease.
-
-Labels in a figure: Review Questions

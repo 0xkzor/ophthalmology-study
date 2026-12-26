@@ -18,6 +18,8 @@ The passage of strong electric current from the area of eyes may cause following
 
 4. Lens may develop 'electric cataract' after 2-4 months of accident.
 
+.
+
 6. Optic nerve may develop neuritis.
 
 7. Extraocular muscles may develop palsies leading to diplopia or restricted ocular movements.
@@ -38,25 +40,17 @@ Lid lesions
 
 - Skin malignancies reported to be induced by UV radiations include:
 
-- Basal cell carcinoma
+- Basal cell carcinoma Squamous cell carcinoma Malignant melanoma
 
 - Other skin lesions due to UV radiation include:
 
-- Sebaceous hypoplasia
+Epidermal keratosis - Sebaceous hypoplasia
 
 ### Corneal lesions
 
 Photo-ophthalmia or photo-keratitis is caused by UV-B radiation (for details See page 116).
 
 - Pterygium, has been linked to chronic exposure to ultraviolet rays (See page 85).
-
-Labels in a figure: .
-
-Labels in a figure: Squamous cell carcinoma
-
-Labels in a figure: Malignant melanoma
-
-Labels in a figure: Epidermal keratosis
 
 [p. 434]
 
@@ -70,7 +64,11 @@ These may cause solar macular burns, i.e. solar retinopathy
 
 (See page 281).
 
+Review Questions
+
 Short Answer Questions
+
+1. Describe briefly causes, pathogenesis and lesions of closed globe trauma.
 
 3. Ionizing radiational injuries
 
@@ -84,16 +82,12 @@ Radiation cataract, and
 
 - Radiation retinopathy.
 
-Labels in a figure: Review Questions
+2. Describe causes, clinical features, and treatment of penetrating ocular injury.
 
-Labels in a figure: 1. Describe briefly causes, pathogenesis and lesions of closed globe trauma.
+3. Describe immediate management and indications of referral in a patient with mechanical ocular injury.
 
-Labels in a figure: 2. Describe causes, clinical features, and treatment of penetrating ocular injury.
+4. Describe immediate management and indications of referral in a patient with chemical ocular injury.
 
-Labels in a figure: 3. Describe immediate management and indications of referral in a patient with mechanical ocular injury.
+5. Write short note on siderosis bulbi.
 
-Labels in a figure: 4. Describe immediate management and indications of referral in a patient with chemical ocular injury.
-
-Labels in a figure: 5. Write short note on siderosis bulbi.
-
-Labels in a figure: 6. Write short note on chalcosis.
+6. Write short note on chalcosis.

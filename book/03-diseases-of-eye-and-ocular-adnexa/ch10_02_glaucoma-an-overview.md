@@ -40,11 +40,11 @@ About 2% of those over the age of 40 years, and
 
 About 10% of those over 80 years of age.
 
-POAG Versus PACG in different ethnic groups
+POAG Versus PACG in different ethnic groups POAG: PACG Ethnic group
 
-- Indian 1:1
+- Indian 1:1 1:2
 
-- Urban Chinese
+- Urban Chinese 1:3
 
 - Mongolian
 
@@ -54,7 +54,7 @@ Glaucoma blindness
 
 - Global: 8.0%
 
-- India
+- India 12.8%.
 
 ## CONGENITAL/DEVELOPMENTAL/ CHILDHOOD GLAUCOMAS
 
@@ -112,9 +112,7 @@ Sporadic occurrence, i.e. non-hereditary and non-familial is seen in most cases.
 
 Incidence is 12,000-18,000 birth among Caucasians. Incidence is 5 to 10 times higher when rate of consanguinity is higher, e.g.
 
-- 1 in 2,500 in the Middle East
-
-- 1 in 3,300 in Hyderabad, India
+- 1 in 2,500 in the Middle East - 1 in 3,300 in Hyderabad, India
 
 ### Pathogenesis
 
@@ -125,14 +123,6 @@ Maldevelopment, from neural crest derived cells, of trabeculum including the iri
 Clinically, trabeculodysgenesis is characterized by absence of the angle recess with iris having a flat or concave direct insertion into the surface of trabeculum as follows:
 
 - Flat iris insertion is more common than the concave iris insertion. In it the iris inserts flatly and abruptly into the thickened trabeculum either at or anterior to scleral spur (more often) or posterior to scleral spur. It is often possible to visualize a portion of ciliary body and scleral spur.
-
-Labels in a figure: POAG: PACG Ethnic group
-
-Labels in a figure: 1:2
-
-Labels in a figure: 1:3
-
-Labels in a figure: 12.8%.
 
 [p. 221]
 
@@ -160,7 +150,9 @@ Clinical features
 
 6. Lens becomes antero-posteriorly flat due to stretching of zonules and may even subluxate backward.
 
-Fig.
+10.6 Corneal enlargement in a child with Fig.
+
+congenital glaucoma
 
 7. Optic disc may show variable cupping and atrophy especially after third year.
 
@@ -204,11 +196,7 @@ Treatment
 
 ### Medical treatment
 
-Medications are not very effective and so treatment of congenital glaucoma is primarily surgical. However, IOP must be lowered
-
-Labels in a figure: 10.6 Corneal enlargement in a child with
-
-Labels in a figure: congenital glaucoma [p. 222] by medical treatment with hyperosmotic agents, carbonic anhydrase inhibitors and beta-blockers (timolol 0.5% is the first drug of choice) till surgery is taken up.
+Medications are not very effective and so treatment of congenital glaucoma is primarily surgical. However, IOP must be lowered [p. 222] by medical treatment with hyperosmotic agents, carbonic anhydrase inhibitors and beta-blockers (timolol 0.5% is the first drug of choice) till surgery is taken up.
 
 - Miotics are not used in such cases because they paradoxically increase IOP.
 
@@ -222,13 +210,11 @@ I. Incisional angle surgery, which can be performed by the internal approach (go
 
 2. Trabeculotomy. This is useful when corneal clouding prevents visualization of the angle or in cases where goniotomy has failed. In this, canal of Schlemm is exposed at about 12 O'clock position by a vertical scleral incision after making a conjunctival flap and partial thickness scleral flap. The lower prong of Harm's trabeculotome is passed along the Schlemm's canal on one side and the upper prong is used as a guide (Fig. 10.8). Then the trabeculotome is rotated so as to break the
 
-A P
-
 ![FIGURE 10.7](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p222_fig10-7.jpg)
 
 **Fig. 10.7 Technique of goniotomy: A, Showing position of goniotomy**
 
-Labels in the figure: Line of sight; to ataonasib; los; seld; B; It usually occurs between 10 to 35 years of age. About 35%.
+Labels in the figure: Line of sight; to ataonasib; los; A P; seld; B.
 
 knife in the angle under direct visualization; B, Showing procedure of sweeping the knife in the angle
 
@@ -254,7 +240,7 @@ As per CGRN, the term juvenile open angle glaucoma (JAOG) is labelled when IOP r
 
 - No congenital ocular anomalies or syndromes
 
-- No ocular enlargement of patients with juvenile POAG are myopes. The disease has a strong autosomal dominant inheritance. Some of the families suffering from juvenile POAG have a genetic anomaly on the long arm of chromosome 21.
+- No ocular enlargement It usually occurs between 10 to 35 years of age. About 35% of patients with juvenile POAG are myopes. The disease has a strong autosomal dominant inheritance. Some of the families suffering from juvenile POAG have a genetic anomaly on the long arm of chromosome 21.
 
 ## SECONDARY CHILDHOOD GLAUCOMAS
 
@@ -292,9 +278,7 @@ ii. Axenfeld-Rieger syndrome refers to the spectrum of following anomalies:
 
 - Rieger anomaly is characterized by posterior embryotoxon, iris stomal hypoplasia, ectropion uveal corectopia, and full thickness iris defect.
 
-- Rieger syndrome refers to Rieger anomaly associated with dental anomalies (hypodontia or microdontia), facial anomalies (maxillary hypoplasia, broad nasal bridge, telecanthus and hypertelorism) and other anomalies
-
-(hypospadias, redundant paraumbilical skin, and renal anomalies).
+- Rieger syndrome refers to Rieger anomaly associated with dental anomalies (hypodontia or microdontia), facial anomalies (maxillary hypoplasia, broad nasal bridge, telecanthus and hypertelorism) and other anomalies (hypospadias, redundant paraumbilical skin, and renal anomalies).
 
 iii. Peter's anomaly is characterized by central corneal opacity with or without iridocorneal or lenticulo-corneal adhesions.
 
@@ -332,18 +316,20 @@ Steroid induced
 
 - Tumors (benign/malignant, ocular/orbital)
 
-- Retinopathy of prematurity
+- Retinopathy of prematurity 6.
 
 ### IV. Glaucoma Following Childhood Cataract Surgery
 
 Secondary glaucoma is a frequent serious complication after cataract surgery in early infancy. The incidence may increase up to 50% if cataract surgery is performed before the 9th month of life. This secondary glaucoma is difficult to treat and often needs long-tube drainage device surgery for long-term IOP control.
 
+8.
+
 ### Treatment of secondary childhood glaucoma
 
 The management of these cases is particularly challenging and includes:
 
-mechanism of IOP elevation should be addressed in each case individually.
+1. Treatment of underlying primary disease and the mechanism of IOP elevation should be addressed in each case individually.
 
-long term. Medications, including oral Carbonic Anhidrase Inhibitors (CAIs) can be used while decision is made on a surgical approach and in case of failed surgery while awaiting for further options.
+2. Medical treatment, is usually not effective nor practicable in long term. Medications, including oral Carbonic Anhidrase Inhibitors (CAIs) can be used while decision is made on a surgical approach and in case of failed surgery while awaiting for further options.
 
-or filtration surgery may be indicated. If these are unsuccessful, repeat surgery is relatively frequent.
+3. Primary surgery: Early goniotomy or trabeculotomy or filtration surgery may be indicated. If these are unsuccessful, repeat surgery is relatively frequent.

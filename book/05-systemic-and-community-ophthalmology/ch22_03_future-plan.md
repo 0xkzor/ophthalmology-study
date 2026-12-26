@@ -2,9 +2,9 @@
 
 ## FUTURE PLAN
 
-people to eye care facilities.
+- Setting up of more PHC/Vision Centres to broaden access of people to eye care facilities.
 
-other eye diseases like Diabetic Retinopathy, Glaucoma Management, Laser Techniques, Corneal Transplantation, Vitreoretinal Surgery, Treatment of Childhood Blindness, free of cost to poor people.
+- To extend financial support to NGOs for treatment of other eye diseases like Diabetic Retinopathy, Glaucoma Management, Laser Techniques, Corneal Transplantation, Vitreoretinal Surgery, Treatment of Childhood Blindness, free of cost to poor people.
 
 - Integration of existing ophthalmic surgical/non-surgical facilities in each district, state by associating few units to next higher unit. Inclusion of modern ophthalmic equipment in eye care facilities to make it more versatile to meet modern day requirement.
 
@@ -44,7 +44,7 @@ Two types of eye camps are:
 
 Note. As mentioned earlier the recent emphasis is on the 'Reach-in-Approach'
 
-Screening eye camps (Reach-in-Approach). According to revised strategies, emphasis is to shift from 'Reach-out' to the 'Reach-in-Approach' in rural and remote areas where eye-care facilities are not available. Patients are provided comprehensive eye-care services including refraction. Patients in need of cataract surgery are then transported to the nearest well-equipped hospitals (Base hospital approach). For performing ophthalmic surgery, following guidelines laid down by Government of India should be adhered to:
+Screening eye camps (Reach-in-Approach). According to revised strategies, emphasis is to shift from 'Reach-out' to the 'Reach-in-Approach' In 'Reach-in-Approach, the 'screening camps' are held in rural and remote areas where eye-care facilities are not available. Patients are provided comprehensive eye-care services including refraction. Patients in need of cataract surgery are then transported to the nearest well-equipped hospitals (Base hospital approach). For performing ophthalmic surgery, following guidelines laid down by Government of India should be adhered to:
 
 At least one anaesthetist with arrangements to meet common emergencies should be available.
 
@@ -92,6 +92,8 @@ Rashtriya Swasthya Bima Yojana (RSBY)
 
 Employees State Insurance Scheme (ESIS)
 
+)
+
 - Aam Aadmi Bima Yojana (AABY)
 
 - Pradhan Mantri Suraksha Bima Yojana
@@ -122,10 +124,6 @@ Treatment for eye diseases under ABY
 
 Almost all eye diseases producing vision impairment and blindness are covered under ABY and thus plays a big role in preventive ophthalmology.
 
-Labels in a figure: In 'Reach-in-Approach, the 'screening camps' are held
-
-Labels in a figure: )
-
 [p. 483]
 
 ## EYE BANKING
@@ -134,7 +132,7 @@ Eye bank is an organization which deals with the collection, storage and distrib
 
 ## FUNCTIONS OF AN EYE BANK
 
-1. Promotion of eye donation by increasing awareness about
+1. Promotion of eye donation by increasing awareness about eye donation to the general public.
 
 2. Registration of the pledger for eye donation.
 
@@ -142,11 +140,11 @@ Eye bank is an organization which deals with the collection, storage and distrib
 
 4. Receiving and processing the donor eyes.
 
-5. Preservation of the tissue for short, intermediate, long or
+5. Preservation of the tissue for short, intermediate, long or very long-term.
 
 6. Distribution of the donor tissues to the corneal surgeons.
 
-7. Research activities for improvement of the preservation
+7. Research activities for improvement of the preservation methodology, corneal substitute and utilization of the other components of eye.
 
 Eye bank personnel
 
@@ -208,23 +206,41 @@ Personnel needed for eye collection centre are:
 
 Local honorary workers/voluntary agencies like Lions Club, Rotary Club, etc. to boost the eye donation campaign.
 
-trained in enucleation available on call.
+- Services of honorary ophthalmic surgeon or medical officer trained in enucleation available on call.
 
-death; all that is needed is a clear healthy cornea.
+Legal aspect The collection and use of donated eyes come under the preview of 'The Transplantation of Human Organs Act, 1994. Facts about eye donation
 
-transplanted to one blind person.
+- Almost anyone at any age can pledge to donate eyes after death; all that is needed is a clear healthy cornea.
 
-donated to any nearest eye bank at the time of death.
+- The eyes have to be removed within six hours of death.
 
-never refused.
+- Eye donation gives sight to two blind persons as one eye is transplanted to one blind person.
 
-spite of his/her consent and wish.
+- The eyes can be pledged to an eye bank and can be actually donated to any nearest eye bank at the time of death.
+
+- The donated eyes are never bought or sold. Eye donation is never refused.
+
+- The eyes cannot be removed from a living human being in spite of his/her consent and wish.
 
 ## REHABILITATION OF THE BLIND
 
-on clothes, shaving, cooking and other household work.
+Rehabilitation of the blind is as important as the prevention and control of blindness; spiritually speaking even more. A blind person needs following types of rehabilitation:
 
-to curable blinds.
+1. Medical rehabilitation. With low vision aids (LVA) many visually handicapped can have a useful vision.
+
+2. Training and psychosocial rehabilitation. It is the most important aspect. First of all the blinds should be assured and made to feel that they are equally useful and not inferior to the sighted persons. Their training should include:
+
+Mobility training with the help of a stick.
+
+- Training in daily living skills such as bathing, washing, putting on clothes, shaving, cooking and other household work.
+
+3. Educational rehabilitation. It includes education avenues in 'Blind Schools' with the facility of Braille system of education.
+
+4. Vocational rehabilitation. It will help them to earn their livelihood and live as useful citizens. Blinds can be trained in making handicrafts, canning, book binding, candle and chalk making, cottage industries and as telephone operators. To conclude, it should never be forgotten that, one of the basic human rights is the right to see. The strategicians MUST ensure that:
+
+- No citizen goes blind needlessly due to preventable causes.
+
+- All avenues are exhausted to restore the best possible vision to curable blinds.
 
 Blinds not amenable to curable measures receive comprehensive rehabilitation.
 
@@ -232,85 +248,7 @@ Blinds not amenable to curable measures receive comprehensive rehabilitation.
 
 ## MAGNITUDE OF GLOBAL BLINDNESS AND VISION IMPAIRMENT: SOME FACTS
 
-Labels in a figure: eye donation to the general public.
-
-Labels in a figure: very long-term.
-
-Labels in a figure: methodology, corneal substitute and utilization of the other
-
-Labels in a figure: components of eye.
-
-Labels in a figure: ⚫Services of honorary ophthalmic surgeon or medical officer
-
-Labels in a figure: Legal aspect
-
-Labels in a figure: The collection and use of donated eyes come under the
-
-Labels in a figure: preview of 'The Transplantation of Human Organs Act, 1994.
-
-Labels in a figure: Facts about eye donation
-
-Labels in a figure: • Almost anyone at any age can pledge to donate eyes after
-
-Labels in a figure: ⚫ The eyes have to be removed within six hours of death.
-
-Labels in a figure: • Eye donation gives sight to two blind persons as one eye is
-
-Labels in a figure: • The eyes can be pledged to an eye bank and can be actually
-
-Labels in a figure: •The donated eyes are never bought or sold. Eye donation is
-
-Labels in a figure: •The eyes cannot be removed from a living human being in
-
-Labels in a figure: Rehabilitation of the blind is as important as the prevention
-
-Labels in a figure: and control of blindness; spiritually speaking even more. A
-
-Labels in a figure: blind person needs following types of rehabilitation:
-
-Labels in a figure: 1. Medical rehabilitation. With low vision aids (LVA) many
-
-Labels in a figure: visually handicapped can have a useful vision.
-
-Labels in a figure: 2. Training and psychosocial rehabilitation. It is the most
-
-Labels in a figure: important aspect. First of all the blinds should be assured and
-
-Labels in a figure: made to feel that they are equally useful and not inferior to the
-
-Labels in a figure: sighted persons. Their training should include:
-
-Labels in a figure: Mobility training with the help of a stick.
-
-Labels in a figure: •Training in daily living skills such as bathing, washing, putting
-
-Labels in a figure: 3. Educational rehabilitation. It includes education avenues in
-
-Labels in a figure: 'Blind Schools' with the facility of Braille system of education.
-
-Labels in a figure: 4. Vocational rehabilitation. It will help them to earn their
-
-Labels in a figure: livelihood and live as useful citizens. Blinds can be trained
-
-Labels in a figure: in making handicrafts, canning, book binding, candle and
-
-Labels in a figure: chalk making, cottage industries and as telephone operators.
-
-Labels in a figure: To conclude, it should never be forgotten that, one of the basic
-
-Labels in a figure: human rights is the right to see. The strategicians MUST
-
-Labels in a figure: ensure that:
-
-Labels in a figure: •No citizen goes blind needlessly due to preventable causes.
-
-Labels in a figure: • All avenues are exhausted to restore the best possible vision
-
-Labels in a figure: The number of blinds across the globe is not within the exact
-
-Labels in a figure: realms of counts. However, from time to time, the World
-
-Labels in a figure: Health Organization (WHO) provides the estimates:
+The number of blinds across the globe is not within the exact realms of counts. However, from time to time, the World Health Organization (WHO) provides the estimates:
 
 [p. 484]
 
@@ -382,7 +320,7 @@ Leading causes of blindness globally are:
 
 - Uncorrected refractive error (3.70 million),
 
-Glaucoma (3.61 million),
+Glaucoma (3.61 million),,
 
 - Diabetic retinopathy (1.07 million),
 

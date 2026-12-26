@@ -4,6 +4,8 @@
 
 [p. 302]
 
+13 Neuro-ophthalmology
+
 ## CHAPTER
 
 ## CHAPTER OUTLINE
@@ -14,7 +16,7 @@ Anatomy of visual pathway
 
 - Neurons of visual pathway
 
-- Components of visual pathway
+- Components of visual pathway Pathway of visual sensations versus somatic sensations
 
 Lesions of visual pathway
 
@@ -42,6 +44,10 @@ Lesions of visual pathway
 
 ## SYMPTOMATIC DISTURBANCES OF THE VISION
 
+Night blindness (Nyctalopia)
+
+Day blindness (Hemeralopia)
+
 Subject Competencies: The student should be able to
 
 - Colour blindness
@@ -54,11 +60,15 @@ Subject Competencies: The student should be able to
 
 - Malingering
 
-- Hysterical blindness
+- Hysterical blindness Disorders of higher visual functions
 
 ## OCULAR MANIFESTATIONS OF DISEASES OF CENTRAL NERVOUS SYSTEM
 
+Intracranial infections Intracranial aneurysms Intracranial haemorrhages
+
 - Intracranial space-occupying lesions (ICSOLS)
+
+Demyelinating diseases
 
 - Ocular signs in head injury
 
@@ -70,7 +80,7 @@ Subject Competencies: The student should be able to
 
 ### Migraine
 
-PY10.18 Describe and discuss the physiological basis of lesion in visual pathway. OP8.5: Describe and discuss the correlative anatomy, etiology, clinical manifestations, diagnostic tests, imaging and management of diseases
+PY10.18 Describe and discuss the physiological basis of lesion in visual pathway. OP8.5: Describe and discuss the correlative anatomy, etiology, clinical manifestations, diagnostic tests, imaging and management of diseases of the optic nerve and visual pathway.
 
 AN30.5: Explain effect of pituitary tumours on visual pathway.
 
@@ -92,33 +102,15 @@ Second order neurons. Ganglion cells form the second order neurons. Their axons 
 
 Third order neurons are present in lateral geniculate body. Their axons form the optic radiations and transmit the sensation received from ganglion cells to the neurons of visual (occipital) cortex.
 
-Labels in a figure: 13 Neuro-ophthalmology
-
-Labels in a figure: Pathway of visual sensations versus somatic sensations
-
-Labels in a figure: Night blindness (Nyctalopia)
-
-Labels in a figure: Day blindness (Hemeralopia)
-
-Labels in a figure: Disorders of higher visual functions
-
-Labels in a figure: Intracranial infections
-
-Labels in a figure: Intracranial aneurysms
-
-Labels in a figure: Intracranial haemorrhages
-
-Labels in a figure: Demyelinating diseases
-
-Labels in a figure: of the optic nerve and visual pathway.
-
 [p. 303]
 
 ![FIGURE 13.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p303_fig13-1.jpg)
 
-**Fig. 13.1 Pathway of visual sensations (B) versus somatic sensations (A)**
+**Fig. 13.1 Pathway of visual sensations (B) versus somatic**
 
 Labels in the figure: Cortex; Cortex; III; Thalamus; Lateral; geniculate body; Cone; Nucleus gracilis; Chiasma; 11; Posterior root; ganglion; Ganglion; cell; Sensory; end organ; B; Retinal; Optic nerve; Optic chiasma; Optic tract; Lateral; geniculate body; Optic radiation; Visual cortex.
+
+sensations (A)
 
 **Table 13.1: Somatic vs visual sensations**
 
@@ -203,7 +195,7 @@ Meningeal sheaths. Pia mater, arachnoid and dura covering the brain are continuo
 
 It is a flattened structure measuring 12 mm (horizontally) and 8 mm (anteroposteriorly). It lies directly above the tuberculum and diaphragma sellae and, therefore, presence of visual field defects in a patient with pituitary tumor indicates suprasellar extension.
 
-decussate at the chiasma (Fig. 13.2).
+Fibres originating from the nasal halves of the retina decussate at the chiasma (Fig. 13.2).
 
 ### Optic tracts
 
@@ -219,15 +211,13 @@ Optic radiations (geniculocalcarine pathway) extend from the lateral geniculate 
 
 ### Visual cortex
 
-It is located on the medial aspect of the occipital lobe, above and below the calcarine fissure. It is subdivided into the visuosensory area (striate area 17) that receives the fibres choroidal artery
-
-Calcarine artery-
+It is located on the medial aspect of the occipital lobe, above and below the calcarine fissure. It is subdivided into the visuosensory area (striate area 17) that receives the fibres
 
 ![FIGURE 13.4](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p304_fig13-4.jpg)
 
 **Fig. 13.4 Blood supply of posterior visual pathway**
 
-Labels in the figure: Internal; carotid artery; Middle cerebral; artery; Deep optic artery; Basilar artery; Middle cerebral; Anterior; artery; Posterior; cerebral artery; Radiation fibres.
+Labels in the figure: Internal; carotid artery; Middle cerebral; artery; Deep optic artery; Basilar artery; Middle cerebral; Anterior; artery; choroidal artery; Posterior; cerebral artery; Radiation fibres; Calcarine artery-.
 
 of the radiations, and the surrounding visuopsychic area (peristriate area 18 and parastriate area 19).
 
@@ -245,61 +235,97 @@ Blood supply of the optic nerve head needs special mention (Fig. 13.5):
 
 - Retrolaminar part of the optic nerve is supplied by centrifugal branches from central retinal artery and centripetal branches from pial plexus formed by branches from the choroidal
 
-Retina
-
 ![FIGURE 13.5](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p304_fig13-5.jpg)
 
 **Fig. 13.5 Blood supply of the optic nerve**
 
-Labels in the figure: Fibres originating from the nasal halves of the retina; Sclera; Optic; -Circle; foramen; of Zinn Pial plexus Dura; Choroid; Central; Short posterior; retinal artery; ciliary artery; Central; collateral artery.
+Labels in the figure: Sclera; Optic; -Circle; foramen; of Zinn Pial plexus Dura; Retina; Choroid; Central; Short posterior; retinal artery; ciliary artery; Central; collateral artery.
 
 [p. 305]
 
-arteries, circle of Zinn, central retinal artery and ophthalmic artery.
+arteries, circle of Zinn, central retinal artery and ophthalmic
+
+- Craniopharyngioma,
+
+- Chronic chiasmal arachnoiditis, and artery.
+
+- Fracture of base of skull
 
 ## LESIONS OF VISUAL PATHWAY
 
-Salient features and important causes of lesions of the visual pathway at different levels (Fig. 13.6) are as follows:
+3. Posterior chiasmal syndrome is produced by lesions affecting the caudal fibres in chiasma.
+
+Salient features and important causes of lesions of the visual Characteristic features are as below:
+
+pathway at different levels (Fig. 13.6) are as follows:
+
+- Paracentral bitemporal field defects occur because the
 
 ## OPTIC NERVE LESIONS
 
-1. Lesions of distal part of optic nerve
+1. Lesions of distal part of optic nerve macular fibres which cross more posteriorly in the chiasma are damaged in the posterior chiasmal lesions.
 
-Salient features are:
+- Visual acuity and colour vision may be preserved as temporal Salient features are:
 
-- Marked loss of vision or complete blindness on the affected
+- Marked loss of vision or complete blindness on the affected) with macular fibres are not, damaged.
 
-Abolition of the direct light reflex on the ipsilateral side and consensual on the contralateral side.
+- Homonymous hemianopia on the contralateral side may Abolition of the direct light reflex on the ipsilateral side and consensual on the contralateral side.
 
 - Near (accommodation) reflex is present.
 
-Common causes of optic nerve lesions are: optic atrophy, traumatic avulsion of the optic nerve, indirect optic neuropathy, ischemic optic neuropathy and acute optic neuritis.
+occur when posterior chiasmal lesions involve the optic tract (See 6 and F in Fig. 13.6).
+
+Lateral chiasmal lesions
+
+Common causes of optic nerve lesions are: optic atrophy, Salient features of lateral chiasmal lesions (location 5 in Fig. traumatic avulsion of the optic nerve, indirect optic neuropathy, 13.6) are:
+
+ischemic optic neuropathy and acute optic neuritis.
+
+- Binasal hemianopia (Fig. 13.6E) associated with
 
 2. Lesions of proximal part of optic nerve.
 
-Salient features of such lesions are:
+- Binasal hemianopic paralysis of the pupillary reflexes. These Salient features of such lesions are:
 
-- Ipsilateral blindness,
+- Ipsilateral blindness, usually lead to partial descending optic atrophy.
 
-. Contralateral superotemporal quadrantanopia, this is because while decussating in the optic chiasma some inferior nasal fibres loop in the proximal part of opposite optic nerve (See 2 and B in Fig. 13.6).
+Common causes of such lesions are:
+
+. Contralateral superotemporal quadrantanopia, this is
+
+- Distension of third ventricle causing pressure on each side because while decussating in the optic chiasma some inferior nasal fibres loop in the proximal part of opposite of the chiasma and
+
+- Atheroma of the carotids or posterior communicating optic nerve (See 2 and B in Fig. 13.6).
+
+arteries.
 
 - Abolition of direct light reflex on the affected side and consensual on the contralateral side, and
 
 ## RETROCHIASMAL LESIONS
 
+Retrochiasmal lesions include lesions of optic tract, lateral
+
 - Near reflex is intact.
+
+geniculate nucleus, optic radiations and occipital lobe.
 
 ## CHIASMAL LESIONS
 
-Causes of chiasmal lesions
+Contralateral homonymous hemianopia of different forms such as incomplete (congruous or uncongruous) or complete, Causes of chiasmal lesions depending upon the site of lesion is the predominant field
 
-1. Intrinsic causes, i.e. which produce thickening of chiasma
+1. Intrinsic causes, i.e. which produce thickening of chiasma defect of all retrochiasmal lesions.
 
-2. Extrinsic causes include compressive lesions such as pituitary
+itself include gliomas, and multiple sclerosis.
 
-3. Other causes of chiasmal syndrome include metabolic,
+2. Extrinsic causes include compressive lesions such as pituitary Lesions of optic tract adenoma (most common cause), craniopharyngiomas, and Causes of optic tract lesions (location 6 and 7 in Fig. 13.6) meningioma.
 
-Features of chiasmal lesions
+include:
+
+3. Other causes of chiasmal syndrome include metabolic, toxic, traumatic, and inflammatory conditions (lymphoid hypophysitis and sarcoidosis).
+
+Intrinsic lesions include demyelinating diseases and infarction. Such lesions produce optic tract syndrome type II.
+
+- Extrinsic, i.e. compressive lesions include pituitary adenomas Features of chiasmal lesions
 
 ### Chiasmal syndrome
 
@@ -313,129 +339,23 @@ Chiasmal syndrome refers to the set of signs and symptoms associated with lesion
 
 Bitemporal hemianopia (Fig. 13.6D) and
 
+- 
+
 - Bitemporal hemianopic paralysis of pupillary reflexes.
 
 Common causes of bitemporal hemianopia are:
 
-Pituitary adenoma, eyes (left homonymous hemianopia due to lesions of right each optic tract contains fibres from the ipsilateral temporal half of retina and contralateral nasal half of retina.
+Pituitary adenoma, (most common cause), craniopharyngioma (common), tumours of optic thalamus, and large aneurysm of superior cerebellar or posterior cerebral arteries.
 
-reaction.
+- Other causes include syphilitic meningitis, gumma and tubercular meningitis.
 
-type of partial optic atrophy characterized by temporal
+Characteristic features include:
 
-Labels in a figure: ⚫ Craniopharyngioma,
+- Incongruous homonymous hemianopia, i.e. asymmetrical field defect involving either right halves of visual field of both eyes (right homonymous hemianopia (Fig. 13.6F) in left optic tract lesions) or left halves of visual fields of both eyes (left homonymous hemianopia due to lesions of right optic tract). This is explained anatomically by the fact that each optic tract contains fibres from the ipsilateral temporal half of retina and contralateral nasal half of retina.
 
-Labels in a figure: ⚫ Chronic chiasmal arachnoiditis, and
+Contralateral hemianopic pupillary responses, i.e. Wernicke's reaction.
 
-Labels in a figure: .Fracture of base of skull
-
-Labels in a figure: 3. Posterior chiasmal syndrome is produced by lesions affecting
-
-Labels in a figure: the caudal fibres in chiasma.
-
-Labels in a figure: Characteristic features are as below:
-
-Labels in a figure: •Paracentral bitemporal field defects occur because the
-
-Labels in a figure: macular fibres which cross more posteriorly in the chiasma
-
-Labels in a figure: are damaged in the posterior chiasmal lesions.
-
-Labels in a figure: • Visual acuity and colour vision may be preserved as temporal
-
-Labels in a figure: ) with
-
-Labels in a figure: macular fibres are not, damaged.
-
-Labels in a figure: •Homonymous hemianopia on the contralateral side may
-
-Labels in a figure: occur when posterior chiasmal lesions involve the optic tract
-
-Labels in a figure: (See 6 and F in Fig. 13.6).
-
-Labels in a figure: Lateral chiasmal lesions
-
-Labels in a figure: Salient features of lateral chiasmal lesions (location 5 in Fig.
-
-Labels in a figure: 13.6) are:
-
-Labels in a figure: • Binasal hemianopia (Fig. 13.6E) associated with
-
-Labels in a figure: • Binasal hemianopic paralysis of the pupillary reflexes. These
-
-Labels in a figure: usually lead to partial descending optic atrophy.
-
-Labels in a figure: Common causes of such lesions are:
-
-Labels in a figure: •Distension of third ventricle causing pressure on each side
-
-Labels in a figure: of the chiasma and
-
-Labels in a figure: •Atheroma of the carotids or posterior communicating
-
-Labels in a figure: arteries.
-
-Labels in a figure: Retrochiasmal lesions include lesions of optic tract, lateral
-
-Labels in a figure: geniculate nucleus, optic radiations and occipital lobe.
-
-Labels in a figure: Contralateral homonymous hemianopia of different forms such
-
-Labels in a figure: as incomplete (congruous or uncongruous) or complete,
-
-Labels in a figure: depending upon the site of lesion is the predominant field
-
-Labels in a figure: defect of all retrochiasmal lesions.
-
-Labels in a figure: itself include gliomas, and multiple sclerosis.
-
-Labels in a figure: Lesions of optic tract
-
-Labels in a figure: adenoma (most common cause), craniopharyngiomas, and
-
-Labels in a figure: Causes of optic tract lesions (location 6 and 7 in Fig. 13.6)
-
-Labels in a figure: meningioma.
-
-Labels in a figure: include:
-
-Labels in a figure: toxic, traumatic, and inflammatory conditions (lymphoid
-
-Labels in a figure: hypophysitis and sarcoidosis).
-
-Labels in a figure: Intrinsic lesions include demyelinating diseases and
-
-Labels in a figure: infarction. Such lesions produce optic tract syndrome type II.
-
-Labels in a figure: • Extrinsic, i.e. compressive lesions include pituitary adenomas
-
-Labels in a figure: •
-
-Labels in a figure: (most common cause), craniopharyngioma (common),
-
-Labels in a figure: tumours of optic thalamus, and large aneurysm of superior
-
-Labels in a figure: cerebellar or posterior cerebral arteries.
-
-Labels in a figure: •Other causes include syphilitic meningitis, gumma and
-
-Labels in a figure: tubercular meningitis.
-
-Labels in a figure: Characteristic features include:
-
-Labels in a figure: •Incongruous homonymous hemianopia, i.e. asymmetrical
-
-Labels in a figure: field defect involving either right halves of visual field of
-
-Labels in a figure: both eyes (right homonymous hemianopia (Fig. 13.6F) in
-
-Labels in a figure: left optic tract lesions) or left halves of visual fields of both
-
-Labels in a figure: optic tract). This is explained anatomically by the fact that
-
-Labels in a figure: Contralateral hemianopic pupillary responses, i.e. Wernicke's
-
-Labels in a figure: Optic disc changes. Optic tract lesions produce descending
+Optic disc changes. Optic tract lesions produce descending type of partial optic atrophy characterized by temporal
 
 [p. 306]
 

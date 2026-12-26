@@ -1,65 +1,5 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 8: Diseases of Uveal Tract. Part 7 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
-## UVEITIS IN SARCOIDOSIS
-
-Sarcoidosis is a granulomatous multi-system disease of unknown etiology, characterised by formation of noncaseating epithelioid cell granuloma in the affected tissue. The disease typically affects young adults (20-50 years), being more common in females than males, and more common in those of African heritage than Caucasians. Systemically, it frequently presents with bilateral hilar lymphadenopathy, pulmonary infiltration, skin and ocular lesions.
-
-Pathology: T helper cell CD4+ mediated process, with peripheral anergy due to type IV hypersensitivity response. Basic lesion is a noncaseating granuloma.
-
-### Ocular lesions
-
-Ocular lesions, occur in 20-50% patients with sarcoidosis and include sarcoid uveitis, conjunctival lesions and lacrimal gland involvement.
-
-1. Sarcoid uveitis
-
-Sarcoid uveitis accounts for 2% cases and may be anterior, intermediate, posterior or panuveitis.
-
-1. Anterior uveitis. Typically presents as granulomatous iridocyclitis characterized by iris nodules, large mutton fat KPs (in a triangular distribution), anterior chamber cells and flare, and posterior synechiae. Lofgren syndrome refers to erythema nodosum, bilateral hilar lymphadenopathy and acute iritis.
-
-2. Intermediate uveitis is characterized by vitreous cells, snowball opacities and snowbanking.
-
-3. Posterior uveitis lesions include choroidal and retinal granulomas, cystoid macular oedema, periphlebitis retinae with sheathing, appearing as candle wax droppings. Peripheral multifocal chorioretinitis characterised by small, punched out atrophic spots, are highly suggestive of sarcoidosis.
-
-4. Panuveitis. Bilateral, and granulomatous
-
-Uveoparotid fever (Heerfordt's syndrome). It is characterised by bilateral granulomatous pan-uveitis, painful enlargement of parotid glands, cranial nerve palsies, skin rashes, fever and malaise.
-
-Complications of sarcoid uveitis include complicated cataract, inflammatory glaucoma and cystoid macular oedema.
-
-II. Other ocular lesions of sarcoidosis
-
-1. Conjunctival lesions include sarcoid nodules, and keratoconjunctivitis sicca.
-
-2. Lacrimal glands may be enlarged. When associated with diffuse swelling of salivary glands, constitute the so called Mickulicz's syndrome.
-
-### Diagnosis and treatment
-
-Diagnosis. Once suspected clinically, it is supported by positive Kveim test, abnormal X-ray chest (in 90% cases) and raised levels of serum angiotensin converting enzyme (ACE). Confirmation of the disease is made by histological proof from biopsy of the conjunctival nodule, skin lesions or enlarged lymph node. Treatment of sarcoid uveitis is on general lines (See page 164). In short, topical, periocular and systemic steroids constitute the treatment of sarcoid uveitis, depending upon the severity.
-
-## BEHCET'S DISEASE
-
-It is an idiopathic multisystem disease characterised by recurrent, non-granulomatous uveitis, aphthous ulceration, genital ulcerations and erythema multiforme.
-
-Etiology. It is still unknown; the basic lesion is an obliterative vasculitis probably caused by circulating immune complexes. The disease typically affects the young men who are positive for HLA-B51.
-
-Clinical features. Uveitis seen in Behcet's disease is typically bilateral, acute recurrent iridocyclitis associated with a transient mobile 'Cold' hypopyon. It may also be associated with posterior uveitis, vitritis, periphlebitis retinae and retinitis in the form of white necrotic infiltrates.
-
-Diagnostic criteria for Behset's disease (International study group). Recurrent painful oral aphthous ulcers (at least 3 or more times per year), plus 2 of the following:
-
-- Recurrent genital ulceration
-
-- Ocular inflammation
-
-- Skin lesions-erythema nodosum, folliculitis, acneiform nodules
-
-- Positive cutaneous Pathergy test
-
-Treatment. No satisfactory treatment is available, and thus the disease has got comparatively poor visual prognosis.
-
-- Corticosteroids may be helpful initially but ultimate response is poor.
-
-- Immunosuppressive drugs such as methotrexate, azathioprine and cyclosporine are needed in resistant cases and for an acute flare.
-
 ## II. UVEITIS ASSOCIATED WITH ARTHRITIS UVEITIS WITH ANKYLOSING SPONDYLITIS
 
 Ankylosing spondylitis is an idiopathic chronic inflammatory arthritis, usually involving the sacroiliac and posterior inter-vertebral joints. The disease affects young males (20-40 years) who are positive for HLA-B27. About 30 to 35% patients with ankylosing spondylitis develop uveitis.
@@ -128,7 +68,7 @@ The disease is characterised by:
 
 - Heterochromia irides, which occurs due to loss of iris crypts (earliest sign),
 
-- Diffuse stromal iris atrophy, (moth-eaten appearance), may cause transillumination defects,
+- Diffuse stromal iris atrophy, (moth-eaten appearance), may cause transillumination defects,,
 
 - Faint aqueous flare,
 
@@ -171,8 +111,6 @@ Treatment
 - Antiglaucoma drugs, to lower intraocular pressure, and along with
 
 - Topical steroids, a short course.
-
-Labels in a figure: ,
 
 [p. 166]
 
@@ -353,25 +291,25 @@ Signs of an established case are as follows (Fig. 8.19):
 
 5. Anterior chamber shows hypopyon; soon it becomes full of pus.
 
-6. Iris, when visible, is oedematous and
+6. Iris, when visible, is oedematous and muddy.
 
 7. Pupil shows yellow reflex due to purulent exudation in vitreous. When anterior chamber becomes full of pus, iris and pupil details are not seen.
 
-8. Vitreous exudation. In metastatic forms and in cases with deep infections, vitreous cavity is filled with exudation and
+8. Vitreous exudation. In metastatic forms and in cases with
 
 ![FIGURE 8.19](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p167_fig8-19.jpg)
 
 **Fig. 8.19 Postoperative acute endophthalmitis**
 
-Labels in the figure: muddy..
+Labels in the figure: deep infections, vitreous cavity is filled with exudation and.
 
 [p. 168]
 
 ![FIGURE 8.20](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p168_fig8-20.jpg)
 
-**Fig. 8.20 Severe postoperative endophthalmitis with wound gape pus. Soon a yellowish white mass is seen through fixed dilated pupil. This sign is called amaurotic cat's-eye reflex.**
+**Fig. 8.20 Severe postoperative endophthalmitis**
 
-Labels in the figure: The mainstay of treatment of acute bacterial endo-.
+with wound gape pus. Soon a yellowish white mass is seen through fixed dilated pupil. This sign is called amaurotic cat's-eye reflex.
 
 9. Intraocular pressure is raised in early stages, but in severe cases, the ciliary processes are destroyed, and a fall in intraocular pressure may ultimately result in shrinkage of the globe.
 
@@ -385,7 +323,7 @@ I. Antibiotic therapy
 
 1. Intravitreal antibiotics and diagnostic tap should be made as early as possible. It is performed transconjunctivally under topical anaesthesia from the area of pars plana (3-4 mm from the limbus). The vitreous tap is made using 23-gauge vitrectomy cutter followed by the intravitreal injection using a disposable tuberculin syringe and 30-gauge needle.
 
-phthalmitis is intravitreal injection of antibiotics at the earliest possible. Usually a combination of two antibiotics-one effective against gram-positive coagulase negative Staphylococci and the other against Gram-negative Bacilli is used as below:
+The mainstay of treatment of acute bacterial endophthalmitis is intravitreal injection of antibiotics at the earliest possible. Usually a combination of two antibiotics-one effective against gram-positive coagulase negative Staphylococci and the other against Gram-negative Bacilli is used as below:
 
 - First choice. Vancomycin 1 mg in 0.1 mL plus ceftazidime 2.25 mg in 0.1 mL.
 

@@ -8,7 +8,7 @@
 
 Normally, visual axis of the two eyes are parallel to each other in the 'primary position of gaze' and this alignment is maintained in all positions of gaze.
 
-squint or strabismus.
+A misalignment of the visual axes of the two eyes is called squint or strabismus.
 
 ### Pseudostrabismus
 
@@ -33,6 +33,10 @@ Broadly, strabismus can be classified as below:
 i. Latent squint (Heterophoria)
 
 ii. Manifest squint (Heterotropia)
+
+1. Concomitant squint
+
+2. Incomitant squint.
 
 ## HETEROPHORIA
 
@@ -60,17 +64,7 @@ iii. Non-specific type (exophoria which does not vary significantly in degree fo
 
 3. Hyperphoria is a tendency of the eyeball to deviate upwards, while hypophoria is a tendency to deviate downwards. However, in practice it is customary to use the term right or left hyperphoria depending on the eye which remains up as compared to the other.
 
-4. Cyclophoria or latent torsional deviation is a tendency of the eyeball to rotate around the anteroposterior axis. When the 12 o'clock meridian of cornea rotates nasally, it is called
-
-Labels in a figure: A misalignment of the visual axes of the two eyes is called
-
-Labels in a figure: 1. Concomitant squint
-
-Labels in a figure: 2. Incomitant squint.
-
-[p. 339]
-
-incyclophoria and when it rotates temporally it is called excyclophoria.
+4. Cyclophoria or latent torsional deviation is a tendency of the eyeball to rotate around the anteroposterior axis. When the 12 o'clock meridian of cornea rotates nasally, it is called [p. 339] incyclophoria and when it rotates temporally it is called excyclophoria.
 
 Etiology
 
@@ -152,11 +146,9 @@ i. Prism bar cover test (PBCT). (See page 345).
 
 ii. Maddox rod test. Patient is asked to fix on a point light in the centre of Maddox tangent scale (Fig. 14.10A) at a distance of 6 metres. A Maddox rod (which consists of many glass rods of red colour set together in a metallic disc) (Fig. 14.10B) is placed in front of one eye with axis of the rod parallel to the axis of deviation (Fig. 14.11).
 
-Thus, the patient will see a point light with one eye and a red line with the other. Due to dissimilar images of the two eyes, fusion is broken and heterophoria becomes manifest. The number on Maddox tangent scale where the red line falls will be the amount of heterophoria in degrees. In the absence of Maddox tangent scale, the dissociation between the point light and red line is measured by the superimposition of the two images by means of prisms placed in front of one eye with apex towards the phoria.
+The Maddox rod converts the point light image into a line. Thus, the patient will see a point light with one eye and a red line with the other. Due to dissimilar images of the two eyes, fusion is broken and heterophoria becomes manifest. The number on Maddox tangent scale where the red line falls will be the amount of heterophoria in degrees. In the absence of Maddox tangent scale, the dissociation between the point light and red line is measured by the superimposition of the two images by means of prisms placed in front of one eye with apex towards the phoria.
 
 iii. Maddox Wing test. Maddox Wing is an instrument (Fig. 14.12) by which the amount of phoria for near (at a distance of 33 cm) can be measured. It is also based on the basic principle of dissociation of fusion by dissimilar objects.
-
-Labels in a figure: The Maddox rod converts the point light image into a line.
 
 [p. 340]
 
@@ -178,8 +170,6 @@ Labels in a figure: The Maddox rod converts the point light image into a line.
 
 **Fig. 14.10B Maddox rod**
 
-Labels in the figure: The instrument is designed in such a way that, through its.
-
 Right eye
 
 Left eye
@@ -190,21 +180,29 @@ Esophoria
 
 Exophoria
 
+A
+
 ![FIGURE 14.12](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p340_fig14-12.jpg)
 
 **Fig. 14.12 Maddox wing**
 
-two slits, right eye sees a vertical white arrow and a horizontal red arrow and the left eye sees a vertical and a horizontal line of numbers. The patient is asked to tell the number on the horizontal line which the vertical white arrow is pointing (this will give amount of horizontal phoria) and the number on the vertical line at which the red arrow is pointing (this will measure the vertical phoria). The cyclophoria is measured by asking the patient to align the red arrow with the horizontal line of numbers (Fig. 14.13).
+The instrument is designed in such a way that, through its two slits, right eye sees a vertical white arrow and a horizontal red arrow and the left eye sees a vertical and a horizontal line of numbers. The patient is asked to tell the number on the horizontal line which the vertical white arrow is pointing (this will give amount of horizontal phoria) and the number on the vertical line at which the red arrow is pointing (this will measure the vertical phoria). The cyclophoria is measured by asking the patient to align the red arrow with the horizontal line of numbers (Fig. 14.13).
 
 4. Measurement of convergence and accommodation is important in planning the management of heterophorias.
 
 - Near point of convergence (NPC) can be measured with the help of a RAF rule or the Livingstone binocular gauge. The normal NPC is considered to be around 6-10 cm.
 
+Right eye Left eye
+
+Orthophoria
+
+Hypophoria
+
+Hyperphoria B
+
 ![FIGURE 14.11](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p340_fig14-11.jpg)
 
 **Fig. 14.11 Maddox rod test for horizontal A, and vertical; B, heterophorias**
-
-Labels in the figure: A; Right eye; Left eye; Orthophoria; Hypophoria; Hyperphoria; B.
 
 [p. 341]
 
@@ -212,7 +210,7 @@ Labels in the figure: A; Right eye; Left eye; Orthophoria; Hypophoria; Hyperphor
 
 **Fig. 14.13 Maddox wing test**
 
-Labels in the figure: Left hyperphoria; Exophoria; Esophoria; Incy; Excy; Right hyperphoria; ,.
+Labels in the figure: Left hyperphoria; Exophoria; Esophoria; Incy; Excy; Right hyperphoria.
 
 Near point of accommodation (NPA) should be measured after the NPC. NPA can be measured with the help of a RAF or Prince's rule. Normal NPA varies with the age of patient (See page 47).
 
@@ -254,7 +252,7 @@ It is not clearly defined. The causative factors differ in individual cases. As 
 
 1. Sensory obstacles. These are the factors which hinder the formation of a clear image in one eye. These include:
 
-- Refractive errors,
+- Refractive errors,,
 
 - Anisometropia,
 

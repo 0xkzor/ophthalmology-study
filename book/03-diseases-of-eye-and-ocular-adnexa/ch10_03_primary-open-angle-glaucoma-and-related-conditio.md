@@ -4,81 +4,41 @@
 
 ## PRIMARY OPEN-ANGLE GLAUCOMA
 
-recorded on at least few occasions) associated with,
+As the name implies, it is a type of primary glaucoma, where there is no obvious systemic or ocular cause of rise in the intraocular pressure. Primary open-angle glaucoma (POAG), also known as chronic simple glaucoma of adult onset (after 40 years), is typically characterised by:
+
+- Slowly progressive raised intraocular pressure (>21 mm Hg recorded on at least few occasions) associated with,
+
+Open normal appearing anterior chamber angle,
+
+- Characteristic optic disc cupping, and
+
+- Specific visual field defects.
 
 ## ETIOPATHOGENESIS
 
-factor for development of POAG.
+Etiopathogenesis of POAG is not known exactly. Some of the known facts are as follows:
 
-disease is 10% in the siblings, and 4% in the offspring of patients with POAG. POAG has a polygenic inheritance, approximately two dozen loci have been identified for POAG out of which only following three genes have been coloned: Myocilin C (MYOC),
+A. Predisposing and risk factors These include the following:
+
+1. Intraocular pressure (IOP), is the most important risk factor for development of POAG.
+
+2. Family history (Heredity). The approximate risk of getting disease is 10% in the siblings, and 4% in the offspring of patients with POAG. POAG has a polygenic inheritance, approximately two dozen loci have been identified for POAG out of which only following three genes have been coloned: Myocilin C (MYOC), Optineurin (OPTN), and
 
 - WD repeat domain 36 (WDR 36)
 
-more commonly seen in elders between 5th and 7th decades.
+3. Age. The risk increases with increasing age. The POAG is more commonly seen in elders between 5th and 7th decades.
 
-earlier and is more severe in black people than in whites.
+4. Race. POAG is significantly more common, develops earlier and is more severe in black people than in whites.
+
+5. Myopes are more predisposed than the normals.
 
 Central corneal thickness (CCT). A thinner CCT, apart from causing underestimation of IOP by applanation tonometer, is being considered as an independent risk factor for POAG.
 
-nondiabetics.
+7. Diabetics have a higher prevalence of POAG than nondiabetics.
 
 Cigarette smoking is also thought to increase its risk.
 
-the prevalence of POAG is more in hypertensives than the normotensives. Most meaningful blood pressure variable
-
-Labels in a figure: 6.
-
-Labels in a figure: 8.
-
-Labels in a figure: 1. Treatment of underlying primary disease and the
-
-Labels in a figure: 2. Medical treatment, is usually not effective nor practicable in
-
-Labels in a figure: 3. Primary surgery: Early goniotomy or trabeculotomy
-
-Labels in a figure: As the name implies, it is a type of primary glaucoma, where
-
-Labels in a figure: there is no obvious systemic or ocular cause of rise in the
-
-Labels in a figure: intraocular pressure. Primary open-angle glaucoma (POAG),
-
-Labels in a figure: also known as chronic simple glaucoma of adult onset (after
-
-Labels in a figure: 40 years), is typically characterised by:
-
-Labels in a figure: • Slowly progressive raised intraocular pressure (>21 mm Hg
-
-Labels in a figure: Open normal appearing anterior chamber angle,
-
-Labels in a figure: ⚫ Characteristic optic disc cupping, and
-
-Labels in a figure: •Specific visual field defects.
-
-Labels in a figure: Etiopathogenesis of POAG is not known exactly. Some of the
-
-Labels in a figure: known facts are as follows:
-
-Labels in a figure: A. Predisposing and risk factors
-
-Labels in a figure: These include the following:
-
-Labels in a figure: 1. Intraocular pressure (IOP), is the most important risk
-
-Labels in a figure: 2. Family history (Heredity). The approximate risk of getting
-
-Labels in a figure: Optineurin (OPTN), and
-
-Labels in a figure: 3. Age. The risk increases with increasing age. The POAG is
-
-Labels in a figure: 4. Race. POAG is significantly more common, develops
-
-Labels in a figure: 5. Myopes are more predisposed than the normals.
-
-Labels in a figure: 7. Diabetics have a higher prevalence of POAG than
-
-Labels in a figure: 9. High blood pressure is not the cause of rise in IOP, however,
-
-[p. 224]
+9. High blood pressure is not the cause of rise in IOP, however, the prevalence of POAG is more in hypertensives than the normotensives. Most meaningful blood pressure variable [p. 224] related to glaucoma is diastolic perfusion pressure (diastolic blood pressure-IOP). A diastolic perfusion pressure of <55 mm Hg is an important risk factor for glaucoma.
 
 10. Thyrotoxicosis is also not the cause of rise in IOP, but the prevalence of POAG is more in patients suffering from Graves' ophthalmic disease than the normals.
 
@@ -102,7 +62,7 @@ C. Pathogenesis of glaucomatous optic neuropathy
 
 It has now been recognized that progressive optic neuropathy results from the death of retinal ganglion cells (RGCs) in a typical pattern which results in characteristic optic disc appearance and specific visual field defects.
 
-and thus in the etiology of glaucomatous optic neuropathy can be grouped as below:
+Factors involved in the etiology of retinal ganglion cell death and thus in the etiology of glaucomatous optic neuropathy can be grouped as below:
 
 I. Primary insults
 
@@ -134,13 +94,13 @@ Ethnic group
 
 - Indian 1:1
 
-Urban Chinese
+Urban Chinese 1:2 1:3
 
 Mongolian
 
 - 
 
-Europeans, Africans and Hispanics
+Europeans, Africans and Hispanics 5:1
 
 ## CLINICAL FEATURES
 
@@ -148,7 +108,7 @@ Europeans, Africans and Hispanics
 
 Asymptomatic. The disease is insidious and usually asymptomatic, until it has caused a significant loss of visual field. Therefore, periodic eye examination is required after middle age.
 
-Non-specific symptoms; reported by
+Non-specific symptoms; reported by patients include:
 
 1. Headache and eye ache of mild intensity may be experienced in the course of the disease.
 
@@ -164,29 +124,7 @@ Signs
 
 ### I. Anterior segment signs
 
-Ocular examination including slit-lamp biomicroscopy may reveal normal anterior segment. In late stages, pupil reflex
-
-Labels in a figure: related to glaucoma is diastolic perfusion pressure
-
-Labels in a figure: (diastolic blood pressure-IOP). A diastolic perfusion
-
-Labels in a figure: pressure of <55 mm Hg is an important risk factor for
-
-Labels in a figure: glaucoma.
-
-Labels in a figure: Factors involved in the etiology of retinal ganglion cell death
-
-Labels in a figure: 1:2
-
-Labels in a figure: 1:3
-
-Labels in a figure: 5:1
-
-Labels in a figure: patients include:
-
-[p. 225]
-
-becomes sluggish and cornea may show slight haze. A low (<555 μm) central corneal thickness (CCT) is a significant risk factor for POAG.
+Ocular examination including slit-lamp biomicroscopy may reveal normal anterior segment. In late stages, pupil reflex [p. 225] becomes sluggish and cornea may show slight haze. A low (<555 μm) central corneal thickness (CCT) is a significant risk factor for POAG.
 
 ### II. Intraocular-pressure changes
 
@@ -236,9 +174,11 @@ A. Early glaucomatous changes (Figs 10.10C and D) should be suspected to exist i
 
 **Fig. 10.9 Patterns of diurnal variations of IOP: A, Normal slight**
 
-Labels in the figure: 40; 30; A; 20; 10-; 0; 50; B; 40; 30; 20ㅏ; H; g 10; o; f; m; m; 0; i; n; p r e s s u r e; 50; ྴ; 40; Intraocular; ྴ; 30; C; 。; 20ㅏ; 10-; ༄; OL; 50; D; 40; 30; 20ㅏ; 10-; Hours; 0; T; 6 9 12 3 6; 9 12 3; 6; PM PM Mid- AM AM; AM; AM Noon PM; night; glaucomatous changes in the optic disc include:.
+Labels in the figure: 40; 30; A; 20; 10-; 0; 50; B; 40; 30; 20ㅏ; H; g 10; o; f; m; m; 0; i; n; p r e s s u r e; 50; ྴ; 40; Intraocular; ྴ; 30; C; 。; 20ㅏ; 10-; ༄; OL; 50; D; 40; 30; 20ㅏ; 10-; Hours; 0; T; 6 9 12 3 6; 9 12 3; 6; PM PM Mid- AM AM; AM; AM Noon PM; night.
 
 morning rise; B, Morning rise seen in 20% cases of POAG; C, Afternoon rise seen in 25% cases of POAG; D, Biphasic variation seen in 55% cases of POAG dark areas arising from optic nerve head. These are an early indicator of glaucomatous damage.
+
+glaucomatous changes in the optic disc include:
 
 B. Advanced
 
@@ -280,19 +220,19 @@ A. Distribution of retinal nerve fibres (Fig. 10.12).
 
 [p. 227]
 
-Glaucoma
-
 ![FIGURE 10.11](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p227_fig10-11.jpg)
 
-**Fig. 10.11 Optic disc showing advanced glaucomatous changes: A, Diagrammatic depiction; B, Fundus photograph; C, OCT picture; D and E, Diagrammatic depiction and fundus photograph of glaucomatous optic atrophy**
+**Fig. 10.11 Optic disc showing advanced glaucomatous changes: A, Diagrammatic depiction; B, Fundus photograph;**
 
-Labels in the figure: A; D; C; E; end.; sequence:; optic nerve head, respectively, and are most sensitive to; glaucomatous damage; accounting for the early loss in the; corresponding regions of the visual field.; Macular fibres are most resistant to the glaucomatous; damage and explain the retention of the central vision till; Nomenclature of glaucomatous field defects. Visual field defects; in glaucoma are initially observed in Bjerrum's area, i.e.,; 10-20 degrees from fixation (Fig. 10.14A) and correlate with; optic disc changes. The natural history of the progressive; glaucomatous field loss, more or less, takes the following; 1. Isopter contraction. It refers to mild generalised constriction; of central as well as peripheral field. It is the earliest visual.
+Labels in the figure: A; D; C; E; Glaucoma.
+
+C, OCT picture; D and E, Diagrammatic depiction and fundus photograph of glaucomatous optic atrophy
 
 - Fibres from the macular area come horizontally as papillomacular bundle (PMB).
 
-- Fibres from the temporal retina arch above and below the macula and papillomacular bundle as superior and inferior arcuate fibres with a horizontal raphe in between (SAF and
+- Fibres from the temporal retina arch above and below the macula and papillomacular bundle as superior and inferior arcuate fibres with a horizontal raphe in between (SAF and IAF).
 
-IAF).
+end.
 
 B. Arrangement of nerve fibres within optic nerve head (Fig. 10.13):
 
@@ -300,9 +240,17 @@ Those from the peripheral part of the retina lie deep in the retina but occupy t
 
 portion of the disc.
 
+sequence:
+
 - Superior and inferior arcuate nerve fibres (SAF and IAF)
 
-occupy the superior and inferior temporal portions of
+occupy the superior and inferior temporal portions of optic nerve head, respectively, and are most sensitive to glaucomatous damage; accounting for the early loss in the corresponding regions of the visual field.
+
+Macular fibres are most resistant to the glaucomatous damage and explain the retention of the central vision till
+
+Nomenclature of glaucomatous field defects. Visual field defects in glaucoma are initially observed in Bjerrum's area, i.e., 10-20 degrees from fixation (Fig. 10.14A) and correlate with optic disc changes. The natural history of the progressive glaucomatous field loss, more or less, takes the following
+
+1. Isopter contraction. It refers to mild generalised constriction of central as well as peripheral field. It is the earliest visual
 
 [p. 228]
 
@@ -310,15 +258,15 @@ occupy the superior and inferior temporal portions of
 
 **Fig. 10.12 Distribution of retinal nerve fibres**
 
-Labels in the figure: SAF; SRF; PMB; IRF; IAF; A; B.
+Labels in the figure: SAF; SRF; PMB; IRF; IAF; B; Arcuate; Superior; (Bjerrum); paracentral; area; scotoma.
 
 ![FIGURE 10.13](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p228_fig10-13.jpg)
 
-**Fig. 10.13 Arrangement of nerve fibres within optic nerve head**
+**Fig. 10.13 Arrangement of nerve fibres within**
 
-Labels in the figure: C.
+Labels in the figure: C; Seidel's; Bjerrum's; scotoma; (arcuate).
 
-field defect occurring in glaucoma. However, it is of limited diagnostic value, as it may also occur in many other conditions.
+optic nerve head field defect occurring in glaucoma. However, it is of limited diagnostic value, as it may also occur in many other conditions.
 
 2. Baring of blind spot. It is also considered to be an early glaucomatous change, but is very nonspecific and thus of limited diagnostic value. Baring of the blind spot means exclusion of the blind spot from the central field due to inward curve of the outer boundary of 30° central field.
 
@@ -340,39 +288,11 @@ Nasal
 
 Nasal Temporal
 
-Arcuate
-
-Superior
-
-(Bjerrum)
-
-paracentral area scotoma
-
-Seidel's
-
-Bjerrum's scotoma
-
-(arcuate)
-
-scotoma
-
-E F
-
-Roenne's
-
-Double arcuate nasal
-
-(ring) scotoma with step superior central nasal step
-
-Temporal island
-
-Only temporal
-
-Tubular field island of vision
+A
 
 **Fig. 10.14 Field defects in POAG**
 
-Labels in the figure: H; G.
+Labels in the figure: scotoma; E F; Roenne's; Double arcuate; nasal; (ring) scotoma with; step; superior central; nasal step; Temporal; island; H; G; Only temporal; Tubular field; island of vision.
 
 [p. 229]
 

@@ -20,7 +20,7 @@ E. Parasympathomimetic drugs (Miotics)
 
 H. Calcium channel blockers.
 
-in brief and summarised in Table 19.3.
+Commonly used antiglaucoma drugs are described below in brief and summarised in Table 19.3.
 
 ## A. PROSTAGLANDIN DERIVATIVES
 
@@ -72,10 +72,6 @@ Non-selective adrenergic agonist are not preferred nowadays. These include:
 
 - Epinephrine. This direct-acting sympathomimetic drug stimulates both alpha and beta-adrenergic receptors. Preparations: It is available as 0.5%, 1% and 2% eye drops. Dosage: The action starts within 1 hour and lasts up to 12-24 hours. Therefore, it is instilled twice daily.
 
-Labels in a figure: Recommended dose for both oral and IV administration
-
-Labels in a figure: Commonly used antiglaucoma drugs are described below
-
 [p. 444]
 
 **Table 19.3: Anti-glaucoma agents**
@@ -98,21 +94,39 @@ Selective alpha 2 agonist
 
 - Brimonidine (0.2%). Mechanism of action. It is a selective alpha- 2 adrenergic agonist and lowers IOP by decreasing aqueous production and enhancing uveoscleral outflow. It has an additive effect to beta-blockers. Dosage: It has a peak effect of 2 hours and action lasts for 12 hours; so it is administered twice daily.
 
-- Apraclonidine (0.5%, 1%). It is also alpha-2 adrenergic agonist like brimonidine. It is an extremely potent ocular hypotensive drug and is commonly used prophylactically for prevention of IOP elevation following laser trabeculoplasty, YAG laser iridotomy and posterior capsulotomy. It is of limited use for [p. 445] long-term administration because of the high rate of ocular side-effects.
+- Apraclonidine (0.5%, 1%). It is also alpha-2 adrenergic agonist like brimonidine. It is an extremely potent ocular hypotensive drug and is commonly used prophylactically for prevention of IOP elevation following laser trabeculoplasty, YAG laser iridotomy and posterior capsulotomy. It is of limited use for [p. 445] once or twice daily. The drug is very effective, however, the long-term administration because of the high rate of ocular side-effects.
+
+phenomenon of 'short-term escape' and 'long-term drift' are well known. 'Short-term escape' implies marked initial fall in
 
 ## C. BETA-ADRENERGIC BLOCKERS
 
-These are, presently, the most frequently used antiglaucoma drugs. The commonly used preparations are timolol and betaxolol. Other available preparations include levobunolol, carteolol and metipranolol.
+IOP, followed by a transient rise with continued moderate These are, presently, the most frequently used antiglaucoma drugs. The commonly used preparations are timolol and betaxolol. Other available preparations include levobunolol, therapy.
 
-Mechanism of action
+carteolol and metipranolol.
 
-Timolol and levobunolol are nonselective beta-1 (cardiac)
+fall in IOP. The 'long-term drift' implies a slow rise in IOP in patients who were well controlled with many months of
 
-and beta-2 (smooth muscle, pulmonary) receptor blocking agents. Betaxolol has 10 times more affinity for beta-1 than beta-2 receptors.
+- Betaxolol. It is a cardioselective beta-blocker and thus can be Mechanism of action used safely in patients prone to attack of bronchial asthma; an advantage over timolol. It is available as 0.5% suspension, Timolol and levobunolol are nonselective beta-1 (cardiac)
 
-of beta-2 receptors in the ciliary processes, resulting in decreased aqueous production. The exact mechanism of action of betaxolol (cardioselective beta-blocker) is unknown.
+and beta-2 (smooth muscle, pulmonary) receptor blocking and 0.25% suspension, and is used twice daily. Its action starts within 30 minutes, reaches peak in 2 hours and lasts for 12 agents. Betaxolol has 10 times more affinity for beta-1 than hours. It is slightly less effective than timolol in lowering the beta-2 receptors.
 
-Additive effects. Beta-blockers have very good synergistic effect when combined with miotics; and are thus often used in combination in patients with POAG, unresponsive to the single drug.
+IOP.
+
+The drugs timolol and levobunolol lower IOP by blockade
+
+- Levobunolol. It is available as 0.5% solution and its salient of beta-2 receptors in the ciliary processes, resulting in features are almost similar to timolol.
+
+decreased aqueous production. The exact mechanism of
+
+- Carteolol. It is available as 1% and 2% solution and is almost action of betaxolol (cardioselective beta-blocker) is unknown.
+
+similar to timolol except that it induces comparatively less Additive effects. Beta-blockers have very good synergistic bradycardia.
+
+effect when combined with miotics; and are thus often used
+
+- Metipranolol. It is available as 0.1%, 0.3% and 0.6% solution in combination in patients with POAG, unresponsive to the and is almost similar to timolol in all aspects.
+
+single drug.
 
 ### Indication and contraindication
 
@@ -120,137 +134,39 @@ Indications. Beta adrenergic blockers are useful in all types
 
 D. CARBONIC ANHYDRASE INHIBITORS (CAIs)
 
-of glaucomas, viz., developmental, primary and secondary;
+These are potent and most commonly used systemic antiglaucoma drugs. These include acetazolamide (most of glaucomas, viz., developmental, primary and secondary;
 
-narrow as well as open angle. Unless contraindicated due to systemic diseases, beta-blockers are frequently used as the first choice drug in POAG and all secondary glaucomas.
+frequently used), methazolamide, dichlorphenamide narrow as well as open angle. Unless contraindicated due to and ethoxzolamide. CAIS available for topical are include systemic diseases, beta-blockers are frequently used as the dorzolamide and brinzolamide.
 
-Contraindications. These drugs should be used with caution or not at all, depending on the severity of the systemic disease in patients with bronchial asthma, emphysema, COPD, heart blocks, congestive heart failure or cardiomyopathy. Betaxolol is the beta-blocker, of choice in patients at risk for pulmonary diseases. The other contraindication includes known drug allergies.
+first choice drug in POAG and all secondary glaucomas.
 
-Side-effects
+Contraindications. These drugs should be used with caution or Mechanism of action not at all, depending on the severity of the systemic disease As the name indicates CAIS inhibit the enzyme carbonic in patients with bronchial asthma, emphysema, COPD, heart anhydrase which is related to the process of aqueous humour blocks, congestive heart failure or cardiomyopathy. Betaxolol production. Thus, CAIs lower the IOP by reducing the aqueous is the beta-blocker, of choice in patients at risk for pulmonary humour formation.
 
-1. Ocular side-effects are not frequent. These include burning and conjunctival hyperaemia, superficial punctate keratopathy and corneal anaesthesia.
+diseases. The other contraindication includes known drug Indications allergies.
 
-2. Systemic side-effects are also unusually low. However, these are reported more often than ocular side-effects. These include (i) Cardiovascular effects which result from blockade of beta-1 receptors. These are bradycardia, arrhythmias, heart failure and syncope. (ii) Respiratory reactions: These include bronchospasm and airway obstruction, especially in asthmatics. These occur due to blockade of beta-2 receptors;
+Orally used as additive therapy for short-term in the Side-effects management of all types of acute and chronic glaucomas.
+
+1. Ocular side-effects are not frequent. These include burning Their long-term use is reserved for patients with high risk of and conjunctival hyperaemia, superficial punctate keratopathy visual loss, where all other treatments fail.
+
+and corneal anaesthesia.
+
+2. Systemic side-effects are also unusually low. However, these therapy.
+
+are reported more often than ocular side-effects. These include (i) Cardiovascular effects which result from blockade of beta-1 receptors. These are bradycardia, arrhythmias, heart failure and syncope. (ii) Respiratory reactions: These include bronchospasm and airway obstruction, especially in asthmatics. These occur due to blockade of beta-2 receptors;
 
 and thus are not known with betaxolol. (iii) Central nervous system effects. These include depression, anxiety, confusion, drowsiness, disorientation, hallucinations, emotional lability, dysarthria and so on. (iv) Miscellaneous effects are nausea, diarrhoea, decreased libido, skin rashes, alopecia and exacerbation of myasthenia gravis.
 
 ### Preparations
 
-Timolol. It is a nonselective beta-1 and beta-2 blocker. It is available as 0.25% and 0.5% eye drops. The salt used is timolol maleate. Its action starts within 30 minutes, peak reaches in
+Timolol. It is a nonselective beta-1 and beta-2 blocker. It is available as 0.25% and 0.5% eye drops. The salt used is timolol maleate. Its action starts within 30 minutes, peak reaches in 2 hours and effects last up to 24 hours. Therefore, it is used Topical CAIS are used as second line of drug and also as adjunct
 
-2 hours and effects last up to 24 hours. Therefore, it is used
+Side-effects. Unfortunately, 40-50% of patients are unable to tolerate oral CAIs for long-term because of various disabling side-effects. These include:
 
-Labels in a figure: once or twice daily. The drug is very effective, however, the
+1. Paraesthesias of the fingers, toes, hands, feet and around the mouth are experienced by most of the patients. However, these are transient and of no consequence.
 
-Labels in a figure: phenomenon of 'short-term escape' and 'long-term drift' are
+2. Urinary frequency may also be complained by most of patients due to the diuretic effect.
 
-Labels in a figure: well known. 'Short-term escape' implies marked initial fall in
-
-Labels in a figure: IOP, followed by a transient rise with continued moderate
-
-Labels in a figure: therapy.
-
-Labels in a figure: fall in IOP. The 'long-term drift' implies a slow rise in IOP
-
-Labels in a figure: in patients who were well controlled with many months of
-
-Labels in a figure: ■Betaxolol. It is a cardioselective beta-blocker and thus can be
-
-Labels in a figure: used safely in patients prone to attack of bronchial asthma;
-
-Labels in a figure: an advantage over timolol. It is available as 0.5% suspension,
-
-Labels in a figure: and 0.25% suspension, and is used twice daily. Its action starts
-
-Labels in a figure: within 30 minutes, reaches peak in 2 hours and lasts for 12
-
-Labels in a figure: hours. It is slightly less effective than timolol in lowering the
-
-Labels in a figure: IOP.
-
-Labels in a figure: The drugs timolol and levobunolol lower IOP by blockade
-
-Labels in a figure: ■Levobunolol. It is available as 0.5% solution and its salient
-
-Labels in a figure: features are almost similar to timolol.
-
-Labels in a figure: ■Carteolol. It is available as 1% and 2% solution and is almost
-
-Labels in a figure: similar to timolol except that it induces comparatively less
-
-Labels in a figure: bradycardia.
-
-Labels in a figure: ■Metipranolol. It is available as 0.1%, 0.3% and 0.6% solution
-
-Labels in a figure: and is almost similar to timolol in all aspects.
-
-Labels in a figure: These are potent and most commonly used systemic
-
-Labels in a figure: antiglaucoma drugs. These include acetazolamide (most
-
-Labels in a figure: frequently used), methazolamide, dichlorphenamide
-
-Labels in a figure: and ethoxzolamide. CAIS available for topical are include
-
-Labels in a figure: dorzolamide and brinzolamide.
-
-Labels in a figure: Mechanism of action
-
-Labels in a figure: As the name indicates CAIS inhibit the enzyme carbonic
-
-Labels in a figure: anhydrase which is related to the process of aqueous humour
-
-Labels in a figure: production. Thus, CAIs lower the IOP by reducing the aqueous
-
-Labels in a figure: humour formation.
-
-Labels in a figure: Indications
-
-Labels in a figure: Orally used as additive therapy for short-term in the
-
-Labels in a figure: management of all types of acute and chronic glaucomas.
-
-Labels in a figure: Their long-term use is reserved for patients with high risk of
-
-Labels in a figure: visual loss, where all other treatments fail.
-
-Labels in a figure: therapy.
-
-Labels in a figure: Topical CAIS are used as second line of drug and also as adjunct
-
-Labels in a figure: Side-effects. Unfortunately, 40-50% of patients are unable to
-
-Labels in a figure: tolerate oral CAIs for long-term because of various disabling
-
-Labels in a figure: side-effects. These include:
-
-Labels in a figure: 1. Paraesthesias of the fingers, toes, hands, feet and around
-
-Labels in a figure: the mouth are experienced by most of the patients. However,
-
-Labels in a figure: these are transient and of no consequence.
-
-Labels in a figure: 2. Urinary frequency may also be complained by most of
-
-Labels in a figure: patients due to the diuretic effect.
-
-Labels in a figure: 3. Serum electrolyte imbalances may occur with higher
-
-Labels in a figure: doses of CAIS. These may be in the form of (i) Bicarbonate
-
-Labels in a figure: depletion leading to metabolic acidosis. This is associated
-
-Labels in a figure: with 'malaise symptom complex, which includes: malaise,
-
-Labels in a figure: fatigue, depression, loss of libido, anorexia and weight loss.
-
-Labels in a figure: Treatment with sodium bicarbonate or sodium acetate may
-
-Labels in a figure: help to minimize this situation in many patients. (ii) Potassium
-
-Labels in a figure: depletion. It may occur in some patients, especially those
-
-Labels in a figure: simultaneously getting corticosteroids, aspirin or thiazide [p. 446] diuretics. Potassium supplement is indicated only when significant hypokalaemia is documented. (iii) Serum sodium and chloride may be transiently reduced; more commonly with dichlorphenamide.
+3. Serum electrolyte imbalances may occur with higher doses of CAIS. These may be in the form of (i) Bicarbonate depletion leading to metabolic acidosis. This is associated with 'malaise symptom complex, which includes: malaise, fatigue, depression, loss of libido, anorexia and weight loss. Treatment with sodium bicarbonate or sodium acetate may help to minimize this situation in many patients. (ii) Potassium depletion. It may occur in some patients, especially those simultaneously getting corticosteroids, aspirin or thiazide [p. 446] diuretics. Potassium supplement is indicated only when significant hypokalaemia is documented. (iii) Serum sodium and chloride may be transiently reduced; more commonly with dichlorphenamide.
 
 4. Gastrointestinal symptom complex. It is also very common. It is not related to the malaise symptom complex caused by biochemical changes in the serum. Its features include-vague abdominal discomfort, gastric irritation, nausea, peculiar metallic taste and diarrhoea.
 

@@ -8,129 +8,77 @@ Classification
 
 A. Depending upon the mechanism of rise in IOP
 
-1. Secondary open angle glaucomas in which aqueous outflow glaucomas.
+1. Secondary open angle glaucomas in which aqueous outflow may be blocked by:
 
-inflammation).
+- Pretrabecular membrane,
 
-syndromes.
+- Trabecular: clogging, oedema and scarring or
+
+- Post-trabecular elevated episcleral venous pressure.
+
+2. Secondary angle closure glaucomas which may occur: With pupillary block, or
+
+- Without pupillary block
+
+B. Depending upon the causative primary disease, secondary glaucomas are named as follows:
+
+1. Lens-induced (phacogenic)
+
+glaucomas.
+
+2. Inflammatory glaucoma (glaucoma due to intraocular inflammation).
+
+3. Pigmentary glaucoma.
+
+4. Neovascular glaucoma.
+
+5. Glaucomas associated with iridocorneal endothelial syndromes.
+
+6. Pseudoexfoliative glaucoma.
+
+7. Glaucomas associated with intraocular haemorrhage.
+
+8. Steroid-induced glaucoma.
+
+9. Traumatic glaucoma.
+
+10. Glaucoma-in-aphakia.
+
+11. Glaucoma associated with intraocular tumours.
 
 ## LENS-INDUCED (PHACOGENIC) GLAUCOMAS
 
-acetazolamide and topical beta-blockers.
+In this group, IOP is raised secondary to some disorder of the crystalline lens. Lens-induced glaucoma can be classified as
 
-Labels in a figure: below:
+Lens-induced secondary angle closure glaucoma
 
-Labels in a figure: may be blocked by:
+- Phacomorphic glaucoma (due to swollen lens)
 
-Labels in a figure: •Pretrabecular membrane,
+- Phacotopic glaucoma (due to anterior lens displacement). Lens-induced secondary open angle glaucoma
 
-Labels in a figure: •Trabecular: clogging, oedema and scarring or
+- Phacolytic glaucoma
 
-Labels in a figure: •Post-trabecular elevated episcleral venous pressure.
+- Lens particle glaucoma
 
-Labels in a figure: 2. Secondary angle closure glaucomas which may occur:
+- Phacoanaphylactic glaucoma.
 
-Labels in a figure: With pupillary block, or
+1. Phacomorphic Glaucoma Causes. Phacomorphic glaucoma is an acute secondary angle-closure glaucoma caused by:
 
-Labels in a figure: • Without pupillary block
+Intumescent lens, i.e. swollen cataractous lens due to rapid maturation of cataract or sometimes following traumatic rupture of capsule is the main cause of phacomorphic glaucoma.
 
-Labels in a figure: B. Depending upon the causative primary disease, secondary
+- Anterior subluxation or dislocation of the lens and spherophakia (congenital small spherical lens) are causes of phacotopic (a variant of phacomorphic) glaucoma.
 
-Labels in a figure: glaucomas are named as follows:
+Pathogenesis. The swollen lens pushes the iris forward and obliterates the angle resulting in secondary acute angle closure glaucoma. Further, the increased iridolenticular contact also causes potential pupillary block and iris bombe formation. Clinical features. Phacomorphic glaucoma presents as acute congestive glaucoma with features almost similar to acute primary angle-closure (See page 238) except that the lens is always cataractous and swollen (Fig. 10.21). Demonstration of normal anterior chamber and open angle in the fellow eye helps in differentiating from the acute primary angle closure glaucoma.
 
-Labels in a figure: 1. Lens-induced (phacogenic)
+Treatment should be immediate and consists of:
 
-Labels in a figure: 2. Inflammatory glaucoma (glaucoma due to intraocular
-
-Labels in a figure: 3. Pigmentary glaucoma.
-
-Labels in a figure: 4. Neovascular glaucoma.
-
-Labels in a figure: 5. Glaucomas associated with iridocorneal endothelial
-
-Labels in a figure: 6. Pseudoexfoliative glaucoma.
-
-Labels in a figure: 7. Glaucomas associated with intraocular haemorrhage.
-
-Labels in a figure: 8. Steroid-induced glaucoma.
-
-Labels in a figure: 9. Traumatic glaucoma.
-
-Labels in a figure: 10. Glaucoma-in-aphakia.
-
-Labels in a figure: 11. Glaucoma associated with intraocular tumours.
-
-Labels in a figure: In this group, IOP is raised secondary to some disorder of the
-
-Labels in a figure: crystalline lens. Lens-induced glaucoma can be classified as
-
-Labels in a figure: Lens-induced secondary angle closure glaucoma
-
-Labels in a figure: ⚫ Phacomorphic glaucoma (due to swollen lens)
-
-Labels in a figure: •Phacotopic glaucoma (due to anterior lens displacement).
-
-Labels in a figure: Lens-induced secondary open angle glaucoma
-
-Labels in a figure: •Phacolytic glaucoma
-
-Labels in a figure: ⚫Lens particle glaucoma
-
-Labels in a figure: ⚫Phacoanaphylactic glaucoma.
-
-Labels in a figure: 1. Phacomorphic Glaucoma
-
-Labels in a figure: Causes. Phacomorphic glaucoma is an acute secondary angle-
-
-Labels in a figure: closure glaucoma caused by:
-
-Labels in a figure: Intumescent lens, i.e. swollen cataractous lens due to rapid
-
-Labels in a figure: maturation of cataract or sometimes following traumatic
-
-Labels in a figure: rupture of capsule is the main cause of phacomorphic
-
-Labels in a figure: glaucoma.
-
-Labels in a figure: ■ Anterior subluxation or dislocation of the lens and
-
-Labels in a figure: spherophakia (congenital small spherical lens) are causes of
-
-Labels in a figure: phacotopic (a variant of phacomorphic) glaucoma.
-
-Labels in a figure: Pathogenesis. The swollen lens pushes the iris forward and
-
-Labels in a figure: obliterates the angle resulting in secondary acute angle closure
-
-Labels in a figure: glaucoma. Further, the increased iridolenticular contact also
-
-Labels in a figure: causes potential pupillary block and iris bombe formation.
-
-Labels in a figure: Clinical features. Phacomorphic glaucoma presents as acute
-
-Labels in a figure: congestive glaucoma with features almost similar to acute
-
-Labels in a figure: primary angle-closure (See page 238) except that the lens is
-
-Labels in a figure: always cataractous and swollen (Fig. 10.21). Demonstration
-
-Labels in a figure: of normal anterior chamber and open angle in the fellow eye
-
-Labels in a figure: helps in differentiating from the acute primary angle closure
-
-Labels in a figure: glaucoma.
-
-Labels in a figure: Treatment should be immediate and consists of:
-
-Labels in a figure: •Medical treatment to control IOP by IV mannitol, systemic
+- Medical treatment to control IOP by IV mannitol, systemic acetazolamide and topical beta-blockers.
 
 [p. 240]
 
 ![FIGURE 10.21](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p240_fig10-21.jpg)
 
 **Fig. 10.21 Phacomorphic glaucoma. Note ciliary congestion, dilated pupil and intumescent senile cataractous lens**
-
-Labels in the figure: :; glaucoma.
 
 - Laser iridotomy may be effective in breaking the angle-closure attack.
 
@@ -145,6 +93,8 @@ Clinical features. The condition is characterised by:
 - Anterior chamber may become deep and aqueous may contain fine white protein particles, which settle down as pseudohypopyon.
 
 - Anterior chamber angle is open on gonioscopy.
+
+:
 
 - Medical therapy to lower the IOP (See page 221) followed by
 
@@ -190,7 +140,7 @@ Open-angle inflammatory glaucoma, and
 
 - Angle-closure inflammatory glaucoma.
 
-1. Open-angle inflammatory
+1. Open-angle inflammatory glaucoma
 
 Clinically, the open-angle inflammatory glaucoma may manifest as acute or chronic entity.
 
@@ -204,7 +154,7 @@ Management. It includes treatment of iridocyclitis and medical therapy to lower 
 
 [p. 241]
 
-ii. Chronic
+ii. Chronic open angle inflammatory glaucoma
 
 Mechanism of rise in IOP includes chronic trabeculitis, and trabecular scarring.
 
@@ -254,7 +204,9 @@ Clinical features include:
 
 Young myopic males typically develop this glaucoma.
 
-structures such as iris, posterior surface of the cornea (Krukenberg's spindle), trabecular meshwork, ciliary zonules and the crystalline lens.
+Characteristic glaucomatous features are similar to primary open angle glaucoma (POAG), associated with:
+
+- Deposition of pigment granules in the anterior segment structures such as iris, posterior surface of the cornea (Krukenberg's spindle), trabecular meshwork, ciliary zonules and the crystalline lens.
 
 - Gonioscopy shows pigment accumulation along the Schwalbe's line especially inferiorly (Sampaolesi's line).
 
@@ -279,6 +231,8 @@ Eales' disease.
 . Other rare causes are chronic intraocular inflammations, intraocular tumours, long-standing retinal detachment and central retinal artery occlusion.
 
 Clinical profile. NVG occurs in three stages:
+
+iridis);
 
 1. Pre-glaucomatous stage (stage of rubeosis
 
@@ -310,21 +264,7 @@ Treatment. Enucleation of the eyeball should be carried out as early as possible
 
 ## PSEUDOEXFOLIATIVE GLAUCOMA (GLAUCOMA CAPSULARE)
 
-Pseudoexfoliation syndrome (PES) is characterised by deposition of an amorphous grey dandruff-like material on
-
-Labels in a figure: open angle inflammatory glaucoma
-
-Labels in a figure: Characteristic glaucomatous features are similar to primary open
-
-Labels in a figure: angle glaucoma (POAG), associated with:
-
-Labels in a figure: •Deposition of pigment granules in the anterior segment
-
-Labels in a figure: iridis);
-
-[p. 242]
-
-the pupillary border, anterior lens surface, posterior surface of iris, zonules and ciliary processes.
+Pseudoexfoliation syndrome (PES) is characterised by deposition of an amorphous grey dandruff-like material on [p. 242] the pupillary border, anterior lens surface, posterior surface of iris, zonules and ciliary processes.
 
 - Exact source of the exfoliative material is still not known.
 
@@ -333,3 +273,45 @@ the pupillary border, anterior lens surface, posterior surface of iris, zonules 
 - Exact mechanism of rise of IOP is also not clear. Trabecular blockage by the exfoliative material is considered as the probable cause.
 
 - Clinically, the glaucoma behaves like POAG and is thus managed on the same lines.
+
+## GLAUCOMAS-IN-APHAKIA/PSEUDOPHAKIA
+
+It is the term used to replace the old term 'aphakic glaucoma. It implies association of glaucoma with aphakia or pseudophakia. It includes following conditions:
+
+1. Raised IOP with deep anterior chamber in early postoperative period. It may be due to hyphaema, inflammation, retained cortical matter or vitreous filling the anterior chamber.
+
+2. Secondary angle-closure glaucoma due to flat anterior chamber. It may occur following long-standing wound leak.
+
+3. Secondary angle-closure glaucoma due to pupil block. It may occur following formation of annular synechiae or vitreous herniation.
+
+4. Undiagnosed pre-existing primary open-angle glaucoma may be associated with aphakia. pseudophakia.
+
+5. Steroid-induced glaucoma. It may develop in patients operated for cataract due to postoperative treatment with steroids. (especially in steroid responders)
+
+6. Epithelial ingrowth may cause an intractable glaucoma in late postoperative period by invading the trabeculum and the anterior segment structures.
+
+7. Aphakic/pseudophakic malignant glaucoma (See page 242).
+
+## STEROID-INDUCED GLAUCOMA
+
+It is a type of secondary open-angle glaucoma which develops following topical, and sometimes systemic steroid therapy. Etiopathogenesis. It has been postulated that the response of IOP to steroids is genetically determined. Roughly, 5% of general population is high steroid responder (develop marked rise of IOP after about 6 weeks of steroid therapy), 35% are moderate and 60% are non-responders.
+
+Mechanism responsible for the obstruction to aqueous outflow is unknown. Following theories have been put forward:
+
+- Glycosaminoglycans (GAG) theory. Corticosteroids inhibit the release of hydrolases (by stabilizing lysosomal membrane). Consequently, the GAGS present in the trabecular meshwork cannot depolymerize and they retain water in the extracellular space. This leads to narrowing of trabecular spaces and decrease in aqueous outflow.
+
+- Endothelial cell theory. Under normal circumstances the endothelial cells lining the trabecular meshwork act as phagocytes and phagocytose the debris from the aqueous humour. Corticosteroids are known to suppress the phagocytic activity of endothelial cells leading to collection of debris in the trabecular meshwork and decreasing the aqueous outflow.
+
+- Prostaglandin theory. Prostaglandin E and F (PGE and PGF) are known to increase the aqueous outflow facility.
+
+Corticosteroids can inhibit the synthesis of PGE and PGF leading to decrease in aqueous outflow facility and increase in IOP.
+
+Clinical features. Steroid-induced glaucoma typically resembles POAG (See page 223). It usually develops following weeks of topical therapy with strong steroids and months of therapy with weak steroids.
+
+Management. It can be prevented by a judicious use of steroids and a regular monitoring of IOP when steroid therapy is a must. Treatment consists of:
+
+- Discontinuation of steroids. IOP may normalise within 10 days to 4 weeks in 98% of cases.
+
+- Medical therapy with 0.5% timolol maleate is effective during the normalisation period.
+
+- Filtration surgery is required occasionally in intractable cases.

@@ -2,13 +2,19 @@
 
 ## PRIMARY RETINAL TELANGIECTASIA
 
+Primary retinal telangiectasia refer to idiopathic congenital or acquired retinal vascular malformations. Characterized by irregular dilation of capillary bed and segmental dilation of neighbouring venules and arterioles. Primary retinal telangiectasia include:
+
+- Idiopathic juxtafoveolar retinal telangiectasia,
+
+- Coats' disease, and
+
 - Leber's miliary aneurysm.
 
 ## IDIOPATHIC JUXTAFOVEOLAR RETINAL TELANGIECTASIA
 
-from the juxtafoveal telangiectatic retinal capillaries.
+Idiopathic juxtafoveolar retinal telangiectasia also known as 'idiopathic macular telangiectasia' is a rare condition presenting with mild decrease in visual acuity due to exudation from the juxtafoveal telangiectatic retinal capillaries.
 
-been divided into three groups: 1, 2 and 3.
+Histologically, not a true telangiectasia, rather consists of structural vessel abnormalities like loss of pericytes and deposits of excess basement membrane. This condition has been divided into three groups: 1, 2 and 3.
 
 Characterized by:
 
@@ -30,65 +36,7 @@ Characteristic features of Coats' disease are:
 
 - It may present with visual loss (43%), strabismus (23%) or leucocoria (whitish pupillary reflex) (20%) and thus needs to be differentiated from retinoblastoma.
 
-- Condition usually progresses to produce exudative retinal detachment and a retrolental mass. In late stages complicated
-
-Labels in a figure: or,
-
-Labels in a figure: or more risk factors such as: Cardiorespiratory support,
-
-Labels in a figure: Prolonged oxygen therapy, Respiratory distress syndrome,
-
-Labels in a figure: Chronic lung disease, Fetal hemorrhage, Blood transfusion,
-
-Labels in a figure: Neonatal sepsis, Exchange transfusion, Intraventricular
-
-Labels in a figure: hemorrhage, Apneas, and Poor postnatal weight gain.
-
-Labels in a figure: (as determined by the neonatologist or pediatrician).
-
-Labels in a figure: 2. Role of intravitreal anti-VEGF agents. After the BEAT ROP
-
-Labels in a figure: and RAINBOW trial, intravitreal anti-VEGF agents are being
-
-Labels in a figure: considered for treatment of Type 1 ROP, especially for Zone
-
-Labels in a figure: 1 disease.
-
-Labels in a figure: •Advantage is that retinal development will be normal
-
-Labels in a figure: •Disadvantages include recurrence of disease in 20% of
-
-Labels in a figure: 3. Surgical treatment. Patients with stage IV a, IV b, and
-
-Labels in a figure: V require lens sparing vitrectomy along with endolaser
-
-Labels in a figure: photocoagulation, and retinal reattachment measures.
-
-Labels in a figure: Primary retinal telangiectasia refer to idiopathic congenital
-
-Labels in a figure: or acquired retinal vascular malformations. Characterized
-
-Labels in a figure: by irregular dilation of capillary bed and segmental dilation
-
-Labels in a figure: of neighbouring venules and arterioles. Primary retinal
-
-Labels in a figure: telangiectasia include:
-
-Labels in a figure: .Idiopathic juxtafoveolar retinal telangiectasia,
-
-Labels in a figure: • Coats' disease, and
-
-Labels in a figure: Idiopathic juxtafoveolar retinal telangiectasia also known
-
-Labels in a figure: as 'idiopathic macular telangiectasia' is a rare condition
-
-Labels in a figure: presenting with mild decrease in visual acuity due to exudation
-
-Labels in a figure: Histologically, not a true telangiectasia, rather consists of
-
-Labels in a figure: structural vessel abnormalities like loss of pericytes and
-
-Labels in a figure: deposits of excess basement membrane. This condition has [p. 276] cataract, uveitis and secondary glaucoma occur, which eventually end in phthisis bulbi.
+- Condition usually progresses to produce exudative retinal detachment and a retrolental mass. In late stages complicated [p. 276] cataract, uveitis and secondary glaucoma occur, which eventually end in phthisis bulbi.
 
 FFA highlights abnormal vessels, leakage and areas of capillary drop out.
 
@@ -140,7 +88,9 @@ Signs include:
 
 Cornea may show oedema and striae.
 
-- Anterior chamber may reveal faint aqueous flare with few if any, cells (ischaemic pseudoiritis)
+,
+
+- Anterior chamber may reveal faint aqueous flare with few if any, cells (ischaemic pseudoiritis).
 
 - Pupil may be mid dilated and poorly reacting.
 
@@ -185,10 +135,6 @@ A. Generalised photoreceptor dystrophies
 These involve the entire retina (peripheral retina more than macula) and include:
 
 Typical retinitis pigmentosa and its variants,
-
-Labels in a figure: ,
-
-Labels in a figure: .
 
 **Table 12.2: Differential diagnosis of ocular ischaemic syndrome**
 
@@ -247,7 +193,7 @@ Autosomal dominant RP (adRP), rhodopsin gene mutation, common, least severe with
 
 X-linked recessive (XLR), least common, most severe. X-linked inheritance is further of two types-simplex and multiplex. Simplex reflects isolated cases with one affected member. In multiflex, at least two family members are affected. Most of the X-linked patients become blind by third decade.
 
-- Digenic inheritance is
+- Digenic inheritance is very rare.
 
 Prevalence and demography
 
@@ -255,7 +201,7 @@ Prevalence and demography
 
 - Age. It appears in the childhood and progresses slowly, often resulting in blindness in advanced middle age.
 
-- Race. No
+- Race. No race is known to be exempt or prone to it.
 
 - Sex. Males are more commonly affected than females in a ratio of 3:2.
 
@@ -293,13 +239,15 @@ B. Fundus changes (Fig. 12.18)
 
 3. Thinning and atrophy of retinal pigment epithelium (RPE) is seen in mid and far peripheral retina with relative sparing of RPE at the macula.
 
-4. Optic disc becomes pale and waxy in later stages and ultimately consecutive optic atrophy occurs (Fig. 12.18).
+4. Optic disc becomes pale and waxy in later stages and
 
 ![FIGURE 12.18](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p277_fig12-18.jpg)
 
-**Fig. 12.18 Fundus picture of retinitis pigmentosa with consecutive optic atrophy**
+**Fig. 12.18 Fundus picture of retinitis pigmentosa with**
 
-Labels in the figure: very rare.; race is known to be exempt or prone to it..
+Labels in the figure: ultimately consecutive optic atrophy occurs (Fig. 12.18)..
+
+consecutive optic atrophy
 
 [p. 278]
 
@@ -327,11 +275,13 @@ I. Ocular associations. These include myopia, primary open-angle glaucoma, micro
 
 II. Systemic associations. Most cases of retinitis pigmentosa (RP) are isolated, i.e. with no systemic features, such cases are labelled as 'retinitis pigmentosa non-syndromic or simple. About 25% have associated systemic diseases and such cases are labelled as 'syndromic retinitis pigmentosa'. A number of specific syndromes are described:
 
-1. Laurence-Moon-Biedl syndrome. It is characterised by retinitis pigmentosa, obesity, hypogenitalism, polydactyly and mental deficiency.
+1. Laurence-Moon-Biedl syndrome. It is characterised by
 
 ![FIGURE 12.19](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p278_fig12-19.jpg)
 
 **Fig. 12.19 Field changes in retinitis pigmentosa**
+
+Labels in the figure: retinitis pigmentosa, obesity, hypogenitalism, polydactyly; and mental deficiency..
 
 2. Cockayne's syndrome. It comprises retinitis pigmentosa, progressive infantile deafness, dwarfism, mental retardation, nystagmus and, ataxia.
 

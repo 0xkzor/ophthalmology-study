@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 25: Clinical Ophthalmic Cases, OSCE and Viva Questions. Part 2 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 25: Clinical Ophthalmic Cases, OSCE and Viva Questions. Part 2 of 10. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 ## A CASE OF CORNEAL OPACITY
 
@@ -6,11 +6,29 @@
 
 Presenting symptoms. A patient with corneal opacity usually presents with a whitish scar, causing defective vision as well as cosmetic blemish.
 
+History may reveal a history of trauma to the eye or symptoms suggestive of healed corneal ulceration. Examination reveals an opacity on the cornea (See Fig. 6.32) which may be nebular, macular or leucomatous. The location, size, shape and density of the opacity must be described. Related Questions What is a corneal opacity? The term corneal opacity is used for the loss of corneal transparency due to scarring. What are common causes of corneal opacity?
+
+1. Congenital opacities
+
+2. Healed corneal wounds
+
+3. Healed corneal ulcers. What are the types of corneal opacity?
+
 1. Nebular corneal opacity. It is a faint opacity which results due to scars involving up to a few superficial lamellae of corneal stroma.
+
+2. Macular opacity. It is a dense opacity produced by scars involving up to about half the thickness of the stroma.
+
+3. Leucomatous corneal opacity (leucoma simplex). It is a very dense, white opacity, which results due to scarring of more than half thickness of corneal stroma.
+
+4. Adherent leucoma. It results when healing occurs after perforation of cornea with incarceration of the iris.
 
 Name the secondary changes which can occur in a long standing case of corneal opacity.
 
 1. Hyaline degeneration
+
+2. Calcareous degeneration
+
+3. Pigmentation
 
 4. Atheromatous ulceration.
 
@@ -29,66 +47,6 @@ First of all, the epithelium covering the opacity removed under topical anaesthe
 What are the causes of corneal vascularization?
 
 Normal cornea is avascular. In pathological states, superficial or deep corneal vascularization may occur (See Fig. 6.34).
-
-Labels in a figure: surgery like cataract
-
-Labels in a figure: and Bowman's membrane, e.g. recurrent corneal erosion
-
-Labels in a figure: syndrome.
-
-Labels in a figure: macular dystrophy and lattice dystrophy.
-
-Labels in a figure: endothelium and Descemet's membrane, e.g. cornea
-
-Labels in a figure: guttata, Fuchs' dystrophy.
-
-Labels in a figure: The high myopic irregular astigmatic refractive error seen
-
-Labels in a figure: History may reveal a history of trauma to the eye or symptoms
-
-Labels in a figure: suggestive of healed corneal ulceration.
-
-Labels in a figure: Examination reveals an opacity on the cornea (See Fig. 6.32)
-
-Labels in a figure: which may be nebular, macular or leucomatous. The location,
-
-Labels in a figure: size, shape and density of the opacity must be described.
-
-Labels in a figure: Related Questions
-
-Labels in a figure: What is a corneal opacity?
-
-Labels in a figure: The term corneal opacity is used for the loss of corneal
-
-Labels in a figure: transparency due to scarring.
-
-Labels in a figure: What are common causes of corneal opacity?
-
-Labels in a figure: 1. Congenital opacities
-
-Labels in a figure: 2. Healed corneal wounds
-
-Labels in a figure: 3. Healed corneal ulcers.
-
-Labels in a figure: What are the types of corneal opacity?
-
-Labels in a figure: 2. Macular opacity. It is a dense opacity produced by scars
-
-Labels in a figure: involving up to about half the thickness of the stroma.
-
-Labels in a figure: 3. Leucomatous corneal opacity (leucoma simplex). It is a very
-
-Labels in a figure: dense, white opacity, which results due to scarring of more
-
-Labels in a figure: than half thickness of corneal stroma.
-
-Labels in a figure: 4. Adherent leucoma. It results when healing occurs after
-
-Labels in a figure: perforation of cornea with incarceration of the iris.
-
-Labels in a figure: 2. Calcareous degeneration
-
-Labels in a figure: 3. Pigmentation
 
 [p. 536]
 
@@ -124,7 +82,11 @@ Keratoplasty is an operation in which the patient's diseased cornea is replaced 
 
 1. Lamellar keratoplasty (partial thickness).
 
+- Anterior lamellar keratoplasty (ALK), and Deep lamellar keratoplasty (DLK)
+
 2. Penetrating keratoplasty (full thickness).
+
+.
 
 ### Anterior Lamellar keratoplasty
 
@@ -142,7 +104,7 @@ Penetrating keratoplasty
 
 What is the optimum time for the removal of donor eyes from the body of a deceased?
 
-The donor eyes should be removed as early as possible (within 6 hours of death) and should be stored under sterile conditions. What are the methods of corneal
+The donor eyes should be removed as early as possible (within 6 hours of death) and should be stored under sterile conditions. What are the methods of corneal preservation?
 
 1. Short-term storage (up to 48 hours): The whole globe is preserved at 4°C in a moist chamber.
 
@@ -180,7 +142,7 @@ Arcus senilis is a degenerative condition of cornea characterized by an annular 
 
 Presenting symptoms. Patient presents with loss of vision, bluish discoloration and bulging of anterior part of the eyeball.
 
-History is suggestive of symptoms of corneal ulceration redness, photophobia, watering, loss of vision and whitish discoloration) followed by bluish discoloration and bulging of anterior part of the eye.
+(pain, History is suggestive of symptoms of corneal ulceration redness, photophobia, watering, loss of vision and whitish discoloration) followed by bluish discoloration and bulging of anterior part of the eye.
 
 Examination reveals that cornea is replaced by a lobulated ectatic scar tissue which is blackened due to the iris plastered behind it (See Fig. 6.33).
 
@@ -204,17 +166,7 @@ What are the types of staphyloma?
 
 How is an anterior staphyloma formed?
 
-In a patient with sloughing corneal ulcer when the whole cornea sloughs out, the inflamed iris is covered with exudates. Ultimately, these exudates organize and form a fibrous layer over which the conjunctival or corneal epithelium
-
-Labels in a figure: - Anterior lamellar keratoplasty (ALK), and
-
-Labels in a figure: Deep lamellar keratoplasty (DLK)
-
-Labels in a figure: .
-
-Labels in a figure: preservation?
-
-Labels in a figure: (pain, [p. 537] rapidly grows and thus a pseudocornea is formed. Since the pseudocornea is thin and cannot withstand the intraocular pressure, it usually bulges forward along with the plastered iris tissue. This ectatic cicatrix is called anterior staphyloma. What is the treatment of anterior staphyloma?
+In a patient with sloughing corneal ulcer when the whole cornea sloughs out, the inflamed iris is covered with exudates. Ultimately, these exudates organize and form a fibrous layer over which the conjunctival or corneal epithelium [p. 537] rapidly grows and thus a pseudocornea is formed. Since the pseudocornea is thin and cannot withstand the intraocular pressure, it usually bulges forward along with the plastered iris tissue. This ectatic cicatrix is called anterior staphyloma. What is the treatment of anterior staphyloma?
 
 1. Most of the times there is no chance of getting useful vision in such eyes. Therefore, treatment is carried out to improve the cosmetic appearance. Localized staphylectomy under heavy doses of steroids may be carried out. After healing, cosmetic artificial shell may be advised.
 
@@ -232,7 +184,7 @@ What is episcleritis? Describe features of a nodule of episcleritis.
 
 Episcleritis is a benign recurrent inflammation of episclera, involving the overlying Tenon's capsule but not the underlying sclera.
 
-surrounded by injection and is usually situated 2 to 3 mm away from the limbus.
+A typical nodule of episcleritis is flat, pink or purple, surrounded by injection and is usually situated 2 to 3 mm away from the limbus.
 
 What is the differential diagnosis of nodular episcleritis?
 
@@ -274,6 +226,8 @@ History of noninfectious systemic disorders such as diabetes, gout, rheumatoid a
 
 History of allergic and autoimmune disorders.
 
+General physical and systemic examination should be conducted to rule out systemic diseases enumerated in the history. Special care should be given to dental, ENT, lymph nodes and joint examinations. Ocular examination may reveal following signs (See Fig. 8.8B):
+
 Visual acuity is diminished.
 
 Lids may show slight oedema.
@@ -308,49 +262,49 @@ Related Questions
 
 Uveitis refers to inflammation of any part or whole of the uveal tract. Uveal tract includes iris, ciliary body and choroid.
 
+?
+
 I. Anatomical classification
+
+1. Anterior uveitis (iridocyclitis)
+
+2. Intermediate uveitis (pars planitis)
+
+3. Posterior uveitis (choroiditis)
+
+4. Panuveitis.
 
 II. Clinical classification
 
+1. Acute uveitis
+
+2. Chronic uveitis.
+
 III. Pathological classification
 
-Labels in a figure: A typical nodule of episcleritis is flat, pink or purple,
+1. Suppurative or purulent uveitis
 
-Labels in a figure: General physical and systemic examination should be conducted
+2. Non-suppurative uveitis, which may be:
 
-Labels in a figure: to rule out systemic diseases enumerated in the history.
+i. Non-granulomatous uveitis
 
-Labels in a figure: Special care should be given to dental, ENT, lymph nodes and
-
-Labels in a figure: joint examinations.
-
-Labels in a figure: Ocular examination may reveal following signs (See Fig. 8.8B):
-
-Labels in a figure: ?
-
-Labels in a figure: 1. Anterior uveitis (iridocyclitis)
-
-Labels in a figure: 2. Intermediate uveitis (pars planitis)
-
-Labels in a figure: 3. Posterior uveitis (choroiditis)
-
-Labels in a figure: 4. Panuveitis.
-
-Labels in a figure: 1. Acute uveitis
-
-Labels in a figure: 2. Chronic uveitis.
-
-Labels in a figure: 1. Suppurative or purulent uveitis
-
-Labels in a figure: 2. Non-suppurative uveitis, which may be:
-
-Labels in a figure: i. Non-granulomatous uveitis
-
-Labels in a figure: ii. Granulomatous uveitis.
+ii. Granulomatous uveitis.
 
 [p. 538]
 
 IV. Etiological classification (Duke-Elder's)
+
+1. Infective uveitis
+
+2. Allergic uveitis
+
+3. Toxic uveitis
+
+4. Traumatic uveitis
+
+5. Uveitis associated with non-infective systemic diseases
+
+6. Idiopathic uveitis.
 
 What is the differential diagnosis of acute iridocyclitis? Acute iridocyclitis must be differentiated from other causes of acute red eye; especially acute congestive glaucoma and acute conjunctivitis. The differentiating features are shown in Table 8.1.
 
@@ -408,6 +362,8 @@ Keratic precipitates are proteinaceous cellular deposits occurring at the back o
 
 .
 
+(10-15) in number.
+
 What are iris nodules?
 
 Iris nodules typically occur in granulomatous uveitis. Nodules situated at pupillary border are known as Koeppe's nodules, while those seen near the collarette are called Busacca's nodules (See Fig. 8.12).
@@ -418,7 +374,7 @@ Synechiae are adhesions of the iris with other intraocular structures. These can
 
 1. Anterior synechiae. These include anterior peripheral synechiae seen in the angle of anterior chamber and anterior central synechiae seen in adherent leucoma.
 
-2. Posterior synechiae. These refer to adhesions of posterior surface of iris to the anterior surface of crystalline lens or intraocular lens implant or posterior capsule or anterior phase of the vitreous. These are of the
+2. Posterior synechiae. These refer to adhesions of posterior surface of iris to the anterior surface of crystalline lens or intraocular lens implant or posterior capsule or anterior phase of the vitreous. These are of the following types:
 
 - Posterior segmental synechiae (See Figs. 8.10 and 8.15)
 
@@ -428,7 +384,7 @@ Synechiae are adhesions of the iris with other intraocular structures. These can
 
 What is seclusio pupillae and iris bombe?
 
-Annular or ring synechiae are 360° margin to anterior capsule of the lens. These prevent the circulation of aqueous humour from posterior to anterior chamber (seclusio pupillae). Thus, the aqueous collects behind the iris and pushes it anteriorly (leading to iris bombe formation).
+adhesions of pupillary Annular or ring synechiae are 360° margin to anterior capsule of the lens. These prevent the circulation of aqueous humour from posterior to anterior chamber (seclusio pupillae). Thus, the aqueous collects behind the iris and pushes it anteriorly (leading to iris bombe formation).
 
 What is occlusio pupillae?
 
@@ -440,7 +396,7 @@ When atropine is instilled in the presence of segmental posterior synechiae, the
 
 Name the various types of HLA associated uveitis.
 
-HLA-B27: Anterior uveitis seen with ankylosing spondylitis
+HLA-B27: Anterior uveitis seen with ankylosing spondylitis and Reiter's syndrome
 
 ### HLA-B5: Behcet's disease
 
@@ -456,7 +412,7 @@ One or more of the following factors cause diminution of vision:
 
 Aqueous haze
 
-- Exudates in the
+- Exudates in the pupillary area
 
 - Complicated cataract
 
@@ -480,28 +436,6 @@ Cyclitic membrane
 
 - Secondary periphlebitis retinae
 
-Labels in a figure: 1. Infective uveitis
-
-Labels in a figure: 2. Allergic uveitis
-
-Labels in a figure: 3. Toxic uveitis
-
-Labels in a figure: 4. Traumatic uveitis
-
-Labels in a figure: 5. Uveitis associated with non-infective systemic diseases
-
-Labels in a figure: 6. Idiopathic uveitis.
-
-Labels in a figure: (10-15) in number.
-
-Labels in a figure: following types:
-
-Labels in a figure: adhesions of pupillary
-
-Labels in a figure: and Reiter's syndrome
-
-Labels in a figure: pupillary area
-
 [p. 539]
 
 - Band-shaped keratopathy
@@ -510,11 +444,27 @@ Labels in a figure: pupillary area
 
 What is the treatment of iridocyclitis?
 
-1. Nonspecific treatment a.
+1. Nonspecific treatment Local therapy a.
+
+1. Mydriatic cycloplegic drugs, e.g. 1% atropine, eye drops or ointment; or 2% homatropine eye drops.
+
+2. Corticosteroid eye drops such as dexamethasone eye drops 4 times a day.
 
 b. Systemic therapy
 
+1. Corticosteroids are quite useful in severe cases.
+
+2. Nonsteroidal anti-inflammatory drugs (NSAIDs) such as aspirin and phenylbutazone are used when steroids are contraindicated.
+
+3. Immunosuppressive drugs are used in desperate and extremely serious cases.
+
+4. Adrenocorticotropic hormone (ACTH) may be required in recalcitrant cases.
+
 c. Physical measures
+
+1. Hot fomentation. It is very soothing, diminishes pain and increases circulation.
+
+2. Dark goggles give feeling of comfort by reducing photophobia.
 
 ### II. Specific treatment
 
@@ -524,7 +474,7 @@ antitubercular drugs for the underlying Koch's disease, adequate treatment of as
 
 What are the features of Fuchs' uveitis?
 
-Fuchs' uveitis is a chronic non-granulomatous type of low- grade anterior uveitis. It is unilateral and affects middle-aged persons. The disease is characterized by:
+Fuchs' uveitis is a chronic non-granulomatous type of low-grade anterior uveitis. It is unilateral and affects middle-aged persons. The disease is characterized by:
 
 - Heterochromia of iris
 
@@ -544,6 +494,8 @@ What are the features of glaucomatocyclitic crisis
 
 It typically affects young adults and is characterized by:
 
+chamber)
+
 - Recurrent attacks of acute rise of IOP (40-50 mm of Hg shallowing of anterior without
 
 - Fine KPs at the back of cornea without any posterior synechiae
@@ -558,7 +510,41 @@ What is sympathetic ophthalmitis?
 
 Sympathetic ophthalmitis is rare bilateral granulomatous panuveitis which occurs following penetrating ocular trauma usually associated with incarceration of uveal tissue in the wound. The injured eye is called exciting eye and the fellow eye which also develops uveitis is called sympathizing eye.
 
+What are Dalen-Fuchs' nodules? Dalen-Fuchs' nodules are proliferation of the pigment epithelium of iris and ciliary body to form nodular aggregations in sympathetic ophthalmitis.
+
+What is Behcet's disease?
+
+Behcet's disease is an idiopathic multisystem disease associated with HLA-B5. It is characterized by:
+
+- Recurrent acute iridocyclitis associated with, hypopyon
+
 Aphthous ulceration
+
+- Genital ulceration
+
+- Erythema multiforme.
+
+What are ocular lesions of sarcoidosis?
+
+1. Sarcoid plaque on the skin of the eyelids
+
+2. Granulomatous infiltration of the lacrimal gland with xerosis
+
+3. Conjunctival sarcoid nodules
+
+4. Episcleritis
+
+5. Iridocyclitis may occur as:
+
+Acute iridocyclitis - Chronic granulomatous iridocyclitis (more common) with Koeppe's and Busacca's nodules on the iris and mutton fat KPS Uveoparotid fever (Heerfordt's syndrome).
+
+6. Vitritis with snowball opacities
+
+7. Choroidal and retinal granulomas
+
+8. Secondary periphlebitis retinae with candle wax droppings. What is VKH syndrome?
+
+Vogt-Koyanagi-Harada's (VKH) syndrome is an idiopathic multisystem disorder associated with HLA-BW22. It is characterized by:
 
 - Cutaneous lesions such as: alopecia, poliosis and vitiligo
 
@@ -584,103 +570,9 @@ What is panophthalmitis? Describe its treatment.
 
 Panophthalmitis is an intense purulent inflammation of the whole eyeball including the Tenon's capsule.
 
-Labels in a figure: Local therapy
-
-Labels in a figure: 1. Mydriatic cycloplegic drugs, e.g. 1% atropine, eye drops
-
-Labels in a figure: or ointment; or 2% homatropine eye drops.
-
-Labels in a figure: 2. Corticosteroid eye drops such as dexamethasone eye
-
-Labels in a figure: drops 4 times a day.
-
-Labels in a figure: 1. Corticosteroids are quite useful in severe cases.
-
-Labels in a figure: 2. Nonsteroidal anti-inflammatory drugs (NSAIDs) such
-
-Labels in a figure: as aspirin and phenylbutazone are used when steroids
-
-Labels in a figure: are contraindicated.
-
-Labels in a figure: 3. Immunosuppressive drugs are used in desperate and
-
-Labels in a figure: extremely serious cases.
-
-Labels in a figure: 4. Adrenocorticotropic hormone (ACTH) may be required
-
-Labels in a figure: in recalcitrant cases.
-
-Labels in a figure: 1. Hot fomentation. It is very soothing, diminishes pain
-
-Labels in a figure: and increases circulation.
-
-Labels in a figure: 2. Dark goggles give feeling of comfort by reducing
-
-Labels in a figure: photophobia.
-
-Labels in a figure: chamber)
-
-Labels in a figure: What are Dalen-Fuchs' nodules?
-
-Labels in a figure: Dalen-Fuchs' nodules are proliferation of the pigment
-
-Labels in a figure: epithelium of iris and ciliary body to form nodular aggregations
-
-Labels in a figure: in sympathetic ophthalmitis.
-
-Labels in a figure: What is Behcet's disease?
-
-Labels in a figure: Behcet's disease is an idiopathic multisystem disease
-
-Labels in a figure: associated with HLA-B5. It is characterized by:
-
-Labels in a figure: • Recurrent acute iridocyclitis associated with, hypopyon
-
-Labels in a figure: • Genital ulceration
-
-Labels in a figure: • Erythema multiforme.
-
-Labels in a figure: What are ocular lesions of sarcoidosis?
-
-Labels in a figure: 1. Sarcoid plaque on the skin of the eyelids
-
-Labels in a figure: 2. Granulomatous infiltration of the lacrimal gland with
-
-Labels in a figure: xerosis
-
-Labels in a figure: 3. Conjunctival sarcoid nodules
-
-Labels in a figure: 4. Episcleritis
-
-Labels in a figure: 5. Iridocyclitis may occur as:
-
-Labels in a figure: Acute iridocyclitis
-
-Labels in a figure: - Chronic granulomatous iridocyclitis (more common)
-
-Labels in a figure: with Koeppe's and Busacca's nodules on the iris and
-
-Labels in a figure: mutton fat KPS
-
-Labels in a figure: Uveoparotid fever (Heerfordt's syndrome).
-
-Labels in a figure: 6. Vitritis with snowball opacities
-
-Labels in a figure: 7. Choroidal and retinal granulomas
-
-Labels in a figure: 8. Secondary periphlebitis retinae with candle wax droppings.
-
-Labels in a figure: What is VKH syndrome?
-
-Labels in a figure: Vogt-Koyanagi-Harada's (VKH) syndrome is an idiopathic
-
-Labels in a figure: multisystem disorder associated with HLA-BW22. It is
-
-Labels in a figure: characterized by:
-
 [p. 540]
 
-operation should be performed to remove the pus and infected intraocular contents leaving behind the sclera.
+Since, there is little hope of saving such an eye, evisceration operation should be performed to remove the pus and infected intraocular contents leaving behind the sclera.
 
 Which is the most common presenting symptom in a patient with choroiditis?
 
@@ -714,7 +606,7 @@ Reiter's syndrome is characterized by a triad of urethritis, arthritis and conju
 
 What are the causes ?
 
-- Senile
+- Senile of a patch of iris atrophy
 
 - Post-inflammatory
 

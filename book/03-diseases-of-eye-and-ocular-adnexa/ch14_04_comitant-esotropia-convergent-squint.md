@@ -34,9 +34,11 @@ Type of surgery. Recession of both medial recti is preferred over unilateral rec
 
 ![FIGURE 14.14](../../images/03-diseases-of-eye-and-ocular-adnexa/ch14_p342_fig14-14.jpg)
 
-**Fig. 14.14 Concomitant convergent squint (infantile esotropia): A, Before; B, After surgical correction**
+**Fig. 14.14 Concomitant convergent squint**
 
 Labels in the figure: A; B.
+
+(infantile esotropia): A, Before; B, After surgical correction
 
 2. Accommodative esotropia
 
@@ -64,7 +66,13 @@ Age of onset: 2-3 years
 
 [p. 343]
 
+00
+
+### B
+
 Fig;
+
+. 14.15 A, Accommodative esotropia B, Fully corrected with glasses
 
 Esotropia is both for near as well as distance, may be slightly more for near than distance; and is fully correctable by the use of spectacles (Fig. 14.15).
 
@@ -94,11 +102,23 @@ iii. Mixed (partially) accommodative esotropia
 
 Pathogenesis. It occurs partially due to hypermetropia and partially there in non-accommodative element.
 
+Clinical features include:
+
+- Age of onset: 2-3 years
+
+- Hypermetropia is present
+
+- AC/A ratio is usually normal
+
 Esotropia is both for near and distance.
+
+Treatment consists of:
 
 - Full hypermetropic correction usually corrects the esotropia partially (accommodative part) both for near and distance.
 
 - Surgical treatment is required for the residual esotropia (non-accommodative part).
+
+3. Essential acquired or late onset esotropia It is a common variety of concomitant convergent squint. It typically occurs during first few years of life any time after six months of age. It is of three types:
 
 Basic type. In it, the deviation is usually equal at distance and near.
 
@@ -145,30 +165,6 @@ Comitant exotropia or divergent squint is characterised by outward deviation of 
 2. Primary exotropia
 
 It may be unilateral or alternating and may present as intermittent or constant exotropia.
-
-Labels in a figure: 00
-
-Labels in a figure: B
-
-Labels in a figure: . 14.15 A, Accommodative esotropia B, Fully corrected with glasses
-
-Labels in a figure: Clinical features include:
-
-Labels in a figure: ⚫ Age of onset: 2-3 years
-
-Labels in a figure: ⚫ Hypermetropia is present
-
-Labels in a figure: ⚫AC/A ratio is usually normal
-
-Labels in a figure: Treatment consists of:
-
-Labels in a figure: 3. Essential acquired or late onset esotropia
-
-Labels in a figure: It is a common variety of concomitant convergent squint. It
-
-Labels in a figure: typically occurs during first few years of life any time after six
-
-Labels in a figure: months of age. It is of three types:
 
 [p. 344]
 

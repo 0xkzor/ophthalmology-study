@@ -4,13 +4,17 @@
 
 ## CLASSIFICATION
 
-inverses, congenital pigmentation, coloboma, drusen and hypoplasia of the optic disc.
+1. Anomalies of the optic disc. These include crescents, sites inverses, congenital pigmentation, coloboma, drusen and hypoplasia of the optic disc.
 
-nerve fibres artery and congenital tortuosity of retinal vessels.
+2. Anomalies of the nerve fibres, e.g. medullated (opaque)
 
-congenital night blindness, congenital day blindness, Oguchi's disease, congenital retinal cyst, congenital retinoschisis, congenital retinal detachment and coloboma of the fundus.
+nerve fibres
 
-and coloboma.
+3. Anomalies of vascular elements, such as persistent hyaloid artery and congenital tortuosity of retinal vessels.
+
+4. Anomalies of the retina proper. These include albinism, congenital night blindness, congenital day blindness, Oguchi's disease, congenital retinal cyst, congenital retinoschisis, congenital retinal detachment and coloboma of the fundus.
+
+5. Congenital anomalies of the macula are aplasia, hypoplasia and coloboma.
 
 [p. 258]
 
@@ -48,8 +52,6 @@ Vascular loop or a thread of obliterated vessel may sometimes be seen running fo
 
 **Fig. 12.4 Opaque nerve fibres**
 
-Labels in the figure: conspicuous patients with AIDS (HIV infection)..
-
 Mittendorf dot represents remnant of the anterior end of hyaloid artery, attached to the posterior lens capsule. It is usually associated with a posterior polar cataract.
 
 ## INFLAMMATORY DISORDERS OF RETINA
@@ -70,7 +72,7 @@ Non-pyogenic bacteria causing retinitis include: Tuberculosis, leprosy, syphilis
 
 2. Viral retinitis. For example, cytomegalic inclusion disease, rubella, and herpes zoster.
 
-Cytomegalovirus (CMV) retinitis (Fig. 12.5), zoster retinitis, progressive outer retinal necrosis (PORN) caused by an aggressive variant of varicella zoster virus, and acute retinal necrosis (ARN) caused by herpes simplex virus II (in patients under the age of 15 years) and by varicella zoster virus and herpes simplex virus-I (in older individuals) have become more in
+Cytomegalovirus (CMV) retinitis (Fig. 12.5), zoster retinitis, progressive outer retinal necrosis (PORN) caused by an aggressive variant of varicella zoster virus, and acute retinal necrosis (ARN) caused by herpes simplex virus II (in patients under the age of 15 years) and by varicella zoster virus and herpes simplex virus-I (in older individuals) have become conspicuous patients with AIDS (HIV infection). more in
 
 3. Mycotic, rickettsial or parasitic retinitis is also known to occur.
 
@@ -82,69 +84,43 @@ Usually occurs as chorioretinitis or neuroretinitis (See page 158).
 
 ![FIGURE 12.5](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p259_fig12-5.jpg)
 
-**Fig. 12.5 Fundus photograph showing typical cytomegalovirus**
+**Fig. 12.5 Fundus photograph showing typical cytomegalovirus (CMV) retinitis in a patient with AIDS. Note white necrotic retinal associated with retina haemorrhages**
 
-Labels in the figure: exactly. Many workers consider it to; Etiology; •Antitubercular therapy course has also been recommended; 2. Laser photocoagulation of the retina either PRP or feeder vessel; photocoagulation is indicated in stage of neovascularisation.; 3. Vitreoretinal surgery is required for non-resolving vitreous; haemorrhage and tractional retinal detachment.; Common vascular disorders of retina include: retinal artery; occlusions, retinal vein occlusions, diabetic retinopathy,; hypertensive retinopathy, sickle cell retinopathy, retinopathy; of prematurity and retinal telangiectasia.; Occlusive disorders of retinal vessels are more common in; patients suffering from hypertension and other cardiovascular; diseases. Common causes of retinal artery occlusion are:; 1. Atherosclerosis-related thrombosis at the level of lamina; cribrosa occurs due to hypertension and common cause of; CRAO (80%).; 2. Emboli from the carotid artery and those of cardiac origin; are the next common cause of CRAO. Three types of emboli; are known:.
-
-(CMV) retinitis in a patient with AIDS. Note white necrotic retinal associated with retina haemorrhages
-
-## RETINAL VASCULITIS
-
-Inflammation of the retinal vessels wall may be primary (Eales' disease) or secondary to uveitis.
-
-### Eales' disease
-
-It is an idiopathic inflammation of the peripheral retinal veins.
-
-It is characterised by recurrent vitreous haemorrhage; so also referred to as primary vitreous haemorrhage. It is an important cause of visual morbidity in young Asian males.
-
-Etiology. It is not known be a hypersensitivity reaction to tubercular proteins.
-
-Clinical features. It is a bilateral disease, typically affecting young adult males (20-30 years).
-
-Symptoms. The common presenting symptoms are:
-
-- Sudden appearance of floaters (black spots) in front of the eye due to small haemorrhages.
-
-- Sudden painless loss of vision due to large vitreous haemorrhage. The haemorrhage clears up but recurrences are very common.
-
-Clinical signs of the Eales' disease can be described in four stages:
-
-1. Stage of active inflammation (active retinal vasculitis)
-
-(Fig. 12.6).
-
-- The affected peripheral veins are congested and perivascular exudates and sheathing are seen along their surface.
-
-Superficial haemorrhages ranging from flame-shaped to sheets
-
-- of haemorrhages may be present near the affected veins.
-
-2. Stage of ischaemia or vascular occlusion is characterized by obliteration of the involved vessels and development of areas of capillary non-perfusion (CNP) in the periphery as evidenced on fundus fluorescein angiography.
-
-3. Stage of retinal neovascularization is marked by:
-
-- Development of abnormal fragile vessels at the junction of perfused and non-perfused retina.
-
-- Recurrent vitreous haemorrhage occurs due to bleeding from these vessels.
-
-4. Stage of sequelae or advance stage of disease is charac- terized by development of complications, which include:
-
-- Proliferative vitreoretinopathy,
-
-- Tractional retinal detachment,
+Labels in the figure: RETINAL VASCULITIS; Inflammation of the retinal vessels wall may be primary (Eales'; disease) or secondary to uveitis.; Eales' disease; It is an idiopathic inflammation of the peripheral retinal veins.; It is characterised by recurrent vitreous haemorrhage; so also; referred to as primary vitreous haemorrhage. It is an important; cause of visual morbidity in young Asian males.; Etiology. It is not known; exactly. Many workers consider it to; be a hypersensitivity reaction to tubercular proteins.; Clinical features. It is a bilateral disease, typically affecting; young adult males (20-30 years).; Symptoms. The common presenting symptoms are:; •Sudden appearance of floaters (black spots) in front of the; eye due to small haemorrhages.; •Sudden painless loss of vision due to large vitreous; haemorrhage. The haemorrhage clears up but recurrences; are very common.; Clinical signs of the Eales' disease can be described in four stages:; 1. Stage of active inflammation (active retinal vasculitis); (Fig. 12.6).; Etiology; •The affected peripheral veins are congested and perivascular; exudates and sheathing are seen along their surface.; Superficial haemorrhages ranging from flame-shaped to sheets; •; of haemorrhages may be present near the affected veins.; 2. Stage of ischaemia or vascular occlusion is characterized; by obliteration of the involved vessels and development of; areas of capillary non-perfusion (CNP) in the periphery as; evidenced on fundus fluorescein angiography.; 3. Stage of retinal neovascularization is marked by:; •Development of abnormal fragile vessels at the junction of; perfused and non-perfused retina.; •Recurrent vitreous haemorrhage occurs due to bleeding from; these vessels.; 4. Stage of sequelae or advance stage of disease is charac-; terized by development of complications, which include:; ⚫Proliferative vitreoretinopathy,; •Tractional retinal detachment,.
 
 ![FIGURE 12.6](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p259_fig12-6.jpg)
 
-**Fig. 12.6 Fundus photograph of a patient with Eales' disease (stage of inflammation). Note venous congestion, perivascular exudates and sheets of haemorrhages present near the affected veins • Rubeosis iridis, and • Neovascular glaucoma. of Eales' Treatment disease comprises: 1. Medical treatment. •Oral corticosteroids for extended periods is the mainstay of**
+**Fig. 12.6 Fundus photograph of a patient with Eales' disease (stage of inflammation). Note venous congestion, perivascular exudates and sheets of haemorrhages present near the affected veins**
 
-treatment during stage of active inflammation.
+- Rubeosis iridis, and
 
-in selective cases.
+- Neovascular glaucoma.
+
+of Eales'
+
+Treatment disease comprises:
+
+1. Medical treatment.
+
+- Oral corticosteroids for extended periods is the mainstay of treatment during stage of active inflammation.
+
+- Antitubercular therapy course has also been recommended in selective cases.
+
+2. Laser photocoagulation of the retina either PRP or feeder vessel photocoagulation is indicated in stage of neovascularisation.
+
+3. Vitreoretinal surgery is required for non-resolving vitreous haemorrhage and tractional retinal detachment.
 
 ## VASCULAR DISORDERS OF RETINA
 
+Common vascular disorders of retina include: retinal artery occlusions, retinal vein occlusions, diabetic retinopathy, hypertensive retinopathy, sickle cell retinopathy, retinopathy of prematurity and retinal telangiectasia.
+
 ## RETINAL ARTERY OCCLUSIONS
+
+Occlusive disorders of retinal vessels are more common in patients suffering from hypertension and other cardiovascular diseases. Common causes of retinal artery occlusion are:
+
+1. Atherosclerosis-related thrombosis at the level of lamina cribrosa occurs due to hypertension and common cause of CRAO (80%).
+
+2. Emboli from the carotid artery and those of cardiac origin are the next common cause of CRAO. Three types of emboli are known:
 
 - Cholesterol emboli (Hollenhorst plaque) are refractile and orange and seen at retinal vessel bifurcation. These arise from atheromas in the carotid artery.
 
@@ -154,7 +130,7 @@ in selective cases.
 
 [p. 260]
 
-3. Retinal arteritis with obliteration (associated with giant cell arteritis) and periarteritis (associated with polyarteritis nodosa, systemic lupus erythematosus, Wegner's granulomatosis and scleroderma) are other causes of CRAO. Usually cause CRAO
+3. Retinal arteritis with obliteration (associated with giant cell arteritis) and periarteritis (associated with polyarteritis nodosa, systemic lupus erythematosus, Wegner's granulomatosis and scleroderma) are other causes of CRAO. Usually cause CRAO -1-2%.
 
 4. Angiospasm is a rare cause of retinal artery occlusion. It is commonly associated with amaurosis.
 
@@ -173,6 +149,8 @@ Clinically retinal artery occlusion may present as central retinal artery occlus
 I. Central retinal artery occlusion (CRAO)
 
 It occurs due to obstruction at the level of lamina cribrosa. Symptoms. Patient complains of sudden painless unilateral loss of vision occurring over seconds. Patient may give history of transient visual loss (amaurosis fugax) in the past.
+
+below:
 
 Signs of CRAO are as
 
@@ -198,7 +176,7 @@ Signs of CRAO are as
 
 **Fig. 12.7 Fundus photograph showing marked retinal pallor in acute**
 
-Labels in the figure: -1-2%.; below:; B.
+Labels in the figure: B.
 
 central retinal artery occlusion (CRAO): A, With sparing of the territory supplied by cilioretinal artery; B, Cherry-red spot in the absence of cilioretinal artery grossly attenuated thread like arteries atrophic appearing retina and consecutive optic atrophy occur in long standing cases.
 
@@ -220,11 +198,9 @@ Treatment of central retinal artery occlusion is unsatisfactory, as retinal tiss
 
 [p. 261]
 
-![FIGURE 12.8](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p261_fig12-8.jpg)
-
 **Fig. 12.8 Superotemporal branch of retinal artery occlusion (BRAO).**
 
-Labels in the figure: formation.; Signs; Etiopathogenesis; Retinal venous occlusive disease results due to thrombus; Predisposing factors include:; 1. Age is the most important factor which affects all the three; components of Virchow's triad. Most cases occur above 50; years of age.; 2. Systemic vascular diseases include hypertension (most; common cause), carotid insufficiency, and diabetic mellitus; are other common predisposing factors.; 3. Hyperviscosity of blood as in polycythemia, hyperlipidemia,; macroglobulinemia, leukemia, multiple myeloma,; cryoglobulinemia, hyperhomocysteinemia (common).; 4. Periphlebitis retinae which can be central or peripheral; associated with sarcoidosis, syphilis, SLE, Behcet's disease,; Wegener's granulomatosis, HIV and HZV infections.; 5. Raised intraocular pressure. Central retinal vein occlusion is; more common in patients with primary open-angle glaucoma.; 6. Oral contraceptive pills in younger females and hormone; replacement therapy (HRT) in elderly females are common; risk factors. Diuretics can also cause vein occlusions.; 7. Smoking also predisposes to venous occlusive diseases.; 8. Local causes are orbital cellulitis, orbital tumors, facial; erysipelas and cavernous sinus thrombosis.; Pathogenesis; Pressure on the vein by an atherosclerotic retinal artery where the; two share a common adventitia (e.g. just behind the lamina; cribrosa and at arteriovenous crossings), secondarily induces; thrombosis in the lumen of vein in predisposed patients.; According to Virchow's triad the factors which cause thrombus; formation are:; Slowing of blood stream,; ⚫ Changes in vessel wall (damage to endothelium), and; •Changes in the blood.; Classification to retinal venous occlusive disease; 1. Central retinal vein occlusion (CRVO). It may be:; Impending central retinal vein occlusion; •Non-ischaemic CRVO (venous stasis retinopathy); • Ischaemic CRVO (haemorrhagic retinopathy).; 2. Branch retinal vein occlusion (BRVO) includes:; • Hemiretinal vein occlusion,; •Quadroretinal vein occlusion, and; Small branch occlusion.; Impending central retinal venous occlusion; Impending (partial) CRVO is more common in younger; patients as compared to adults.; Clinical features; Symptoms; Mild blurring of vision, which is worse on waking up in the; morning and improves over the day.; Mild retinal venous dilatation and tortuosity; associated with; few, scattered, small flame shaped haemorrhages and mild; macular oedema..
+Labels in the figure: formation..
 
 Note retinal pallor in superotemporal area and whitish emboli on the optic disc and in superior temporal branch of retinal artery
 

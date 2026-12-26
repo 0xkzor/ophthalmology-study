@@ -28,12 +28,6 @@ Treatment
 
 3. Assurance and if necessary psychotherapy should be given.
 
-Labels in a figure: neuritis associated with diphtheria, syphilis, diabetes,
-
-Labels in a figure: alcoholism, cerebral or meningeal diseases. The condition
-
-Labels in a figure: is usually bilateral.
-
 [p. 49]
 
 ## ASTHENOPIA AND DIGITAL EYE STRAIN
@@ -242,23 +236,23 @@ Polycarbonate, with a refractive index of 1.58, is another synthetic material us
 
 - Solid bifocals.
 
-3. Trifocal lenses have three portions, upper (for distant vision), middle (for intermediate range vision) and lower (for near vision).
+3. Trifocal lenses have three portions, upper (for distant vision), middle (for intermediate range vision) and lower (for near
 
 ![FIGURE 4.17](../../images/02-optics-and-refraction/ch04_p050_fig4-17.jpg)
 
 **Fig. 4.17 Bifocal lenses: A, Two-piece; B, Cemented supplementary wafer; C, Inserted wafer; D, Fused; E, Solid**
 
-Labels in the figure: 1000; B; C D; A; E.
+Labels in the figure: vision).; 1000; B; C D; A; E.
 
 [p. 51]
 
-Distance
-
 ![FIGURE 4.18](../../images/02-optics-and-refraction/ch04_p051_fig4-18.jpg)
 
-**Fig. 4.18 Structural characteristics of a standard progressive power add lens (PAL)**
+**Fig. 4.18 Structural characteristics of a standard**
 
-Labels in the figure: Blending region; Progressive corridor; Near; Intermediate; Optic zone; Peripheral curve; Lens edge; Back Curve; optic radius; Optical zone diameter.
+Labels in the figure: Distance; Blending region; Progressive corridor; Near; Intermediate; Optic zone; Peripheral curve; Lens edge; Back Curve; optic radius; Optical zone diameter.
+
+progressive power add lens (PAL)
 
 4. Progressive power add lenses (PALS), also known as varifocal lenses, have progressive increase in the power from distance to near simulating normal process of accommodation. A standard PAL characteristically has four zones (Fig. 4.18):
 
@@ -284,6 +278,8 @@ Annoying reflexes from the spectacle lenses can be reduced by following modifica
 
 Contact lens is an artificial device whose front surface substitutes the anterior surface of the cornea. Therefore, in addition to correction of refractive error, the irregularities of the front surface of cornea can also be corrected by the contact lenses.
 
+for contact lens Parts, curves, and nomenclature
+
 To understand the contact lens specifications following standard nomenclature has been recommended (Fig. 4.19).
 
 1. Diameters of the contact lens are as follows:
@@ -294,7 +290,7 @@ To understand the contact lens specifications following standard nomenclature ha
 
 **Fig. 4.19 A contact lens**
 
-Labels in the figure: for contact lens Parts, curves, and nomenclature; Overall diameter.
+Labels in the figure: Overall diameter.
 
 - Optic zone diameter (OZ) is the dimension of the central optic zone of lens which is meant to focus rays on the retina.
 
@@ -322,9 +318,7 @@ Labels in the figure: for contact lens Parts, curves, and nomenclature; Overall 
 
 Contact lens can be classified into different ways:
 
-Based on the nature of material
-
-Rigid non-gas permeable contact lens (PMMA)
+Based on the nature of material Rigid non-gas permeable contact lens (PMMA)
 
 Rigid gas permeable contact lens (CAB)
 
@@ -338,9 +332,7 @@ Rigid gas permeable contact lens (CAB)
 
 Therapeutic
 
-- Cosmetic
-
-Based on anatomical location
+- Cosmetic Based on anatomical location
 
 - Corneal contact lens
 
@@ -354,9 +346,7 @@ Types of contact lenses based on nature of material
 
 Depending upon the nature of the material used in their manufacturing, the contact lenses can be divided into following three types:
 
-- Hard lenses,
-
-Rigid gas permeable lenses, and
+- Hard lenses, Rigid gas permeable lenses, and
 
 - Soft lenses.
 
@@ -385,6 +375,10 @@ Based on wearing schedules the soft contact lenses of following types are availa
 ◆ Traditional or standard daily wear soft contact lenses. These usually last for 1-2 years, if proper care is taken
 
 ◆ Disposable/Planned replacement soft contact lens include:
+
+- Daily disposables Bi-weekly disposables
+
+- Monthly disposables Quarterly disposables.
 
 ♦ Extended wear contact lens.
 

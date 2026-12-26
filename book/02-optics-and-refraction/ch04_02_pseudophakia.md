@@ -46,7 +46,7 @@ Etiologically myopia may be of following types:
 
 1. Axial myopia results from increase in anteroposterior length of the eyeball. It is the commonest form. One mm increase in axial length results in -3D of myopia.
 
-2. Curvatural myopia occurs due to increased curvature of the cornea, lens or both. One mm decrease in radius of
+2. Curvatural myopia occurs due to increased curvature of the cornea, lens or both. One mm decrease in radius of of myopia. curvature of cornea results in -6D
 
 3. Positional myopia is produced by anterior placement of crystalline lens in the eye.
 
@@ -83,8 +83,6 @@ Clinical varieties of myopia
 ![FIGURE 4.4](../../images/02-optics-and-refraction/ch04_p038_fig4-4.jpg)
 
 **Fig. 4.4 Refraction in a myopic eye**
-
-Labels in the figure: of myopia. curvature of cornea results in -6D.
 
 [p. 39]
 
@@ -130,7 +128,7 @@ Symptoms
 
 - Asthenopic symptoms, i.e., eye strain and headache may occur in patients with small degree of myopia.
 
-Half shutting of the eyes may be complained the child. The child does so to achieve the greater clarity of stenopaeic vision.
+by parents of Half shutting of the eyes may be complained the child. The child does so to achieve the greater clarity of stenopaeic vision.
 
 - A change in psychological outlook of the uncorrected myopic children is very common. Due to poor far vision and normal near vision, the children become introvert, studious and develop little interest in the outdoor activities.
 
@@ -181,8 +179,6 @@ Race. More common in certain races like Chinese, Japanese, Arabs and Jews, uncom
 Heredity-linked growth of retina is presumed to be determinant in development of myopia. The sclera due to its distensibility follows the retinal growth but the choroid undergoes degeneration due to stretching, which in turn causes degeneration of retina (Fig. 4.5).
 
 2. Role of general growth process, though minor, cannot be denied on the progress of myopia. Lengthening of the posterior segment of the globe commences only during the period of active growth and probably ends with the termination of the active growth. Therefore, the factors (such as nutritional deficiency, debilitating diseases, endocrine
-
-Labels in a figure: by parents of
 
 [p. 40]
 

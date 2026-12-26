@@ -4,7 +4,13 @@
 
 [p. 34]
 
+Errors of Refraction,
+
+4 Accommodation and
+
 ## CHAPTER
+
+Asthenopia
 
 ## CHAPTER OUTLINE
 
@@ -68,17 +74,19 @@ Refractive surgery
 
 - Refractive surgery for presbyopia
 
-PY10.17: Describe and discuss functional anatomy of eye, physiology of image formation, physiology of vision including colour vision, refractive
+PY10.17: Describe and discuss functional anatomy of eye, physiology of image formation, physiology of vision including colour vision, refractive errors, colour blindness, physiology of pupil and light reflex.
+
+: Define, classify and describe the types and methods of correcting refractive errors. OP1.2: Enumerate the indications and describe the principles of refractive surgery. OP1.4
 
 ## ERRORS OF REFRACTION
 
 ## EMMETROPIA AND AMETROPIA
 
-Emmetropia (optically normal eye) can be defined as a state of refraction, where in the parallel rays of light coming from infinity are focused at the sensitive layer of retina with the accommodation being at rest (Fig. 4.1).
+Emmetropia (optically normal eye) can be defined as a state of refraction, where in the parallel rays of light coming from infinity are focused at the sensitive layer of retina with the
 
 **Fig. 4.1 Refraction in an emmetropic eye**
 
-Labels in the figure: Errors of Refraction,; 4 Accommodation and; Asthenopia; errors, colour blindness, physiology of pupil and light reflex.; : Define, classify and describe the types and methods of correcting refractive errors. OP1.2; : Enumerate the indications and describe the principles of refractive surgery. OP1.4.
+Labels in the figure: accommodation being at rest (Fig. 4.1)..
 
 Ametropia (a condition of refractive error), is defined as a state of refraction, when the parallel rays of light coming from infinity (with accommodation at rest), are focused either in front or behind the sensitive layer of retina, in one or both the meridians. The ametropia includes:
 
@@ -270,7 +278,9 @@ A. Optical treatment. Basic principle of treatment is to prescribe convex (plus)
 
 ![FIGURE 4.3](../../images/02-optics-and-refraction/ch04_p037_fig4-3.jpg)
 
-**Fig. 4.3 Refraction in a hypermetropic eye corrected with convex lens**
+**Fig. 4.3 Refraction in a hypermetropic eye corrected**
+
+with convex lens
 
 - Fundamental rules for prescribing glasses in hypermetropia include:
 
@@ -278,11 +288,9 @@ A. Optical treatment. Basic principle of treatment is to prescribe convex (plus)
 
 2. Spherical correction given should be comfortably acceptable to the patient. However, the astigmatism should be fully corrected.
 
-Age
+Hyperopia with no Hyperopia with esotropia Age manifest esotropia Cubana vast snitt >+6D >+2.5D
 
-<1 year
-
-1-2 years +5D or more
+<1 year 1-2 years +5D or more >+2D >1.5D
 
 2-3 Years >4.5D
 
@@ -363,8 +371,6 @@ Modalities for correcting aphakia include: (1) spectacles, (2) contact lens, (3)
 - Image is magnified by 30%, so not useful in unilateral aphakia (produce diplopia), i.e., pin-cushion distortion (see
 
 **Fig. 4.12D).**
-
-Labels in the figure: Hyperopia with no; Hyperopia with esotropia; manifest esotropia; Cubana vast snitt; >+6D; >+2.5D; >+2D; >1.5D.
 
 - Problem of spherical and chromatic aberrations of thick lenses.
 

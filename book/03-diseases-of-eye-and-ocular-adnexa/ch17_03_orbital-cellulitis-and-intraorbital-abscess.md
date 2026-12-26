@@ -238,7 +238,7 @@ Treatment is often difficult and inadequate. Therefore, recurrences are common. 
 
 1. Correction of underlying disease (e.g. diabetic ketoacidosis) if possible;
 
-2. Antifungal drugs, should be started immediately weight is the best choice. Amphotericin B-deoxycholate and Amphotericin B-lipid complex are less effective and more toxic.
+2. Antifungal drugs, should be started immediately -liposomal, intravenous, 5-10 mg/kg body weight is the best choice. Amphotericin B-deoxycholate and Amphotericin B-lipid complex are less effective and more toxic.
 
 - Posaconazole and isavuconazole may be given as alternative if Amphotericin B is not available.
 
@@ -262,11 +262,19 @@ Communications of cavernous sinus and sources of infection (Fig. 17.9)
 
 1. Anteriorly, the superior and inferior ophthalmic veins drain in the sinus. These veins receive blood from face, nose, paranasal sinuses and orbits. Therefore, infection to cavernous sinus may spread from infected facial wounds,
 
+Inferior ophthalmic vein Supraorbital vein Frontal sinus Superior ophthalmic vein Frontal vein (Angular vein S Maxillary sinus Facial vein
+
+Deep facial vein
+
+Intercavernous sinus
+
+Superior petrosal sinus Jugular sinus
+
 ![FIGURE 17.9](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p406_fig17-9.jpg)
 
 **Fig. 17.9 Tributaries of the cavernous sinus: A, Lateral view; B, Superior view**
 
-Labels in the figure: -liposomal, intravenous, 5-10 mg/kg body; Optic nerve; Superior petrosal sinus; Middle; Lateral sinus; meningeal; veins; Mastoid emissary vein; Cavernous sinus; Labyrinthine veins; Inferior petrosal sinus-; Jugular vein; Pterygoid plexus; A; Superior; ophthalmic vein; Cavernous; sinus; Inferior; petrosal sinus; Lateral sinus-; B; Inferior ophthalmic vein; Supraorbital vein; Frontal sinus; Superior ophthalmic vein; Frontal vein; (; Angular vein; S; Maxillary sinus; Facial vein; Deep facial vein; Intercavernous; sinus; Superior; petrosal sinus; Jugular sinus.
+Labels in the figure: Optic nerve; Superior petrosal sinus; Middle; Lateral sinus; meningeal; veins; Mastoid emissary vein; Cavernous sinus; Labyrinthine veins; Inferior petrosal sinus-; Jugular vein; Pterygoid plexus; A; Superior; ophthalmic vein; Cavernous; sinus; Inferior; petrosal sinus; Lateral sinus-; B.
 
 [p. 407]
 
@@ -327,3 +335,5 @@ Treatment
 1. Antibiotics are the sheet anchor of treatment. Massive doses of modern potent broad spectrum antibiotics should be injected intravenously.
 
 2. Analgesics and anti-inflammatory drugs control pain and fever.
+
+3. Anticoagulants' role is controversial.

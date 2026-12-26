@@ -2,15 +2,7 @@
 
 ## VITREOUS HAEMORRHAGE
 
-Vitreous haemorrhage usually occurs from the retinal vessels and may present as preretinal (sub-hyaloid) or an intragel
-
-Labels in a figure: 5551
-
-Labels in a figure: :
-
-[p. 252]
-
-haemorrhage. The intragel haemorrhage may involve anterior, middle, posterior or the whole vitreous body.
+Vitreous haemorrhage usually occurs from the retinal vessels and may present as preretinal (sub-hyaloid) or an intragel [p. 252] haemorrhage. The intragel haemorrhage may involve anterior, middle, posterior or the whole vitreous body.
 
 ### Causes
 
@@ -58,13 +50,7 @@ Signs
 
 - Direct and indirect ophthalmoscopy may show presence of blood in the vitreous cavity in small vitreous haemorrhage and non-visualization of fundus in large vitreous haemorrhage. Depending upon the location vitreous haemorrhage is labeled as:
 
-- Anterior vitreous haemorrhage,
-
-- Mid vitreous haemorrhage,
-
-- Posterior vitreous haemorrhage, or
-
-- Total vitreous haemorrhage.
+- Anterior vitreous haemorrhage, - Mid vitreous haemorrhage, - Posterior vitreous haemorrhage, or - Total vitreous haemorrhage.
 
 - Slit-lamp examination shows normal anterior segment and a reddish mass in the vitreous.
 
@@ -76,7 +62,7 @@ Fate of vitreous haemorrhage
 
 2. Organization of haemorrhage with formation of a yellowish-white debris occurs in persistent or recurrent bleeding.
 
-3. Complications like vitreous liquefaction, degeneration and khaki cell glaucoma (in
+3. Complications like vitreous liquefaction, degeneration and khaki cell glaucoma (in aphakia) may occur.
 
 4. Retinitis proliferans may occur which may be complicated by tractional retinal detachment.
 
@@ -116,13 +102,11 @@ Vitreous loss during cataract extraction.
 
 - Anterior chamber reconstruction after perforating trauma with vitreous loss.
 
+.
+
 ### Surgical technique
 
 Anterior vitrectomy is performed through the primary or new limbal or clear corneal incision to manage the disturbed vitreous during cataract surgery or in aphakic keratoplasty. It should be performed using an automated vitrectomy machine. However, if the vitrectomy machine is not available, it can be performed with the help of a triangular cellulose sponge and de Wecker's or Vanna's scissors (sponge vitrectomy).
-
-Labels in a figure: aphakia) may occur.
-
-Labels in a figure: .
 
 [p. 253]
 
@@ -172,13 +156,17 @@ An ideal vitreous substitute should be:
 
 Currently used vitreous substitutes in the absence of an ideal substitute are:
 
-Infusion
+Review Questions
+
+Short Answer Questions
 
 ![FIGURE 11.3](../../images/03-diseases-of-eye-and-ocular-adnexa/ch11_p253_fig11-3.jpg)
 
-**Fig. 11.3 Three-port pars plana vitrectomy using divided system approach**
+**Fig. 11.3 Three-port pars plana vitrectomy using**
 
-Labels in the figure: Review Questions; Short Answer Questions; Operating; microscope; Contact; lens; Suction; cutter; Vitrectomy; machine; Endoilluminator; light; 1. Describe causes, clinical features and treatment of floaters in front of eyes.; PVD).; 2. Describe causes, clinical features and complications of posterior vitreous detachment ( 3. Enumerate causes of vitreous hemorrhage , and its.
+Labels in the figure: Operating; microscope; Infusion; Contact; lens; Suction; cutter; Vitrectomy; machine; Endoilluminator; light.
+
+divided system approach
 
 1. Air is commonly used internal tamponade in uncomplicated cases. It is absorbed within 3 days.
 
@@ -202,6 +190,10 @@ Agents used are perfluoro-n-octane, perfluorotributylamine, perfluorodecalin and
 
 5. Silicone oil allows more controlled retinal manipulation during operation and can be used for prolonged intraocular tamponade after retinal detachment surgery.
 
-management
+1. Describe causes, clinical features and treatment of floaters in front of eyes.
+
+PVD).
+
+2. Describe causes, clinical features and complications of posterior vitreous detachment (3. Enumerate causes of vitreous hemorrhage, and its management
 
 .

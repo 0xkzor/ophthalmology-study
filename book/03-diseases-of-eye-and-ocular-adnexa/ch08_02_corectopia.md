@@ -1,17 +1,5 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 8: Diseases of Uveal Tract. Part 2 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
-## CONGENITAL ANOMALIES OF UVEAL TRACT
-
-## HETEROCHROMIA OF IRIS
-
-It refers to variations in the iris colour and is a common congenital anomaly.
-
-- Heterochromia iridis, colour of one iris differs from the other.
-
-- Heterochromia iridium, one sector of the iris differs from the remainder of iris.
-
-Congenital heterochromia must be differentiated from the acquired heterochromia as seen in heterochromic cyclitis, siderosis, Horner's syndrome, pigmentary glaucoma and malignant melanoma of iris.
-
 ## CORECTOPIA
 
 It refers to abnormally eccentric placed pupil. Normally pupil is placed slightly nasal to the centre.
@@ -36,13 +24,9 @@ Congenital coloboma (absence of tissue) of iris (Fig. 8.6), ciliary body and cho
 
 **Fig. 8.5 Persistent pupillary membrane**
 
-Labels in the figure: ■Incomplete coloboma may involve the iris alone, or iris and; ciliary body (more common), or iris, ciliary body and part of; choroid (i.e. stops short of optic nerve).; Atypical coloboma is occasionally found in other positions. It.
-
 uvea.
 
 **Fig. 8.6 Typical coloboma of the iris**
-
-Labels in the figure: The term uveitis strictly means inflammation of the uveal.
 
 **Fig. 8.7 Coloboma of the choroid**
 
@@ -52,13 +36,17 @@ Typical coloboma may be complete or incomplete.
 
 - Complete coloboma extends from pupil to the optic nerve, with a sector-shaped gap occupying about one-eighth of the circumference of the retina, choroid, ciliary body, iris and causes a corresponding indentation of the lens where the zonular fibres are missing.
 
-is usually incomplete.
+- Incomplete coloboma may involve the iris alone, or iris and ciliary body (more common), or iris, ciliary body and part of choroid (i.e. stops short of optic nerve).
+
+Atypical coloboma is occasionally found in other positions. It is usually incomplete.
 
 ## UVEITIS GENERAL CONSIDERATIONS
 
 ## DEFINITION
 
-Uveitis refers to the inflammation of the uveal tissue. The inflammatory process may involve predominantly anterior, intermediate or posterior uvea. However, due to anatomical continuity, often the inflammation tends to involve the whole tissue only. However, clinically there is always some associated inflammation of the adjacent structures such as retina, vitreous, sclera and cornea.
+Uveitis refers to the inflammation of the uveal tissue. The inflammatory process may involve predominantly anterior, intermediate or posterior uvea. However, due to anatomical continuity, often the inflammation tends to involve the whole
+
+The term uveitis strictly means inflammation of the uveal tissue only. However, clinically there is always some associated inflammation of the adjacent structures such as retina, vitreous, sclera and cornea.
 
 ## CLASSIFICATION
 
@@ -216,9 +204,7 @@ Autoimmune uveitis
 
 5. Atopic uveitis. It occurs due to airborne allergens and inhalants, e.g. seasonal iritis due to pollens. A similar reaction to such material as danders of cats, chicken feathers, house dust, egg albumin and beef proteins has been noted.
 
-II. Uveitis in non-infectious systemic diseases
-
-Collagen related diseases such as polyarteritis nodosa (PAN), Disseminated lupus erythematosus (DLE), uveities of rheumatoid arthritis.
+II. Uveitis in non-infectious systemic diseases Collagen related diseases such as polyarteritis nodosa (PAN), Disseminated lupus erythematosus (DLE), uveities of rheumatoid arthritis.
 
 [p. 149]
 

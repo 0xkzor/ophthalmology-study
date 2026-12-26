@@ -1,0 +1,600 @@
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Index of the book. Part 9 of 10. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+
+## T
+
+- Tacrolimus 80,449
+- Taenia echinococcus 469
+- Tafluprost 230, 443
+- Tamponade retina 292
+- Tamsulosin 193
+- Target pressure, identification of 231
+- Tarsal
+  - glands 12
+  - plate 357, 357f
+  - wedge resection 367, 367f
+- Tarsoconjunctival wedge, transposition of 367, 367f
+- Tarso-conjunctivo-mullerectomy 376
+- Tarsorrhaphy 373, 387
+  - lateral 71, 113
+  - paramedian 373
+  - permanent 373
+  - temporary 373
+- Tattooing 130, 535
+- Tear 553
+  - elimination of 384, 384f
+  - film 95, 383
+    - break-up 385, 554
+    - functions of 384, 554
+    - instability 360
+    - layers of 553
+    - promotes pathway 97
+    - protective function of 97
+    - signs 385
+    - structure of 383, 383f
+    - tests 385
+  - pH of 71
+  - physiology of 14
+  - secretion of 384
+  - substitute 83, 86
+    - topical preparations of 450
+- Temporal artery biopsy 315
+- Tenderness 65,314
+- Tenon's capsule 60, 137, 138, 168, 300, 301, 301, 398, 399f
+  - closure of 169
+- Tenotomy scissors 602, 602f
+- Tensilon test 376
+- Tension glaucoma 230, 232
+- Teratoma 412
+  - congenital 413f
+- Terrien's marginal degeneration 119, 121, 122f
+- Terson syndrome 326
+- Tetracycline 71, 72, 440, 570
+  - eye ointment 72
+  - ointment 76
+  - oral 364
+  - systemic 362
+- Thalidomide 179
+- Therapeutic soft contact lenses 117, 118
+- Thermal laser keratoplasty 54
+- Thermotherapy 297
+  - transpupillary 173, 286
+- Thiamine 567
+- Thiazides 471,570
+- Thickened white plaque 180
+- Thiel-Behnke corneal dystrophy 124
+- Three-port pars plana vitrectomy 253, 253f
+- Threshold disease 275
+- Thrombophilic disorders 260
+- Thrombosis, atherosclerosis-related 259
+- Thygeson's superficial punctate keratitis 117
+- Thyroid
+  - autoantibody assay 410
+  - eye disease 373, 377, 378f, 409, 469
+  - function tests 410
+- Thyrotoxicosis 224
+- Tigroid fundus 40
+- Timolol 222, 566
+  - maleate 230
+  - topical 206
+- Tissue adhesive 110
+    - glue 103
+  - necrosis 460
+- Titmus fly stereo test 346, 347f
+- Tobramycin 439, 565
+  - fortified 102
+- Tolosa-Hunt syndrome 408
+- Tonography 513
+- Tonometers 74
+- Tonometry 229, 511
+- Tonus allowance 579, 580
+- Tooke's knife 601, 601f
+- Topical corticosteroids 117, 119, 165
+  - side effects of 566
+- Topical penicillin therapy 76
+    - potency 3
+- Topical steroids l o 8
+    - w 6
+    - ,
+- Topography guided photorefractive keratectomy 129
+- Toric intraocular lens 129, 205f
+- Total deviation plots 516
+- Toxic anterior segment syndrome 167, 208, 210, 2101
+- Toxic conjunctivitis, chemical 84
+- Toxin 149
+  - exogenous 149
+- Toxocara canis 162
+  - catis 162
+  - chronic endophthalmitis 162
+- Toxocariasis 162, 469
+- Toxoplasma gondii 161
+- Toxoplasmic retinochoroiditis, recurrent 161
+- Toxoplasmin test 155
+- Toxoplasmosis 161, 470
+  - acquired 161
+  - congenital 161
+- Trabectome 246
+- Trabecular meshwork 216, 216, 218
+- Trabecular outflow 230, 246, 447
+- Trabecular tissue, excision of 245f
+- Trabeculectomy 222, 232, 233, 244
+  - advantages of 612
+  - operation, indications of 612
+  - sutureless 245, 245/, 605/
+  - technique of 222f, 245f
+- Trabeculitis 107
+  - herpetic 105, 108
+- Trabeculotomy 222, 244
+  - transluminal 244
+- Trachoma 67,502
+  - active 71
+  - blindness 480
+  - clinical diagnosis of 70
+  - complications of 70
+  - early treatment of 480
+  - elimination of 72
+  - grading of 70
+  - infection 71
+  - management of 71
+  - prevention of 474, 480
+  - signs of active 68f
+  - treatment of 71
+- Trachomatous inflammation
+  - follicular 68, 70
+  - intense 69f, 70
+- Tractional retinal detachment 251, 272, 291, 292, 292f
+- Tramadol 110
+- Transcutaneous retrobulbar amphotericin B 406
+- Transfrontal orbitotomy 418
+- Transillumination 400, 576
+  - test 172,577
+- Transpupillary technique 576
+- Trans-scleral
+  - local resection 173
+  - probes 457
+  - techniques 576
+- Transverse sutures 368, 368f
+- Tranta's spots 79f, 80
+- Trauma 87, 97, 252
+  - modes of 422, 425
+- Travoprost 230, 443
+- Treponema 118
+  - pallidum 118, 161
+    - immobilization 118, 161
+- Triamcinolone
+  - acetonide 271
+  - injection 379
+- Trichiasis 71, 80, 364, 365f, 500, 550
+  - causes of 550
+  - trachomatous 70, 70f
+- Trichromatic theory 19
+- Tricyclic agents 471,570
+- Trifluorothymidine 107,441, 565
+- Trifluridine 440
+- Trifocal intraocular lens 203
+  - implantation 55
+- Trisomy 470, 471, 569
+  - ocular manifestations of 569
+- Trochlear nerve 6
+- Tropicamide 579
+- Trypan blue 454
+- Tubercular uveitis 160.
+- Tuberculosis 138, 139, 468
+  - ocular lesions of 568
+- Tubular vision 229, 277
+  - causes of 527
+- Tularaemia 77
+- Tumours 89, 297, 310, 400, 416, 564
+  - anterior spreading 173
+  - benign 90, 378,552
+    - epithelial 395
+  - cartilaginous 412
+  - cells opacities 251
+  - cerebellar 327
+  - chiasmal 325, 327
+  - circumscribed 171
+  - congenital 90
+
+[p. 654]
+
+  - conjunctival 502
+  - developmental 412
+  - intraocular 191,241
+  - malignant 90, 378, 380, 552
+  - mesenchymal 412, 413
+  - metastatic 412, 416
+  - midbrain 327
+  - neuroretinal 293, 294
+  - non-pigmented 89,90
+  - pedunculated 171
+  - peripheral 299
+  - pigmented 89-91
+  - posterior spreading 173
+  - prefrontal 327
+  - premalignant 90, 380
+  - primary 293, 412
+  - secondary 294
+  - small 171
+  - solitary 379
+  - temporal lobe 327
+- Turner syndrome 471,569
+- Two pencil test 346, 347f
+- Two-way irrigation 604, 604f
+- Tylosis 360
+- Typhoid fever 468
+
+## U
+
+- Ulcer 96, 98, 100
+  - active 98, 98f
+  - cauterisation of 103
+  - dendritic 106, 106f
+  - geographical 106, 106f
+  - mechanical debridement of 103
+  - miliary 82
+  - pigmented 104
+  - ring-shaped 100f
+  - small 360
+  - stages of 81
+  - trophic 107
+- Ulcerative blepharitis 549
+  - complications of 549
+- Ulcus serpens 100, 532
+- Ultrafiltration 217
+- Ultrasonography 172, 297, 401, 410
+  - B scan 414f
+- Ultraviolet
+  - irradiations 184
+  - light sterilization 610
+  - radiation 85, 177, 433
+    - cataract 192
+    - effects of 560
+- Umbrella cells 94
+- Universal Eye Health Coverage 478
+- Universal Health Insurance Scheme 482
+- Universal Metallic Eye Speculum 597, 598f
+- Unoprostone 230
+  - isopropyl 443.
+- Upper eyelid blepharoplasty 378
+  - congenital entropion 366
+  - crease incision 418f
+  - drooping of 500
+  - eversion, two-hand technique of 501f
+  - retraction of 409
+  - squamous cell carcinoma of 381f
+  - S-shaped curve of 394f
+  - structure of 357f
+- Upper limbus 500
+- Upper palpebral conjunctiva 70f, 501
+- Upper tarsal conjunctiva, congestion of 68
+- Uraemic amaurosis 323
+- Urea 447
+- Urinary frequency 445
+- Urinary tract leads, mucosa of 463
+- Urine examination 155
+    - Vascular filling defects 519
+- Usher's syndrome 278, 562
+    - Vascular insufficiency theory 224
+- Uveal effusion syndrome 293
+    - Vascular lesions 348, 399
+- Uveal melanomas 173
+    - Vascular loop 258,274
+- Uveal meshwork 216
+    - Vascular occlusion 299, 460
+- Uveal tissue 3
+  - affections of 496
+    - Vascular optic atrophy 319
+  - inflammations of 147.
+    - Vascular permeability 264
+- Uveal tract Vascular pulsations 510
+  - blood supply of 146, 146f
+    - Vascular response 62, 63, 77
+  - congenital coloboma of 146.
+    - Vascular tumours 412
+  - diseases of 143,537
+    - Vascularization, peripheral 80
+  - tumours of 170
+    - Vasculature, loss of 519
+- Uveitis 110, 147, 148, 159, 160, 162, 164, 240, 449,
+    - Vasculitis 163 454,470, 537
+    - Vasculo-endothelial growth factors 273
+  - acquired syphilitic 161
+    - Vasoconstrictors 450
+  - acute 147
+    - anterior 151f, 152f
+    - Vasopressin 217
+  - anaphylactic 148
+    - Vasospasm 224, 264
+  - anterior 147, 150, 161-165
+    - Vector transmission 62
+  - atopic 148
+    - Veins 5, 61, 358
+  - autoimmune 148
+    - Vena verticosa 138f
+  - bacterial 148
+    - Venous drainage 146
+  - chronic 120f, 148, 150
+    - Venous stasis retinopathy 262
+  - congenital syphilitic 161
+    - Vergences 333, 501
+  - fungal 148, 160, 162
+  - glaucoma hyphema syndrome 209
+    - Vernal corneal plaque 79, 79f
+  - granulomatous 150, 154, 155t, 538
+    - Vernal keratoconjunctivitis 61, 79f, 80, 80t
+  - herpetic 105, 108
+  - hypertensive 157
+  - idiopathic 149.
+    - Vernal keratopathy 79, 79f
+  - immune-related 148
+  - infectious 148, 159, 160
+    - Vernal plaque, large 80
+  - intermediate 147, 157, 164
+    - Versions 333, 334, 501
+  - lens-induced 160, 165
+    - Vertebrobasilar artery aneurysms 326
+  - leprotic 160
+    - Verteporfin 454
+  - mild anterior 299
+    - Vertical palpebral fissure height, measurement of
+  - nomenclature 147
+  - nongranulomatous 154, 155, 538
+    - Vertically narrow palpebral fissure 500
+  - non-infectious 148, 159, 160, 164
+    - Vertically oval pupil 507
+  - nonsuppurative 148, 150
+    - Vertigo 348
+  - parasitic 148, 160, 161
+    - Vesicles
+  - pathology of 149
+  - phacoanaphylactic 165, 189, 240.
+  - phacotoxic 165
+  - posterior 147, 158, 161, 164
+  - purulent 101, 148, 166
+    - Vestibular nystagmus
+  - recurrent 148
+  - signs of anterior 151f
+  - suppurative 148
+    - Vidarabine 440
+  - syphilitic Violent iridocyclitis 100
+    - anterior 161
+    - Viral cultures 74
+    - posterior 161
+    - Viral origin 117
+  - toxic 149
+    - Virchow's triad 261
+  - traumatic 149, 160, 165
+    - Viscocanalostomy 246
+  - viral 148, 159, 162
+    - Viscoelastic material, removal of 200, 202
+- Uveoscleral outflow 219, 447
+    - Viscoelastic preparations 567
+    - Viscoelastic substance 451, 567
+
+## V
+
+- Vacuolation theory 218
+- Valaciclovir 110, 440, 441
+- Valsalva manoeuvre 234
+- van Herick method 216, 236f
+    - Viscosity agents 450
+- van Herick slit-lamp grading of angle 216, 235
+    - Visible spectrum, wavelength of 585
+- van Lint's block 610
+    - Vision 2020
+  - technique of 596f
+- Vancomycin 202
+  - fortified 102
+- Vannas scissors 603, 603f
+- Varicella zoster virus 108, 163
+    - Vision 286, 485, 563
+- Vascular circulatory loop 218f
+- Vascular diseases 293
+  - systemic 261
+- Vascular disturbances 310
+- Vascular elements, anomalies of 257
+- Vascular endothelial growth factor 271
+- stages of 259
+- topical 78
+- movement 335, 556
+- bulbar form of 79f
+- palpebral form of 78f
+- treatment of 80 375f
+- congestion of 502
+- conjunctival 78
+- formation 109
+- hyaloid system of 10
+- central 354
+- physiological 353
+- clinical uses of 567
+- injection of 197
+- properties of 451
+- removal of 197
+- implementation of 485
+- objective of 485,572
+- right to sight 484
+  - partners of 485
+- alternate 44
+- assessment of 499
+- blurring of 49
+- box 577
+- defective 36, 37, 40, 43, 85, 150, 158, 211, 495
+- dimensions of 139, 496, 538
+
+[p. 655]
+
+  - distortion of 496
+  - equalization of 584
+  - field of 289
+  - first order neurons of 16/
+  - gradual painful loss of 523
+    - painless loss of 523
+    - progressive loss of 187, 279
+  - impairment 473, 484
+    - category of 474, 474f
+  - initiation of 15
+  - loss of 276, 316, 319
+  - low 480
+  - moderate blurring of 262
+  - night 40
+  - painless rapid loss of 163
+  - peripheral field of 513
+  - physiology of 14, 15
+  - second order neurons of 16f
+  - slight blurring of 63, 65
+  - sudden bilateral loss of 325
+    - painful loss of 495,523
+    - painless loss of 252, 284, 290, 495, 522
+  - testing of 339, 344
+  - third order neurons of 16f
+  - transient loss of 496, 523
+- Visual acuity 18, 18f, 125, 187, 192, 260, 263, 305, 306, 311, 337, 400, 498, 4991, 541, 617, 619
+  - component of 17
+  - distant 497
+  - level of 474
+  - ordinary 18
+  - testing of 492, 497, 498
+  - types of 499
+- Visual adaptation 17
+- Visual agnosia 325
+  - types of 325
+- Visual angle 31,586
+- Visual axis 31,585
+- Visual cortex 17, 304, 306f
+  - lesions of 307
+  - only macula, bilateral 306f
+  - sparing macula 306f
+- Visual defects 312
+- Visual deprivation 336
+- Visual disability 475, 476f
+  - category of 475
+  - percentage of 475
+- Visual evoked potential 19
+- Visual field 315, 325, 476f, 513
+  - changes 278,317
+  - charting 290
+  - defects 226, 232, 306, 307, 454
+  - examination 313, 510
+    - technique of 510
+  - index 229
+  - loss 320
+  - normal 513f
+  - progression 229
+- Visual fixation, disorders of 354
+- Visual function, assessment of 183
+- Visual hallucinations 307, 325
+  - causes of 325
+  - types of 325
+- Visual hygiene 41
+- Visual illusions 326
+- Visual impairment 180, 473, 475
+  - causes of 475
+  - mild 474
+  - moderate 474
+  - moderate to severe 484
+  - prevalence of 475
+  - severe 474
+  - WHO definition of 571
+- Visual improvement 192.
+- Visual impulse 16
+  - transmission of 15, 16
+- Visual loss 283, 310, 314
+  - central 326
+  - peripheral 326
+- Visual maturation, delayed 323
+- Visual pathway 4, 302, 563
+  - anatomy of 302
+  - blood supply of 304
+  - component of 303, 303, 563
+  - gross anatomy of 4f
+  - lesions of 305, 306/ neurons of 302
+- Visual perception 17,563
+- Visual processing 17
+- Visual prognosis 250, 432
+- Visual sensation 303, 3031
+  - pathway of 16, 303, 303f
+- Visual signals, parallel processing of 16, 17
+- Visual status assessment 192
+- Visual symptoms 49, 277, 317, 496
+- Visually-evoked response 311, 520
+  - abnormal record of 521
+  - normal record of 521
+  - technique of 520
+- Vitamin 102, 286, 472
+  - A 472, 567, 570
+    - deficiency 463, 465
+    - rich sources of 466f
+    - supplements 466
+    - therapy 465
+  - B deficiency 466
+  - B1, deficiency of 567
+  - B2 deficiency, ocular manifestations of 567
+  - C deficiency 466
+    - ocular manifestations of 567
+  - D 472, 570
+    - deficiency 466, 567
+  - D3 50
+  - E, role of 192
+- Vitelliform
+  - disease 280f
+  - macular dystrophy 280
+- Vitrectomy 163, 252, 292
+  - anterior 202, 252
+  - indications of 560
+  - operation 540
+  - probe 202f
+  - subtotal 252
+  - total 252
+  - unit 598f
+- Vitreomacular traction 283
+- Vitreoretinal bands, presence of 293
+- Vitreoretinal degenerations 252
+- Vitreoretinal dystrophy 277, 279
+- Vitreoretinal surgery 259, 293
+  - steps of 292
+- Vitreoretinopathy, familial exudative 279
+- Vitreous 11, 154, 251, 279, 427f
+  - anterior 157, 251
+  - base 249
+  - body 249
+    - parts of 248
+  - bulge 208
+  - cortex anterior face of 249
+    - posterior face of 249
+  - degeneration 251
+    - causes of 560
+  - detachment of 250, 251, 270, 424
+  - developmental disorders of 249
+  - diseases of 248,560
+  - disorders of 249
+  - fluorophotometry 453
+  - functions of 560
+  - gross anatomy of 249f
+  - haemorrhage 251, 262, 270, 424, 560
+    - causes of 560
+    - fate of 252
+    - mechanisms of 252
+  - humor 249
+  - liquefaction 250
+  - loss, management of 207
+  - opacification, severe 157
+  - opacities 158, 251
+    - causes of 560
+  - pigments 290
+  - prolapse 207
+  - reveals, biomicroscopic examination of 250
+  - signs 291
+  - substitutes 253
+- Vitritis 161f, 163, 299
+- Vogt's lucid interval 119
+- Vogt's palisades 60
+- Vogt's triad 238
+- Vogt's white limbal girdle 119
+- Vogt-Koyanagi-Harada syndrome 139, 166, 449, 538, 539
+- von Graefe's knife 601, 601f
+- von Graefe's sign 409
+- von Helmholtz's capsular theory 46
+- von Hippel Lindau syndrome 299
+- Voriconazole 105
+- Vortex keratopathy 454
+- Vossius ring 423, 508
+- V-Y operation 371, 371f

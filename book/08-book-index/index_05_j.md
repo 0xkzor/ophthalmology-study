@@ -1,0 +1,814 @@
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Index of the book. Part 5 of 10. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+
+## J
+
+- Jackson's box cylinder 492
+- Jackson's cross cylinder test 582, 583, 583f, 588
+- Jaeger's chart 499, 499f
+- Janashree Bima Yojana 482
+- Javal-Schiotz keratometer 581, 582f
+  - basic structure of 582f
+- Jaw claudication 314
+- Jaw-winking phenomenon 375
+- Jerk nystagmus 558
+- Jones dye test 388, 500
+- Jones operation 368
+- Jones test 388, 388f
+- Juxtacaecal choroiditis 159
+- Juxtacanalicular meshwork 216
+- Juxtafoveolar retinal telangiectasia, idiopathic 275
+- Juxtapapillary choroiditis 159
+- Juxtapapillary tumors 299
+
+## K
+
+- Kahook dual blade 246
+- Kaposi's sarcoma 568
+- Kayser-Fleischer ring 190, 427
+- Kearns Sayre syndrome 348
+- Keith classification 266
+- Kelley's punch 605, 605/
+- Kelman multiflex intraocular lens 196/, 203, 203, 204f
+- Kelman-McPherson forceps 604, 604f
+- Kelt needle holder 600
+- Keratic precipitates 107, 150, 151, 193, 538
+- Keratitis 97, 106, 531
+- allergic 96, 112
+    - Keratoprosthesis 71, 135, 135f, 433
+- bacterial 97
+- deep 96, 118
+- epithelial 106, 109
+    - Keratotomy, astigmatic 55, 55f
+- exposure 113, 114f, 409
+    - Keratouveitis 109
+- filamentary 116, 117, 535
+    - Kerectasia 130
+- fungal 103, 112
+    - Ketoconazole 162, 442
+- herpetic 534
+  - idiopathic 97
+    - Ketorolac 566
+  - immune-mediated 96.
+    - Khodadoust line 133
+  - infectious 96, 97
+    - Kinetic perimetry 513
+  - interstitial 118, 118f, 535
+    - Kissing naevus 379
+    - Kjer's optic neuropathy 312, 313
+  - marginal 360
+  - metaherpetic 107
+    - Klebsiella pneumoniae 65
+  - microbial 96, 97
+    - Koch's disease 156
+    - Koch-Weeks bacillus 62
+  - mycotic 103.
+  - necrotizing stromal 107
+    - Koeppe's lens, modified 593, 593f
+    - Koeppe's nodules 150, 152, 153f
+  - neuroparalytic 534
+    - Koeppe's oscillatory illumination 575
+  - neurotrophic 112
+    - Krachmer spots 133
+  - non-infectious 96, 112
+    - Krause glands 60, 383
+  - non-suppurative deep 118
+    - Kreb's citric acid cycle 178
+  - non-ulcerative 96, 115
+    - Krimsky corneal reflex test, modified 345
+  - nummular 109, 109f
+    - Krimsky's test 590
+  - phlyctenular 82
+    - Krypton laser emits 458
+  - protozoal 110
+    - Kuhnt valleys 144
+  - punctate 117
+    - Kuhnt-Szymanowski operation, modified 371f
+    - sub-epithelial 116/ Kveim's test 155
+  - recurrent herpetic 534
+    - Kyrieleis arteriolitis 161
+  - stromal 105, 107
+    - viral 534
+  - subepithelial 116f
+    - Laceration 420
+  - superficial 69, 72, 96
+    - Lacquer cracks 41
+  - suppurative 112
+    - Lacrimal abscess, stages of 391, 391f
+    - deep 96, 118
+    - Lacrimal apparatus 5, 12, 382f, 618, 620
+  - syphilitic interstitial 118
+  - traumatic 97
+  - trophic 105, 112
+  - ulcerative 96
+    - phlyctenular 82
+    - vernal 79
+    - Lacrimal bone 396
+  - viral 105, 112
+    - Lacrimal canaliculi 383
+  - zoster 109, 110
+    - Lacrimal cannula 606, 606f
+- Keratoacanthomas 379
+    - Lacrimal deficiency 384
+- Keratoconjunctivitis 73
+  - acute epidemic 73f
+    - Lacrimal excretory system 389f
+    - Lacrimal fistula, external 392f
+  - adenoviral 74
+  - atopic 61, 80, 801
+    - Lacrimal gland 8, 12, 12f, 164, 382
+  - epidemic 73
+  - palpebral vernal 78
+  - phlyctenular 81
+  - superior limbic 116, 117f
+  - toxic 84
+  - vernal 61, 79, 80, 801
+- Keratoconus 80, 127, 128, 128, 129, 338, 535
+- Keratoglobus 95, 129, 129f
+- Keratolysis, marginal 114
+    - Lacrimal mucocele 390f
+- Keratomalacia 464, 465, 536
+- Keratome 601, 601/ Lacrimal nerve 6
+  - extension 602, 602/ Lacrimal passages 383
+- Keratometer Lacrimal probes 606, 606f
+  - principle of 581
+    - Lacrimal pump mechanism 384f
+  - types of 581
+    - Lacrimal puncta 383
+- Keratometry 33, 43, 128, 193, 581, 582f
+- Keratoneuritis, radial 111, 112
+    - Lacrimal sac 12, 383, 389f, 390, 392/
+- Keratopathy 535
+  - exposure 373
+  - filamentary 117
+  - vernal 79, 79f
+- Keratoplasty 110, 119, 129, 130, 132, 134f, 481, 536
+  - conductive 54
+- contralateral 132
+- indications for 536
+- operation, complications of 536
+- penetrating 71, 103, 112, 130, 132, 536
+- rotational 132
+- technique of 134f
+- therapeutic penetrating 105
+- prerequisites of 135
+- oral 112
+
+## L
+
+- diseases of 382
+- examination of 193, 500
+- lesions 430
+- operations 613
+- sequelae 70
+- carcinoma 395
+- duct 383
+  - obstruction 385
+- epithelial tumours of 395
+- non-epithelial tumours of 395
+- prolapse 359
+- swellings of 394
+- tumours of 395, 412
+- stages of 390
+- inspection of 500
+- additional instruments for 605
+- area, inspection of 500
+- dissection of 392
+- dissector and curette 606, 606f
+- mild grade inflammation of 390
+- removal of 394
+
+[p. 642]
+
+- Lacrimal syringing 193, 453, 500, 553
+  - indications of 553
+  - technique of 388f
+  - test 387
+    - interpretation 388f
+- Lacrimation 139, 150, 221, 236
+  - central 387, 497
+  - excessive 390
+  - mild 87
+- Lacrimatory nucleus 8f
+- Lactic dehydrogenase 297
+- Lactoferrin 97
+- Lagophthalmos 372, 373, 373, 385, 500, 551
+  - causes of 525
+- Lamellar cataract 180, 181f
+  - features of 542
+- Lamellar dot sign 226
+- Lamellar keratectomy 86
+- Lamellar keratoplasty 86, 120, 121, 126, 132
+- Lamellar laceration 420
+- Lamellar separation, stages of 184
+- Lamina cribrosa 257, 304
+- Lamina fusca 137
+- Langerhans cell 94
+  - histiocytosis 416
+- Laser 456, 613
+  - ablation corneal procedures 53
+  - beam, production of 456
+  - burns, focal 613
+  - delivery system 456
+  - effects, mechanisms of 457
+  - energy delivery, modes of 457
+  - indirect ophthalmoscope 456
+  - in-situ keratomileusis, procedure of 53f
+  - interperometry 459
+  - iridotomy 238, 240, 458
+  - light, properties of 456, 613
+  - medium 456
+  - peripheral iridotomy 238, 244
+  - photocoagulation 259, 275, 283, 297
+    - complications of 458
+  - production system 456
+    - component of 456f
+  - pupilloplasty 212
+  - safety 459
+  - scanning imaging techniques 459
+  - therapy 271
+  - tissue interaction, category of 457f
+  - trabeculoplasty 231
+  - treatment 613
+  - tube 456
+  - types of 457
+  - uses of 458
+- Laser-assisted in situ keratomileusis 38, 53, 55, 459
+  - advantages of 54
+  - hyperopic 38,54
+  - operation 587
+- Laser-assisted subepithelial keratomileusis 54
+- Lash
+  - abnormalities 360
+  - infestation 362
+- Latanoprost 230, 443
+- Lateral canthal tendon laxity 370
+- Lateral canthotomy incision 418f
+- Lateral eyebrows, loss of 80
+- Lateral geniculate nucleus 318
+  - lesions of 306
+- Lateral rectus 331f
+  - muscles 332
+  - palsy 350f
+- Lateral tarsal strip 369
+  - procedure 369f
+  - technique 370
+- Lattice corneal dystrophy 122, 124, 124f
+- Lattice degeneration 288, 288f
+- Laurence-Moon-Biedl syndrome 278, 562
+- Lead 472, 570
+- Leber's congenital amaurosis 280
+- Leber's hereditary optic neuropathy 312, 313
+- Leber's miliary aneurysm 275, 276
+- Lens 28, 154, 207, 423, 427f, 460, 614, 618, 620
+- absorbs rays 24
+- accommodation, efferent pathway for 308
+- accommodative power of 176
+- anterior surface of 508, 526
+- antioxidant mechanisms of 178
+- aspiration 201
+  - surgical steps of 201
+- attachments of 175
+- based procedures 54, 55
+- biochemical composition of 177
+- capsule 11, 176
+- cardinal data of 28
+- care of 52
+- coloboma of 212, 212f, 508
+- colour of 187
+- congenital
+  - absence of 37
+  - anomalies of 212
+- curves of 51
+- delivery, methods of 195
+- designs 50
+- diseases of 175, 540
+- dislocation of 189, 212, 424, 507, 541
+- displacement of 210, 211f
+- edge of 51
+- epithelium 176
+- examination 507, 574, 576, 577
+- expressor 599, 600f
+- fibres
+  - primary 11
+  - secondary 11
+- fitting of 52
+- fragmentation 201
+- fragments, posterior loss of 208
+- functions of 177
+- luxation of 212
+- materials 50
+- matter
+  - absorption of 37
+  - aspiration of 202
+  - irrigation of 202
+- metabolic activities of 177
+- opacity classification system 188f
+- particle 506
+  - glaucoma 240
+- placode 9, 11
+- posterior dislocation of 37
+- power of 28, 51
+- preventive antioxidant mechanisms of 178
+- protein
+  - glaucoma 240
+  - role of 178
+- removal, main steps of 611
+- respiratory quotient of 178
+- shape of 508
+- spatula 603, 604f
+- spontaneous dislocation of 206
+- subluxation of 189, 424, 508, 526,541
+- substance comprises lens fibres 176
+- suspensory ligaments of 176
+- thickness of 51
+    - Light
+- transparency 178
+  - loss of 184
+- traumatic absorption of 424
+  - displacement of 211
+  - extrusion of 37
+- types of 28
+- vesicle, formation of 9, 9f, 11
+- wounds of 426
+- Lensectomy 202
+- Lenticonus 212
+  - anterior 213, 508
+  - posterior 213, 508
+- Lenticule, removal of 54f
+- Lentigo maligna type 381
+- Lepromin test 155
+- Leprosy 469
+  - ocular lesions of 568
+- Lesions
+  - chronic stage 108, 109
+  - congenital 348
+  - limbal 112
+  - site of 325
+  - toxic 348
+  - traumatic 310, 348, 426
+- Letterer-Siwe disease 416
+- Leucaemic retinopathy 273
+- Leucomatous corneal opacity 130
+- Leukocoria 189, 1891, 250, 295f
+  - causes of 526
+  - differential diagnosis of 297
+- Levator aponeurosis dehiscence repair 360
+- Levator function 376, 552
+  - assessment of 375, 376f
+- Levator palpebrae superioris muscle 357, 374
+- Levator resection 376, 377f
+  - amount of 376
+- Levobunolol 230, 445, 566
+- Levocycloversion 333, 501
+- Levodepression 333, 334, 501
+- Levoelevation 333,334, 501
+- Levoversion 333, 334, 501
+- Lidocaine, topical 110
+- Lids 76, 167, 237, 460, 469, 614
+  - affections of 496
+  - aperture congruity, disorders of 385
+  - arteries of 358
+  - clamp 603, 603f
+  - examination of 193
+  - half closure of 43
+  - hygiene 360, 361
+  - lag 374, 409
+  - lesions 110, 433
+  - malignant tumour of 552
+  - margin 80, 357, 361, 370, 500
+    - cleaning 360
+    - hyperaemia of 66
+    - inflammations of 81, 360
+    - inturning of 366
+    - sticking together of 63
+  - movements of 500
+  - oedema of 150, 374
+  - parallel conjunctival folds 385
+  - passive oedema of 359
+  - position of 356
+  - retraction 377, 378f, 409f
+    - causes of 377
+  - sequelae 83
+  - signs 70
+  - solid oedema of 359
+  - spatula 605, 605f
+  - speculums 597
+  - surgery, additional instruments for 605
+  - swelling of 65, 100, 404
+  - tumours 552
+  - adaptation 17
+  - deprivation 336
+  - deviation of ray of 338
+  - diffraction of 32
+  - examination, diffuse 101
+  - flashes of 40
+  - nature of 23
+  - perception of 193
+  - rays, projection of 193
+  - reaction 507
+
+[p. 643]
+
+  - reflection of 25, 585
+  - reflex, pathway of 307
+  - refraction of 26, 27f
+  - sense 17
+  - visible spectrum of 24f
+- Lim's forceps 599f
+- Limbal
+  - autograft 86, 86f
+  - epithelial basal cells 60
+  - incision, anterior 244f
+  - involvement, clock hours of 432
+  - relaxing incisions 55
+  - ring method 428, 428f
+  - scar 37
+  - stem cell 60
+    - deficiency disorder 85
+- Limbus 3
+  - sclera 618, 620
+- Linear capsulotomy 197
+- Lipid keratopathy
+  - primary 120
+  - secondary 120
+- Lipiflow 362
+- Lipodermoid 90, 90f, 412, 413f
+- Lipoid keratopathy 120
+- Liquefaction 424
+- Lisch epithelial corneal dystrophy 123
+- Lister's perimeter 513, 514f
+- Lithium carbonate 471, 570
+- Local ocular therapy 465
+- Local vascular anomalies 88
+- Localizing intraocular foreign body, methods of 559
+- Log contrast sensitivity score 18f
+- Logmar visual acuity chart 498, 498f
+- Long posterior ciliary artery 138f, 146
+- Long-acting steroid, intralesional injection of 363
+- Loteprednol 566
+- Loupe and lens examination, technique of 574f
+- Low tension glaucoma 230, 547
+- Low vision 480
+  - aid 41, 279, 286
+- Lowe's syndrome 96, 179, 183, 190, 213, 223
+- Lower eyelid
+  - blepharoplasty 378
+  - congenital entropion 366
+  - ectropion of 391
+  - retractors disinsertion of 370
+    - plication of 368, 369f
+    - recession of 411
+  - skin, dermatitis of 370
+- Lower fornix, examination of 501f
+- Lower punctum, eversion of 389
+- Lubricants 121
+- Luedde's exophthalmometer 400, 401f
+- Lyell syndrome 83
+- Lyme disease 138
+- Lymph nodes
+  - preauricular 61, 65
+  - submandibular 61
+- Lymphadenopathy, preauricular 72, 74, 75
+- Lymphangioma 413
+- Lymphatics
+  - cyst 89,502
+  - drainage 8, 8f
+  - medial group of 8
+- Lymphocyte 150, 430
+- Lymphoid
+  - hyperplasia atypical 415
+    - benign reactive 415
+  - hypophysitis 305
+  - malignancies 149
+  - tissue, conjunctival associated 81
+- Lymphoma
+  - chronic lymphocytic 416.
+    - Marginal corneal ulcer 103f
+  - follicular center 416
+    - Mariotte physiological blind spot 255
+  - high-grade 416
+- Lymphoproliferative disorders 412
+    - Masquerade syndrome 148, 149, 160
+- Lymphoproliferative tumours 415
+    - Mast cell 97
+- Lysozyme 97
+
+## M
+
+
+## M
+
+- cell 16
+- Macropsia 158, 523
+- Macula 262, 280f, 425, 509
+  - congenital anomalies of 257
+  - lutea 255
+- Macular area, mild elevation of 281
+- Macular corneal
+  - dystrophy 125, 125f
+  - opacity 130
+- Macular crystals 454
+- Macular defects, bilateral homonymous 307
+- Macular degeneration 288
+  - age-related 284, 285f, 524f, 562
+  - atrophic age-related 284
+  - exudative age-related 285
+- Macular disorders 280
+- Macular dystrophies 277
+  - hereditary 279
+- Macular function tests 193
+- Macular grid test 516
+- Macular hole 286, 287f
+  - Gass classification of 286
+  - idiopathic 286
+  - traumatic 286
+- Macular lesion 162
+- Macular oedema 276, 454
+  - causes of 526
+  - chronic 263
+- Macular photocoagulation 271,272
+- Macular pigments 458
+- Macular Research Classification Committee 284
+- Macular telangiectasia, idiopathic 275
+- Maculo-papular rashes 108
+- Maculopathy acquired 281
+  - diffuse exudative 270
+  - ischaemic 270
+  - mixed 270
+- Madarosis 80, 360, 366, 500, 524
+- Maddox rod test 339, 340f
+- Maddox tangent scale 340f
+- Maddox wing test 339, 340f, 341f
+- Magnetic intraocular foreign body, removal of 429f
+- Magnetic resonance imaging 311, 401
+- Magnocellular pathway 16, 17.
+- Malignancy 158
+- Malignant epithelial tumours 395
+- Malignant melanoma 90, 91, 146, 171, 171f, 173, 293f, 381, 381f
+  - diffuse 171
+- Malyugin ring 607, 607f
+- Mandible, neck of 596
+- Mandibulofacial dysostosis 402
+- Mannitol 447
+  - intravenous 237
+- Mantle layer 10
+- Manual perimetry 513
+- Manual small incision cataract surgery 197
+  - over phacoemulsification, demerits of 195
+  - surgical steps of 197, 199f
+- Manz glands 60
+- Marcus Gunn jaw-winking ptosis 374
+- Marcus Gunn pupil 290, 308, 563
+  - causes of 308, 526
+- Marfan's syndrome 128, 210, 210f, 213, 508
+- Margin reflex distance 375, 375f
+- Marginal catarrhal ulcer 103, 103, 533
+- Marginal chalazion 363
+  - treatment of 550
+  - non-neoplastic 149
+  - stabilizer 78, 79, 81, 450
+- Matrix cell layer 10
+- Mature senile cataract 185, 185/189, 189t
+- Maxillary bone 396
+- Maxillary nerve 61
+  - branch 61
+- Maxillary processes, visceral mesoderm of 9
+- Maxwell-Lyon sign 78
+- McCallan's classification 70
+- McCarey Kaufman medium 133
+- Measles 467
+  - ocular lesions of 568
+- Mebomion gland dysfunction 361
+- Mechanical ocular injuries 559
+- Medial canthal tendon laxity 370
+- Medial orbital wall 396
+- Medial palpebral ligament, exposure of 392
+- Medial rectus 331f
+  - muscles 332
+- Median facial cleft syndrome 402
+- Medical therapy 230, 242
+  - initiation of 231
+- Medium drusens 284
+- Medium wavelength sensitive 19
+- Medrysone 448, 566
+- Medulloepithelioma 173
+- Meesmann's corneal dystrophy 123, 221
+- Megalocornea 95
+- Meibography 361
+- Meibomian cyst 549
+- Meibomian gland 358
+  - carcinoma lower eyelid 381f
+  - diseases 385
+  - dysfunction 361
+  - opening of 361
+- Meibomianitis 80
+- Meibomitis 360, 361
+  - acute 361
+  - chronic 361, 361f
+  - treatment of 361
+- Melanin 458
+- Melanocarcinoma 381
+- Melanocytic pigmentation 89
+- Melanocytoma 170
+- Melanoma
+  - choroidal 171f, 172f
+  - primary 91
+- Melanosis
+  - oculi, congenital 89f
+  - precancerous 91
+- Membranous occlusion 389
+- Meningeal sheaths 303, 304
+- Meningiomas 414
+  - primary intraorbital 414.
+- Meningitis 324, 326, 568
+- Meningococcal infection 468
+- Meniscus lenses 50
+- Menstruation 328
+- Meridional amblyopia 336
+- Mesenchyme 9, 10f
+  - fibrous layer of 10
+  - vascular layer of 10
+- Mesoderm 12
+- Metabolic disorders 139
+- Metabolic syndromes 223
+- Metallic rule 601
+- Metamorphopsia 158, 286, 523
+- Metaplasia 463
+- Metastasis 295, 381
+- Metastatic orbital tumours 416
+- Methazolamide 446
+
+[p. 644]
+
+- Methicillin 439
+- Methotrexate 449
+- Methyl alcohol toxic optic neuropathy 314
+- Methylated spirit 609
+- Methylcellulose 451
+- Methylprednisolone 159, 312, 315
+  - intravenous 312
+- Methysergide 329
+- Metipranolol 445
+- Meyer's loop 306
+- Mickulicz's syndrome 164
+- Miconazole 105, 442
+- Microaneurysms 265, 268
+- Microangiopathy 268
+  - effects of 268
+- Microblepharon 358
+- Microcornea 95
+- Microcystoid retinal degeneration 289
+- Microdendritic epithelial ulcer 109f
+- Microincision cataract surgery 201
+- Microphthalmia 250
+- Microphthalmos 96, 500
+- Micropsia 158
+  - cause of 523
+- Microscopic residual tumor 298
+- Microspherophakia 213
+- Microsporidia 101
+- Microtropia, diagnosis of 590
+- Microvascular occlusions 268
+- Middle apertures 137
+- Middle chiasmal syndrome 305
+- Migraine 328, 329
+  - classic 329
+  - common 329
+  - neurovascular theory of 328
+  - ophthalmoplegic 329, 348
+  - retinal 329
+  - types of 329
+- Mikulicz's syndrome 395, 400
+- Miliary phlyctenular conjunctivitis 82
+- Minimally invasive glaucoma surgery 246
+- Miosis, causes of 526
+- Miotics 230, 444, 446, 565
+  - mechanism of action of 565
+- Mirrors
+  - retinoscopes 577, 578f
+  - types of 25
+- Mission Mode Cataract Surgery Campaign 479
+- Mitchell-Wong classification 266, 266t
+- Mitochondrial optic neuropathy, congenital 312f
+- Mitomycin-C 86, 449
+- Mitral valve prolapse 128
+- Mittendorf dot 258
+- Mixed accommodative esotropia 343
+- Mixed cell melanomas 171
+- Mizuo-Nakamura phenomenon 279
+- Modern extracapsular cataract extraction 194
+- Moist chamber method 133
+- Moist heat sterilization methods 608
+- Moles, congenital 91
+- Moll glands 358
+- Molluscum contagiosum 84, 364, 365f
+- Molteno implant 246f
+- Monoamine oxidase inhibitors 471, 570
+- Monocanalicular intubation 389
+- Monochromatic 456
+  - light 24
+- Monofocal intraocular lenses 203
+  - advanced 203
+- Monophosphate shunt 178
+- Monotherapy 231
+- Monovision conductive keratoplasty 55
+- Monovision laser assisted in-situ keratomileusis 55
+- Mooren's ulcer 114, 115f, 119, 449, 534
+- Moraxella 101
+  - Axenfeld bacillus 62
+  - lacunata 62, 65
+- Morgagnian hypermature cataract 185, 186f
+- Morphea 380
+- Morphine 471, 570
+- Mosquito artery forceps 599
+- Motor nerves 6, 358
+  - palsies 109
+- Motor obstacles 341
+- Movements, unilateral 332, 501
+- Moxifloxacin 202
+- Mucin secretory glands 60
+- Mucocele
+  - encysted 390
+  - lacrimal 390f
+- Mucoid discharge 62
+- Mucolytics 80, 386
+- Mucopolysaccharidosis 223, 469
+- Mucopurulent discharge 62, 63, 72
+- Mucopus, flakes of 63
+- Mucormycosis 405
+- Mucosa
+  - alteration in 463
+  - associated lymphoid tissue lymphoma 416
+- Mucous membrane 97, 387
+  - disorders of 568
+- Mucous plaques 78, 110
+- Muller's muscle 8
+- Muller's retractor 600f
+- Mullerectomy 411
+- Multicoloured crystals 190
+- Multifocal choroiditis
+  - and panuveitis syndrome 166
+  - healed lesions of 159f
+- Multifocal eosinophilic granuloma 416
+- Multiple evanescent white dot syndrome 166
+- Multiple sclerosis 327
+  - ocular manifestations of 569
+- Multipurpose district mobile ophthalmic units, development of 478
+- Mumps 467
+- Munson's sign 128, 128f
+- Muscae volitantes 251
+- Muscle 332, 556, 600
+  - cone 597f
+  - contralateral 351
+  - extraocular 5, 12, 330, 330f, 331, 555, 556
+  - hook 600f
+  - paralysis, isolated 349
+  - Riolan 357
+  - strengthening procedures 352
+  - surgery amount of 347
+    - types of 347
+  - transposition of 352
+  - weakening procedures 352
+- Muscular fatigue, symptoms of 339
+- Muscular imbalance 49
+- Myasthenia gravis 348, 552
+  - ocular 449
+- Mycobacteria, atypical 101
+- Mycotic corneal ulcer 533
+- Mydriasis 194
+  - causes of 526
+  - physiological 234, 236
+  - unilateral 326
+- Mydriatic 192
+  - drugs 156, 579t
+  - provocative test 235
+- Myogenic lesions 348
+- Myo-inositol 178
+- Myokymia, superior oblique 355
+- Myopathies 348
+- Myopes 223
+- Myopia 34, 38, 53, 289, 425, 584, 586, 587
+  - anterior lamellar keratoplasty operation for 587
+  - clinical varieties of 38, 587
+  - congenital 38
+  - consecutive 38, 41
+  - curvatural secondary 41
+  - drug-induced 41
+  - grading of 38
+  - index 41
+  - optical treatment of 41
+  - overcorrected 35
+  - pathological 39, 40f, 587
+  - positional secondary 41
+  - progressive 279
+  - refractive surgery for 53
+  - secondary 41
+  - simple 39
+  - surgical treatment of 41, 587
+  - treatment of 41
+- Myopic chorioretinal degeneration 170
+- Myopic crescent 40f
+- Myopic eye 38f, 46f
+- Myopic macular degeneration 288
+- Myotonia dystrophica 179
+- Myotonic dystrophy 184, 190, 190f

@@ -1,0 +1,528 @@
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Index of the book. Part 7 of 10. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+
+## P
+
+- P cell 16
+- Pachymeter 33
+- Paediatric aphakia 542
+  - correction of 183
+- Paediatric cataract surgery
+  - indications of 183
+  - timing of 183
+- Pain 65, 99, 104, 139, 150, 236, 276
+  - causes of 551
+  - distribution of 108
+  - facial 326
+  - ocular 497
+  - severe 407
+- Palinopsia 307, 326
+- Palliative treatment 173
+- Pallor disc, pathological causes of 320
+- Palpebral aperture 356, 500, 618, 620
+- Palpebral conjunctiva 59, 61, 358
+  - orbital part of 60
+- Palpebral fissure 500
+  - narrowing of 352
+- Palsy, parasympathetic 507
+- Panda sign 328
+- Pannus 71, 132, 530
+  - generalized 132
+  - trachomatous 69f
+- Panophthalmitis 101, 168, 169f, 407, 496, 539
+- Panretinal photocoagulation 263, 272, 272f, 276, 613
+- Panuveitis 147, 159, 164
+- Papillae 62, 71, 502
+  - conjunctival 525
+  - hypertrophy 78
+  - large 80
+  - limbal 78
+- Papillary conjunctional responses 60
+- Papillary reaction 73
+- Papillitis 154, 310, 311, 311, 320, 320, 564
+- Papilloedema 310, 316-318, 319, 320, 3201, 327, 564,567
+  - bilateral 317.
+  - etiopathogenesis of 316
+  - grading of 319f
+  - low-degree 319f
+  - minimal 319f
+  - moderate 319f
+  - Modified Frisen's staging of 318/
+  - pathogenesis of 317f
+  - severe 319f
+  - unilateral 317
+- Papilloma 90, 378
+  - squamous 378
+- Paracentesis needle 601, 601f
+- Paracentral bitemporal field defects 305
+- Paracentral scotoma 514.
+  - small wing-shaped 228
+- Paradoxical dilation 309f
+- Paraesthesia 326, 445
+- Paralysis 338, 350
+  - causes of 350
+- Paralytic squint 558
+  - features of 558
+- Paramedian tarsorrhaphy 373
+  - surgical technique of 373f
+- Paranasal sinuses
+  - debridement of 406
+  - stages of 405
+- Paraneoplastic syndromes 294
+- Parasite 158
+- Parasympathetic nerve 6
+  - supply, course of 7f, 8f
+- Parasympathomimetics
+  - agents 444, 565
+  - drugs 446
+  - dual-action 446
+- Parathyroid tetany 191
+- Paresis 338
+- Parinaud's oculoglandular syndrome 77
+- Paromycin 112
+- Pars
+  - orbicularis 176
+  - plana 202, 292, 430f
+    - lensectomy 202f
+    - placement 264
+    - vitrectomy 158, 162, 253, 272, 283, 292, 429
+  - planitis 147
+- Partial thickness groove 195, 196f, 197
+- Parvocellular pathway 16, 17
+- Patau syndrome 470, 569
+- Pathergy test 155
+- Pathological corneal degenerations 120
+- Pathological myopia 39, 40f, 587
+  - complications of 587
+- Pavement stone 78
+- Pediculosis 362
+- Pegaptanib 452
+- Pelli-Robson contrast sensitivity chart 18f
+- Pellucid marginal degeneration 121
+- Penetrating keratoplasty 71, 103, 112, 130, 132, 536
+  - indications of 133
+  - surgical technique of 133
+- Penicillamine 472
+- Penicillin 119,439
+  - drops 76
+- Penicillium 104
+- Pentose 178
+- Perennial allergic conjunctivitis 77
+- Perfluorocarbon liquids 253
+- Perfluoropropane 253
+- Peribulbar block 597, 597f
+  - advantages of 610
+  - technique of 610
+- Peribulbar injections 438
+- Pericentric retinitis pigmentosa 278
+- Perimetry 401, 513
+- Periocular injections 438
+- Periorbita 398
+- Periosteal reflection 418f
+- Peripapillary choroid, vasospasm of 264
+- Peripapillary pallor 315
+- Peripheral acute corneal ulceration 114
+- Peripheral anterior chamber depth 235, 236f
+- Peripheral anterior synechiae 236
+  - demonstration of 576
+- Peripheral chorioretinal atrophy 289
+- Peripheral corneal
+  - guttering 114
+  - melting 114
+- Peripheral cystoid degeneration 288f
+- Peripheral field
+  - constriction of 510
+  - defects 228
+- Peripheral iridectomy 196f, 244, 245f, 246
+  - operation 612
+  - technique of 244f
+- Peripheral iris, prolapse of 244f
+- Peripheral orbital space 597f
+- Peripheral periphlebitis retinae, mild 157
+- Peripheral retina 255
+- Peripheral retinal degenerations 288, 288f
+- Peripheral retinal veins, idiopathic inflammation of 259
+- Peripheral space 398, 399f
+- Peripheral ulcerative
+  - keratitis 114
+  - keratopathies 114.
+- Peripheral veins 259
+- Peripheral vestibular nystagmus 354
+- Periphlebitis retinae 261
+- Peritomy 103.
+- Perivascular exudates 259f
+- Perivascular leucaemic infiltrates 273
+- Perivasculitis, sympathetic 430
+- Perkin's applanation tonometer 512, 512f
+- Peter's anomaly 96, 223
+- Phacoanaphylaxis 541
+- Phaco-aspiration technique 202
+- Phacoemulsification 200, 6111
+  - machine 200f, 598f
+  - over conventional extracapsular cataract extraction operation, advantages of 611
+  - over manual small incision cataract surgery, merits of 195
+  - steps of 200, 201f
+- Phacomatoses 299
+- Phacomorphic mechanism 234
+- Phacotoxic glaucoma 240
+- Phakic refractive intraocular lens 44, 54, 205
+- Phakomatosis 223
+- Pharmacological mydriasis 234, 236
+- Phenol red thread test 385, 385f
+- Phenothiazines 471, 570
+- Phenylbutazone 472
+- Phenylephrine test 376,579
+- Phenytoin 471, 570
+- Phlyctenular keratitis, diffuse infiltrative 82
+- Phospholine iodide 447
+- Phosphonoformic acid 442
+- Photic retinopathy, causes of 281
+- Photoablation 458
+- Photo-astigmatic refractive keratotomy 55
+- Photochemical effect 458
+- Photo-chromatic lenses 51
+- Photocoagulation 458.
+- Photodisruption 458
+
+[p. 648]
+
+- Photodynamic therapy 283, 286
+- Photogenous asthenopia 49
+- Photokeratoscopy 44
+- Photomechanical effect 458
+- Photo-ophthalmia 116, 433
+- Photophobia 40, 48, 73, 99, 104, 139, 150, 221, 236, 328, 365,496
+  - mild 63, 65, 72
+- Photophthalmia 534
+- Photopsia 158,277, 523
+- Photoreceptor 279, 302
+  - dystrophies 279
+    - generalized 276
+- Photorefraction 581
+- Photorefractive keratectomy 53, 53f, 459
+  - hyperopic 54
+  - operation, principle of 587
+  - procedure 55
+- Photorefractometer 581
+- Phototherapeutic keratectomy 44, 121, 130, 134, 459
+- Photothermal effect 458
+  - mechanisms of 458
+- Phototransduction 15
+  - steps of 15f
+- Phthiriasis palpebrarum 362, 362f
+- Phthisis bulbi 109, 154, 157, 500
+- Physiological cup 255
+- Pierse Hoskin forceps 599f
+- Piggyback intraocular lens 38, 205
+- Pigment epithelium 256
+  - functions of 256
+- Pigmentary abnormalities 284
+- Pigmentation, endogenous 89
+- Pigmented epithelial cyst 89
+- Pigmented epithelium, layer of 144
+- Pilocarpine 84, 230
+  - low concentration of 310
+- Pinguecula 84, 85f, 502, 530
+  - etiology of 84
+- Pin-hole test 499, 582, 584, 584f, 588
+- Pirenzepine 41
+- Pituitary apoplexy 470
+- Pituitary tumours 316, 327, 470
+  - ocular features of 569
+- Placido's disc 503, 503
+  - examination 128
+  - reflex 503f
+  - test 44
+- Plain curved scissors 602, 602f
+- Plain forceps 599, 599f
+- Plain straight scissors 602
+- Plaque brachytherapy 173
+- Plasma mediated ablation 458
+  - sterilization 609
+- Plastic iritis, acute 161
+  - lenses 50
+- Plateau iris configuration 233, 234
+- Plateau iris syndrome 234
+- Platelet fibrin emboli 259
+- Pleomorphic adenoma 395
+- Plexiform neurofibroma 379
+- Plica semilunaris 61
+- Plus lens test 282
+- Pneumatic retinopexy 291
+- Pneumatic tonometer 512
+- Pneumococci 390
+- Pneumococcus 62, 100
+- Point-of-care immunochromatography test 74
+- Polar cataracts, congenital 180
+- Poliosis 366, 500
+  - causes of 525
+- Polycarbonate 50
+- Polychromatic luster 154, 191
+- Polycoria 146
+    - Prematurity, myopia of 41
+- Polyene antifungals 442, 565
+    - Presbyond laser blended vision 55
+- Polymerase chain reaction 71, 104
+    - Presbyopia Avalos Rozakis method 55
+  - test 74
+    - Presbyopia 47, 49, 55, 588
+- Polymers 450
+- Polymethylmethacrylate 135, 203
+  - hard contact lenses, disadvantages of 52
+    - Presbyopic bifocal laser assisted in situ
+- Polymyxin B 440, 565
+- Polyopia 326
+    - Presbyopic multifocal laser assisted in situ
+  - uniocular 186
+    - Preseptal fibres, relaxation of 384
+- Polyopsia 307
+- Polypeptides 440
+    - Pressure bandage 103
+    - Presumed ocular histoplasmosis syndrome 155,
+- Polysynaptic ganglion cells lie 257
+- Polyvinyl alcohol 386, 450
+    - Pretarsal orbicularis
+- Polyvinyl pyrrolidone 450
+- Pons, tumours of 327
+- Port wine stain 379
+    - Prethreshold disease
+- Posaconazole 443
+- Positive forced duction test 352
+- Posner Schlossman syndrome 539
+    - Priestley-Smith mirror 577, 578f
+- Postcycloplegic test, period of 579
+    - Primary angle-closure
+- Posterior capsule
+  - opacification 209
+  - polishing curette 605, 605f
+- Posterior chamber 4, 217
+  - intraocular lens 204, 612
+    - implantation 198f, 206
+    - power of 544, 587
+    - Primary causative disease, treatment of 311
+  - scleral fixation of 206
+    - Primary choroidal degenerations 170
+- Posterior chiasmal syndrome 305
+    - Primary congenital glaucoma 220
+- Posterior communicating artery aneurysm 326
+- Posterior dislocation, clinical features of 212
+- Posterior elastic lamina 94
+    - Primary conjunctival amyloid 87
+- Posterior ethmoidal nerve 6
+    - Primary exotropia 343, 344f
+- Posterior fundus contact lens 593, 593f
+- Posterior lamellar Primary narrow angle glaucoma 36
+    - Primary open-angle glaucoma 223, 230, 244, 446,
+  - graft 367
+  - keratoplasty 133
+- Posterior lid margin, telangiectasia of 361
+- Posterior pigmented epithelial layer 144
+- Posterior polar
+  - cataract 180, 180, 258
+  - granuloma 162
+- Posterior polymorphous corneal dystrophy 126, 127f
+- Posterior segment surgery 451
+- Posterior staphyloma 41, 142, 142f
+    - Primary optic atrophy 317, 319-321, 564
+    - Primary orbital tumour 412, 556
+  - causes of 537
+    - Primary retinal telangiectasia 275
+- Posterior subcapsular Primary vitreoretinal lymphoma 294, 299
+  - cortical cataract 191
+    - Primary vitreous 11, 248, 249
+  - senile cataract 185
+    - Primordial prevention 71
+- Posterior synechiae 152, 153f
+    - Prism 27
+  - total 153, 153f
+- Posterior uveitis 147, 158, 161, 164
+  - causes of 158
+  - clinical types of 158
+- Posterior visual pathway, blood supply of 304f
+- Posterior vitreous detachment 250, 250f, 560
+  - complications of 250
+- Posterior zonular limb fibres 177
+    - Procaine penicillin 439
+- Post-femtosecond laser surgical steps 201
+    - Progression analysis software 229
+- Postherpetic neuralgia, treatment of 110
+    - Progressive iris atrophy 243
+- Post-neuritic optic atrophy 319-321
+    - Progressive outer retinal necrosis 163
+- Post-traumatic sterile endophthalmitis 167
+    - Progressive pannus 69, 132
+- Potassium hydroxide mount 112
+    - Proliferative diabetic retinopathy 262,270,271
+- Potential visual acuity tests 193
+- Povidone iodine 76
+- Power lenses 50
+- Practical ophthalmology 489, 491
+- Pradhan Mantri Jan Arogya Yojana 482
+    - Prone-darkroom test 235
+- Pradhan Mantri Suraksha Bima Yojana 482
+    - Propamidine 112
+- Pre-Descemet's membrane 94
+    - Prophylactic laser iridotomy 236, 239
+- Prednisolone 206, 315
+    - Prophylactic therapy, long-term 112
+  - acetate 566
+    - Prophylactic treatment 238, 329
+  - oral 379
+    - Prophylaxis 66, 71, 372, 466
+- Preganglionic fibres 6,8
+- premature 47, 588
+- refractive surgery for 55
+  - keratomileusis 55
+  - keratomileusis 55 162
+- oculi, contraction of 384
+- relaxation of 384
+- high-risk 275
+- low-risk 275
+- disease 233
+- glaucoma 233, 238, 244, 446, 544-546, 565
+  - absolute 239
+  - incidence of 546
+- suspect 235
+  - clinical course of 236
+- incidence of 547
+- treatment of 547 545, 565
+- advanced 322
+- characteristic triad of 547
+- development of 232
+- epidemiology of 224
+- field defects in 228f
+- incidence of 547
+- ocular associations of 547
+- treatment of 547
+- axis of 27
+- bar cover test 339, 345, 590
+- base down test 325
+- base out test 325
+- dissociation method 582
+- glasses 351
+- power of 27
+- causes of 526
+- features of 561
+- high-risk 269f
+- treatment of 272, 276
+
+[p. 649]
+
+- Propionibacterium acnes 97
+- Proptosis 398, 501, 554-556
+  - acute 400, 555
+    - inflammatory 407t axial 415f
+  - bilateral 400, 555
+  - extreme 113
+  - unilateral 399, 554
+- Prostaglandin analogues 230, 233, 444, 565
+  - derivatives 443
+  - theory 242
+- Prostitute's pupil 309
+- Protective lenses 51
+- Proteins 177
+- Proteus mirabilis 65
+- Provocative tests 229, 235, 546
+- Pseudoesotropia 338
+- Pseudoexfoliation syndrome 241
+- Pseudoexotropia 338
+- Pseudo-Foster-Kennedy syndrome 317
+- Pseudogerontoxon 79
+- Pseudohypopyon 273, 506
+- Pseudoiritis, treatment of 276
+- Pseudoisochromatic charts 322
+- Pseudomembrane 62, 73, 73f
+- Pseudomonas 440
+  - aeruginosa 439
+  - pyocyanea 62
+- Pseudomyopia 41
+- Pseudopapillitis 320, 320
+- Pseudophakia 33, 38, 204, 242, 289, 508,543, 544, 587 Pupillary reflexes 306, 307, 507
+  - management of 38
+  - signs of 38, 543
+- Pseudophakic bullous keratopathy 209
+- Pseudophakic eye, refractive position of 38, 544, 587
+- Pseudoproptosis, causes of 400, 552, 556
+- Pseudopterygium 85, 86, 861, 433, 530
+- Pseudoptosis 375
+- Pseudostrabismus 338
+- Pseudotrichiasis 365
+- Pseudotumour 407, 408f
+  - cerebri hypervitaminosis 454
+- Psychosensory reflex 308
+- Pterygium 85, 85f, 86, 86f, 86t, 433, 502, 529, 530
+  - excision, surgical technique of 86, 86f 85
+  - grading of
+  - head of 86
+  - main mass of 86
+  - primary double 85
+  - progressive 85
+  - recurrence of 86
+  - recurrent 449
+  - tissue 86
+- Ptosis 349f, 359, 374, 417f, 500, 551,552
+  - acquired 374, 552
+    - myogenic 375
+  - aponeurotic 375
+  - bilateral 348 Raccoon sign 328
+  - clamp 603, 603f
+  - congenital 358, 374, 374f, 552
+    - synkinetic 374
+  - correction 552
+  - degree of 376f
+  - measurement of amount of 375
+  - mechanical 375
+  - moderate 376
+  - neurogenic 374, 377
+  - severe 376
+  - simple congenital 374
+  - surgery 602
+  - types of 552
+- Pulfrich's phenomenon 310
+- Pulsatile proptosis, causes of 400, 555
+- Pulse air tonometer 512
+- Puncta, disorders of 389
+- Punctal dilatation 389.
+- Punctal occlusion 71
+  - permanent 387
+- Punctate epithelial
+  - defects 113
+  - keratitis 80, 106, 106, 109/
+- Punctate inner choroidopathy 166
+- Punctoplasty 389
+- Punctum
+  - dilator 605
+  - proximum 588
+  - remotum 588
+- Pupil 39, 40, 100, 143, 193, 237, 311, 319, 423, 427f, 618, 620
+  - block 208
+  - constriction of 46
+  - dilatation of 219
+  - dilation of 316
+  - examination of 506
+  - maintain dilatation of 449
+  - reactions 400
+  - size 309
+- Pupillary block 234
+  - mechanism 233
+- Pupillary constriction, efferent pathway for 307
+- Pupillary light reflex 307, 309, 316,507
+  - pathway of 307f
+- Pupillary membrane, persistent 146, 147f, 506
+- Pupillary reaction 153, 312, 317, 344
+  - abnormal 507
+  - binasal hemianopic paralysis of 305
+  - bitemporal hemianopic paralysis of 305
+  - examination of 308
+  - movement of 580f
+- Pupillary signs 153, 328, 409
+- Pupillary zone 144
+- Purkinje images 32, 509f
+  - test 508
+- Purulent discharge 62, 65
+- Purulent exudates 140
+- Purulent retinitis 258
+- Pus, evacuation of 363
+- Pustule formation 109
+- Pyaemia 404
+- Pyridine 443
+- Pyrimidine group 565

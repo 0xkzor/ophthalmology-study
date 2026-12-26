@@ -2,6 +2,56 @@
 
 ## K/S/A/C KH/SH/P (Y/N)
 
+able to Identify and demonstrate S OP6.6 Y SH the clinical features and distinguish and diagnose common clinical conditions affecting the anterior chamber Enumerate and discuss
+
+OP6.7 K ΚΗ Y the etiology, the clinical distinguishing features of various glaucomas associated with shallow and deep anterior chamber.
+
+Choose appropriate investigations and treatment for patients with above conditions
+
+OP6.8 Enumerate and choose the K KH Y appropriate investigation for patients with conditions affecting the uvea
+
+OP6.10 Counsel patients with A/C SH Y conditions of the iris and anterior chamber about their diagnosis, therapy and prognosis in an empathetic manner in a simulated environment Number of Topic: Lens Competencies: (6) Y OP7.1 Describe the surgical K KH anatomy and the metabolism of the lens HI Y OP7.2 Describe and discuss K ΚΗ the etiopathogenesis, stages of maturation and complications of cataract
+
+OP7.3 Demonstrate the correct Y S SH technique of ocular examination in a patient with a cataract HI OP7.4 Enumerate the types Y S KH of cataract surgery and describe the steps, intraoperative and postoperative complications of extracapsular cataract extraction surgery To participate in the team for S Y OP7.5 SH cataract surgery
+
+OP7.6 Administer informed Y S SH consent and counsel patients for cataract surgery in a simulated environment
+
+Suggested Chapter No.
+
+teaching assessment learning method method
+
+DOAP session, Skill assessment 10 219 Bedside clinic
+
+Lecture, Small Written/Viva 219 10 544 group discussion voce 25
+
+Lecture, Small 154 Written/Viva 8 group discussion voce
+
+DOAP session Skill assessment 8 156 215 10
+
+Number of procedures that require certification: (NIL)
+
+Lecture, Small Written/Viva 9 175 group discussion voce
+
+Lecture, Small Written/Viva 9 178 group discussion voce
+
+DOAP session Skill assessment 9 187 25 540
+
+DOAP session, Written/Viva 92 194 Lecture, Small 25 540 voce group discussion
+
+Skill assessment/ 9 194 DOAP session 22 595 Logbook 27 documentation
+
+DOAP session Skill assessment 194 9 595 27
+
+[p. pdf 11]
+
+*(added: this page is a wide table of competencies. The text below is NOT in table order and may be incomplete. Open the page picture `pages/pdf011.jpg` to read the table.)*
+
+xviii Contents-As per Competency-Based Medical Education (CBME)Curriculum of Ophthalmology
+
+A B D Number COMPETENCY Domain Level K/ Core The student should be
+
+## K/S/A/C KH/SH/P (Y/N)
+
 able to Number of Topic: Retina and Optic Nerve Competencies: (5) OP8.1 Discuss the etiology, K KH Y pathology, clinical features and management of vascular occlusions of the retina
 
 OP8.2 Enumerate the indications K K Y for laser therapy in the treatment of retinal diseases (including retinal detachment, retinal degenerations, diabetic retinopathy and hypertensive retinopathy)
@@ -45,6 +95,8 @@ Lecture, Small Written/Viva 556 group discussion voce/Skill 25 assessment
 Lecture, Small group discussion voce
 
 [p. pdf 12]
+
+*(added: this page is a wide table of competencies. The text below is NOT in table order and may be incomplete. Open the page picture `pages/pdf012.jpg` to read the table.)*
 
 Contents-As per Competency-Based Medical Education (CBME)Curriculum of Ophthalmology xix
 
@@ -103,6 +155,8 @@ Lecture, Small Written/Viva 13 302 group discussion voce
 494 Lecture, Small Written/Viva 24 group discussion
 
 [p. pdf 13]
+
+*(added: this page is a wide table of competencies. The text below is NOT in table order and may be incomplete. Open the page picture `pages/pdf013.jpg` to read the table.)*
 
 XX Contents-As per Competency-Based Medical Education (CBME)Curriculum of Ophthalmology
 

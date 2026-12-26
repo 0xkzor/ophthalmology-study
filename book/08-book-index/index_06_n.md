@@ -1,0 +1,556 @@
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Index of the book. Part 6 of 10. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+
+## N
+
+- Nadbath block 596, 610
+- Naevi 91, 379
+  - acquired 379
+  - congenital 379
+  - junctional 379
+- Naevoxantho endothelioma 173
+- Naevus 173
+  - conjunctival 91f
+  - flammeus 379
+- Nagel's anomaloscope 323
+- Naked arc light exposure 116
+- Nanophthalmos 96
+- Narrow palpebral fissure, causes of 524
+- Narrow pupil miosis 153
+- Narrow-angle glaucoma 458, 541
+- Nasal decongestant drops 405
+- Nasal mucosa 392f
+  - exposure of 392, 392f
+  - involvement, stages of 405
+- Nasal mucosal flaps, fashioning of 393
+- Nasal retina 18f, 257
+- Nasociliary nerve 6
+- Nasolacrimal duct 12, 387, 387, 389, 497
+  - block, congenital 389
+- Natamycin 105, 442
+- National Blindness and Visual Impairment Survey India 474, 475
+- National Blindness Control Board 477
+- National Health Mission 477
+- National Medical Commission 493
+- National Programme Coordination Committee 477
+- National Programme for Control of Blindness 571, 475, 478, 479
+  - and Visual Impairment 476
+  - inception of 475
+  - objectives of 571
+- National Programme Management Cell 477
+- National Technical Advisor Committee 477
+- Nausea 348
+- Nd:YAG laser therapeutic
+  - applications 459
+  - uses 613
+- Near reflex 307,507
+  - pathway of 46, 46f, 307, 308f
+  - preservation of 316
+- Near vision
+  - blurring of 48
+  - chart 492, 499f
+  - correction of 585
+  - impairment 474
+- Nebular corneal opacity 130
+- Necrosis 97, 150, 405f
+  - acute ischaemic 432
+- Necrotic melanomas 171
+- Negative regurgitation test, causes of 553
+
+[p. 645]
+
+- Negligible gliosis 319
+- Neisseria
+  - catarrhalis 97
+  - gonorrhoeae 62, 97
+  - meningitidis 62,97
+- Neomycin 112, 440, 565
+- Neoplasms 293
+- Neoplastic lesions 348
+- Neoplastic masquerade syndromes 149
+- Neosporin 440
+- Neostigmine 471,570
+- Neovascular glaucoma 241, 261, 548
+  - acute 237
+  - treatment of 276
+- Neovascularization, occurrence of 270
+- Nepafenac 566
+- Nerve 5
+  - fibres 257
+    - anomalies of 257
+    - arrangement of 228/ degeneration of 319
+    - layer 229, 257
+    - myelination of 11
+  - glial system of 11
+- Nervous asthenopia 49
+- Nervous coat 4
+- Nervous retina 10
+- Netra Jyoti Abhiyan 479.
+- Neural crest cells derived mesenchyme 12
+- Neural ectoderm 12
+- Neural tumours 412, 413
+- Neurilemma 303
+- Neurofibroma 379
+  - diffuse 379
+  - upper eyelid 379f
+- Neurofibromatosis 191, 298, 300
+  - bilateral acoustic 300
+- Neurogenic lesions 348
+- Neurological visual impairment 323
+- Neuromuscular junction lesion 348.
+- Neuromyelitis optica 327
+- Neuronal degeneration 224
+- Neuro-ophthalmology 302, 563
+- Neuroprotective agents 231
+- Neuroretinal rim, thinning of 226
+- Neuroretinitis 147, 310, 311, 311f
+- Neurosensory retina 518
+  - haemorrhagic detachment of 285
+- Neurosyphilis 326, 468
+- Neutral density filter
+  - effect of 337
+  - test 346
+- Neutralization 579
+  - point 579f, 589
+- Newcastle conjunctivitis 74
+- Night blindness 277, 321, 464, 496
+  - causes of 523
+- Night vision 40
+- Nikolsky sign 84
+- Nitroglycerine, transdermal 261.
+- Nits 362
+- Nocardia 101
+- Nodal point 31,585
+- Nodular episcleritis 138, 139
+  - differential diagnosis of 537
+- Nodules 121,506
+  - causes of 525
+  - formation 77
+    - stages of 81
+- Non-acquired ocular anomalies 222
+- Non-acquired systemic anomalies 223
+- Non-arteritic anterior ischaemic neuropathy 315 178 Non-enzymatic defence mechanism
+- Nongranulomatous reaction, pathological features of 149
+- Nongranulomatous uveitis 154, 1551, 538
+  - pathology of 149
+- Non-healing corneal ulcer 532, 533
+    - Oblique illumination 511, 573
+  - cause of 102
+  - treatment of 102
+- Non-invasive techniques 401
+    - Oblique muscle 331
+- Non-ionising radiation 609
+- Non-ischaemic central retinal vein occlusion 262
+    - Obstacles, central 341
+    - Obstruction, local 87
+- Non-lymphoid malignancies 149
+    - Occipital cortex 318
+- Non-melanocytic pigmentation 89
+    - Occipital lobe
+- Non-penetrating filtration surgery 244, 246
+- Nonpigmented epithelium, layer of 144
+- Non-proliferative diabetic retinopathy 268, 270.
+    - Occlusio pupillae 153, 538
+  - treatment of 271
+  - very severe 269/ Occlusion
+- Non-refractive accommodative esotropia 343
+- Non-selective adrenergic agonist 443
+- Non-Sjogren's keratoconjunctivitis sicca 384
+- Nonspecific idiopathic uveitis entities 149
+    - Occlusive vascular disorders 470
+- Non-specific supportive therapy 102
+    - Ocular abnormalities 470, 471,569
+    - Ocular absorption 438
+- Non-steroidal anti-inflammatory drugs 78, 156,
+    - Ocular adnexa, diseases of 57 448,566
+    - Ocular adverse effects 444
+  - mechanism of action of 566
+  - ophthalmic indications of 449, 566
+    - Ocular akinesia 207
+    - Ocular anaesthesia, topical 610
+- Non-striated muscle fibres, layer of 358
+    - Ocular antifungal drugs 533
+- Norfloxacin 565
+    - Ocular candidiasis 162
+- Normal fellow eye 238
+    - Ocular changes 469, 470
+- Normal pupil, diameter of 526
+    - Ocular characteristics 232
+- Normal retinal
+  - correspondence, detection of 346
+    - Ocular defects 183
+    - Ocular deviation 341,348
+  - vessels, rapture of 252
+    - Ocular discomfort 72, 73
+- Nortriptyline 110
+    - Ocular diseases 120, 293
+- Nuclear bow 176
+- Nuclear
+  - cataracts, congenital 180
+    - Ocular embryology 12
+  - fragmentation 611
+    - Ocular examination 101, 182, 192, 263, 297,387,
+  - management 200
+  - sclerosis 189, 1891, 541
+  - senile cataract 186
+    - Ocular flutter 355
+    - early 186f
+    - Ocular hygiene 49
+    - maturation of 186
+    - Ocular infections 467, 568
+- Nucleus 176, 182
+    - Ocular involvement 108, 467, 534
+  - colour of 189
+    - Ocular ischaemic syndrome 276,276t, 314
+  - hardness, grading of 188, 188, 189
+  - infantile 11, 176
+    - Ocular laser therapy 283
+  - removal of 197, 200
+    - Ocular lesions 106, 164, 191, 300, 327, 467, 468, 469
+- Nutrient
+  - cornea, source of 95
+  - supply, source of 177
+    - Ocular lubricants 360, 362
+- Nutritional deficiencies 567
+    - Ocular manifestations 191, 300, 467
+- Nutritional optic neuropathy 313
+    - Ocular massage, intermediate 261
+- Nyctalopia 321, 496, 523, 564
+    - Ocular motility 330, 332, 400
+- Nystagmus 352, 354, 355, 558
+  - acquired 354
+  - acquired pendular 355.
+  - amplitude of 353
+    - Ocular movements 342, 344, 372
+  - ataxic 354
+  - centripetal 354
+  - childhood 353
+    - Ocular mucous membrane pemphigoid 83f
+  - clinical types of 558
+    - Ocular nerves 7f
+  - direction of 353
+  - early onset 353
+    - Ocular palsies, clinical varieties of 349
+    - Ocular pharmacology 437
+  - end-gaze 353
+  - frequency of 353
+    - Ocular signs 84, 327, 524, 569
+  - gaze-evoked 354
+    - Ocular structures, anterior 215f
+    - Ocular surface
+  - management of 355
+  - pathological 353
+  - pendular 558
+  - physiological 353
+  - reduce amplitude of 355
+    - Ocular surgery 283
+  - up-beat 354
+  - vestibular 354
+    - Ocular sympathetic nerves, course of 8f
+- Nystatin 442
+    - Ocular systemic examination 154
+    - Ocular therapeutics 435, 564
+
+## O
+
+    - Ocular therapy, topical 283
+- O'Brien's block 596, 610
+    - Ocular tissues 6f
+  - technique of 596f
+    - Ocular toxocariasis 162
+- Objective refraction methods 50,577
+    - Ocular toxoplasmosis 469
+- Oblique aberration 32
+    - Ocular trauma terminologies 420
+- examination 577
+- optical principle of 576
+- dysfunction 351
+- lesions, manifestations of 307
+- tumours 327
+- maintenance of 337
+- methods of 337,337f
+- therapy 337, 347
+- prevention of 473 497, 541, 542, 544
+- external 499
+- treatment of 276
+- local therapy of 110
+- phase of 109
+- defects 409
+- disorders of 556
+- work up 411
+- limitation of 349
+- mechanical restriction of 338
+- types of 332, 501
+- discomfort, symptoms of 409
+- related evaporative dry eye 385
+- squamous neoplasia 90
+- anaesthesia for 595, 610
+
+[p. 646]
+
+- Ocular treatment 84
+- Ocular ultrasound 521
+  - clinical uses of 521
+- Ocular viscoelastic devices 607, 607f
+- Oculocardiac reflex 206
+- Oculocerebrorenal syndrome 190, 223
+- Oculomotor nerve 6
+- Ocuserts 437
+- Oedema
+  - conjunctival 62
+  - corneal 129, 150, 221, 237f
+  - extracellular 317
+  - inflammatory 359
+  - periorbital 417
+- Oguchi disease 279
+- Oil droplet cataract 190f
+- Omega fatty acid 50
+  - supplements 386
+- Omidenepag isopropyl 447
+- Onchocerciasis 469
+- Onion whorl appearance 180
+- Online Toric intraocular lens power calculators 205
+- Onycho-keratoprosthesis 135
+- Opaque nerve fibres 258, 258f
+- Open-angle glaucoma
+  - juvenile 222
+  - secondary 239, 240, 541
+- Open-angle inflammatory glaucoma 240
+  - acute 240
+  - chronic 241
+- Open-globe injury 420,425
+- Operation theatre
+  - disinfection of 610
+  - layout 608
+  - preparation of 608
+- Operative ophthalmology 492, 595
+- Ophthalmia neonatorum 61, 75, 389, 480
+  - bacterial 76
+  - chemical 76
+- Ophthalmia nodosa 77
+- Ophthalmic artery 5f
+  - branches of 5
+- Ophthalmic cryo unit 460f, 598f
+- Ophthalmic instruments 492, 595, 597, 610
+- Ophthalmic lasers 459
+- Ophthalmic nerve 5, 61
+  - branch 61 pallor 306
+- Ophthalmic operation theatre 597, 608
+  - essential equipment for 598f
+- Ophthalmic personnel, mid-level 481
+- Ophthalmic surgery 492
+- Ophthalmic surgical devices 607
+- Ophthalmic ultrasonic A and B scan machine 522f
+- Ophthalmitis, sympathetic 166, 430, 431, 539, 559, 560
+- Ophthalmology 27, 4571, 459, 494, 614
+  - clinical methods in 494
+  - dyes used in 453
+  - logbook 493, 615
+    - advantages of maintaining 615
+    - analysis of 616
+    - concept of 615
+    - guidelines for 616
+    - pitfalls of maintaining 616
+    - templates for 493
+  - regional institutes of 476
+  - systemic 463, 567
+- Ophthalmoplegia
+  - external 350
+  - internuclear 350
+  - paralytic internal 48
+  - slowly progressive 326
+  - total 349
+- Ophthalmoscopic appearance 320
+- Ophthalmoscopic classification 318
+- Ophthalmoscopic examination 312
+- Ophthalmoscopic features 290, 299, 311, 318
+- Ophthalmoscopy 283, 290, 590, 593
+- technique of indirect 592/
+- types of 593
+- Opioid painkillers 110
+    - Optic radiations 304, 306, 306, 318
+- Opportunistic glaucoma screening 480
+- Opsoclonus 355
+- Optic 21, 574,591
+    - Optic tract 304, 306/
+- canal 398
+- chiasma 304
+    - Optic vesicle 9
+- foramina 414f
+- geometrical model of 24
+    - Optical aberrations 31
+- physical 23, 24
+    - Optical aniseikonia 44
+- physiological 23
+    - Optical biometers 205
+- plate 9
+    - Optical cavity 456
+- stalk 9f
+    - Optical coherence tomography 283, 285, 288, 459,
+- zone diameter 51
+- Optic atrophy 310, 312, 317, 318, 320, 321f, 3211, 402, 564
+- ascending 318
+    - Optical function 217
+- autosomal Optical iridectomy 130
+  - dominant 313
+    - Optical penalization 337
+  - heredity 313
+    - Optical principle 37, 584f, 592
+    - Optokinetic
+  - recessive 313
+- clinical features of 319
+- consecutive 277f, 319-321, 564
+- infantile 313
+    - Ora serrata 255
+- juvenile 313
+    - Oral steroid therapy, high dose 379
+    - Orbicularis
+- secondary 317
+- types of 320
+- Optic cup 9, 10f
+- formation of 9,9f
+- Optic disc 40, 43, 221, 225, 226f, 227f, 261f, 277, 319f, 509, 527
+- anomalies 257
+    - Orbit 296f, 397f, 617, 619
+  - congenital 233
+- atrophy 307
+- changes 232, 305
+- coloboma of 258
+- diseases of 594
+- drusen of 258
+- hypoplasia of 258
+- imaging techniques 225
+- inflammation of 154
+- non-pathological pallor of 320
+- oedema 315
+- pale 320
+- Optic nerve 11, 303, 306f
+- anatomical parts of 303f
+    - Orbital apex syndrome 397, 408
+- blood supply of 304f
+    - Orbital blow-out fractures 416
+- cutting of 300, 301f
+    - Orbital cavity 398f, 399f, 427f
+- diseases of 310
+- distal part of 305
+    - Orbital cellulitis 373, 403, 404f, 407, 496
+- fibres 11, 303, 563
+    - Orbital complications 404
+- glioma 413, 414f
+    - Orbital contents
+- guide 606, 606f
+- head 228f, 255, 518
+  - blood supply of 257
+    - Orbital decompression 411
+  - evaluation 229
+    - Orbital exenteration 406
+- injury 328, 430
+    - Orbital fascia 398
+- intracranial part of 304
+    - Orbital fat prolapse 359
+- lesions 305
+    - Orbital floor 397
+  - causes of 305
+    - Orbital group 5
+- magnetic resonance imaging scan 311
+- proximal part of 305, 306f
+    - Orbital imaging 417
+- sheath 11
+    - Orbital implant 301f
+  - meningioma 414, 415f
+    - Orbital infections 403
+- total length of 563
+- Optic neuritis 109, 310, 327, 563
+- acute 312
+    - Orbital infiltration 273
+- atypical 310
+    - Orbital inflammations
+- infectious 310
+- parainfectious 310
+    - Orbital injury 430
+- treatment trial 312
+    - Orbital lymphomas, malignant 415
+- typical 310
+    - Orbital margin 398
+- Optic neuropathy 409
+    - Orbital mass, inferior 414f
+- acute hypertensive 266
+- hereditary 312
+- nonglaucomatous 233
+- traumatic 315
+- lesions of 306
+- part of 306f
+- lesions of 305
+- formation of 9,9f 522
+- machine 522f
+- scan 291f, 523f
+- movements 335
+- nystagmus 325, 353
+- muscle 357
+- oculi
+  - muscle, function of 375
+  - paralysis of 373
+- preseptal fibers of 384
+- base of 397
+- blow-out fracture of 417f
+- Burkitt's lymphoma of 568
+- computed tomography scan coronal section of 417f
+- contents of 398
+- cysts of 399
+- diseases of 396, 554
+- exenteration of 418f
+- magnetic resonance imaging scan of 311
+- plain X-ray of 297,417f
+- primary tumour of 56
+- surgical spaces in 398, 399f
+- tumours of 399
+- section of 5f
+- atrophy of 402
+- herniation of 417f
+- blow-out fracture of 416f, 417f
+- acute 403
+- chronic 403
+- isolated 403
+- non-infective 403, 407
+
+[p. 647]
+
+- Orbital meningiomas, secondary 414.
+- Orbital mucormycosis 405
+- Orbital part 60, 382
+- Orbital recurrence, management of 298
+- Orbital rim 398f
+- Orbital roof 397
+- Orbital septum, laxity of 368
+- Orbital surgery 418
+  - additional instruments for 605
+- Orbital tissues, lymphatic drainage of 8f
+- Orbital tumour 373, 412, 416
+- Orbital veins 6/
+- Orbital venography 401
+- Orbital venous networks 5
+- Orbital wall, lateral 397
+- Orbitotomy 418
+  - anterior 418, 418f
+  - lateral 395f, 418
+  - temporofrontal 418
+- Organ culture method 134
+- Organic foreign bodies, reaction of 428
+- Orofacial abnormalities 279
+- Orthokeratology 54
+- Orthoptic exercises postoperative 347
+  - preoperative 347
+- Orthoptic treatment 341
+- Orthotropic eyes 345
+- Osteogenesis imperfecta 128
+- Osteoma, choroidal 170
+- Osteo-odonto-keratoprosthesis, modified 135
+- Osteopathy 400
+- Outer nuclear layer 256
+- Outer pigmented epithelial layer cells 145
+- Outer plexiform layer 256
+- Oval ulcer 100f
+- Oxidizing agents 609
+- Oxprenolol 471, 570
+- Oxygen 95
+- Oxyhemoglobin 458
+- Oxytetracycline 66

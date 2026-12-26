@@ -470,6 +470,8 @@ Lecture, Small Written/Viva 5 59 group discussion voce
 
 [p. pdf 8]
 
+*(added: this page is a wide table of competencies. The text below is NOT in table order and may be incomplete. Open the page picture `pages/pdf008.jpg` to read the table.)*
+
 Contents-As per Competency-Based Medical Education (CBME) Curriculum of Ophthalmology XV
 
 F
@@ -531,6 +533,8 @@ Lecture, Small Written/Viva 6 132 group discussion voce
 Lecture, Small Written/Viva 373 15 group discussion voce
 
 [p. pdf 9]
+
+*(added: this page is a wide table of competencies. The text below is NOT in table order and may be incomplete. Open the page picture `pages/pdf009.jpg` to read the table.)*
 
 Contents-As per Competency-Based Medical Education (CBME)Curriculum of Ophthalmology xvi
 
@@ -608,6 +612,8 @@ Lecture, Small group discussion voce 10 215 Lecture, Small Written/Viva 10 group
 
 [p. pdf 10]
 
+*(added: this page is a wide table of competencies. The text below is NOT in table order and may be incomplete. Open the page picture `pages/pdf010.jpg` to read the table.)*
+
 Contents-As per Competency-Based Medical Education (CBME) Curriculum of Ophthalmology
 
 A B C D E
@@ -619,47 +625,3 @@ Number COMPETENCY xvii
 G Page No.
 
 Domain Level K/ Core Suggested The student should be
-
-## K/S/A/C KH/SH/P (Y/N)
-
-able to Identify and demonstrate S OP6.6 Y SH the clinical features and distinguish and diagnose common clinical conditions affecting the anterior chamber Enumerate and discuss
-
-OP6.7 K ΚΗ Y the etiology, the clinical distinguishing features of various glaucomas associated with shallow and deep anterior chamber.
-
-Choose appropriate investigations and treatment for patients with above conditions
-
-OP6.8 Enumerate and choose the K KH Y appropriate investigation for patients with conditions affecting the uvea
-
-OP6.10 Counsel patients with A/C SH Y conditions of the iris and anterior chamber about their diagnosis, therapy and prognosis in an empathetic manner in a simulated environment Number of Topic: Lens Competencies: (6) Y OP7.1 Describe the surgical K KH anatomy and the metabolism of the lens HI Y OP7.2 Describe and discuss K ΚΗ the etiopathogenesis, stages of maturation and complications of cataract
-
-OP7.3 Demonstrate the correct Y S SH technique of ocular examination in a patient with a cataract HI OP7.4 Enumerate the types Y S KH of cataract surgery and describe the steps, intraoperative and postoperative complications of extracapsular cataract extraction surgery To participate in the team for S Y OP7.5 SH cataract surgery
-
-OP7.6 Administer informed Y S SH consent and counsel patients for cataract surgery in a simulated environment
-
-Suggested Chapter No.
-
-teaching assessment learning method method
-
-DOAP session, Skill assessment 10 219 Bedside clinic
-
-Lecture, Small Written/Viva 219 10 544 group discussion voce 25
-
-Lecture, Small 154 Written/Viva 8 group discussion voce
-
-DOAP session Skill assessment 8 156 215 10
-
-Number of procedures that require certification: (NIL)
-
-Lecture, Small Written/Viva 9 175 group discussion voce
-
-Lecture, Small Written/Viva 9 178 group discussion voce
-
-DOAP session Skill assessment 9 187 25 540
-
-DOAP session, Written/Viva 92 194 Lecture, Small 25 540 voce group discussion
-
-Skill assessment/ 9 194 DOAP session 22 595 Logbook 27 documentation
-
-DOAP session Skill assessment 194 9 595 27 [p. pdf 11] xviii Contents-As per Competency-Based Medical Education (CBME)Curriculum of Ophthalmology
-
-A B D Number COMPETENCY Domain Level K/ Core The student should be

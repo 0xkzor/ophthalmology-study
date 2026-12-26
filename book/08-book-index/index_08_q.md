@@ -1,0 +1,807 @@
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Index of the book. Part 8 of 10. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+
+## Q
+
+- Quadrangular truncated pyramids 396
+- Quadrantic occlusion 262
+- Quantum optics 24
+- Quickert procedure 368, 369
+- Quinidine 471,570
+- Quinine toxic optic neuropathy 314
+- Quinolones 65
+
+## R
+
+- Radial fibres 144
+- Radial incisions, configuration of 53f
+- Radial keratotomy 53, 53f
+  - operation, basic principle of 587
+- Radial optic neurotomy 264
+- Radiation sterilization 609
+- Radioactive tracer 172
+- Radioisotope arteriography 401
+- Radionucleotide dacryocystography 388
+- Radiotherapy 409
+- Raised intracranial pressure
+  - causes of 316
+  - general effects of 326
+    - features of 317
+- Raised intraocular pressure 107, 129, 224, 260, 261, 264
+- Raised pigmented subretinal mass 171f
+- Random dot stereogram test 346, 347f
+- Ranibizumab 271,286, 452
+- Rapidly progressive impairment of vision 236
+- Rashtriya Swasthya Bima Yojana 482
+- Rashtriya Swasthya Karyakram 572
+- Raynaud's phenomenon 224, 232
+- Razor blade fragment holder 601, 602f
+- Reader's headache 328
+- Rebound nystagmus 354
+  - causes of 354
+- Recipient corneal button, excision of 133, 134f
+- Reciprocal innervation, Sherrington's law of 334, 557
+- Rectus muscles 330, 556
+  - origin of 331f, 556
+- Recurrent herpes simplex 105
+  - keratitis, lesions of 106f
+- Recurrent ocular herpes 106
+  - lesions of 106
+- Red cell
+  - glaucoma 243
+  - opacities 251
+- Red eye, acute 63
+- Red green opponent colour cells 19
+- Red reflex 579f
+  - characteristics of 578
+  - movement of 589
+- Red sensitive cone pigment 19
+- Red tears 454
+- Reduced corneal sensitivity, causes of 504
+- Reflected compression wave force 422
+- Reflection, laws of 25, 25f, 27, 27f
+- Reflex blepharospasm 365, 374
+    - treatment of 374
+  - hyperaemia 87
+  - hyperlacrimation 387, 496.
+  - saccades 334
+  - scissoring of 578
+  - width of 578
+- Refraction 21, 27f, 35f, 38f, 189, 588
+  - adjustment of 582
+  - errors of 34, 580f
+  - methods of 588
+  - subjective refinement of 583
+- Refractive accommodative esotropia 342
+- Refractive corneal surgery 38, 44, 134, 544, 587
+- Refractive error 52, 219, 279, 337, 342, 374, 474, 480, 581f, 586
+  - after retinoscopy, rough estimate of 580
+  - amount of 580
+  - correction of 49, 341, 347, 588
+  - determination of 50, 588
+  - magnitude of 35,40
+  - testing for 339, 344
+- Refractive index 27, 94, 176, 217, 586
+- Refractive lens exchange 35, 44, 54
+- Refractive lenticule extraction 54
+- Refractive power 94, 176
+- Refractive surgery 44,52
+- Refsum's syndrome 278, 562
+- Regression, stages of 98, 98f, 118
+- Regressive pannus 69, 132
+- Regressive pterygium 85
+- Regular astigmatism 42, 588
+  - optics of 42
+  - refractive types of 42
+  - types of 42
+- Regurgitation test 101, 387, 389, 390, 500, 553
+- Rehabilitation, visual 195
+- Reiger's syndrome, combined 223
+- Reis-Bucklers corneal dystrophy 123, 135
+- Reiter's syndrome 148, 164, 165, 538, 540
+
+[p. 650]
+
+- Relative afferent pupillary defect 309f, 316
+- Relative anti-inflammatory potency 448
+- Renal function tests 271
+- Renal system disorders 179
+- Replacement soft contact lens 52
+- Resin lenses 50
+- Retained intraocular foreign bodies, management of 428
+- Retina 4, 10, 16, 40, 154, 303, 424, 427f, 429, 460, 526,614
+  - applied anatomy of 303.
+  - blood supply of 561
+  - cavernous haemangioma of 299
+  - congenital disorders of 561
+  - development of 10f
+  - developmental disorders of 561
+  - diseases of 254,560
+  - division of 274f
+  - flattening of 292
+  - functional divisions of 257
+  - gross anatomy of 255f
+    - divisions of 254
+  - heredity-linked growth of 39
+  - inflammatory disorders of 258
+  - inner six layers of 257
+  - laser photocoagulation of 259
+  - layer of 560
+  - lesions of 458, 613
+  - medullated nerve fibres of 561
+  - microscopic structure of 256f
+  - neovascularisation of 268, 526
+  - optical coherence tomography scan of 523f
+  - outer four layers of 257
+  - parts of 255f
+  - temporal 18f, 257
+  - thickening of 270
+  - tumours of 293
+  - vascular disorders of 259
+- Retinal arterial narrowing 276
+- Retinal arterioles 264, 272, 273, 277
+  - pulsations of 226
+  - vasospasm of 264
+- Retinal arteritis 260
+- Retinal artery
+  - occlusions 259
+  - superior temporal branch of 261f
+- Retinal blood vessels 510
+- Retinal breaks 251
+- Retinal capillaries 268
+- Retinal complications 154
+- Retinal correspondence 346f
+  - abnormal 337,557
+- Retinal degenerations 288, 289
+- Retinal detachment 80, 157, 191, 209, 289, 290f, 291f, 2911, 425, 562
+  - bilateral 279
+  - exudative 171f, 291, 293f, 299
+  - increased risk of 454
+  - ophthalmoscopic features of 290
+  - solid 293
+  - total 274f, 290f
+- Retinal disorders 594
+  - diagnosis of 520
+  - prognosis of 520
+- Retinal dystrophies 283
+  - tests 193, 541
+- Retinal lesions 163
+- Retinal microvasculopathy 467, 568
+- Retinal mobility 293
+- Retinal necrosis, acute 109, 163
+- Retinal neovascularization 276, 518
+  - stages of 259
+- Retinal nerve fibres, distribution of 226, 228f
+- Retinal oedema 263, 267, 268
+- Retinal pallor 261f
+- Retinal pigment
+  - epithelial detachment 285
+  - epitheliitis, acute 166
+  - epithelium 279
+    - Retrobulbar alcohol injection 239
+    - atrophy of 277
+    - Retrobulbar block 596, 597f, 610
+    - tumours 294, 299
+- Retinal pigmentary changes 277
+- Retinal prosthesis 279
+- Retinal reattachment, prognosis of 267
+    - Retrobulbar injections 438
+- Retinal signs 510, 511f
+    - Retrobulbar neuritis 310, 311, 325, 563
+  - documentation of 510
+    - Retrochiasmal lesions 305
+  - drawing of 510
+    - Retrograde optic atrophy proceeds 318
+- Retinal tear 251, 252, 424
+    - Retroillumination 575
+- Retinal thickness analyser 459
+    - Retrolaminar region 257
+- Retinal tissue 142f
+    - Retrolental fibroplasia 563
+- Retinal vascular Retrolental ligament 175
+  - disorders 283
+    - Retroperitoneal fibrosis 329
+  - tumours 294, 299
+    - Rhabdomyosarcoma 413, 414f
+    - Rhegmatogenous retinal detachment 251,291
+- Retinal vasculature 299
+- Retinal vasculitis 160, 259
+  - active 259
+    - Rheumatoid arthritis, juvenile 165
+- Retinal vein 257, 262, 272, 273
+    - Rhino-orbital mucormycosis 405f
+  - occlusion Rhinostomy 393f
+    - management of 263
+    - Rho kinase inhibitors 230, 444, 447, 565
+    - superotemporal branch of 263f
+  - occlusive disease 261
+    - Rhodopsin 15f, 256
+- Retinal vessels
+  - inflammations of 259
+  - nasal shifting of 226
+    - Riboflavin deficiency 567
+  - pattern of 293
+    - Rickettsial uveitis 148
+- Retinitis 258
+    - Riddoch syndrome 307
+  - bacterial 258
+    - Rieger's anomaly 223
+    - Rieger's syndrome 96, 223, 547
+  - infectious 258
+    - Right lateral rectus muscle paralysis, pathological
+  - non-infectious 258
+  - parasitic 258
+  - pigmentosa 277, 277f, 278f, 298, 321f, 561, 562
+    - Rigid contact lens fitting 453
+    - Rigid gas permeable lenses 52
+    - associations of 278
+    - atypical forms of 278, 562
+    - Rigid intraocular lens, implantation of 206
+    - typical 277
+    - Riley-day syndrome 112
+  - punctata albescens 278
+    - Ring abscess 111f, 112
+  - viral 258
+    - Ring capsule polisher 605, 605f
+    - Ring scotoma, causes of 527
+- Retinoblastoma 149, 294, 294f, 295f, 296, 296f, 562,
+    - Ringers solution, lactated 451 613
+  - classification of 295
+    - Ripe cataract 185
+  - clinical features of 562
+    - River blindness 469
+  - endophytic 296f, 297
+    - Rizzuti sign 128
+  - international classification of 295
+    - Rod dysfunction 321
+  - intraocular 297
+    - Rod monochromatism 322
+    - Rod-cone dystrophy, severe 280
+  - metastasis of 295
+  - occurrence of 294
+    - Rodent ulcer 380
+    - Roenne's central nasal step 228
+  - treatment of 298, 562
+    - Roman test types 499, 499f
+- Retinochoroiditis 147
+- Retinopathy 267, 467f
+    - Roper-Hall classification 432
+    - Rosacea
+  - acute hypertensive 265
+  - acute zonal occult outer 166
+  - anaemic 272
+    - Rose Bengal staining 386
+  - benign hypertensive 264
+  - central serous 282f
+    - Rosette-shaped cataract 424f, 508
+    - Roth's spot 273
+  - chronic hypertensive 264
+    - Round retinal hole 290f
+  - haemorrhagic 262
+    - Rubella 467
+  - hypertensive 264, 265f, 561
+  - malignant hypertensive 265, 267
+  - progression of 267
+- Retinopathy of prematurity 273, 274f, 275
+  - group, early treatment of 275
+    - Rubeosis iridis 260, 506
+  - international classification of 273
+  - stages of 273, 274f Retinal function 520
+    - Rusty deposits 508
+- Retinoschisis
+  - acquired 288f
+  - degenerative 288
+    - Sabouraud's dextrose agar 102, 104
+  - peripheral 280
+    - Saccades 334
+- Retinoscopes Salicylates 472
+  - self-illuminated 577
+    - Saline lavage 76
+  - types of 589
+    - Salivatory nucleus 6
+- Retinoscopy 36, 43, 44, 189, 577, 578, 580, 589
+    - Salmon patch appearance 118f
+  - end point of 580
+    - Salu's sign 264
+  - perforating 579
+- prerequisites of 577, 589
+- principle of 589
+- procedure of 578, 578f
+- anaesthetizes 596
+- complications of 610
+- effects of 610
+- pathogenesis of 289f
+- opening, stenting of 393
+- bleaching 15f
+- regeneration 15f
+  - sequelae of 349f
+- keratitis 115
+- ocular manifestations of 568
+- cataract 182
+- infection, maternal 182
+- ocular lesions of 568
+- syndrome, congenital 182
+- causes of 525
+
+## S
+
+
+[p. 651]
+
+- Salvage eyeball 172
+- Salzmann's nodular degeneration 119, 120, 121f
+- Sarcoid uveitis 164.
+  - treatment of 164
+- Sarcoidosis 153f, 155, 164, 305
+  - ocular lesions of 164, 539
+- Sattler's layer 146
+- Scalp, seborrhoea of 361
+- Scanning laser ophthalmology 459
+  - polarimetry 459
+- Scar stages of 126
+  - tattooing of 130
+- Scatter laser photocoagulation 263
+- Schaffer's grading system 216f
+- Scheie classification, modified 266
+- Schematic eye 30
+- Schilder's disease 327, 569
+- Schiotz tonometer 511f
+  - advantages of 512
+  - technique of 511, 512f
+- Schirmer test 385, 385f, 554
+- Schlemm's canal 216, 218, 246
+  - endothelium of 216
+  - surgeries 244
+- Schnyder corneal dystrophy 125
+- School eye
+  - health services 478, 572
+  - screening programme 482
+- Schwalbe's line 94, 215
+  - displacement of 96
+- Schwannomatosis 300
+- Scintillography, lacrimal 389f
+- Scissors 602, 602f
+  - shadows 580
+- Sclera 3, 11, 55, 137, 221, 423, 427f
+  - affections of 496
+  - diseases of 137,530
+  - examination of 502
+  - exposure of 197
+  - flap, peripheral iridectomy closure of 245f
+  - inflammations of 138
+  - removal of 169
+  - thickness of 137
+  - wounds of 426
+- Scleral ablation 55
+- Scleral buckling 291, 292f
+- Scleral disinsertion 207
+- Scleral grafts 411
+- Scleral incisions, external 199f
+- Scleral punch 605, 605f
+- Scleral spacing procedures 55
+- Scleral spur 216f
+- Sclerectomy, deep 246
+- Scleritis 82, 109, 110, 112, 139, 139t, 140, 449
+  - anterior 139
+  - anterior necrotizing 140, 140f
+  - immune-mediated non-infectious 139
+  - infectious 139-141, 141f
+  - necrotizing anterior 140
+  - non-infectious 141
+  - non-necrotizing anterior 139
+    - diffuse 139, 140f
+    - nodular 139, 140f
+  - posterior 140
+  - surgically-induced 139
+- Sclerocornea 96
+  - tunnel incision 198
+    - configuration of 207f
+- Scleromalacia perforans 140
+- Sclerosis
+  - diffuse 327
+  - tuberculous 298, 300
+- Sclerotic scatter 575
+- Sclerotic type hypermature cataract 185
+- Scotoma 224, 513
+  - annular 278
+  - positive 158
+  - ring-shaped 278
+- Scotometry 514
+- Screening eye camps 482
+- Scrofulous ulcer 82
+- Scrub bath 194
+- Sebaceous gland carcinoma 380
+- Seborrhoeic keratosis 378
+- Seclusio pupillae 538
+- Secondary childhood glaucoma 220, 222
+  - causes of 547
+  - treatment of 223
+- Secondary infection 148, 167, 363
+  - absence of 68
+- Secondary open angle glaucoma, lens-induced 239
+- Secretomotor fibres 383
+- Secretory ciliary epithelium, destruction of 239
+- Segmental posterior synechiae 152
+- Seidel's scotoma 228
+- Seidel's test 208,453
+- Selective laser trabeculoplasty 231
+- Self-retaining lacrimal wound retractor 600, 600f
+- Senile cataract 184, 189, 540
+  - morphological types of 184
+  - signs of 187t types of 541
+- Senile central choroidal atrophy 170
+- Senile cortical cataract, maturation of 541
+- Senile ectropion, treatment of 551
+- Senile entropion 367, 551
+- Senile marginal degeneration 121
+- Sensory esotropia 343, 344
+- Sensory function 345
+  - tests 346
+- Sensory mechanisms 335
+- Sensory nerve 5, 358
+- Sensory obstacles 341
+- Sensory ophthalmic nerves 7f
+- Sensory root 6
+- Septicaemia 468
+  - general 404
+- Septum orbitale 357, 357f
+- Sequelae, stages of 259
+- Serous neurosensory retinal detachment 266
+- Serpeginous choroidopathy 166
+- Serpiginous choroiditis 166
+- Serpiginous choroidopathy 449
+- Serum electrolyte imbalances 445
+- Serum eye drops 387
+- Seton operation 246, 613
+- Severe non-proliferative diabetic retinopathy 269f
+- Shadow test 589
+- Shaffer sign 290
+- Shaffer's grading system 216t, 546, 576t
+- Shallow anterior chamber, causes of 505, 525
+- Sheehan syndrome 470
+- Shield ulcer 79, 79f
+  - severe 80
+- Shigella 97
+- Short ciliary nerve 6, 138f
+- Short posterior ciliary artery 138f, 146
+- Short-sightedness 587
+- Shunt vessels 265
+- Sickle cell retinopathy 272
+- Side port entry blade 601f
+- Siderosis bulbi 427, 559
+  - features of 559
+- Siegrist streaks 266
+- Silastic lacrimal stents, removal of 393
+- Silcock's needle holder 600
+- Silicone
+  - oil 253
+    - injection 163
+  - tube 390
+- Silver compounds 443, 565
+- Simple allergic conjunctivitis 61,77
+  - pathological features of 77
+- Simple astigmatic anisometropia 44
+- Simple plane mirror retinoscope 580
+- Singh and Worst's iris claw lens 203
+- Single nucleotide polymorphisms 268
+- Single vision lens 50
+- Sinskey hook 604, 604f
+- Sinus
+  - disease headache 328
+  - irrigation 406
+- Sjogren's syndrome 384, 387, 554
+- Skeletal disorders 179
+- Skiascopy 589
+- Skill exercise 492, 497, 501, 504, 507, 508
+- Skin 105
+  - abnormalities of 500
+  - diseases of 97, 192
+  - disorders of 568
+  - eczema of 360
+  - excoriation of 66
+  - incision 392f, 418f
+  - keratinisation 463
+  - lesions 106
+    - local therapy of 110
+  - tests 155
+- Skull
+  - developmental anomalies of 400
+  - fractures of base of 328
+- Slit-lamp 574, 574f, 576
+  - biomicroscope 456
+  - biomicroscopic examination 134t
+  - biomicroscopy 189t, 229, 250, 575
+    - signs 235
+  - examination 44, 128, 252, 263, 508f, 574
+    - over loupe, advantages of 577
+    - technique of 575f
+  - fundus biomicroscopy 593f
+  - laser delivery systems 459
+- Sloughing corneal ulcer, pathology of 99
+- Sluggish pupillary reflexes 326
+- Small incision lenticule extraction, surgical technique of 54f
+- Small round retinal holes 288
+- Smith Indian method 196
+- Smoke-stack pattern 282f
+- Smooth pursuit eye movements 334
+- Snail track degeneration 288, 288f
+- Snellen's 20-foot table 499
+- Snellen's 6-M table 499
+- Snellen's coloured types test 325
+- Snellen's distant vision chart 492
+- Snellen's near vision test 499
+- Snellen's test 497, 498f
+  - types, principle of 497f
+- Snellen's vision box 577f
+- Snellen's visual acuity letters 584f
+- Snowball 157
+- Snow-flake cataract 189, 190f
+- Snowstorm cataract 189
+- Sodium active transport of 217
+  - citrate 433
+  - hyaluronate 451, 567
+- Soemmerring's ring 612
+- Soft bandage contact lens 113
+- Soft contact lenses 52, 437
+  - advantages of 590
+  - disadvantages of 590
+- Soft exudates, causes of 526
+- Software for management information system, upgradation of 482
+- Solar retinopathy 281
+- Somatic sensations 16f, 303, 303f, 303
+  - pathway of 303
+
+[p. 652]
+
+- Sorbitol pathway 178
+- Sorivudine 440
+- Spasmus nutans syndrome 354
+- Spastic entropion 370, 374
+- Specific eye diseases 470
+- Spectacles 37, 38, 43, 50, 347, 543, 586
+  - correction 129
+  - disadvantages of 37
+- Spectinomycin 65
+- Specular microscopy 126, 133
+  - examination 193
+- Sphenoid bone 396
+- Sphenoidal ridge meningioma 415f
+- Sphere refinement 582
+- Spherical aberration 32, 32f
+- Spherical lenses 28
+  - periphery of 32f
+- Spherical mirror
+  - cardinal data of 25
+    - points of 25f
+- Spheroid corneal degeneration 121, 121f
+- Spherophakia 211f, 508
+- Sphincter pupillae muscle 7f, 11, 144
+- Spillover anterior uveitis 157
+- Spinal cord, tumours of 316
+- Spindle cell melanomas 171
+- Spirit 609
+- Spirochetal uveitis 159, 161
+- Split naevus 379
+- Spondylitis, ankylosing 148, 164.
+- Sporadic disorder 277
+- Spring scissors 603, 603f
+- Squamous blepharitis 360, 549, 549f
+- Squamous cell carcinoma 90, 91, 380, 381f
+- Squamous metaplasia 463
+- Squint 556, 557
+  - concomitant 558
+    - convergent 342f
+  - convergent 342
+  - divergent 349f, 558
+  - latent convergent 338
+  - measurement of angle of 590
+  - nonparalytic 558
+  - paralytic 558
+  - surgery 347
+    - basic principles of 347
+- S-shaped brow skin incision 418f
+- Stanford keratoprosthesis 135
+- Staphylococcus
+  - aureus 62, 65, 75, 100, 362
+  - epidermidis 62, 97
+    - .
+- Staphyloma 141, 142f, 502, 536
+  - anterior 130, 131f, 536, 537
+  - formation 239
+  - types of 536
+- Stargardt's disease 280
+- State Blindness Control Society 477
+- State Health Society (blindness division) 477
+- State ophthalmic cell 477
+- Static perimetry 513
+- Stationary night blindness, congenital 279
+- Stem cell
+  - theory 91
+  - therapy 279
+- Stenopaeic slit-test 583, 584f
+- Stereopsis 335, 336, 336f
+  - tests for 346
+- Stereotactic radiosurgery 173
+- Sterile immune ring 104
+- Sterilisation 608
+  - chemical 609
+  - methods of 608
+- Steroidal preparations 156
+    - Submandibular gland transplantation 387
+- Steroids 159
+    - Submuscular areolar tissue 357
+  - discontinuation of 242
+    - Subperiosteal space 398
+  - dose of 156
+    - Subretinal fibrosis and uveitis syndrome 166
+  - eye drops 78, 433
+    - Subretinal fluid
+  - intraocular 159
+  - periocular 157
+  - systemic 110, 119, 157, 159, 163, 283, 566
+  - therapy 168
+  - topical 74, 79, 86, 116, 117, 165, 206, 362, 448
+    - Subsequent glaucoma filtering, prognosis of 194
+- Stevens' needle holder 600, 610
+    - Substances, viscosity of 451
+    - Substantia propria 94
+- Stevens-Johnson syndrome 385, 470
+    - Sub-Tenon's injections 438
+- Stickler syndrome 211, 279
+    - Sub-Tenon's space 398
+- Stimulus Subtotal retinal detachment 273,274f
+  - deprivation amblyopia 336
+    - Subtraction macrodacryocystography 388
+  - duration 515
+    - Sudden defective vision 48
+  - intensity scales 515, 515f
+    - Sulcus subtarsalis 59, 421f
+  - size 515
+    - Sulphite oxidase deficiency 211
+- Stocker's line 85
+- Stop and chop technique 200
+    - Sulphonamides 84, 439, 565, 570
+- Strabismic amblyopia 336
+    - Sulphur hexafluoride 253, 272
+    - Sumatriptan 329
+- Strabismus 330, 337, 338, 353
+  - classification of 338
+    - SUNCT syndrome 328
+    - Sunken eyeball 500
+  - correction of 49
+  - evaluation of 350
+    - Superficial corneal vascularization 132, 504
+  - fixus 352
+  - hook 600, 600f
+    - Superficial dermoid 412
+  - incomitant 347
+    - Superficial foreign body 421f
+  - nonparalytic 350, 351, 351
+    - Superficial haemorrhages ranging 259
+  - paralytic 347, 350, 351, 351
+    - Superficial punctate keratitis 73, 74f, 115, 118, 534
+  - presence of 345
+  - restrictive 351
+    - Superficial radiotherapy 379
+  - scissors 602, 602f
+    - Superficial retinal haemorrhages 265
+  - surgery 352
+- Streak retinoscope 578f, 579f, 580
+    - Superior bulbar conjunctiva, faint diathermy of
+  - over simple plane mirror retinoscope, advantages of 589
+    - Superior fornix, examination of 501
+- Streptococcus Superior oblique muscle 331, 331f, 332f
+  - haemolyticus 75
+    - Superior orbital fissure syndrome 408
+  - pneumoniae 62, 75, 100
+    - Superior pannus 132
+    - Superior punctate epithelial keratitis 79
+  - pyogenes 62
+    - Superior quadrantic hemianopia 306
+  - viridans 101
+- Streptomycin 439, 570
+    - Superior rectus
+- Stress
+  - emotional 281
+  - stimuli 106
+- Striate keratopathy 208
+- Striated muscle, layer of 357
+- Stroma 11,94
+    - Superoxide dismutase 178
+    - Supportive therapy 168
+- Stromal corneal dystrophy 122, 124
+    - Suppression 336,342, 557
+  - congenital 125
+    - Suppurative uveitis 148
+- Stromal infiltrate, ring of 107
+- Stromal lesions 112
+    - Suprachoroidal injection 438
+- Stromal oedema, focal disc-shaped patch of 107
+    - Suprachoroidal lamina 145
+- Stromal rejection 133
+    - Suprachoroidal procedures 246
+- Stromal vascularization 107
+    - Supraciliary lamina 144
+- Sturge-Weber syndrome 300
+    - Supranuclear eye movement systems 334
+- Sturm's conoid 42, 42f, 582
+    - Supraorbital nerve 6
+- Sturm's focal interval 42, 585
+    - Suprathreshold testing 515
+- Stye 549
+    - Supratrochlear nerve 6
+  - recurrent 360, 363
+    - Supraversion 501
+- Subciliary incision 418f
+    - Surface ectoderm 12
+- Subconjunctival injection 197, 244, 438
+    - Surface nerve fibre layer 257
+- Subconjunctival procedures 246
+    - Surgery, types of 232
+- Subconjunctival tissue, elastotic degeneration of 85
+    - Surgical iridectomy, technique of 244
+- Subcutaneous areolar tissue 357
+    - Susac syndrome 260
+- Subepithelial band keratopathy 127
+    - Suturing wound 244f
+- Subepithelial dystrophies 122
+    - Sweeping knife, procedure of 222f
+- Subepithelial fibrosis 80
+    - Swelling
+- Subepithelial infiltrates 73, 133
+- Subepithelial melanosis 89
+- Subepithelial mucinous corneal dystrophy 123
+    - Swinging flash light test 507
+- Subjective binocular balancing 584
+    - Symblepharon 372, 372f, 433, 551
+- Subjective refraction 50, 582
+- Sublingual nitroglycerine 2611
+- Subluxated cataractous lens 210f
+- accumulation 289
+- drainage 292f
+- internal drainage of 292
+- causes of 132, 525
+- morphological types of 116f
+- causes of 526 117
+- bridle suture 199f
+- holding forceps 599, 599/
+- muscle 332, 332f, 374
+  - laceration 207
+- suture 195, 196f, 197
+- pathology of 149
+- axonal 316
+- pressure 95
+- anterior 372
+- causes of 551
+
+[p. 653]
+
+  - posterior 372
+  - prevention of 433
+  - total 372
+  - types of 372
+- Sympathetic nerves 8
+- Sympathetic ophthalmitis 166, 430, 431, 539, 559, 560
+  - early features of 560
+- Sympathetic palsy 310, 507
+- Sympathising eye 166, 430
+- Sympathomimetic antiglaucoma drugs, mechanism of action of 566
+- Sympathomimetic drugs 443
+- Synchysis 250f
+  - scintillans 251,560
+- Syndromic retinitis pigmentosa 278
+- Synechiae 506,538
+  - prevents formation of 156
+- Synechial angle closure 234
+- Synoptophore 345, 346, 346f
+  - optical principle of 346f
+- Syphilis 468
+  - ocular lesions of 568
+  - primary 468
+  - secondary 468
+  - tertiary 468
+- Systemic collagen vascular disorders 97
+- Systemic corticosteroids 159, 448
+  - ocular indications of 566
+- Systemic diseases 189, 283, 293, 400
+  - non-infectious 148
+- Systemic therapy 80, 110, 156

@@ -20,3 +20,9 @@ Owner asleep from 2026-12-27 ~00:30; job = whole book, no stops, private GitHub 
 - Method as built: tools/pagetext.py (geometry compare) -> resolve.py -> triage.py -> eye sheets (tools/sheet.py, tools/decide.py -> eye_decisions.json -> make_fixes.py) -> build_page.py/assemble.py -> build_book.py -> make_docs.py. Rebuild everything: python tools/make_fixes.py; python tools/build_book.py; python tools/make_docs.py.
 - Known open: figure crops not made; front-matter competency tables are raw text; index pages (630-659) not corrected; ~90 out-of-order line pieces (fixed by hand only where numbers: p458, p570).
 - NEXT: random-page check (step 9) vs pictures; figure crops; unclear.md; 20-question test; push again.
+
+## 2026-12-27 morning state (Sonnet 5.5) — DONE and pushed
+- Repo: https://github.com/axiovfirm-star/ophthalmology-study (PRIVATE). 166 book files, 58 tables by eye (+pictures), 579 figure pictures (auto-cut), 660 page pictures, index.md, abbreviations.md, manifest.json, CLAUDE.md, CLAUDE_INSTRUCTIONS.md, verification_report.md, tests/self_test.md.
+- Checked by eye: ~370 doubtful places + 92 numbers + 58 tables + ~10 random pages (90, 250, 332, 456, 520, 596, 212, 633...). Not read page by page: ordinary paragraphs.
+- Known gaps: orphan line pieces out of order (~90 places, only numbers fixed by hand), CBME competency tables (PDF 8-13) are raw text, index page numbers not corrected, subscripts are plain digits, bold/italic lost.
+- To rebuild: python tools/make_fixes.py; python tools/build_book.py; python tools/make_docs.py; then git add/commit/push (images in chunks).

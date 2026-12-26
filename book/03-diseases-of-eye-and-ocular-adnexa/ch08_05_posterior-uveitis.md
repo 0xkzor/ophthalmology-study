@@ -1,0 +1,331 @@
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 8: Diseases of Uveal Tract. Part 5 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+
+## POSTERIOR UVEITIS
+
+Posterior uveitis refers to inflammation of the choroid (choroiditis). Since the outer layers of retina are in close contact with the choroid and also depend on it for the nourishment, the choroidal inflammation almost always involves the adjoining retina, and the resultant lesion is called chorioretinitis.
+
+### Etiology and pathology
+
+These are same as described for uveitis in general considerations.
+
+Common causes of posterior uveitis (chorioretinitis) are summarised below:
+
+I. Infectious
+
+- Virus: CMV, HSV, Herpes zoster, rubella, rubeola (measles)
+
+- Bacteria: TB, Brucellosis, Lyme's disease, Hematogenously spread gram-positive and gram-negative bacteria
+
+- Fungi: Candida, Histoplasma, blastomycosis, Cryptococcus, Aspergillus
+
+- Parasite: Toxoplasma, toxocara, cysticercus, onchocerca. II. Non-infectious
+
+- Immune related: Behcet's disease (HLA-B5), Vogt-Koyanagi- Harada syndrome, SLE, Wegener's granulomatosis, sympathetic ophthalmia
+
+- Malignancy: Intraocular lymphoma, malignant melanoma, leukemia
+
+- Unknown etiology: Sarcoidosis, serpiginous choroiditis, Birdshot chorioretinopathy, retinal pigmented epitheliopathy.
+
+Clinical features
+
+### Symptoms
+
+Choroiditis (non-suppurative inflammation) is a painless condition with no photophobia, lacrimation or circumcorneal congestion. It is usually characterised by visual symptoms due to associated vitreous haze and involvement of the retina. Therefore, small patches situated in periphery may be symptomless and are usually discovered as healed patches on routine fundus examination. On the contrary, a central patch produces marked symptoms which draw immediate attention. Various visual symptoms experienced by a patient of choroiditis are summarised below:
+
+1. Defective vision. It is usually mild due to vitreous haze, but may be severe as in central choroiditis.
+
+2. Photopsia. It is a subjective sensation of flashes of light resulting due to irritation of rods and cones.
+
+3. Black spots floating in front of the eyes. It is a very common complaint of such patients. They occur due to large
+
+6. Macropsia, i.e. perception of the objects larger than they are, may occur due to crowding together of rods and cones.
+
+4. Metamorphopsia. Herein, patients perceive distorted
+
+5. Micropsia which results due to separation of visual cells is a common complaint. In this, the objects appear smaller than they are.
+
+7. Positive scotoma, i.e. perception of a fixed large spot in the field of vision, corresponding to the lesion may be noted by many patients.
+
+### Signs
+
+I. Anterior segment signs. Usually, there are no external signs and the eye looks quiet. However, fine KPs may be seen on biomicroscopy due to associated cyclitis.
+
+II. Vitreous opacities due to choroiditis are usually present in its middle or posterior part. These may be fine, coarse, stringy or snowball opacities.
+
+III. Features of a patch of choroiditis are as below.
+
+1. Active patch of choroiditis, looks as a pale-yellow or dirty white raised area with ill-defined edges. This results due to exudation and cellular infiltration of the choroid which hide the choroidal vessels. The lesion is typically deeper to the retinal vessels. The overlying retina is often cloudy and oedematous. There may be associated vasculitis.
+
+2. Healed patch of choroiditis, when active inflammation subsides, becomes more sharply defined and delineated from the rest of the normal area due to atrophy of choroidal tissue. The involved area shows white sclera below the atrophic choroid and black pigmented clumps at the periphery of the lesion (Figs 8.16 and 8.17). A healed patch of chorioretinitis must be differentiated from the degenerative conditions such as pathological myopia and retinitis pigmentosa.
+
+### Clinical types of posterior uveitis
+
+Depending upon the number and location of lesions choroiditis can be classified into three types: focal, multifocal and diffuse.
+
+### I. Focal choroiditis
+
+Focal choroiditis also known as localized or circumscribed choroiditis. It is characterised by a single patch or a few small patches of inflammation localised in a particular area. Such
+
+**Fig. 8.16 A healed patch of central chorioretinitis**
+
+Labels in the figure: exudative clumps in the vitreous.; images of the object. This results due to alteration in the; retinal contour caused by a raised patch of choroiditis..
+
+[p. 159]
+
+B. Non-infectious posterior uveitis
+
+2. Intraocular steroids. Intravitreal triamcinolone 4 mg in 0.1 mL may be required in patients with associated cystoid macular edema (CME) to produce fast resolution.
+
+3. Systemic steroids are indicated in patients with sight-threatening choroiditis and in those where periocular injection is not effective.
+
+**Fig. 8.17 Healed lesions of multifocal choroiditis**
+
+Labels in the figure: 1. Tubercular uveitis; 2. Leprotic uveitis; 1. Syphilitic uveitis; 1. Herpes simplex uveitis; 2. Herpes zoster uveitis; 3. Acquired cytomegalovirus uveitis; 4. Uveitis in acquired immune deficiency syndrome.
+
+patches of choroiditis are described by a name depending upon the location of the lesion which are as follows:
+
+1. Central choroiditis. As the name indicates it involves the macular area and may occur either alone (Fig. 8.16) or in combination with disseminated choroiditis. A typical patch of central choroiditis may occur in toxoplasmosis, histoplasmosis, tuberculosis, syphilis and rarely due to visceral larva migrans.
+
+2. Juxtacaecal or juxtapapillary choroiditis. It is the name given to a patch of choroiditis involving an area adjoining the optic disc. One example is Jensen's choroiditis which typically occurs in young persons.
+
+- Methylprednisolone is given as infusion in 9 doses of 1 gm/day for 3 days followed by oral prednisolone given in a weekly tapering dose for several weeks beginning with 1-2 mg/kg body weight.
+
+3. Anterior peripheral choroiditis. It implies occurrence of multiple small patches of choroiditis in the peripheral part of choroid (anterior to equator). Such lesions are often syphilitic in origin.
+
+4. Immunosuppressive agents may be required to check the inflammation in cases not responding to steroids.
+
+4. Equatorial choroiditis. It involves the choroid in the equatorial region only.
+
+### II. Multifocal choroiditis
+
+Multifocal choroiditis also known as disseminated choroiditis is characterised by multiple but small areas of inflammation scattered over the greater part of choroid (Fig. 8.17). Such a condition may be due to syphilis or tuberculosis, but in many cases the cause is obscure.
+
+III. Diffuse or geographic choroiditis
+
+It refers to large spreading lesions involving most of the choroidal tissue. It is usually tubercular or syphilitic in origin.
+
+### Complications
+
+These include extension of the inflammation to anterior uvea, complicated cataract, vitreous degeneration, macular oedema, secondary periphlebitis retinae and retinal detachment.
+
+### Treatment
+
+Steroids and immunosuppressants are main stay of treatment.
+
+1. Periocular and systemic corticosteroids constitute the mainstay of treatment. Posterior subtenon injections of depot corticosteroids are effective in checking the acute phase of posterior uveitis.
+
+## PANUVEITIS
+
+Panuveitis refers to involvement of all compartments of the uveal tissue-iris, ciliary body and choroid, with no single predominant site of inflammation. Inflammatory reaction also extend to anterior chamber, vitreous and retina.
+
+Causes
+
+1. Idiopathic
+
+2. Infectious
+
+Tuberculosis (See Page 160)
+
+### Syphilis (See Page 161)
+
+Lyme disease (See Page 157)
+
+- Leptospirosis (See Page 160)
+
+3. Immune related
+
+### Sarcoidosis (See Page 164)
+
+Behcet's disease (See Page 164)
+
+- VKH syndrome (See Page 166)
+
+- Sympathetic ophthalmitis (See Page 166)
+
+## SPECIFIC CLINICO-ETIOLOGICAL TYPES OF NON-SUPPURATIVE UVEITIS
+
+Detailed description of each such clinical entity is beyond the scope of this chapter. However, classification and salient features of some common clinico-etiological types of nonsuppurative uveitis are described here:
+
+Classification
+
+### A. Infectious uveitis
+
+### A. Infectious posterior uveitis
+
+Treat the causative disease such as toxoplasmosis, toxocariasis, tuberculosis, syphills, etc.
+
+I. Uveitis in chronic systemic bacterial infections:
+
+II. Spirochetal uveitis
+
+III. Viral uveitis
+
+## (AIDS)
+
+- 
+
+- 
+
+[p. 160]
+
+IV. Parasitic uveitis
+
+V. Fungal uveitis
+
+### B. Non-infectious uveitis
+
+I. Uveitis in non-infectious systemic diseases
+
+II. Uveitis associated with arthritis
+
+III. Lens-induced uveitis
+
+IV. Traumatic uveitis
+
+V. Idiopathic specific uveitis syndromes
+
+## (AMPPE)
+
+C. Masquerade Syndrome
+
+- Non-neoplastic
+
+- Neoplastic.
+
+## A. INFECTIOUS UVEITIS I. UVEITIS IN CHRONIC SYSTEMIC BACTERIAL INFECTIONS TUBERCULAR UVEITIS
+
+Tuberculosis is a chronic granulomatous infection caused by bovine or human tubercle bacilli. It may cause both anterior and posterior uveitis. Tubercular uveitis may occur either due to direct invasion or due to delayed hypersensitivity reaction in the uveal tissue. It accounts for 1% of uveitis in developed countries. However, in developing countries, it still continues to be a common cause of uveitis. Uveitis is most common presentation of secondary ocular tuberculosis.
+
+Clinical presentations
+
+- Acute nongranulomatous iridocyclitis or
+
+- Granulomatous anterior uveitis which in turn may be in the form of miliary tubercular iritis or conglomerate granuloma (solitary tuberculoma).
+
+2. Tubercular posterior uveitis. It may occur as:
+
+- Multiple miliary tubercles in the choroid which appear as round yellow white nodules one-sixth to two and half disc diameter in size. These are usually associated with tubercular meningitis.
+
+Diffuse or multifocal choroiditis may occur in chronic tuberculosis.
+
+- Disseminated choroiditis is the most common type of uveitis seen, which may have serpiginous pattern.
+
+- Large solitary choroidal granuloma may occur rarely as a focal lesion.
+
+3. Retinal vasculitis. (Eales' disease) is another manifestation of ocular tuberculosis (See page 259).
+
+### Diagnosis
+
+There is no specific clinical finding in tubercular uveitis. Diagnosis is made from following investigations:
+
+- Positive Mantoux test,
+
+- Raised ESR,
+
+- Chest X-rays,
+
+- PCR on samples collected from the aqueous humour or vitreous biopsy
+
+- Therapeutic investigations. Intractable uveitis unresponsive to steroid therapy, but a positive response to isoniazid test (a dramatic response of iritis to isoniazid 300 mg OD for 3 weeks).
+
+Treatment
+
+- Standard topical therapy of anterior uveitis
+
+- Antitubercular therapy (ATT), to begin with four drug regimen (isoniazid, rifampicin, ethambutol and pyrazinamide) for 2 months followed by two drugs (isoniazid and rifampicin) for 6 months.
+
+Systemic corticosteroids should be deferred.
+
+## LEPROTIC UVEITIS
+
+Leprosy (Hansen's disease) is caused by Mycobacterium leprae which is an acid-fast bacillus. The disease occurs in two principal forms: lepromatous and tuberculoid. Leprosy involves predominantly anterior uvea; more commonly in lepromatous than in the tuberculoid form of disease.
+
+### Clinical types
+
+Lepromatous uveitis may occur as acute iritis (non-granulomatous) or chronic iritis (granulomatous).
+
+1. Acute iritis. It is caused by antigen-antibody deposition and is characterised by severe exudative reaction.
+
+2. Chronic granulomatous iritis. It occurs due to direct organismal invasion and is characterised by presence small glistening 'iris pearls' near the pupillary margin in a necklace form; small pearls enlarge and coalesce to form large pearls. Rarely, a nodular lepromata may be seen. Treatment
+
+1. Standard non-specific therapy of iridocyclitis
+
+2. Specific therapy of leprosy
+
+- Dapsone (a systemic sulphone): 50 to 100 mg/day for 1 to? years is the drug of choice.
+
+- Other drugs recommended by WHO for resistant cases are clofazimine and rifampicin.
+
+Labels in a figure: 1. Toxoplasmosis
+
+Labels in a figure: 2. Toxocariasis
+
+Labels in a figure: 3. Onchocerciasis
+
+Labels in a figure: 4. Amoebiasis
+
+Labels in a figure: 1. Presumed ocular histoplasmosis syndrome
+
+Labels in a figure: 2. Candidiasis.
+
+Labels in a figure: 1. Uveitis in sarcoidosis
+
+Labels in a figure: 2. Behcet's disease
+
+Labels in a figure: 1. Uveitis with ankylosing spondylitis
+
+Labels in a figure: 2. Reiter's syndrome
+
+Labels in a figure: 3. Still's disease
+
+Labels in a figure: 1. Phacotoxic uveitis
+
+Labels in a figure: 2. Phacoanaphylactic endophthalmitis
+
+Labels in a figure: 1. Fuchs' uveitis syndrome
+
+Labels in a figure: 2. Intermediate uveitis (See page 157)
+
+Labels in a figure: 3. Sympathetic ophthalmitis (See page 430)
+
+Labels in a figure: 4. Glaucomatocyclitic crisis
+
+Labels in a figure: 5. Vogt-Koyanagi-Harada's syndrome
+
+Labels in a figure: 6. Bird shot retinochoroidopathy
+
+Labels in a figure: 7. Acute multifocal placoid pigment epitheliopathy
+
+Labels in a figure: 8. Serpiginous choroidopathy
+
+Labels in a figure: :
+
+Labels in a figure: of
+
+[p. 161]
+
+## II. SPIROCHETAL UVEITIS
+
+## CONGENITAL SYPHLITIC UVEITIS
+
+Anterior uveitis is most commonly seen in late congenital infection along with interstitial keratitis. It presents with iris Roseolas and has characteristic poor response to steroids. Posterior uveitis, most common presentation is seen in early congenital infection as multifocal choroiditis causing Salt and Pepper fundus.
+
+## ACQUIRED SYPHILITIC UVEITIS
+
+Acquired syphilis is a chronic venereal infection caused by Treponema pallidum (spirochaete). It affects both the anterior and posterior uvea.
+
+1. Syphilitic anterior uveitis
+
+It may occur as acute plastic iritis or granulomatous iritis.
+
+- Acute plastic iritis typically occurs in the secondary stage of syphilis and also as a Herxheimer reaction 24-48 hours after therapeutic dose of the penicillin.
+
+- Gummatous anterior uveitis occurs late in the secondary or rarely during the tertiary stage of syphilis. It is characterised by formation of yellowish red highly vascularised multiple nodules arranged near the pupillary border or ciliary border of iris.
+
+2. Syphilitic posterior uveitis
+
+It may occur as disseminated, peripheral or diffuse choroiditis.
+
+Diagnosis. Once suspected clinically, diagnosis is confirmed by FTA-ABS (fluorescent treponemal antibody absorption) blood test, which is specific and more sensitive than TPI (Treponema pallidum immobilisation) test and VDRL tests.
+
+Treatment. In addition to local therapy of the uveitis, patient should be treated by systemic penicillin or other antisyphilitic drugs.

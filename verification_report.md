@@ -1,0 +1,30 @@
+# Verification report (honest version)
+
+Made 2026-12-27 by program and by looking at the page pictures. This book is a PHONE SCAN, so the text was read from photos; it is not copied from real printed text. Numbers below are what was actually done.
+
+## 1. What was done
+| Item | Result |
+|---|---|
+| Pages in the PDF | 660 (each page = one photo + hidden text from the scanning app, "vFlat") |
+| Pages used exactly once in the files | 660 of 660 |
+| Printed pages not in the scan | 9 (20, 22, 56, 58, 436, 462, 488, 490, 622); they sit beside Section title pages and are very probably blank |
+| Two independent readers | vFlat's hidden text (base) and the Windows OCR engine (second reader), compared word by word by position on all 660 pages |
+| Words where the readers agreed (same letters) | about 376,000 |
+| Places where they disagreed | about 6,500 (most: the second reader is the noisier one; it reads `°` as `0`, subscripts as digits, glues words) |
+| Disagreements looked at in the page photo | 368 of the unclear ones (plus 92 numbers that only the second reader saw): **49 corrections** made (for example `≥` read as `>`, `Adnexa` read as `Aanexa`, `to`/`of`/`is` that were cut off, `H2O2`, `HCO3-`, `KMnO4`) |
+| Disagreements NOT looked at | about 1,600 places where the base reading was kept because the second reading was clearly noise (known word vs garbage, look-alike marks, same words in another order) and about 386 on the index pages (PDF 630-659) |
+| Numbered tables | 58 of 58 written by hand from the photo, cell by cell, each with its picture. One reading each (no second full pass) |
+| Figures | NOT cut out. Captions are kept; words inside drawings are listed under the caption as "Labels in the figure". Use the page pictures. |
+| Page pictures | all 660 in `pages/` |
+| Chapter openings | all 28 found and checked on the photo |
+
+## 2. What this does NOT prove
+- The text of ordinary paragraphs was NOT read by eye page by page. Only the places where the two readers disagreed were looked at. Mistakes that both readers share, or that the first reader made where the second reader had nothing to compare, can remain.
+- Headings, bullets and paragraph breaks were found by program; bold and italic are not kept.
+- Subscripts and superscripts are mostly plain digits (F2, 10-12).
+- Pieces of a printed line that the scanning app stored out of order may be out of order in a few places (about 90 places were found by program; the ones that touch numbers were fixed by hand). Pages 304-306 and 321 are blurred in the photo.
+- The CBME competency tables in the front matter are text in reading order only. Use `pages/pdf008.jpg` to `pages/pdf013.jpg`.
+- The index (PDF 630-659) was not corrected word by word; page numbers in it must be checked in the picture before use.
+
+## 3. Advice for the student
+Use the newest Opus. Before using a dose, a number or a grade, open the page picture and read it there. The picture is the truth.

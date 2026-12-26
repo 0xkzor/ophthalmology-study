@@ -1,0 +1,461 @@
+[
+{
+"page": 35,
+"li": 39,
+"wi": [
+0
+],
+"new": "test).",
+"was": ")."
+},
+{
+"page": 41,
+"li": 22,
+"wi": [
+3
+],
+"new": "(F1)",
+"was": "(F,)"
+},
+{
+"page": 48,
+"li": 85,
+"wi": [
+6
+],
+"new": "≤-3D.",
+"was": "<-3D."
+},
+{
+"page": 50,
+"li": 66,
+"wi": [
+1
+],
+"new": "fundus—diffuse",
+"was": "fundus-diffuse"
+},
+{
+"page": 53,
+"li": 10,
+"wi": [
+5
+],
+"new": "(≤1D).",
+"was": "(<1D)."
+},
+{
+"page": 54,
+"li": 69,
+"wi": [
+1
+],
+"new": "(≥3D",
+"was": "(>3D"
+},
+{
+"page": 80,
+"li": 4,
+"wi": [
+0
+],
+"new": "to",
+"was": "t"
+},
+{
+"page": 98,
+"li": 73,
+"wi": [
+4
+],
+"new": "Adnexa",
+"was": "Aanexa"
+},
+{
+"page": 163,
+"li": 129,
+"wi": [
+1
+],
+"new": "antistreptolysin-O,",
+"was": "antistreptolysin-0,"
+},
+{
+"page": 180,
+"li": 67,
+"wi": [
+0
+],
+"new": "in",
+"was": "i"
+},
+{
+"page": 186,
+"li": 47,
+"wi": [
+3
+],
+"new": "(H2O2),",
+"was": "(H2O),"
+},
+{
+"page": 225,
+"li": 40,
+"wi": [
+1,
+0
+],
+"new": "the",
+"was": "t h"
+},
+{
+"page": 225,
+"li": 44,
+"wi": [
+0
+],
+"new": "of",
+"was": "o"
+},
+{
+"page": 225,
+"li": 47,
+"wi": [
+3
+],
+"new": "is",
+"was": "i"
+},
+{
+"page": 225,
+"li": 57,
+"wi": [
+7
+],
+"new": "HCO3-",
+"was": "HCO"
+},
+{
+"page": 225,
+"li": 71,
+"wi": [
+0
+],
+"new": "HCO3-",
+"was": "HCO,"
+},
+{
+"page": 244,
+"li": 16,
+"wi": [
+0
+],
+"new": "CT",
+"was": "ст"
+},
+{
+"page": 248,
+"li": 48,
+"wi": [
+8
+],
+"new": "extracapsular",
+"was": "extracapsula"
+},
+{
+"page": 261,
+"li": 90,
+"wi": [
+2
+],
+"new": "F8).",
+"was": "F.)."
+},
+{
+"page": 304,
+"li": 20,
+"wi": [
+6
+],
+"new": "retinoblastoma",
+"was": "retinoblastomat"
+},
+{
+"page": 304,
+"li": 22,
+"wi": [
+2
+],
+"new": "Fungating",
+"was": "Fungatag"
+},
+{
+"page": 305,
+"li": 105,
+"wi": [
+2
+],
+"new": "(IViC)",
+"was": "(IVIC)"
+},
+{
+"page": 306,
+"li": 59,
+"wi": [
+0
+],
+"new": "(IIIa),",
+"was": "(la),"
+},
+{
+"page": 306,
+"li": 59,
+"wi": [
+7
+],
+"new": "multimodal",
+"was": "multimoda"
+},
+{
+"page": 306,
+"li": 62,
+"wi": [
+6
+],
+"new": "adjuvant",
+"was": "adjuvazz"
+},
+{
+"page": 306,
+"li": 81,
+"wi": [
+0
+],
+"new": "If untreated",
+"was": "funtreated"
+},
+{
+"page": 306,
+"li": 81,
+"wi": [
+9
+],
+"new": "patient",
+"was": "patien"
+},
+{
+"page": 306,
+"li": 87,
+"wi": [
+8,
+9
+],
+"new": "of extraocular",
+"was": "of extraocula"
+},
+{
+"page": 321,
+"li": 18,
+"wi": [
+3
+],
+"new": "B12",
+"was": "B.,"
+},
+{
+"page": 410,
+"li": 101,
+"wi": [
+0
+],
+"new": "ACROCEPHALY-SYNDACTYLY",
+"was": "IACROCEPHALY-SYNDACTYLY"
+},
+{
+"page": 440,
+"li": 68,
+"wi": [
+0
+],
+"new": "≤3",
+"was": "<3"
+},
+{
+"page": 450,
+"li": 57,
+"wi": [
+3
+],
+"new": "F2-α.",
+"was": "F₂-a."
+},
+{
+"page": 466,
+"li": 58,
+"wi": [
+0
+],
+"new": "Heidelberg",
+"was": "⚫Heidelberg"
+},
+{
+"page": 509,
+"li": 33,
+"wi": [
+2
+],
+"new": "of",
+"was": "o"
+},
+{
+"page": 519,
+"li": 79,
+"wi": [
+0
+],
+"new": "It",
+"was": "I"
+},
+{
+"page": 519,
+"li": 81,
+"wi": [
+0
+],
+"new": "is",
+"was": "i"
+},
+{
+"page": 519,
+"li": 86,
+"wi": [
+0
+],
+"new": "to",
+"was": "t"
+},
+{
+"page": 520,
+"li": 106,
+"wi": [
+4
+],
+"new": "≥33%,",
+"was": ">33%,"
+},
+{
+"page": 520,
+"li": 107,
+"wi": [
+2
+],
+"new": "≥4.0",
+"was": ">4.0"
+},
+{
+"page": 520,
+"li": 108,
+"wi": [
+2
+],
+"new": "≥400.",
+"was": ">400."
+},
+{
+"page": 537,
+"li": 103,
+"wi": [
+0,
+1,
+2,
+0
+],
+"new": "III. Pyrimidine, e.g. flucytosine.",
+"was": "III. , e.g. Pyrimidineflucytosine."
+},
+{
+"page": 554,
+"li": 33,
+"wi": [
+2,
+3,
+4,
+7,
+8,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1
+],
+"new": "anaesthesia is obtained by topical instillation of 4% Xylocaine drops in the conjunctival sac",
+"was": "anaesthesia is obtained instillation of 4 Xylocaine drops in the conjunctival sac and infiltration"
+},
+{
+"page": 566,
+"li": 55,
+"wi": [
+0
+],
+"new": "of",
+"was": "o"
+},
+{
+"page": 613,
+"li": 103,
+"wi": [
+4
+],
+"new": "H2O2,",
+"was": "H2O,"
+},
+{
+"page": 614,
+"li": 18,
+"wi": [
+3
+],
+"new": "(KMnO4)",
+"was": "(KMnO)"
+},
+{
+"page": 15,
+"li": 71,
+"wi": [
+2
+],
+"new": "optic",
+"was": "óptic"
+},
+{
+"page": 53,
+"li": 12,
+"wi": [
+2
+],
+"new": "≥1D.",
+"was": ">1D."
+},
+{
+"page": 469,
+"li": 64,
+"wi": [
+0
+],
+"new": "It",
+"was": "ItI"
+},
+{
+"page": 543,
+"li": 44,
+"wi": [
+1
+],
+"new": "eye",
+"was": "eyee"
+}
+]

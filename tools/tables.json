@@ -1,0 +1,582 @@
+{
+ "2.1": {
+  "page": 28,
+  "bbox": [
+   1500,
+   280,
+   2830,
+   890
+  ],
+  "caption": "Differences in the sensitivity of M and P cells to stimulus features"
+ },
+ "2.2": {
+  "page": 29,
+  "bbox": [
+   1390,
+   3300,
+   2820,
+   3800
+  ],
+  "caption": "Changes in eyes during dark and light adaptation"
+ },
+ "3.1": {
+  "page": 36,
+  "bbox": [
+   180,
+   300,
+   2820,
+   1050
+  ],
+  "caption": "Images formed by a concave mirror for different positions of object"
+ },
+ "3.2": {
+  "page": 38,
+  "bbox": [
+   170,
+   3130,
+   2830,
+   3700
+  ],
+  "caption": "Images formed by a convex lens for various positions of object"
+ },
+ "4.1": {
+  "page": 57,
+  "bbox": [
+   130,
+   420,
+   1400,
+   1070
+  ],
+  "caption": "Rough estimate of amplitude of accommodation and near point at different ages"
+ },
+ "5.1": {
+  "page": 72,
+  "bbox": [
+   230,
+   255,
+   2830,
+   1960
+  ],
+  "caption": "Differentiating features of common types of conjunctivitis"
+ },
+ "5.2": {
+  "page": 75,
+  "bbox": [
+   450,
+   2715,
+   2390,
+   3740
+  ],
+  "caption": "Summary of ocular infections caused by Chlamydia"
+ },
+ "5.3": {
+  "page": 88,
+  "bbox": [
+   1510,
+   2925,
+   2840,
+   3845
+  ],
+  "caption": "Comparison of VKC and AKC"
+ },
+ "5.4": {
+  "page": 94,
+  "bbox": [
+   170,
+   315,
+   1460,
+   1160
+  ],
+  "caption": "Differences between pterygium and pseudopterygium"
+ },
+ "6.1": {
+  "page": 142,
+  "bbox": [
+   140,
+   1930,
+   2650,
+   2660
+  ],
+  "caption": "Grading of donor cornea on slit-lamp biomicroscopic examination"
+ },
+ "7.1": {
+  "page": 147,
+  "bbox": [
+   150,
+   510,
+   1340,
+   1180
+  ],
+  "caption": "Episcleritis versus scleritis"
+ },
+ "8.1": {
+  "page": 163,
+  "bbox": [
+   150,
+   470,
+   2540,
+   1570
+  ],
+  "caption": "Distinguishing features between, acute conjunctivitis, acute iridocyclitis and acute congestive glaucoma"
+ },
+ "8.2": {
+  "page": 163,
+  "bbox": [
+   150,
+   1635,
+   2550,
+   2390
+  ],
+  "caption": "Differences between granulomatous and nongranulomatous uveitis"
+ },
+ "8.3": {
+  "page": 174,
+  "bbox": [
+   150,
+   2560,
+   2620,
+   3670
+  ],
+  "caption": "Salient features of white dot syndromes"
+ },
+ "9.1": {
+  "page": 195,
+  "bbox": [
+   110,
+   2620,
+   2540,
+   3640
+  ],
+  "caption": "Signs of senile cataract"
+ },
+ "9.2": {
+  "page": 197,
+  "bbox": [
+   110,
+   520,
+   1330,
+   1010
+  ],
+  "caption": "Grading of nucleus hardness on slit-lamp biomicroscopy"
+ },
+ "9.3": {
+  "page": 197,
+  "bbox": [
+   100,
+   1860,
+   1330,
+   2780
+  ],
+  "caption": "Immature senile cataract versus nuclear sclerosis"
+ },
+ "9.4": {
+  "page": 197,
+  "bbox": [
+   100,
+   2815,
+   1330,
+   3595
+  ],
+  "caption": "Differences between mature senile cataract and leucocoria due to retrolental causes"
+ },
+ "9.5": {
+  "page": 218,
+  "bbox": [
+   140,
+   2810,
+   2640,
+   3650
+  ],
+  "caption": "TASS versus endophthalmitis"
+ },
+ "10.1": {
+  "page": 224,
+  "bbox": [
+   140,
+   425,
+   2600,
+   1050
+  ],
+  "caption": "Shaffer's system of grading the angle width"
+ },
+ "10.2": {
+  "page": 239,
+  "bbox": [
+   100,
+   3120,
+   1310,
+   3620
+  ],
+  "caption": "Severity of glaucoma damage"
+ },
+ "12.1": {
+  "page": 274,
+  "bbox": [
+   160,
+   2910,
+   2620,
+   3730
+  ],
+  "caption": "Mitchell-Wong classification of hypertensive retinopathy"
+ },
+ "12.2": {
+  "page": 284,
+  "bbox": [
+   170,
+   3010,
+   2630,
+   3690
+  ],
+  "caption": "Differential diagnosis of ocular ischaemic syndrome"
+ },
+ "12.3": {
+  "page": 296,
+  "bbox": [
+   180,
+   460,
+   1420,
+   1130
+  ],
+  "caption": "Hole macular stages in common use (Gass classification) versus IVTS classification system"
+ },
+ "13.1": {
+  "page": 311,
+  "bbox": [
+   110,
+   1490,
+   1310,
+   2110
+  ],
+  "caption": "Somatic vs visual sensations"
+ },
+ "12.4": {
+  "page": 299,
+  "bbox": [
+   1320,
+   465,
+   2530,
+   2580
+  ],
+  "caption": "Differentiating features of rhegmatogenous, tractional and exudative retinal detachment (RD)"
+ },
+ "13.2": {
+  "page": 326,
+  "bbox": [
+   150,
+   480,
+   2580,
+   2800
+  ],
+  "caption": "Modified Frisen's staging of papilloedema"
+ },
+ "13.3": {
+  "page": 328,
+  "bbox": [
+   180,
+   450,
+   2640,
+   2100
+  ],
+  "caption": "Differentiating features of papilloedema, papillitis and pseudopapillitis"
+ },
+ "13.4": {
+  "page": 329,
+  "bbox": [
+   60,
+   2120,
+   2540,
+   3090
+  ],
+  "caption": "Ophthalmoscopic features of different types of optic atrophy"
+ },
+ "14.1": {
+  "page": 340,
+  "bbox": [
+   1420,
+   2100,
+   2620,
+   2650
+  ],
+  "caption": "Actions of extraocular muscles"
+ },
+ "14.2": {
+  "page": 342,
+  "bbox": [
+   160,
+   490,
+   1370,
+   1030
+  ],
+  "caption": "Synergistic muscles of the eye"
+ },
+ "14.3": {
+  "page": 342,
+  "bbox": [
+   160,
+   1085,
+   1370,
+   1630
+  ],
+  "caption": "Pair of yolk muscles"
+ },
+ "14.4": {
+  "page": 359,
+  "bbox": [
+   85,
+   480,
+   2510,
+   1310
+  ],
+  "caption": "Differences between paralytic and non-paralytic strabismus"
+ },
+ "15.1": {
+  "page": 372,
+  "bbox": [
+   140,
+   3220,
+   2600,
+   3690
+  ],
+  "caption": "Hordeolum externum vs hordeolum internum"
+ },
+ "17.1": {
+  "page": 415,
+  "bbox": [
+   80,
+   2880,
+   2540,
+   3650
+  ],
+  "caption": "Differential diagnosis of acute inflammatory proptosis"
+ },
+ "16.1": {
+  "page": 402,
+  "bbox": [
+   150,
+   490,
+   2550,
+   1510
+  ],
+  "caption": "Advantages and disadvantages of endonasal DCR vis-a-vis external DCR"
+ },
+ "18.1": {
+  "page": 440,
+  "bbox": [
+   170,
+   1600,
+   2570,
+   2055
+  ],
+  "caption": "Grades of chemical burns (Roper-Hall classification)"
+ },
+ "18.3": {
+  "page": 440,
+  "bbox": [
+   170,
+   2770,
+   2570,
+   3620
+  ],
+  "caption": "Phases of ocular recovery following chemical injury as proposed by McCulley"
+ },
+ "18.2": {
+  "page": 440,
+  "bbox": [
+   170,
+   2095,
+   2570,
+   2745
+  ],
+  "caption": "Grading of chemical burns: Dua's classification"
+ },
+ "19.2": {
+  "page": 448,
+  "bbox": [
+   90,
+   455,
+   2555,
+   1470
+  ],
+  "caption": "Commonly used antiviral agents"
+ },
+ "19.1": {
+  "page": 447,
+  "bbox": [
+   1400,
+   500,
+   2580,
+   2130
+  ],
+  "caption": "Commonly used fluoroquinolones"
+ },
+ "19.4": {
+  "page": 454,
+  "bbox": [
+   1330,
+   2895,
+   2545,
+   3680
+  ],
+  "caption": "Cycloplegic drugs"
+ },
+ "19.5": {
+  "page": 455,
+  "bbox": [
+   170,
+   2475,
+   1360,
+   3625
+  ],
+  "caption": "Corticosteroids: equivalent anti-inflammatory oral dose (mg) and relative anti-inflammatory potency"
+ },
+ "19.6": {
+  "page": 459,
+  "bbox": [
+   140,
+   2595,
+   2575,
+   3660
+  ],
+  "caption": "Anti-VEGF agents"
+ },
+ "19.3": {
+  "page": 451,
+  "bbox": [
+   130,
+   500,
+   2545,
+   3080
+  ],
+  "caption": "Anti-glaucoma agents"
+ },
+ "20.1": {
+  "page": 464,
+  "bbox": [
+   85,
+   480,
+   2525,
+   1520
+  ],
+  "caption": "Lasers used in ophthalmology"
+ },
+ "20.2": {
+  "page": 466,
+  "bbox": [
+   1330,
+   470,
+   2530,
+   1260
+  ],
+  "caption": "International safety classification of lasers"
+ },
+ "22.1": {
+  "page": 480,
+  "bbox": [
+   140,
+   500,
+   1330,
+   1030
+  ],
+  "caption": "Categories of vision impairment (WHO, 2019)³"
+ },
+ "22.2": {
+  "page": 482,
+  "bbox": [
+   135,
+   1720,
+   2550,
+   2850
+  ],
+  "caption": "Categories and percentage of visual disability¹²"
+ },
+ "22.3": {
+  "page": 487,
+  "bbox": [
+   50,
+   3145,
+   2560,
+   3695
+  ],
+  "caption": "Human resource needs for the country to combat blindness by 2020"
+ },
+ "24.2": {
+  "page": 503,
+  "bbox": [
+   45,
+   2460,
+   1300,
+   3245
+  ],
+  "caption": "Visual acuity equivalents in some common notations"
+ },
+ "24.3": {
+  "page": 506,
+  "bbox": [
+   160,
+   2940,
+   2555,
+   3650
+  ],
+  "caption": "Differences between conjunctival and ciliary congestion"
+ },
+ "24.4": {
+  "page": 508,
+  "bbox": [
+   170,
+   2795,
+   1350,
+   3600
+  ],
+  "caption": "Differences between superficial and deep corneal vascularization"
+ },
+ "24.1": {
+  "page": 503,
+  "bbox": [
+   45,
+   470,
+   1280,
+   2420
+  ],
+  "caption": "Commonly used visual assessment tests at various age groups"
+ },
+ "26.1": {
+  "page": 580,
+  "bbox": [
+   140,
+   3000,
+   2565,
+   3650
+  ],
+  "caption": "Shaffer's system of grading the angle width"
+ },
+ "26.2": {
+  "page": 583,
+  "bbox": [
+   70,
+   450,
+   2530,
+   1660
+  ],
+  "caption": "Salient features of common cycloplegic and mydriatic drugs"
+ },
+ "26.3": {
+  "page": 589,
+  "bbox": [
+   85,
+   3090,
+   2540,
+   3650
+  ],
+  "caption": "Images formed by a concave mirror for different positions of object"
+ },
+ "26.4": {
+  "page": 597,
+  "bbox": [
+   85,
+   450,
+   2520,
+   1270
+  ],
+  "caption": "Direct versus indirect ophthalmoscopy"
+ }
+}

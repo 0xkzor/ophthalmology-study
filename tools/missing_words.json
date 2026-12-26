@@ -1,0 +1,54 @@
+[
+{
+"page": 221,
+"li": 5,
+"at": 2,
+"text": "Slit-lamp",
+"box": [
+558,
+2052,
+155,
+38
+],
+"ctx": "9.45 Lenticonus anterior: A,"
+},
+{
+"page": 224,
+"li": 37,
+"at": 4,
+"text": "Ill",
+"box": [
+641,
+1112,
+31,
+31
+],
+"ctx": "Grade IV Grade III Grade II Grade I Grade 0"
+},
+{
+"page": 277,
+"li": 25,
+"at": 1,
+"text": "NPDR;",
+"box": [
+1366,
+3136,
+123,
+35
+],
+"ctx": "Fig. ;"
+},
+{
+"page": 570,
+"li": 42,
+"at": 5,
+"text": "ointment.",
+"box": [
+993,
+2879,
+190,
+33
+],
+"ctx": "Hydrocortisone acetate: 0.5% suspension and 0.2%"
+}
+]

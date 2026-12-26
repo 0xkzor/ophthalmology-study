@@ -1,0 +1,230 @@
+{
+ "sections": [
+  [
+   "I",
+   "Anatomy and Physiology of Eye",
+   14
+  ],
+  [
+   "II",
+   "Optics and Refraction",
+   32
+  ],
+  [
+   "III",
+   "Diseases of Eye and Ocular Adnexa",
+   66
+  ],
+  [
+   "IV",
+   "Ocular Therapeutics",
+   443
+  ],
+  [
+   "V",
+   "Systemic and Community Ophthalmology",
+   468
+  ],
+  [
+   "VI",
+   "Practical Ophthalmology",
+   494
+  ]
+ ],
+ "chapters": [
+  [
+   1,
+   "Anatomy and Development of Eye",
+   15,
+   "I"
+  ],
+  [
+   2,
+   "Physiology of Eye and Vision",
+   26,
+   "I"
+  ],
+  [
+   3,
+   "Elementary and Physiological Optics",
+   33,
+   "II"
+  ],
+  [
+   4,
+   "Errors of Refraction, Accommodation and Asthenopia",
+   44,
+   "II"
+  ],
+  [
+   5,
+   "Diseases of Conjunctiva",
+   67,
+   "III"
+  ],
+  [
+   6,
+   "Diseases of Cornea",
+   101,
+   "III"
+  ],
+  [
+   7,
+   "Diseases of Sclera",
+   145,
+   "III"
+  ],
+  [
+   8,
+   "Diseases of Uveal Tract",
+   151,
+   "III"
+  ],
+  [
+   9,
+   "Diseases of Lens",
+   183,
+   "III"
+  ],
+  [
+   10,
+   "Glaucoma",
+   223,
+   "III"
+  ],
+  [
+   11,
+   "Diseases of Vitreous",
+   256,
+   "III"
+  ],
+  [
+   12,
+   "Diseases of Retina",
+   262,
+   "III"
+  ],
+  [
+   13,
+   "Neuro-ophthalmology",
+   310,
+   "III"
+  ],
+  [
+   14,
+   "Ocular Motility and Strabismus",
+   338,
+   "III"
+  ],
+  [
+   15,
+   "Disorders of Eyelids",
+   364,
+   "III"
+  ],
+  [
+   16,
+   "Diseases of Lacrimal Apparatus",
+   390,
+   "III"
+  ],
+  [
+   17,
+   "Diseases of Orbit",
+   404,
+   "III"
+  ],
+  [
+   18,
+   "Ocular Injuries",
+   428,
+   "III"
+  ],
+  [
+   19,
+   "Ocular Pharmacology",
+   444,
+   "IV"
+  ],
+  [
+   20,
+   "Lasers and Cryotherapy in Ophthalmology",
+   463,
+   "IV"
+  ],
+  [
+   21,
+   "Systemic Ophthalmology",
+   469,
+   "V"
+  ],
+  [
+   22,
+   "Community Ophthalmology",
+   479,
+   "V"
+  ],
+  [
+   23,
+   "Practical Ophthalmology and Related AETCOM Modules",
+   495,
+   "VI"
+  ],
+  [
+   24,
+   "Clinical Methods and Skill Exercises in Ophthalmology",
+   498,
+   "VI"
+  ],
+  [
+   25,
+   "Clinical Ophthalmic Cases, OSCE and Viva Questions",
+   532,
+   "VI"
+  ],
+  [
+   26,
+   "Darkroom Procedures",
+   577,
+   "VI"
+  ],
+  [
+   27,
+   "Ophthalmic Instruments and Operative Ophthalmology",
+   599,
+   "VI"
+  ],
+  [
+   28,
+   "Ophthalmology Logbook: Concepts and Templates",
+   619,
+   "VI"
+  ]
+ ],
+ "extra": [
+  [
+   "front",
+   "Front matter and CBME competency contents",
+   1,
+   14
+  ],
+  [
+   "annexure",
+   "Annexure: guidelines, theory paper pattern",
+   626,
+   629
+  ],
+  [
+   "index",
+   "Index of the book",
+   630,
+   659
+  ],
+  [
+   "back",
+   "Back cover",
+   660,
+   660
+  ]
+ ]
+}

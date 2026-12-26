@@ -1,0 +1,21 @@
+# 01-anatomy-and-physiology-of-eye
+
+Pages are PRINTED page numbers (`[p. N]`).
+
+
+## Chapter 1: Anatomy and Development of Eye
+PDF pages 15–25, printed pages 3–13.
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch01_01_anatomy-and-development-of-eye.md | CHAPTER; CHAPTER OUTLINE; ANATOMY OF EYE; DEVELOPMENT OF EYE; ANATOMY OF EYE; EYEBALL | 3–8 |
+| ch01_02_lymphatic-drainage.md | LYMPHATIC DRAINAGE; DEVELOPMENT OF EYE; FORMATION OF PRIMORDIA FORMING OCULAR STRUCTURES; FORMATION OF OPTIC VESICLE AND OPTIC STALK; I FORMATION OF LENS VESICLE; I FORMATION OF OPTIC CUP | 9–13 |
+| ch01_03_important-milestones-in-the-development-of-eye.md | IMPORTANT MILESTONES IN THE DEVELOPMENT OF EYE |  |
+
+## Chapter 2: Physiology of Eye and Vision
+PDF pages 26–31, printed pages 14–19.
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch02_01_physiology-of-eye-and-vision.md | CHAPTER; CHAPTER OUTLINE; PHYSIOLOGY OF EYE; PHYSIOLOGY OF VISION; PHYSIOLOGY OF EYE; PHYSIOLOGY OF TEARS | 14–18 |
+| ch02_02_n-b-f-t.md | N B F T; HSZDSN; C KRZ VR; NDCOSK; DZ XV CE; 0.00 H SZ DSZ 0.15 | 19–19 |

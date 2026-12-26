@@ -1,0 +1,331 @@
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 5: Diseases of Conjunctiva. Part 4 of 8. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+
+## ADULT INCLUSION CONJUNCTIVITIS
+
+It is a type of acute follicular conjunctivitis associated with mucopurulent discharge. It usually affects the sexually active young adults.
+
+Etiology
+
+- Serotypes D to K of Chlamydia trachomatis are associated with adult inclusion conjunctivitis.
+
+- Primary source of infection is urethritis in males and cervicitis in females.
+
+- Transmission of infection in 90% cases occurs to eyes either through contaminated genital-hand-eye or genital-eye contact.
+
+- Spread of infection may also occur through contaminated water of swimming pools in 10% of cases (hence the name swimming pool conjunctivitis).
+
+### Clinical features
+
+Incubation period of the disease is 5-14 days.
+
+Symptoms are similar to acute mucopurulent conjunctivitis and include:
+
+**Fig. 5.17 Signs of acute follicular conjunctivitis**
+
+Labels in the figure: to; o; improve personal a; n; d; environmental; India was declared free of infective trachoma in 2017. In.
+
+- Ocular discomfort, foreign body sensation,
+
+- Mild photophobia, and
+
+- Mucopurulent discharge from the eyes.
+
+Signs of inclusion conjunctivitis are (Fig. 5.17):
+
+Conjunctival hyperaemia, more marked in the lower palpebral conjunctiva and fornix.
+
+- Acute follicular hypertrophy predominantly of lower palpebral conjunctiva and fornix.
+
+- Superficial keratitis in upper half of cornea. Sometimes, superior micropannus may also occur.
+
+- Preauricular lymphadenopathy (non-tender) is a usual finding on the ipsilateral side.
+
+Clinical course. The disease runs a benign course and often evolves into the chronic follicular conjunctivitis.
+
+Investigations required, their role and status is same as described above for trachoma.
+
+Differential diagnosis must be made from other causes of acute follicular conjunctivitis.
+
+Treatment
+
+1. Topical therapy consists of tetracycline (1%) eye ointment 4 times a day for 6 weeks.
+
+2. Systemic therapy is very important, since the condition is often associated with an asymptomatic venereal infection. Any of the following antibiotics can be given:
+
+- Azithromycin 1 g as a single dose repeated after one week is currently drug of choice, a 3rd dose is required in 30% cases. Doxycycline 100 mg twice a day for 2 weeks.
+
+Tetracycline 250 mg four times a day for 3 weeks, or
+
+- Erythromycin 250 mg four times a day for 2 weeks (only when the tetracycline is contraindicated, e.g. in pregnant and lactating females), or
+
+3. Referral to genitourinary specialist is mandatory. Sexual partners should be treated simultaneously. Attention should also be given to other sexually transmitted diseases, contact tracing and pregnancy testing.
+
+Prophylaxis
+
+- Improvement in personal hygiene.
+
+- Regular chlorination of swimming pool water will definitely decrease the spread of disease.
+
+- Patient's sexual partner should be examined and treated. Abstinence of sexual contact until completion of treatment.
+
+[p. 73]
+
+## VIRAL CONJUNCTIVITIS
+
+Most of the viral infections tend to affect the epithelium, both of the conjunctiva and cornea; so, the typical viral lesion is a 'keratoconjunctivitis. In some viral infections, conjunctival involvement is more prominent (e.g. pharyngoconjunctival fever), while in others cornea is more involved (e.g. herpes simplex).
+
+Viral infections of conjunctiva include:
+
+- Adenovirus conjunctivitis,
+
+- Herpes simplex keratoconjunctivitis,
+
+- Herpes zoster conjunctivitis,
+
+- Molluscum contagiosum conjunctivitis,
+
+- Poxvirus conjunctivitis,
+
+- Myxovirus conjunctivitis,
+
+- Paramyxovirus conjunctivitis, and
+
+- ARBOR virus conjunctivitis.
+
+Clinical presentations of acute viral conjunctivitis include:
+
+- Acute follicular conjunctivitis, and
+
+- Acute haemorrhagic conjunctivitis.
+
+## ADENOVIRAL CONJUNCTIVITIS
+
+Adenoviruses are the commonest causes of viral conjunctivitis. These are non-enveloped, double-stranded DNA viruses, which replicate within the nucleus of host cells. General reservoir of adenoviruses is only human. Fifty-one distinct human adenoviral serotypes have been described and are classified into six subgenera (A-F). More than half of all adenoviral subtypes (32) belong to subgenus D. With a few exceptions, most adenoviral conjunctivitis is caused by this genus.
+
+Clinical types of adenoviral conjunctivitis include:
+
+Epidemic keratoconjunctivitis (EKC),
+
+- Nonspecific acute follicular conjunctivitis,
+
+- Pharyngoconjunctival fever (PCF), and
+
+- Chronic relapsing adenoviral conjunctivitis.
+
+Epidemic Keratoconjunctivitis (EKC)
+
+It is a type of acute follicular conjunctivitis mostly associated with superficial punctate keratitis and usually occurs in epidemics, hence the name epidemic keratoconjunctivitis
+
+## (EKC).
+
+### Etiology
+
+EKC is mostly caused by adenoviruses type 8, 19 and 37 with type 8 being the classic cause. The condition is markedly contagious and spreads through contact with contaminated fingers, solutions and tonometers.
+
+Incubation period after infection is about 8 days and virus is shed from the inflamed eye for 2-3 weeks.
+
+### Clinical features
+
+Symptoms are similar to severe form of acute catarrhal conjunctivitis and include:
+
+- Redness of sudden onset associated with watering, usually profuse, with mild mucoid discharge,
+
+- Photophobia, usually mild, becomes marked when cornea is involved.
+
+**Fig. 5.18 Acute follicular adenoviral conjunctivitis**
+
+**Fig. 5.19 Pseudomembrane and petechial subconjunctival haemorrhage in acute epidemic keratoconjunctivitis (EKC)**
+
+### Signs
+
+Eyelids are swollen causing narrowing of palpebral aperture. Conjunctival signs are:
+
+- Hyperaemia is usually marked and prominent.
+
+- Chemosis of conjunctiva is often present.
+
+- Follicles of small to moderate size typically involving the lower fornix and palpebral conjunctiva form the characteristic feature (Fig. 5.18).
+
+- Papillary reaction may also be seen in many cases.
+
+- Petechial subconjunctival haemorrhages may be seen in
+
+Symptoms severe adenoviral conjunctivitis (Fig. 5.19).
+
+- Pseudomembrane lining the lower fornix and palpebral conjunctiva (Fig. 5.19) may be formed in about 3% patients with severe inflammation.
+
+Corneal involvement occurs in about 80% of cases and is characterized by following lesions:
+
+- Epithelial microcystic diffuse fine non-staining lesions are common during the early stage.
+
+Superficial punctate keratitis (SPK), a typical feature of EKC (Fig. 5.20), usually occurs after 10 days of onset of symptoms and lasts for 3 weeks even after subsidence of conjunctival inflammation.
+
+Ocular discomfort and foreign body sensation,
+
+- Subepithelial infiltrates may develop under the focal epithelial lesions in 20-50% of cases. These opacities may be initially disabling and may persist for months to years.
+
+[p. 74]
+
+SECTION III+Diseases of Eye and Ocular Adnexa
+
+**Fig. 5.20 Superficial punctate keratitis in EKC**
+
+Preauricular lymphadenopathy is associated in almost all cases of EKC.
+
+### Differential diagnosis
+
+Epidemic keratoconjunctivitis (EKC) needs to be differentiated from other causes of acute follicular conjunctivitis which include:
+
+- Other types of adenoviral keratoconjunctivitis such as:
+
+- Nonspecific acute follicular conjunctivitis, and
+
+Pharyngoconjunctival fever.
+
+- Acute haemorrhagic conjunctivitis,
+
+- Herpes simplex virus conjunctivitis,
+
+- Adult inclusion conjunctivitis.
+
+Differentiation is made from:
+
+- Typical clinical features of each entity described.
+
+- Investigations are required mainly for research purposes and in some nonresolving cases, and include:
+
+- Conjunctival cytology with Giemsa stain shows predominantly mononuclear cells in adenoviral conjunctivitis and multinucleated giant cells in herpetic conjunctivitis.
+
+- Polymerase chain reaction (PCR) test is sensitive and specific for viral DNA.
+
+- Point-of-care immunochromatography test takes only 10 minutes to detect adenoviral antigens in tears and have excellent sensitivity and specificity.
+
+- Viral cultures are tedious and time consuming with variable sensitivity but 100% specificity.
+
+Treatment
+
+1. Supportive treatment for amelioration of symptoms is the only treatment required and includes:
+
+- Cold compresses, and sun glasses to decrease glare,
+
+Decongestant and lubricant tear drops to decrease discomfort.
+
+2. Topical antibiotics help to prevent superadded bacterial infections.
+
+3. Topical antiviral drugs are not beneficial in adenoviral conjunctivitis. Recently promising results are reported with adenine arabinosides (Ara-A) and cidofovir.
+
+4. Topical steroids should not be used during active inflammation as these may enhance viral replication and extend the period of infectivity. Weak steroids such as fluorometholone or loteprednol (0.5%) are indicated in patients with subepithelial infiltrates, and in those with membrane formation.
+
+Prevention of spread of infection to the contacts
+
+It is very important as the adenoviral conjunctivitis, especially EKC, is highly contagious disease and patients may be infectious for up to 11 days after onset.
+
+Transmission usually occurs:
+
+. From eye to fingers to eyes.
+
+- Tonometers, contact lenses and eye drops are other routes of transmission.
+
+Preventive measures include:
+
+- Frequent handwashing and use of hand sanitisers,
+
+- Relative isolation of infected individual,
+
+- Avoiding eye rubbing and common use of towel or handkerchief sharing, and
+
+- Disinfection of ophthalmic instruments and clinical surfaces after examination of a patient is essential.
+
+Nonspecific Acute Follicular Conjunctivitis
+
+- Most common form of acute follicular conjunctivitis.
+
+- Caused by adenovirus serotypes 1 to 11 and 19.
+
+- Clinical features are of milder form of acute follicular conjunctivitis. Corneal involvement is not known.
+
+- Treatment and preventive measures are similar to as described for EKC.
+
+Pharyngoconjunctival Fever (PCF)
+
+Etiology. It is a highly infectious adenoviral infection commonly associated with subtypes 3, 4 and 7. Transmitted by three routes: personal contact, fomites or through swimming pools or ponds.
+
+Clinical features. Pharyngoconjunctival fever primarily affects children and appears in epidemic form. It is characterised by:
+
+- Acute follicular conjunctivitis, associated with pharyngitis.
+
+- Fever and preauricular lymphadenopathy.
+
+- Corneal involvement in the form of superficial punctate keratitis is seen only in 30% of cases.
+
+Treatment is usually supportive as described for EKC.
+
+### Newcastle Conjunctivitis
+
+Etiology. It is a rare type of acute follicular conjunctivitis caused by Newcastle virus. The infection is derived from contact with diseased owls; and thus the condition mainly affects poultry workers.
+
+Clinically, the condition is similar to pharyngoconjunctival fever.
+
+## ACUTE HAEMORRHAGIC CONJUNCTIVITIS
+
+It is an acute inflammation of conjunctiva characterised by multiple conjunctival haemorrhages, conjunctival hyperaemia and mild follicular hyperplasia.
+
+### Etiology
+
+The disease is mainly caused by picornaviruses (enterovirus type 70) which are RNA viruses of small (pico) size and Coxsackie A24. Adenovirus type II may also cause hemorrhagic conjunctivitis. The disease is very contagious and is transmitted by direct hand-to-eye contact.
+
+[p. 75]
+
+**Fig. 5.21 Acute haemorrhagic conjunctivitis**
+
+Labels in the figure: liquor amnii in mothers with ruptured membranes.; common mode of infection is from the infected birth canal; especially when the child is born with face presentation or; in children. But, the decline in the incidence of gonorrhoea; neonatorum are Staphylococcus aureus, Haemophilus; K of Chlamydia trachomatis, is at present the commonest; cause of ophthalmia neonatorum in developed countries.; Herpes simplex ophthalmia neonatorum is a rare condition; caused by herpes simplex-II virus from the infected birth; canal..
+
+### Clinical features
+
+The disease has occurred in an epidemic form in the far East, Africa and England and hence the name 'epidemic haemorrhagic conjunctivitis (EHC)' has been suggested. An epidemic of the disease was first recognized in Ghana in 1969 at the time when Apollo XI spacecraft was launched, hence the name 'Apollo conjunctivitis.
+
+- Symptoms include pain, redness, watering, mild photophobia, transient blurring of vision and lid swelling.
+
+Signs of EHC are conjunctival congestion, chemosis, multiple haemorrhages in bulbar conjunctiva, mild follicular hyperplasia, lid oedema and preauricular lymphadenopathy (Fig. 5.21).
+
+- Corneal involvement may occur in the form of fine epithelial keratitis.
+
+### Treatment
+
+EHC is very infectious and poses major potential problems of cross-infection.
+
+- No specific effective curative treatment is known. However, broad-spectrum antibiotic eye drops may be used to prevent secondary bacterial infections. Usually the disease has a self-limiting course of 7 days.
+
+Supportive measures are same as in EKC.
+
+- Prophylactic measures are very important and are same as described for EKC.
+
+## ACUTE HERPETIC CONJUNCTIVITIS
+
+Acute herpetic follicular conjunctivitis is always an accompaniment of the 'primary herpetic infection, which mainly occurs in small children and in adolescents.
+
+The disease is commonly caused by herpes simplex virus type 1 and spreads by kissing or other close personal contacts. HSV type 2 associated with genital infections, may also involve the eyes in adults as well as children, though rarely.
+
+### Clinical features
+
+Acute herpetic follicular conjunctivitis is usually a unilateral affection with an incubation period of 5-14 days. It may occur in two clinical forms-typical and atypical.
+
+- In typical form, the follicular conjunctivitis is usually associated with other lesions of primary infection such as vesicular lesions of face and lids.
+
+- In atypical form, the follicular conjunctivitis occurs without lesions of the face, eyelid and the condition then resembles epidemic keratoconjunctivitis. The condition may evolve through phases of non-specific hyperaemia, follicular hyperplasia and pseudomembrane formation.
+
+- Corneal involvement, though rare, is not uncommon in primary herpes. It may be in the form of fine or coarse epithelial keratitis or typical dendritic keratitis.
+
+- Preauricular lymphadenopathy occurs almost always.
+
+### Treatment
+
+Primary herpetic infection is usually self-limiting.
+
+- The topical antiviral drugs control the infection effectively and prevent recurrences.
+
+- Incubation period of EHC is very short (1-2 days).
+
+Etiology
+
+- Supportive measures are similar to EKC.

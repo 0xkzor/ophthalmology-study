@@ -1,0 +1,5852 @@
+[
+{
+"page": 25,
+"li": 65,
+"extra": "00",
+"vmiss": "",
+"line": "• Orbit is more divergent (50°) as compared to adult (45°).",
+"box": [
+1407,
+1428,
+1248,
+42
+]
+},
+{
+"page": 37,
+"li": 11,
+"extra": "2",
+"vmiss": "",
+"line": "incident ray lies), i.e. sin i/sin r = μ₂. When the medium 1 is",
+"box": [
+120,
+1125,
+1220,
+38
+]
+},
+{
+"page": 37,
+"li": 22,
+"extra": "0",
+"vmiss": "",
+"line": "medium is 90°. It is represented by C and its value depends on",
+"box": [
+58,
+1768,
+1282,
+42
+]
+},
+{
+"page": 38,
+"li": 86,
+"extra": "1",
+"vmiss": "",
+"line": "Beyond 2F,",
+"box": [
+379,
+3381,
+212,
+31
+]
+},
+{
+"page": 38,
+"li": 97,
+"extra": "22",
+"vmiss": "",
+"line": "Between F, and 2F₂",
+"box": [
+1287,
+3364,
+359,
+42
+]
+},
+{
+"page": 38,
+"li": 98,
+"extra": "2",
+"vmiss": "",
+"line": "At 2F₂",
+"box": [
+1287,
+3436,
+106,
+38
+]
+},
+{
+"page": 40,
+"li": 46,
+"extra": "2",
+"vmiss": "",
+"line": "•Two principal foci F, and F, which lie 15.7 mm in front and",
+"box": [
+1527,
+1624,
+1287,
+42
+]
+},
+{
+"page": 40,
+"li": 48,
+"extra": "12",
+"vmiss": "",
+"line": "•Two principal points P, and P, which lie in the anterior",
+"box": [
+1527,
+1736,
+1292,
+50
+]
+},
+{
+"page": 40,
+"li": 51,
+"extra": "2",
+"vmiss": "",
+"line": "• Two nodal points N, and N, which lie in the posterior part",
+"box": [
+1527,
+1916,
+1287,
+38
+]
+},
+{
+"page": 41,
+"li": 24,
+"extra": "2",
+"vmiss": "",
+"line": "•Posterior focal point (F) (on the retina) is 24.40 mm behind",
+"box": [
+72,
+2347,
+1287,
+38
+]
+},
+{
+"page": 43,
+"li": 10,
+"extra": "1",
+"vmiss": "",
+"line": "based on, Ist Purkinje Image.",
+"box": [
+101,
+843,
+609,
+46
+]
+},
+{
+"page": 45,
+"li": 66,
+"extra": "11",
+"vmiss": "",
+"line": "II. Simple hypermetropia is the commonest form. It results from",
+"box": [
+1421,
+1504,
+1253,
+42
+]
+},
+{
+"page": 46,
+"li": 77,
+"extra": "1",
+"vmiss": "",
+"line": "+5D.",
+"box": [
+1541,
+1606,
+96,
+23
+]
+},
+{
+"page": 46,
+"li": 78,
+"extra": "2",
+"vmiss": "",
+"line": "• High hypermetropia, when the error is > +5D.",
+"box": [
+1517,
+1666,
+970,
+38
+]
+},
+{
+"page": 47,
+"li": 100,
+"extra": "1",
+"vmiss": "",
+"line": "Fig. 4.12D).",
+"box": [
+1445,
+3522,
+236,
+38
+]
+},
+{
+"page": 50,
+"li": 56,
+"extra": "1",
+"vmiss": "",
+"line": "more than -6D and finally may vary from -10D to -40D.",
+"box": [
+192,
+3181,
+1152,
+38
+]
+},
+{
+"page": 52,
+"li": 112,
+"extra": "0000",
+"vmiss": "",
+"line": "cylinder at 180° ±20° or convex cylindrical lens at 90° ±20°",
+"box": [
+1551,
+3699,
+1305,
+35
+]
+},
+{
+"page": 53,
+"li": 12,
+"extra": "21",
+"vmiss": "",
+"line": "astigmatism is >1D. In mixed astigmatism the circle of least",
+"box": [
+1440,
+851,
+1225,
+38
+]
+},
+{
+"page": 53,
+"li": 26,
+"extra": "0000",
+"vmiss": "",
+"line": "lens at 180° ±20° or concave cylindrical lens at 90° ±20° axis.",
+"box": [
+82,
+3334,
+1238,
+35
+]
+},
+{
+"page": 53,
+"li": 29,
+"extra": "0",
+"vmiss": "",
+"line": "though these are at right angle to one another, e.g. 45° and",
+"box": [
+82,
+3513,
+1243,
+42
+]
+},
+{
+"page": 53,
+"li": 30,
+"extra": "0",
+"vmiss": "",
+"line": "135°.",
+"box": [
+86,
+3576,
+86,
+23
+]
+},
+{
+"page": 53,
+"li": 64,
+"extra": "00",
+"vmiss": "",
+"line": "cylinder at 180° or convex cylinder at 90°",
+"box": [
+1464,
+3157,
+860,
+35
+]
+},
+{
+"page": 53,
+"li": 66,
+"extra": "00",
+"vmiss": "",
+"line": "cylinder at 180° or concave cylinder at 90°.",
+"box": [
+1464,
+3277,
+894,
+35
+]
+},
+{
+"page": 53,
+"li": 77,
+"extra": "00",
+"vmiss": "",
+"line": "e.g. one may be at 30° and other at 100°.",
+"box": [
+86,
+3748,
+807,
+42
+]
+},
+{
+"page": 54,
+"li": 69,
+"extra": "2",
+"vmiss": "",
+"line": "degree (>3D difference in two eyes) that eye is suppressed",
+"box": [
+1575,
+1463,
+1243,
+54
+]
+},
+{
+"page": 55,
+"li": 62,
+"extra": "2",
+"vmiss": "",
+"line": "lens (R) is 10 mm and that of posterior surface (R) is 6 mm",
+"box": [
+1469,
+2883,
+1225,
+35
+]
+},
+{
+"page": 56,
+"li": 2,
+"extra": "2",
+"vmiss": "",
+"line": "R₂: 6 mm",
+"box": [
+1196,
+692,
+182,
+31
+]
+},
+{
+"page": 56,
+"li": 4,
+"extra": "2",
+"vmiss": "",
+"line": "R₂: 6 mm",
+"box": [
+1205,
+1310,
+168,
+31
+]
+},
+{
+"page": 56,
+"li": 6,
+"extra": "2",
+"vmiss": "",
+"line": "radius of curvature of anterior surface and R₂ of posterior surface)",
+"box": [
+226,
+1691,
+1215,
+42
+]
+},
+{
+"page": 57,
+"li": 17,
+"extra": "0",
+"vmiss": "",
+"line": "04D",
+"box": [
+562,
+887,
+72,
+23
+]
+},
+{
+"page": 57,
+"li": 22,
+"extra": "60",
+"vmiss": "8",
+"line": "8",
+"box": [
+139,
+1035,
+43,
+35
+]
+},
+{
+"page": 57,
+"li": 23,
+"extra": "50",
+"vmiss": "9",
+"line": "9",
+"box": [
+134,
+922,
+48,
+50
+]
+},
+{
+"page": 57,
+"li": 24,
+"extra": "50",
+"vmiss": "6",
+"line": "6",
+"box": [
+134,
+972,
+48,
+50
+]
+},
+{
+"page": 57,
+"li": 25,
+"extra": "30",
+"vmiss": "៩",
+"line": "៩",
+"box": [
+134,
+827,
+48,
+37
+]
+},
+{
+"page": 57,
+"li": 26,
+"extra": "20",
+"vmiss": "៩",
+"line": "៩",
+"box": [
+134,
+760,
+48,
+37
+]
+},
+{
+"page": 57,
+"li": 27,
+"extra": "10",
+"vmiss": "៩",
+"line": "៩",
+"box": [
+134,
+693,
+48,
+37
+]
+},
+{
+"page": 57,
+"li": 78,
+"extra": "1",
+"vmiss": "",
+"line": "25 00 = 4 dioptres.",
+"box": [
+1954,
+751,
+408,
+58
+]
+},
+{
+"page": 60,
+"li": 0,
+"extra": "1",
+"vmiss": "50",
+"line": "50 SECTION II + Optics and Refraction",
+"box": [
+115,
+290,
+874,
+35
+]
+},
+{
+"page": 62,
+"li": 14,
+"extra": "02",
+"vmiss": "",
+"line": "practically impermeable to O₂ thus restricting the tolerance.",
+"box": [
+192,
+1174,
+1263,
+46
+]
+},
+{
+"page": 62,
+"li": 22,
+"extra": "02",
+"vmiss": "",
+"line": "but somehow due to their O₂ permeability they have become",
+"box": [
+197,
+1666,
+1267,
+38
+]
+},
+{
+"page": 73,
+"li": 41,
+"extra": "1",
+"vmiss": "",
+"line": "IM as a single dose is sufficient for treatment of adult",
+"box": [
+1479,
+999,
+1229,
+35
+]
+},
+{
+"page": 73,
+"li": 47,
+"extra": "1",
+"vmiss": "",
+"line": "Spectinomycin 2.0 g IM for 3 days, may be used alternatively.",
+"box": [
+1460,
+1335,
+1247,
+35
+]
+},
+{
+"page": 84,
+"li": 59,
+"extra": "1",
+"vmiss": "",
+"line": "•Single injection of ceftriaxone 50 mg/kg IM or IV (not to",
+"box": [
+1532,
+784,
+1291,
+38
+]
+},
+{
+"page": 84,
+"li": 84,
+"extra": "1",
+"vmiss": "",
+"line": "⚫Ceftriaxone 75-100 mg/kg/day IV or IM, qid or",
+"box": [
+1532,
+2313,
+1013,
+35
+]
+},
+{
+"page": 84,
+"li": 85,
+"extra": "1",
+"vmiss": "",
+"line": "Cefotaxime 100-150 mg/kg/day IV or IM, 12 hourly or",
+"box": [
+1551,
+2371,
+1162,
+38
+]
+},
+{
+"page": 100,
+"li": 4,
+"extra": "3",
+"vmiss": "",
+"line": "2. Describe etiology, clinical features, and treatment of acute bacterial conjunctivitis.",
+"box": [
+245,
+720,
+1484,
+54
+]
+},
+{
+"page": 100,
+"li": 5,
+"extra": "4",
+"vmiss": "",
+"line": "3. Describe etiology, clinical features, and treatment of trachoma.",
+"box": [
+245,
+773,
+1148,
+54
+]
+},
+{
+"page": 100,
+"li": 7,
+"extra": "6",
+"vmiss": "",
+"line": "5. Describe etiology, clinical features, and treatment of viral conjunctivitis.",
+"box": [
+245,
+874,
+1296,
+54
+]
+},
+{
+"page": 100,
+"li": 15,
+"extra": "2",
+"vmiss": "",
+"line": "2. A 40-year-old male presents with acute red eye, purulent discharge, pain and swelling of eyelids ",
+"box": [
+254,
+1322,
+2367,
+92
+]
+},
+{
+"page": 103,
+"li": 7,
+"extra": "2",
+"vmiss": "",
+"line": "cells/mm² in young adults, which decreases with the advancing",
+"box": [
+197,
+836,
+1172,
+35
+]
+},
+{
+"page": 110,
+"li": 79,
+"extra": "1",
+"vmiss": "",
+"line": "treated with IM ceftriaxone or IV penicillin G along with",
+"box": [
+1469,
+1603,
+1162,
+35
+]
+},
+{
+"page": 126,
+"li": 20,
+"extra": "1",
+"vmiss": "",
+"line": "Interstitial keratitis (IK) denotes an inflammation of the",
+"box": [
+216,
+1675,
+1186,
+31
+]
+},
+{
+"page": 130,
+"li": 23,
+"extra": "2",
+"vmiss": "",
+"line": "1. Epithelial basement membrane dystrophy (",
+"box": [
+202,
+2691,
+936,
+81
+]
+},
+{
+"page": 130,
+"li": 25,
+"extra": "1",
+"vmiss": "",
+"line": "2.",
+"box": [
+230,
+2691,
+907,
+81
+]
+},
+{
+"page": 138,
+"li": 67,
+"extra": "1",
+"vmiss": "",
+"line": "and 6.32D).",
+"box": [
+1464,
+1488,
+221,
+35
+]
+},
+{
+"page": 141,
+"li": 102,
+"extra": "0",
+"vmiss": "",
+"line": "can be preserved in a moist chamber at 4°C in a refrigerator",
+"box": [
+1392,
+3046,
+1129,
+35
+]
+},
+{
+"page": 142,
+"li": 60,
+"extra": "0",
+"vmiss": "",
+"line": "Organ culture method at 30°C to 37°C is useful for preserva-",
+"box": [
+182,
+3261,
+1201,
+54
+]
+},
+{
+"page": 142,
+"li": 62,
+"extra": "0",
+"vmiss": "",
+"line": "•Cryopreservation of corneal button at -70°C can be done",
+"box": [
+154,
+3375,
+1229,
+46
+]
+},
+{
+"page": 149,
+"li": 83,
+"extra": "1",
+"vmiss": "4",
+"line": "441",
+"box": [
+2559,
+368,
+62,
+65
+]
+},
+{
+"page": 153,
+"li": 0,
+"extra": "1",
+"vmiss": "4",
+"line": "CHAPTER 8 Diseases of Uveal Tract 445",
+"box": [
+1767,
+332,
+845,
+54
+]
+},
+{
+"page": 154,
+"li": 102,
+"extra": "011",
+"vmiss": "",
+"line": "ciliary body and choroid (Fig. 8.7) may be seen in association",
+"box": [
+1450,
+3559,
+1176,
+35
+]
+},
+{
+"page": 160,
+"li": 61,
+"extra": "0",
+"vmiss": "",
+"line": "ii. Annular posterior synechiae (ring synechiae) are 360°",
+"box": [
+1416,
+3230,
+1196,
+42
+]
+},
+{
+"page": 160,
+"li": 64,
+"extra": "0",
+"vmiss": "",
+"line": "from posterior chamber to anterior chamber (seclusio",
+"box": [
+1474,
+3397,
+1138,
+38
+]
+},
+{
+"page": 164,
+"li": 7,
+"extra": "96",
+"vmiss": "",
+"line": "like 2% homatropine or 1% cyclopentolate eye drops may be",
+"box": [
+163,
+895,
+1210,
+38
+]
+},
+{
+"page": 167,
+"li": 86,
+"extra": "111",
+"vmiss": "",
+"line": "III. Viral uveitis",
+"box": [
+1373,
+3313,
+298,
+27
+]
+},
+{
+"page": 171,
+"li": 41,
+"extra": "3",
+"vmiss": "",
+"line": "It occurs only when CD4+ counts <50 cells mm.³ However, since",
+"box": [
+130,
+2744,
+1190,
+31
+]
+},
+{
+"page": 171,
+"li": 106,
+"extra": "2",
+"vmiss": "",
+"line": "<50/mm²).",
+"box": [
+1383,
+3285,
+206,
+31
+]
+},
+{
+"page": 172,
+"li": 6,
+"extra": "1",
+"vmiss": "",
+"line": "B. NON-INFECTIOUS UVEITIS",
+"box": [
+206,
+796,
+701,
+27
+]
+},
+{
+"page": 174,
+"li": 73,
+"extra": "1",
+"vmiss": "",
+"line": "chorioretinopathy choroiditis",
+"box": [
+485,
+2692,
+580,
+38
+]
+},
+{
+"page": 174,
+"li": 80,
+"extra": "1",
+"vmiss": "",
+"line": "Birdshot",
+"box": [
+485,
+2647,
+168,
+27
+]
+},
+{
+"page": 176,
+"li": 35,
+"extra": "0",
+"vmiss": "",
+"line": "promptly in refrigerator at 4°C.",
+"box": [
+163,
+3445,
+625,
+38
+]
+},
+{
+"page": 180,
+"li": 63,
+"extra": "6",
+"vmiss": "",
+"line": ". weighted a",
+"box": [
+1431,
+1734,
+312,
+69
+]
+},
+{
+"page": 180,
+"li": 71,
+"extra": "2",
+"vmiss": "",
+"line": "weighted images",
+"box": [
+2122,
+1733,
+361,
+65
+]
+},
+{
+"page": 183,
+"li": 63,
+"extra": "0",
+"vmiss": "",
+"line": "•Peripherally, i.e., all 360° at the equator, the lens is attached",
+"box": [
+1373,
+3196,
+1172,
+38
+]
+},
+{
+"page": 186,
+"li": 47,
+"extra": "02",
+"vmiss": "",
+"line": "(02), hydrogen peroxide (H2O), lipid peroxide and lipid",
+"box": [
+168,
+3125,
+1205,
+46
+]
+},
+{
+"page": 186,
+"li": 52,
+"extra": "0",
+"vmiss": "",
+"line": "• Superoxide dismutase which breaks superoxide anion (O2)",
+"box": [
+168,
+3412,
+1201,
+38
+]
+},
+{
+"page": 190,
+"li": 81,
+"extra": "0",
+"vmiss": "",
+"line": "quality of red reflex seen on distant direct ophthalmoscopy",
+"box": [
+1445,
+3613,
+1201,
+38
+]
+},
+{
+"page": 191,
+"li": 92,
+"extra": "1",
+"vmiss": "",
+"line": "17 mm - 25D",
+"box": [
+1455,
+2387,
+255,
+23
+]
+},
+{
+"page": 191,
+"li": 95,
+"extra": "1",
+"vmiss": "20",
+"line": "- 20 mm - 21D",
+"box": [
+1416,
+2550,
+293,
+23
+]
+},
+{
+"page": 191,
+"li": 96,
+"extra": "1",
+"vmiss": "",
+"line": "- 21 mm 19D",
+"box": [
+1416,
+2604,
+293,
+27
+]
+},
+{
+"page": 195,
+"li": 70,
+"extra": "915",
+"vmiss": "",
+"line": "•Morgagnian hypermature senile cataract: Milky white",
+"box": [
+1368,
+2188,
+1071,
+81
+]
+},
+{
+"page": 196,
+"li": 15,
+"extra": "0",
+"vmiss": "115",
+"line": "• Nuclear opacity and colour: NO1 to NO5 and NC1 to NC5.",
+"box": [
+1460,
+932,
+1191,
+35
+]
+},
+{
+"page": 196,
+"li": 42,
+"extra": "0",
+"vmiss": "",
+"line": "No2 NC2",
+"box": [
+989,
+2080,
+197,
+19
+]
+},
+{
+"page": 196,
+"li": 43,
+"extra": "0",
+"vmiss": "",
+"line": "No3 NC3",
+"box": [
+1292,
+2076,
+206,
+23
+]
+},
+{
+"page": 196,
+"li": 44,
+"extra": "0",
+"vmiss": "",
+"line": "No4 NC4",
+"box": [
+1623,
+2080,
+192,
+19
+]
+},
+{
+"page": 196,
+"li": 45,
+"extra": "0",
+"vmiss": "",
+"line": "No5 NC5",
+"box": [
+1930,
+2085,
+216,
+19
+]
+},
+{
+"page": 196,
+"li": 46,
+"extra": "0",
+"vmiss": "",
+"line": "No6 NC6",
+"box": [
+2266,
+2085,
+226,
+23
+]
+},
+{
+"page": 201,
+"li": 30,
+"extra": "2",
+"vmiss": "",
+"line": "count in elderly patients is 2000-2500 cell/mm². Special care",
+"box": [
+101,
+2088,
+1172,
+35
+]
+},
+{
+"page": 201,
+"li": 31,
+"extra": "2",
+"vmiss": "",
+"line": "is needed in patients with cell counts below 1500 cells/mm².",
+"box": [
+101,
+2140,
+1167,
+35
+]
+},
+{
+"page": 203,
+"li": 103,
+"extra": "0",
+"vmiss": "",
+"line": "thirds depth of anterior limbal area from 9.30 to 2.30 O'clock",
+"box": [
+1364,
+3099,
+1161,
+35
+]
+},
+{
+"page": 203,
+"li": 104,
+"extra": "0",
+"vmiss": "",
+"line": "(150°) with the help of a razor blade knife (Fig. 9.24C).",
+"box": [
+1364,
+3153,
+1032,
+38
+]
+},
+{
+"page": 204,
+"li": 12,
+"extra": "924",
+"vmiss": "",
+"line": "suture; B, Fornix-based conjunctival flap; C, Partial thickness groove; D, Completion of corneo-scle",
+"box": [
+168,
+2642,
+2454,
+50
+]
+},
+{
+"page": 204,
+"li": 17,
+"extra": "0",
+"vmiss": "",
+"line": "12 O'clock with the lens spatula. With this method lower pole",
+"box": [
+173,
+2991,
+1210,
+46
+]
+},
+{
+"page": 204,
+"li": 24,
+"extra": "0",
+"vmiss": "",
+"line": "Freezing is activated (-40°C) to create adhesions between",
+"box": [
+168,
+3395,
+1215,
+50
+]
+},
+{
+"page": 204,
+"li": 31,
+"extra": "0",
+"vmiss": "",
+"line": "anterior capsule of the lens is caught at 6 O'clock position. The",
+"box": [
+1440,
+2927,
+1177,
+38
+]
+},
+{
+"page": 205,
+"li": 30,
+"extra": "00",
+"vmiss": "",
+"line": "thirds depth of anterior limbal area from 10 to 2 O'clock (120°)",
+"box": [
+134,
+2318,
+1167,
+35
+]
+},
+{
+"page": 205,
+"li": 44,
+"extra": "0",
+"vmiss": "",
+"line": "the anterior capsule for 360° (Fig. 9.25A).",
+"box": [
+134,
+3072,
+797,
+42
+]
+},
+{
+"page": 205,
+"li": 47,
+"extra": "0",
+"vmiss": "",
+"line": "from 2-10 O' clock position. The rest of the capsulotomy is",
+"box": [
+134,
+3236,
+1177,
+46
+]
+},
+{
+"page": 205,
+"li": 68,
+"extra": "0",
+"vmiss": "",
+"line": "pressure is applied at 12 O'clock position with corneal",
+"box": [
+1412,
+1186,
+1094,
+35
+]
+},
+{
+"page": 205,
+"li": 70,
+"extra": "0",
+"vmiss": "",
+"line": "counterpressure exerted at 6 O'clock position with a lens",
+"box": [
+1412,
+1293,
+1099,
+38
+]
+},
+{
+"page": 205,
+"li": 111,
+"extra": "0",
+"vmiss": "",
+"line": "tipped scissors along the limbus from 10 to 2 O'clock positions.",
+"box": [
+1373,
+3569,
+1152,
+35
+]
+},
+{
+"page": 206,
+"li": 30,
+"extra": "1",
+"vmiss": "",
+"line": "9.26D).",
+"box": [
+1416,
+3046,
+134,
+35
+]
+},
+{
+"page": 206,
+"li": 34,
+"extra": "0",
+"vmiss": "",
+"line": "made at 9 O'clock position (Fig. 9.26F). This helps in aspiration",
+"box": [
+1416,
+3269,
+1181,
+42
+]
+},
+{
+"page": 207,
+"li": 15,
+"extra": "1",
+"vmiss": "",
+"line": "99",
+"box": [
+2550,
+382,
+43,
+65
+]
+},
+{
+"page": 208,
+"li": 44,
+"extra": "0",
+"vmiss": "",
+"line": "incision is made 2-3 o'clock away on left side of the proposed",
+"box": [
+163,
+2836,
+1225,
+38
+]
+},
+{
+"page": 214,
+"li": 18,
+"extra": "0",
+"vmiss": "",
+"line": "Inferior haptic is pushed in the inferior angle at 6 O'clock",
+"box": [
+178,
+1475,
+1181,
+42
+]
+},
+{
+"page": 214,
+"li": 29,
+"extra": "0",
+"vmiss": "",
+"line": "into the capsular bag behind the iris at 6 O'clock position (See",
+"box": [
+149,
+2118,
+1215,
+42
+]
+},
+{
+"page": 220,
+"li": 24,
+"extra": "0",
+"vmiss": "",
+"line": "• Mild zonular dialysis (3 O'clock hours): Phacoemulsification",
+"box": [
+173,
+1820,
+1210,
+38
+]
+},
+{
+"page": 220,
+"li": 26,
+"extra": "0",
+"vmiss": "",
+"line": "•Moderate zonular dialysis (3-5 O'clock hours): Phacoe-",
+"box": [
+168,
+1931,
+1210,
+42
+]
+},
+{
+"page": 220,
+"li": 29,
+"extra": "0",
+"vmiss": "",
+"line": "• Severe zonular dialysis (up to 7 O'clock hours): Cionni's ring",
+"box": [
+168,
+2099,
+1215,
+42
+]
+},
+{
+"page": 220,
+"li": 31,
+"extra": "0",
+"vmiss": "",
+"line": "•Marked zonular dialysis (>7 O'clock hours): Complete lens",
+"box": [
+168,
+2209,
+1210,
+42
+]
+},
+{
+"page": 224,
+"li": 5,
+"extra": "0",
+"vmiss": "",
+"line": "40°",
+"box": [
+365,
+594,
+58,
+23
+]
+},
+{
+"page": 224,
+"li": 8,
+"extra": "0",
+"vmiss": "",
+"line": "30°",
+"box": [
+365,
+661,
+58,
+23
+]
+},
+{
+"page": 224,
+"li": 11,
+"extra": "0",
+"vmiss": "",
+"line": "20°",
+"box": [
+365,
+729,
+53,
+23
+]
+},
+{
+"page": 224,
+"li": 14,
+"extra": "0",
+"vmiss": "",
+"line": "10°",
+"box": [
+370,
+800,
+48,
+23
+]
+},
+{
+"page": 224,
+"li": 17,
+"extra": "0",
+"vmiss": "",
+"line": "<10°",
+"box": [
+365,
+868,
+77,
+23
+]
+},
+{
+"page": 224,
+"li": 21,
+"extra": "0",
+"vmiss": "",
+"line": "0°",
+"box": [
+360,
+934,
+34,
+19
+]
+},
+{
+"page": 224,
+"li": 87,
+"extra": "5",
+"vmiss": "",
+"line": "UM, CSM, JCM",
+"box": [
+1676,
+2045,
+394,
+61
+]
+},
+{
+"page": 225,
+"li": 32,
+"extra": "13364",
+"vmiss": "",
+"line": "takes the place of lymph that is absent within the",
+"box": [
+158,
+2306,
+965,
+46
+]
+},
+{
+"page": 225,
+"li": 35,
+"extra": "4",
+"vmiss": "",
+"line": "Refractive index of aqueous humour is 1.336",
+"box": [
+139,
+2353,
+859,
+42
+]
+},
+{
+"page": 225,
+"li": 46,
+"extra": "67",
+"vmiss": "",
+"line": "aqueous humour (5-16 m",
+"box": [
+595,
+2544,
+523,
+98
+]
+},
+{
+"page": 225,
+"li": 57,
+"extra": "03",
+"vmiss": "",
+"line": "Na (144), K+ (4.5), Cl- (10), and HCO (34).",
+"box": [
+163,
+3066,
+831,
+38
+]
+},
+{
+"page": 225,
+"li": 71,
+"extra": "03",
+"vmiss": "",
+"line": "HCO, in posterior chamber aqueous is higher than in the",
+"box": [
+1388,
+625,
+1132,
+35
+]
+},
+{
+"page": 230,
+"li": 17,
+"extra": "0",
+"vmiss": "",
+"line": "iris and Schwalbe's ring through approximately 75°. The knife",
+"box": [
+163,
+1380,
+1210,
+42
+]
+},
+{
+"page": 236,
+"li": 35,
+"extra": "0",
+"vmiss": "",
+"line": "curve of the outer boundary of 30° central field.",
+"box": [
+130,
+2378,
+989,
+50
+]
+},
+{
+"page": 236,
+"li": 41,
+"extra": "0",
+"vmiss": "",
+"line": "area extending above and below the blind spot between 10°",
+"box": [
+130,
+2614,
+1248,
+54
+]
+},
+{
+"page": 236,
+"li": 42,
+"extra": "0",
+"vmiss": "",
+"line": "and 20° of fixation point).",
+"box": [
+130,
+2683,
+528,
+38
+]
+},
+{
+"page": 237,
+"li": 13,
+"extra": "0",
+"vmiss": "",
+"line": "• Almost always detectable within the central 30°",
+"box": [
+86,
+1147,
+960,
+31
+]
+},
+{
+"page": 239,
+"li": 95,
+"extra": "0",
+"vmiss": "",
+"line": "the anterior half of the trabecular meshwork over 180°.",
+"box": [
+1354,
+2490,
+1046,
+35
+]
+},
+{
+"page": 239,
+"li": 111,
+"extra": "0",
+"vmiss": "",
+"line": "spot size) are applied over 180° of trabecular meshwork.",
+"box": [
+1354,
+3368,
+1157,
+35
+]
+},
+{
+"page": 241,
+"li": 128,
+"extra": "2",
+"vmiss": "",
+"line": "33",
+"box": [
+2516,
+353,
+72,
+65
+]
+},
+{
+"page": 243,
+"li": 60,
+"extra": "0",
+"vmiss": "",
+"line": "than 270° angle and no peripheral anterior synechia (PAS",
+"box": [
+1392,
+1967,
+1186,
+31
+]
+},
+{
+"page": 244,
+"li": 25,
+"extra": "11",
+"vmiss": "0",
+"line": "A, Grade IV; B, Grade III; C, Grade II; and D, Grade I; E, Grade 0.",
+"box": [
+163,
+3070,
+1215,
+31
+]
+},
+{
+"page": 244,
+"li": 29,
+"extra": "0",
+"vmiss": "",
+"line": "Prophylactic laser iridotomy is warranted if more than 270° of",
+"box": [
+163,
+3339,
+1220,
+35
+]
+},
+{
+"page": 244,
+"li": 44,
+"extra": "0",
+"vmiss": "",
+"line": "270° angle,",
+"box": [
+1474,
+1076,
+206,
+35
+]
+},
+{
+"page": 246,
+"li": 9,
+"extra": "0",
+"vmiss": "",
+"line": "be performed if PAS are seen in <270° angle. LPI re-establishes",
+"box": [
+158,
+949,
+1206,
+46
+]
+},
+{
+"page": 246,
+"li": 17,
+"extra": "00",
+"vmiss": "",
+"line": "one third of iris, usually at 11 o'clock or 1 o'clock position",
+"box": [
+154,
+1399,
+1209,
+69
+]
+},
+{
+"page": 246,
+"li": 33,
+"extra": "0",
+"vmiss": "",
+"line": "reveals PAS >270° angle and also when peripheral iridotomy",
+"box": [
+158,
+2309,
+1215,
+38
+]
+},
+{
+"page": 246,
+"li": 105,
+"extra": "0",
+"vmiss": "",
+"line": "⚫ Gonioscopy reveals more than 270° of angle closure along",
+"box": [
+1431,
+3170,
+1181,
+31
+]
+},
+{
+"page": 250,
+"li": 58,
+"extra": "110",
+"vmiss": "",
+"line": "in IOP.",
+"box": [
+1426,
+599,
+125,
+23
+]
+},
+{
+"page": 252,
+"li": 66,
+"extra": "0",
+"vmiss": "",
+"line": "synechial involving more than 270° angle or where PI and",
+"box": [
+1460,
+2309,
+1118,
+38
+]
+},
+{
+"page": 253,
+"li": 23,
+"extra": "0",
+"vmiss": "",
+"line": "12 O'clock position with de Wecker's or Vanna's scissors.",
+"box": [
+154,
+2737,
+1109,
+46
+]
+},
+{
+"page": 253,
+"li": 28,
+"extra": "1",
+"vmiss": "",
+"line": "flap) (Fig. 10.24D).",
+"box": [
+158,
+3019,
+365,
+42
+]
+},
+{
+"page": 254,
+"li": 2,
+"extra": "3",
+"vmiss": "5",
+"line": "crescent knife (Fig. 10.25B).",
+"box": [
+216,
+549,
+552,
+35
+]
+},
+{
+"page": 254,
+"li": 50,
+"extra": "0",
+"vmiss": "",
+"line": "trabeculotome is advanced into Schlemm's canal for 180°",
+"box": [
+211,
+3309,
+1148,
+27
+]
+},
+{
+"page": 254,
+"li": 51,
+"extra": "0",
+"vmiss": "",
+"line": "and then lysed (x2 to perform up to 360° trabeculotomy)",
+"box": [
+211,
+3364,
+1123,
+38
+]
+},
+{
+"page": 254,
+"li": 59,
+"extra": "3",
+"vmiss": "15",
+"line": "1. CyPass Microstent. 6.35 mm long tube polyimide material",
+"box": [
+1431,
+736,
+1181,
+38
+]
+},
+{
+"page": 254,
+"li": 69,
+"extra": "27",
+"vmiss": "",
+"line": "patients with failed surgical treatment or medically",
+"box": [
+1479,
+1325,
+1133,
+35
+]
+},
+{
+"page": 255,
+"li": 11,
+"extra": "0",
+"vmiss": "",
+"line": "placed 3 mm from the limbus. A freezing at -80°C for 1",
+"box": [
+163,
+1892,
+1119,
+38
+]
+},
+{
+"page": 255,
+"li": 12,
+"extra": "0",
+"vmiss": "",
+"line": "minute is done in an area of 180° of the globe (Fig. 10.27).",
+"box": [
+163,
+1941,
+1119,
+42
+]
+},
+{
+"page": 255,
+"li": 17,
+"extra": "2",
+"vmiss": "",
+"line": "47",
+"box": [
+2511,
+310,
+82,
+65
+]
+},
+{
+"page": 255,
+"li": 44,
+"extra": "0",
+"vmiss": "",
+"line": "area after 3 weeks. If still ineffective, then the remaining 180°",
+"box": [
+1344,
+1727,
+1182,
+31
+]
+},
+{
+"page": 257,
+"li": 0,
+"extra": "0",
+"vmiss": "",
+"line": "CHAPTER 11 Diseases of Vitreous 249",
+"box": [
+1762,
+327,
+836,
+36
+]
+},
+{
+"page": 259,
+"li": 1,
+"extra": "2",
+"vmiss": "55",
+"line": "5551",
+"box": [
+2535,
+357,
+67,
+61
+]
+},
+{
+"page": 261,
+"li": 53,
+"extra": "3",
+"vmiss": "",
+"line": "2. Describe causes, clinical features and complications of posterior vitreous detachment",
+"box": [
+182,
+3592,
+1547,
+77
+]
+},
+{
+"page": 261,
+"li": 55,
+"extra": "2",
+"vmiss": "",
+"line": "3.",
+"box": [
+211,
+3592,
+1532,
+77
+]
+},
+{
+"page": 261,
+"li": 88,
+"extra": "6",
+"vmiss": "",
+"line": "•Sulphur hexafluoride (SF). It doubles its volume and lasts",
+"box": [
+1388,
+2454,
+1175,
+42
+]
+},
+{
+"page": 261,
+"li": 90,
+"extra": "38",
+"vmiss": "",
+"line": "•Perfluoropropane (C, F.). It quadruples its volume and lasts",
+"box": [
+1392,
+2564,
+1171,
+42
+]
+},
+{
+"page": 262,
+"li": 34,
+"extra": "2",
+"vmiss": "",
+"line": "a surface area of about 266 mm². Retina is thickest in the",
+"box": [
+173,
+3561,
+1209,
+42
+]
+},
+{
+"page": 272,
+"li": 101,
+"extra": "14",
+"vmiss": "2",
+"line": "vasoconstriction on the disc and within 2 disc diameter of",
+"box": [
+1440,
+3027,
+1196,
+31
+]
+},
+{
+"page": 277,
+"li": 15,
+"extra": "3",
+"vmiss": "",
+"line": "$500 um radius",
+"box": [
+701,
+2767,
+197,
+27
+]
+},
+{
+"page": 277,
+"li": 33,
+"extra": "1",
+"vmiss": "",
+"line": "(Fig. 12.14D):",
+"box": [
+1349,
+3403,
+259,
+42
+]
+},
+{
+"page": 280,
+"li": 49,
+"extra": "638",
+"vmiss": "",
+"line": "(SF) or perfluoropropane (CF).",
+"box": [
+1450,
+1289,
+634,
+42
+]
+},
+{
+"page": 281,
+"li": 105,
+"extra": "11",
+"vmiss": "",
+"line": "Zone II",
+"box": [
+1364,
+3381,
+139,
+27
+]
+},
+{
+"page": 282,
+"li": 20,
+"extra": "111",
+"vmiss": "",
+"line": "Zone III",
+"box": [
+139,
+3065,
+158,
+31
+]
+},
+{
+"page": 282,
+"li": 55,
+"extra": "02",
+"vmiss": "",
+"line": "with an O₂ concentration of more than 30% and efforts",
+"box": [
+1450,
+3416,
+1157,
+35
+]
+},
+{
+"page": 287,
+"li": 22,
+"extra": "0",
+"vmiss": "",
+"line": "cells in retina and restores central 20° of visual field. It is meant",
+"box": [
+82,
+1765,
+1205,
+27
+]
+},
+{
+"page": 287,
+"li": 112,
+"extra": "27",
+"vmiss": "1",
+"line": "19",
+"box": [
+2559,
+338,
+67,
+61
+]
+},
+{
+"page": 291,
+"li": 11,
+"extra": "2",
+"vmiss": "",
+"line": "e.g. with sub-foveal leaks and chronic cases. 3 mg/m² verte-",
+"box": [
+125,
+1046,
+1171,
+31
+]
+},
+{
+"page": 291,
+"li": 13,
+"extra": "2",
+"vmiss": "",
+"line": "laser at 692 nm wavelength of light for 83 seconds (50 J/cm²).",
+"box": [
+125,
+1153,
+1167,
+35
+]
+},
+{
+"page": 292,
+"li": 38,
+"extra": "1",
+"vmiss": "",
+"line": "Stage 4-Intermediate ARMD: Large drusens (>125 um in",
+"box": [
+1421,
+857,
+1191,
+42
+]
+},
+{
+"page": 294,
+"li": 3,
+"extra": "1",
+"vmiss": "",
+"line": "(Fig. 12.25D).",
+"box": [
+163,
+597,
+264,
+38
+]
+},
+{
+"page": 297,
+"li": 3,
+"extra": "1",
+"vmiss": "",
+"line": "(Fig. 12.27D).",
+"box": [
+110,
+615,
+264,
+31
+]
+},
+{
+"page": 299,
+"li": 85,
+"extra": "3",
+"vmiss": "",
+"line": "expanding gas bubble (SF or C, F) is injected in the vitreous.",
+"box": [
+96,
+2621,
+1171,
+38
+]
+},
+{
+"page": 299,
+"li": 114,
+"extra": "0",
+"vmiss": "",
+"line": "Tip temperature -70°C",
+"box": [
+2055,
+2750,
+370,
+38
+]
+},
+{
+"page": 300,
+"li": 3,
+"extra": "7",
+"vmiss": "3",
+"line": "3. Pars plana vitrectomy, endolaser photocoagulation and internal",
+"box": [
+168,
+1412,
+1210,
+38
+]
+},
+{
+"page": 300,
+"li": 28,
+"extra": "6",
+"vmiss": "",
+"line": "the retina are sulphur hexafluoride (SF) or perfluoropropane",
+"box": [
+202,
+2807,
+1167,
+35
+]
+},
+{
+"page": 300,
+"li": 29,
+"extra": "3",
+"vmiss": "",
+"line": "(C, F) (See page 254). Silicon oil injection in vitreous cavity",
+"box": [
+202,
+2860,
+1166,
+38
+]
+},
+{
+"page": 300,
+"li": 60,
+"extra": "1",
+"vmiss": "",
+"line": "PVD seen in rhegmatogenous retinal detachment.",
+"box": [
+1436,
+1519,
+1003,
+42
+]
+},
+{
+"page": 301,
+"li": 6,
+"extra": "01",
+"vmiss": "",
+"line": "⚫Highest elevation of the retina occurs at sites of vitreoretinal",
+"box": [
+91,
+779,
+1176,
+35
+]
+},
+{
+"page": 304,
+"li": 5,
+"extra": "86",
+"vmiss": "",
+"line": "Fig. 12.38 Diagrammatic depiction (A&D): Fundus photographs (B&E): CT scan/MRI scan (C&F) of endophy",
+"box": [
+235,
+2642,
+2463,
+50
+]
+},
+{
+"page": 305,
+"li": 102,
+"extra": "1",
+"vmiss": "4",
+"line": "4. Group D tumours, can be treated by;",
+"box": [
+1440,
+3269,
+773,
+46
+]
+},
+{
+"page": 306,
+"li": 59,
+"extra": "111",
+"vmiss": "",
+"line": "(la), lymphnodes (Illb), are best managed with multimoda",
+"box": [
+1560,
+672,
+1220,
+50
+]
+},
+{
+"page": 307,
+"li": 0,
+"extra": "1",
+"vmiss": "",
+"line": "RETINAL VASCULAR TUMOURS",
+"box": [
+125,
+504,
+768,
+27
+]
+},
+{
+"page": 311,
+"li": 20,
+"extra": "1",
+"vmiss": "",
+"line": "Sensory",
+"box": [
+495,
+1175,
+130,
+27
+]
+},
+{
+"page": 320,
+"li": 40,
+"extra": "4",
+"vmiss": "",
+"line": "at 11778 in mitochondrial DNA, the MT-ND gene. Since,",
+"box": [
+149,
+2716,
+1215,
+35
+]
+},
+{
+"page": 321,
+"li": 7,
+"extra": "3",
+"vmiss": "5",
+"line": "Age at presentation: 5-21 years",
+"box": [
+82,
+903,
+639,
+35
+]
+},
+{
+"page": 321,
+"li": 11,
+"extra": "7",
+"vmiss": "",
+"line": "TOXIC AND NUTRITIONAL OPTIC NEUROPATHIES",
+"box": [
+120,
+1966,
+1162,
+27
+]
+},
+{
+"page": 321,
+"li": 25,
+"extra": "3",
+"vmiss": "",
+"line": "ethambutol, isoniazid, streptomycin, digitalis (digoxin",
+"box": [
+77,
+2754,
+1176,
+84
+]
+},
+{
+"page": 321,
+"li": 44,
+"extra": "327",
+"vmiss": "",
+"line": "summarized in Fig. 13.12.",
+"box": [
+77,
+3363,
+533,
+35
+]
+},
+{
+"page": 321,
+"li": 82,
+"extra": "2",
+"vmiss": "",
+"line": "Clinical features. The condition usually occurs in men between",
+"box": [
+1340,
+1828,
+1176,
+31
+]
+},
+{
+"page": 321,
+"li": 96,
+"extra": "2",
+"vmiss": "",
+"line": "Bilateral, insidious progressive visual loss with dyschroma-",
+"box": [
+82,
+3490,
+1204,
+46
+]
+},
+{
+"page": 324,
+"li": 106,
+"extra": "10",
+"vmiss": "",
+"line": "While, ocular hypotony alters it by lowering the tissue pressure",
+"box": [
+1407,
+3321,
+1161,
+38
+]
+},
+{
+"page": 329,
+"li": 46,
+"extra": "0",
+"vmiss": "",
+"line": "(Fig. 13.16D)",
+"box": [
+1791,
+2313,
+225,
+35
+]
+},
+{
+"page": 330,
+"li": 73,
+"extra": "66624",
+"vmiss": "",
+"line": "amplitude",
+"box": [
+1791,
+1278,
+350,
+84
+]
+},
+{
+"page": 330,
+"li": 74,
+"extra": "66",
+"vmiss": "",
+"line": "nystagmus",
+"box": [
+2017,
+1278,
+125,
+84
+]
+},
+{
+"page": 330,
+"li": 75,
+"extra": "66",
+"vmiss": "",
+"line": ", and ,",
+"box": [
+2026,
+1272,
+145,
+90
+]
+},
+{
+"page": 334,
+"li": 63,
+"extra": "3",
+"vmiss": "",
+"line": "⚫Horner's syndrome due to pressure on sympathetic fibres",
+"box": [
+1431,
+977,
+1176,
+42
+]
+},
+{
+"page": 340,
+"li": 24,
+"extra": "0",
+"vmiss": "",
+"line": "• Superior and inferior rectus muscles make an angle of 23°",
+"box": [
+158,
+2903,
+1201,
+35
+]
+},
+{
+"page": 340,
+"li": 26,
+"extra": "0",
+"vmiss": "",
+"line": "oblique muscles of 51° (Fig. 14.5) with the optical axis in the",
+"box": [
+187,
+3018,
+1167,
+35
+]
+},
+{
+"page": 340,
+"li": 35,
+"extra": "0",
+"vmiss": "",
+"line": "51°",
+"box": [
+711,
+1625,
+58,
+23
+]
+},
+{
+"page": 340,
+"li": 57,
+"extra": "0",
+"vmiss": "",
+"line": "23°",
+"box": [
+720,
+450,
+53,
+19
+]
+},
+{
+"page": 340,
+"li": 94,
+"extra": "0",
+"vmiss": "",
+"line": "cornea (12 O'clock point) moves medially (internal rotation",
+"box": [
+1474,
+3294,
+1114,
+50
+]
+},
+{
+"page": 340,
+"li": 96,
+"extra": "110",
+"vmiss": "",
+"line": "5. Incycloduction (intorsion). It is a rotatory movement along",
+"box": [
+1416,
+3191,
+1172,
+38
+]
+},
+{
+"page": 340,
+"li": 99,
+"extra": "0",
+"vmiss": "",
+"line": "cornea (12 O'clock point) moves laterally (external rotation",
+"box": [
+1474,
+3524,
+1119,
+50
+]
+},
+{
+"page": 342,
+"li": 78,
+"extra": "1",
+"vmiss": "",
+"line": "14.7A, C, D, F, G and I).",
+"box": [
+1426,
+1051,
+441,
+31
+]
+},
+{
+"page": 345,
+"li": 54,
+"extra": "11",
+"vmiss": "",
+"line": "II. Penalization, i.e. blurring of vision of normal eye either by",
+"box": [
+110,
+3408,
+1220,
+42
+]
+},
+{
+"page": 346,
+"li": 109,
+"extra": "0",
+"vmiss": "",
+"line": "the 12 o'clock meridian of cornea rotates nasally, it is called",
+"box": [
+1431,
+3665,
+1166,
+35
+]
+},
+{
+"page": 348,
+"li": 5,
+"extra": "1",
+"vmiss": "",
+"line": "3 •",
+"box": [
+749,
+692,
+24,
+29
+]
+},
+{
+"page": 349,
+"li": 17,
+"extra": "00",
+"vmiss": "",
+"line": "• Vertical fusional reserve: 1.5°-2.5°",
+"box": [
+115,
+2052,
+692,
+23
+]
+},
+{
+"page": 349,
+"li": 18,
+"extra": "00",
+"vmiss": "",
+"line": ".Horizontal negative fusional reserve (abduction range): 3°-5°",
+"box": [
+115,
+2102,
+1176,
+35
+]
+},
+{
+"page": 349,
+"li": 20,
+"extra": "00",
+"vmiss": "",
+"line": "20°-40°.",
+"box": [
+134,
+2214,
+154,
+19
+]
+},
+{
+"page": 350,
+"li": 35,
+"extra": "0",
+"vmiss": "",
+"line": "(>35°).",
+"box": [
+187,
+2494,
+125,
+31
+]
+},
+{
+"page": 353,
+"li": 13,
+"extra": "00",
+"vmiss": "",
+"line": "15° and 45° when the corneal light reflex falls on the border of",
+"box": [
+86,
+1742,
+1201,
+35
+]
+},
+{
+"page": 353,
+"li": 14,
+"extra": "0",
+"vmiss": "",
+"line": "pupil and limbus, respectively and 30° when it lies between",
+"box": [
+86,
+1796,
+1196,
+38
+]
+},
+{
+"page": 353,
+"li": 71,
+"extra": "1",
+"vmiss": "",
+"line": "(Fig. 14.19D).",
+"box": [
+1388,
+2840,
+263,
+35
+]
+},
+{
+"page": 360,
+"li": 11,
+"extra": "11111",
+"vmiss": "",
+"line": "II, and III.",
+"box": [
+173,
+1084,
+192,
+27
+]
+},
+{
+"page": 360,
+"li": 14,
+"extra": "111",
+"vmiss": "",
+"line": "DRS) or both (type III DRS).",
+"box": [
+206,
+1249,
+547,
+35
+]
+},
+{
+"page": 362,
+"li": 71,
+"extra": "0",
+"vmiss": "",
+"line": "around 45° movement.",
+"box": [
+1416,
+1309,
+437,
+50
+]
+},
+{
+"page": 364,
+"li": 44,
+"extra": "1",
+"vmiss": "7",
+"line": "OP4.7",
+"box": [
+182,
+2910,
+96,
+23
+]
+},
+{
+"page": 373,
+"li": 27,
+"extra": "0",
+"vmiss": "",
+"line": "trichiasis. After infiltration anaesthesia, the cryoprobe (-20°C)",
+"box": [
+1359,
+2573,
+1186,
+42
+]
+},
+{
+"page": 374,
+"li": 75,
+"extra": "72",
+"vmiss": "",
+"line": "■ Upper eyelid congenital entropion is usually secondary to",
+"box": [
+1421,
+2664,
+1177,
+38
+]
+},
+{
+"page": 380,
+"li": 26,
+"extra": "01",
+"vmiss": "",
+"line": "Types of symblepharon, depending upon the extent of",
+"box": [
+1436,
+464,
+1186,
+42
+]
+},
+{
+"page": 380,
+"li": 27,
+"extra": "0",
+"vmiss": "",
+"line": "adhesions, are as below:",
+"box": [
+1431,
+515,
+466,
+35
+]
+},
+{
+"page": 380,
+"li": 29,
+"extra": "16",
+"vmiss": "553",
+"line": "anterior part (Figs 15.35A and D).",
+"box": [
+1460,
+630,
+652,
+35
+]
+},
+{
+"page": 390,
+"li": 0,
+"extra": "6",
+"vmiss": "",
+"line": "1",
+"box": [
+216,
+665,
+230,
+149
+]
+},
+{
+"page": 394,
+"li": 59,
+"extra": "0051",
+"vmiss": "",
+"line": "wettability",
+"box": [
+471,
+3611,
+874,
+77
+]
+},
+{
+"page": 396,
+"li": 50,
+"extra": "168",
+"vmiss": "",
+"line": "Fig(For explanation see text)",
+"box": [
+1479,
+1528,
+739,
+65
+]
+},
+{
+"page": 401,
+"li": 5,
+"extra": "1",
+"vmiss": "",
+"line": "incision converted into H shape (Fig. 16.15D).",
+"box": [
+91,
+783,
+907,
+31
+]
+},
+{
+"page": 415,
+"li": 0,
+"extra": "40",
+"vmiss": "1",
+"line": "CHAPTER 17+ Diseases of Orbit 17",
+"box": [
+1844,
+361,
+758,
+58
+]
+},
+{
+"page": 416,
+"li": 25,
+"extra": "1110",
+"vmiss": "",
+"line": "• Apical IOID",
+"box": [
+178,
+2825,
+244,
+31
+]
+},
+{
+"page": 416,
+"li": 96,
+"extra": "0",
+"vmiss": "",
+"line": "48",
+"box": [
+91,
+369,
+48,
+69
+]
+},
+{
+"page": 418,
+"li": 33,
+"extra": "2",
+"vmiss": "",
+"line": "•Exophthalmos ≥3 mm (above the normal range for the race",
+"box": [
+158,
+2275,
+1192,
+35
+]
+},
+{
+"page": 419,
+"li": 17,
+"extra": "2",
+"vmiss": "",
+"line": "Proptosis (≥2 mm increase in proptosis",
+"box": [
+547,
+1396,
+735,
+31
+]
+},
+{
+"page": 419,
+"li": 19,
+"extra": "0",
+"vmiss": "",
+"line": "function: 9. Decrease in eye movement by ± 5° over",
+"box": [
+216,
+1499,
+1062,
+39
+]
+},
+{
+"page": 419,
+"li": 21,
+"extra": "2",
+"vmiss": "",
+"line": "10. Decreased vision by ≥1 Snellen line",
+"box": [
+456,
+1613,
+821,
+35
+]
+},
+{
+"page": 421,
+"li": 61,
+"extra": "2",
+"vmiss": "",
+"line": "⚫Chemotherapy regime consists of Vincristine 2 mg/m² on day",
+"box": [
+1349,
+2802,
+1181,
+35
+]
+},
+{
+"page": 424,
+"li": 5,
+"extra": "06",
+"vmiss": "",
+"line": "•Accounts for 40-70% of all orbital lymphomas.",
+"box": [
+163,
+708,
+922,
+38
+]
+},
+{
+"page": 426,
+"li": 37,
+"extra": "1",
+"vmiss": "",
+"line": "incision (Fig. 17.23D).",
+"box": [
+173,
+2482,
+437,
+38
+]
+},
+{
+"page": 433,
+"li": 59,
+"extra": "1",
+"vmiss": "",
+"line": "B. GLOBE LACERATION",
+"box": [
+1359,
+1862,
+571,
+31
+]
+},
+{
+"page": 439,
+"li": 79,
+"extra": "0",
+"vmiss": "",
+"line": "• Ammonia (NH2OH) (liquid ammonia is most harmful)",
+"box": [
+1373,
+2773,
+1100,
+35
+]
+},
+{
+"page": 440,
+"li": 4,
+"extra": "204",
+"vmiss": "",
+"line": "•Sulphuric acid (H,SO) used in inverter batteries and various",
+"box": [
+182,
+662,
+1157,
+50
+]
+},
+{
+"page": 440,
+"li": 47,
+"extra": "0",
+"vmiss": "",
+"line": "<1/3 (<120°)",
+"box": [
+677,
+1850,
+206,
+23
+]
+},
+{
+"page": 440,
+"li": 48,
+"extra": "00",
+"vmiss": "",
+"line": "1/3 to 1/2 (120°-180°)",
+"box": [
+677,
+1918,
+365,
+27
+]
+},
+{
+"page": 440,
+"li": 55,
+"extra": "0",
+"vmiss": "",
+"line": ">1/2 (>180°)",
+"box": [
+672,
+1989,
+211,
+23
+]
+},
+{
+"page": 440,
+"li": 75,
+"extra": "00",
+"vmiss": "",
+"line": "≤30% bluor",
+"box": [
+1426,
+2349,
+264,
+37
+]
+},
+{
+"page": 440,
+"li": 87,
+"extra": "96",
+"vmiss": "",
+"line": "9.1-11.9/75.1-99.9%",
+"box": [
+2161,
+2556,
+365,
+27
+]
+},
+{
+"page": 441,
+"li": 115,
+"extra": "4",
+"vmiss": "",
+"line": "33",
+"box": [
+2545,
+348,
+62,
+61
+]
+},
+{
+"page": 446,
+"li": 50,
+"extra": "1",
+"vmiss": "4",
+"line": "4. Carbenicillin. It is resistant to the penicillinase produced",
+"box": [
+1330,
+486,
+1176,
+35
+]
+},
+{
+"page": 446,
+"li": 55,
+"extra": "1",
+"vmiss": "",
+"line": "Its dosage is 0.25-2 g oral/IM/IV depending upon the",
+"box": [
+1388,
+764,
+1119,
+35
+]
+},
+{
+"page": 447,
+"li": 99,
+"extra": "96",
+"vmiss": "",
+"line": "0.3%",
+"box": [
+1815,
+1802,
+82,
+23
+]
+},
+{
+"page": 447,
+"li": 101,
+"extra": "96",
+"vmiss": "",
+"line": "0.5%",
+"box": [
+1815,
+1918,
+82,
+27
+]
+},
+{
+"page": 448,
+"li": 9,
+"extra": "96",
+"vmiss": "",
+"line": "3% ophthalmic",
+"box": [
+528,
+788,
+269,
+35
+]
+},
+{
+"page": 448,
+"li": 11,
+"extra": "96",
+"vmiss": "",
+"line": "Cytosine arabinoside Topical 0.5% solutions",
+"box": [
+106,
+903,
+811,
+31
+]
+},
+{
+"page": 448,
+"li": 59,
+"extra": "3",
+"vmiss": "",
+"line": "It has no cross allergenicity with IDU or TF, and thus can be",
+"box": [
+91,
+2079,
+1205,
+38
+]
+},
+{
+"page": 448,
+"li": 80,
+"extra": "3",
+"vmiss": "",
+"line": "4. Trifluorothymidine (TF). It is a pyrimidine nucleoside. It has",
+"box": [
+86,
+3267,
+1220,
+35
+]
+},
+{
+"page": 450,
+"li": 45,
+"extra": "2",
+"vmiss": "",
+"line": "ester analogue of prostaglandin F-α. It acts by increasing",
+"box": [
+86,
+3508,
+1225,
+38
+]
+},
+{
+"page": 450,
+"li": 53,
+"extra": "2",
+"vmiss": "",
+"line": "■Travoprost (0.004%). It is a synthetic prostaglandin F₂",
+"box": [
+1364,
+837,
+1180,
+38
+]
+},
+{
+"page": 450,
+"li": 57,
+"extra": "2",
+"vmiss": "",
+"line": "structure to prostaglandin F₂-a. It lowers IOP by increasing",
+"box": [
+1364,
+1066,
+1181,
+35
+]
+},
+{
+"page": 453,
+"li": 8,
+"extra": "01",
+"vmiss": "",
+"line": "abdominal discomfort, gastric irritation, nausea, peculiar",
+"box": [
+182,
+881,
+1172,
+65
+]
+},
+{
+"page": 455,
+"li": 69,
+"extra": "5",
+"vmiss": "2",
+"line": "22554",
+"box": [
+754,
+3018,
+43,
+180
+]
+},
+{
+"page": 455,
+"li": 75,
+"extra": "0",
+"vmiss": "1",
+"line": "18445",
+"box": [
+1061,
+3013,
+53,
+180
+]
+},
+{
+"page": 455,
+"li": 76,
+"extra": "1",
+"vmiss": "",
+"line": "5",
+"box": [
+1056,
+3304,
+43,
+42
+]
+},
+{
+"page": 455,
+"li": 77,
+"extra": "1",
+"vmiss": "",
+"line": "5",
+"box": [
+1056,
+3345,
+43,
+42
+]
+},
+{
+"page": 455,
+"li": 78,
+"extra": "33",
+"vmiss": "2",
+"line": "2",
+"box": [
+1056,
+3447,
+43,
+43
+]
+},
+{
+"page": 455,
+"li": 79,
+"extra": "3",
+"vmiss": "",
+"line": "3",
+"box": [
+1056,
+3490,
+43,
+43
+]
+},
+{
+"page": 455,
+"li": 80,
+"extra": "0",
+"vmiss": "",
+"line": "1",
+"box": [
+1056,
+3573,
+43,
+38
+]
+},
+{
+"page": 458,
+"li": 30,
+"extra": "12238",
+"vmiss": "",
+"line": "Composition in mMoles/liter is: NaCl (102), KCI (4), CaCl, (",
+"box": [
+77,
+2240,
+1137,
+77
+]
+},
+{
+"page": 458,
+"li": 31,
+"extra": "110224",
+"vmiss": "",
+"line": "3",
+"box": [
+653,
+2240,
+562,
+77
+]
+},
+{
+"page": 458,
+"li": 34,
+"extra": "110222438",
+"vmiss": "",
+"line": "lactate",
+"box": [
+447,
+2240,
+768,
+77
+]
+},
+{
+"page": 458,
+"li": 36,
+"extra": "1102243",
+"vmiss": "",
+"line": "28",
+"box": [
+523,
+2240,
+691,
+77
+]
+},
+{
+"page": 458,
+"li": 47,
+"extra": "113322589",
+"vmiss": "",
+"line": "Composition in mmol/liter is: NaCl (110), KCl (10), CaCl, (",
+"box": [
+77,
+2825,
+1142,
+77
+]
+},
+{
+"page": 458,
+"li": 48,
+"extra": "1111003829",
+"vmiss": "",
+"line": "3",
+"box": [
+658,
+2825,
+562,
+77
+]
+},
+{
+"page": 458,
+"li": 49,
+"extra": "1111100332589",
+"vmiss": "",
+"line": "MgCl2-",
+"box": [
+206,
+2825,
+1013,
+77
+]
+},
+{
+"page": 458,
+"li": 51,
+"extra": "1110033829",
+"vmiss": "5",
+"line": "1.5",
+"box": [
+274,
+2825,
+946,
+77
+]
+},
+{
+"page": 458,
+"li": 55,
+"extra": "11110033829",
+"vmiss": "",
+"line": "citrate",
+"box": [
+610,
+2825,
+610,
+77
+]
+},
+{
+"page": 458,
+"li": 57,
+"extra": "1111003329",
+"vmiss": "",
+"line": "8",
+"box": [
+663,
+2825,
+557,
+77
+]
+},
+{
+"page": 458,
+"li": 61,
+"extra": "13329",
+"vmiss": "",
+"line": "acetate",
+"box": [
+1080,
+2825,
+139,
+77
+]
+},
+{
+"page": 458,
+"li": 63,
+"extra": "133",
+"vmiss": "",
+"line": "29).",
+"box": [
+1152,
+2825,
+67,
+77
+]
+},
+{
+"page": 458,
+"li": 64,
+"extra": "0",
+"vmiss": "",
+"line": "pH of BSS is 7.4.",
+"box": [
+72,
+2922,
+312,
+35
+]
+},
+{
+"page": 458,
+"li": 82,
+"extra": "12",
+"vmiss": "",
+"line": "mmol/L is NaCl (122.2), KCI (5.08), MgCI, (0.98), disodium",
+"box": [
+1316,
+660,
+1181,
+42
+]
+},
+{
+"page": 460,
+"li": 55,
+"extra": "45",
+"vmiss": "33",
+"line": "333",
+"box": [
+2526,
+361,
+67,
+54
+]
+},
+{
+"page": 461,
+"li": 35,
+"extra": "2",
+"vmiss": "",
+"line": "intravenous infusion in a dose of 6 mg/m² body surface area",
+"box": [
+168,
+2379,
+1177,
+31
+]
+},
+{
+"page": 463,
+"li": 52,
+"extra": "00",
+"vmiss": "",
+"line": "<100%)",
+"box": [
+2170,
+2579,
+130,
+23
+]
+},
+{
+"page": 464,
+"li": 88,
+"extra": "3",
+"vmiss": "",
+"line": "10'",
+"box": [
+615,
+3154,
+48,
+23
+]
+},
+{
+"page": 464,
+"li": 89,
+"extra": "0",
+"vmiss": "",
+"line": "10°",
+"box": [
+615,
+3276,
+48,
+31
+]
+},
+{
+"page": 464,
+"li": 90,
+"extra": "4",
+"vmiss": "",
+"line": "10",
+"box": [
+615,
+3414,
+62,
+27
+]
+},
+{
+"page": 464,
+"li": 106,
+"extra": "4",
+"vmiss": "",
+"line": "10",
+"box": [
+1488,
+3524,
+58,
+27
+]
+},
+{
+"page": 464,
+"li": 107,
+"extra": "0",
+"vmiss": "",
+"line": "10°",
+"box": [
+1709,
+3524,
+48,
+27
+]
+},
+{
+"page": 465,
+"li": 44,
+"extra": "0",
+"vmiss": "",
+"line": "by 10-20°C, i.e. in high enough to coagulate and denature",
+"box": [
+173,
+2878,
+1191,
+31
+]
+},
+{
+"page": 465,
+"li": 51,
+"extra": "0",
+"vmiss": "",
+"line": "2. Photovaporisation effect: If the temperature reaches 100°C,",
+"box": [
+173,
+3261,
+1186,
+31
+]
+},
+{
+"page": 466,
+"li": 108,
+"extra": "00",
+"vmiss": "",
+"line": "intense cold (-20°C to -80°C). This is achieved by a cryoprobe",
+"box": [
+1344,
+2787,
+1206,
+31
+]
+},
+{
+"page": 467,
+"li": 3,
+"extra": "00",
+"vmiss": "",
+"line": "Temperature produced (-20°C to -80°C) depends upon the size",
+"box": [
+154,
+1208,
+1171,
+46
+]
+},
+{
+"page": 471,
+"li": 33,
+"extra": "1",
+"vmiss": "",
+"line": "of active xerophthalmia viz. XN, XIA, XIB, X2, X3A and",
+"box": [
+1335,
+2960,
+1210,
+35
+]
+},
+{
+"page": 474,
+"li": 20,
+"extra": "2",
+"vmiss": "",
+"line": "2. CD4+ T lymphocytes count is less than 200 cells/mm².",
+"box": [
+178,
+1590,
+1186,
+38
+]
+},
+{
+"page": 474,
+"li": 25,
+"extra": "3",
+"vmiss": "",
+"line": "• Less than 500 cells/mm³: Kaposi's sarcoma",
+"box": [
+178,
+1866,
+873,
+31
+]
+},
+{
+"page": 474,
+"li": 26,
+"extra": "3",
+"vmiss": "",
+"line": "•Less than 250 cells/mm³: Lymphoma",
+"box": [
+178,
+1916,
+759,
+38
+]
+},
+{
+"page": 474,
+"li": 27,
+"extra": "3",
+"vmiss": "",
+"line": "•Less than 100 cells/mm³: Tuberculosis, Pneumocystitic",
+"box": [
+178,
+1968,
+1190,
+35
+]
+},
+{
+"page": 480,
+"li": 1,
+"extra": "3",
+"vmiss": "",
+"line": "Table 22.1: Categories of vision impairment (WHO, 2019)³",
+"box": [
+158,
+530,
+1028,
+38
+]
+},
+{
+"page": 480,
+"li": 11,
+"extra": "0",
+"vmiss": "",
+"line": "visual field <10°",
+"box": [
+763,
+969,
+269,
+27
+]
+},
+{
+"page": 480,
+"li": 13,
+"extra": "2",
+"vmiss": "",
+"line": "vision impairment.²",
+"box": [
+144,
+1109,
+379,
+31
+]
+},
+{
+"page": 480,
+"li": 30,
+"extra": "3",
+"vmiss": "",
+"line": "are listed in a WHO publication (1966).³",
+"box": [
+144,
+2126,
+773,
+35
+]
+},
+{
+"page": 480,
+"li": 45,
+"extra": "4",
+"vmiss": "",
+"line": "3/60 or its equivalent.",
+"box": [
+168,
+2945,
+433,
+31
+]
+},
+{
+"page": 480,
+"li": 46,
+"extra": "0",
+"vmiss": "",
+"line": "• Visual field less than 10°, irrespective of the level of visual",
+"box": [
+144,
+2998,
+1166,
+31
+]
+},
+{
+"page": 480,
+"li": 51,
+"extra": "0",
+"vmiss": "",
+"line": "visual acuity of <6/60 or central visual fields <20° in the better",
+"box": [
+139,
+3263,
+1176,
+38
+]
+},
+{
+"page": 480,
+"li": 57,
+"extra": "0",
+"vmiss": "",
+"line": "distance of 3 metres or central visual field less than 10°.",
+"box": [
+134,
+3592,
+1081,
+27
+]
+},
+{
+"page": 480,
+"li": 106,
+"extra": "2",
+"vmiss": "",
+"line": "survey was conducted in population aged ≥50 years using",
+"box": [
+1373,
+3262,
+1158,
+35
+]
+},
+{
+"page": 480,
+"li": 110,
+"extra": "2",
+"vmiss": "",
+"line": "group and in aged ≥50 years population, were used to estimate",
+"box": [
+1373,
+3479,
+1157,
+38
+]
+},
+{
+"page": 481,
+"li": 22,
+"extra": "2",
+"vmiss": "",
+"line": "Major causes of blindness in population aged ≥50 years",
+"box": [
+77,
+1751,
+1018,
+31
+]
+},
+{
+"page": 481,
+"li": 28,
+"extra": "2",
+"vmiss": "",
+"line": "Major causes of visual impairment in population aged ≥50 years",
+"box": [
+1340,
+751,
+1166,
+38
+]
+},
+{
+"page": 481,
+"li": 29,
+"extra": "00",
+"vmiss": "",
+"line": ".Cataract: 71.2%",
+"box": [
+1340,
+805,
+335,
+23
+]
+},
+{
+"page": 481,
+"li": 32,
+"extra": "2",
+"vmiss": "",
+"line": "aged ≥50 years",
+"box": [
+82,
+1186,
+264,
+31
+]
+},
+{
+"page": 482,
+"li": 61,
+"extra": "0",
+"vmiss": "",
+"line": "<40° to",
+"box": [
+1752,
+790,
+116,
+19
+]
+},
+{
+"page": 482,
+"li": 62,
+"extra": "0",
+"vmiss": "",
+"line": "20°",
+"box": [
+1743,
+832,
+62,
+15
+]
+},
+{
+"page": 482,
+"li": 63,
+"extra": "0",
+"vmiss": "",
+"line": "<20° to",
+"box": [
+1959,
+785,
+125,
+19
+]
+},
+{
+"page": 482,
+"li": 64,
+"extra": "0",
+"vmiss": "",
+"line": "10°",
+"box": [
+1959,
+828,
+58,
+15
+]
+},
+{
+"page": 482,
+"li": 65,
+"extra": "0",
+"vmiss": "",
+"line": "<10°",
+"box": [
+2194,
+776,
+77,
+23
+]
+},
+{
+"page": 482,
+"li": 78,
+"extra": "0",
+"vmiss": "",
+"line": "<40° to",
+"box": [
+1536,
+944,
+121,
+23
+]
+},
+{
+"page": 482,
+"li": 79,
+"extra": "00",
+"vmiss": "",
+"line": "40%",
+"box": [
+1805,
+958,
+72,
+19
+]
+},
+{
+"page": 482,
+"li": 82,
+"extra": "0",
+"vmiss": "",
+"line": "20°",
+"box": [
+1536,
+982,
+58,
+19
+]
+},
+{
+"page": 482,
+"li": 84,
+"extra": "0",
+"vmiss": "",
+"line": "<20° to",
+"box": [
+1536,
+1093,
+121,
+23
+]
+},
+{
+"page": 482,
+"li": 88,
+"extra": "0",
+"vmiss": "",
+"line": "10°",
+"box": [
+1536,
+1135,
+58,
+19
+]
+},
+{
+"page": 482,
+"li": 92,
+"extra": "0",
+"vmiss": "",
+"line": "<10°",
+"box": [
+1532,
+1266,
+82,
+23
+]
+},
+{
+"page": 482,
+"li": 106,
+"extra": "21",
+"vmiss": "",
+"line": "Table 22.2: Categories and percentage of visual disability¹²",
+"box": [
+149,
+1747,
+1046,
+35
+]
+},
+{
+"page": 483,
+"li": 61,
+"extra": "1",
+"vmiss": "",
+"line": "(NHM) for implementing the programme at the state level.",
+"box": [
+1330,
+866,
+1162,
+38
+]
+},
+{
+"page": 486,
+"li": 53,
+"extra": "7",
+"vmiss": "",
+"line": "Survey 2015-2019). To prevent visual loss occurring",
+"box": [
+178,
+3416,
+1176,
+35
+]
+},
+{
+"page": 489,
+"li": 108,
+"extra": "7",
+"vmiss": "",
+"line": "Health Organization (WHO) provides the estimates:",
+"box": [
+1340,
+3636,
+1032,
+35
+]
+},
+{
+"page": 490,
+"li": 2,
+"extra": "2",
+"vmiss": "",
+"line": "is as below:²",
+"box": [
+163,
+562,
+235,
+31
+]
+},
+{
+"page": 490,
+"li": 7,
+"extra": "0",
+"vmiss": "2",
+"line": "MSVI): 338.28 million",
+"box": [
+192,
+837,
+422,
+38
+]
+},
+{
+"page": 490,
+"li": 26,
+"extra": "7",
+"vmiss": "",
+"line": "to 3.37% in 2015. This decrease is associated with:?",
+"box": [
+168,
+1901,
+984,
+35
+]
+},
+{
+"page": 490,
+"li": 43,
+"extra": "2",
+"vmiss": "",
+"line": "(MSVI) globally² are:",
+"box": [
+168,
+2918,
+374,
+38
+]
+},
+{
+"page": 490,
+"li": 50,
+"extra": "2",
+"vmiss": "",
+"line": "Blindness and vision impairment in children²",
+"box": [
+168,
+3329,
+950,
+35
+]
+},
+{
+"page": 491,
+"li": 2,
+"extra": "11",
+"vmiss": "",
+"line": "II. Task Force of International NGOs, which has following",
+"box": [
+58,
+583,
+1190,
+38
+]
+},
+{
+"page": 491,
+"li": 92,
+"extra": "2",
+"vmiss": "",
+"line": "years. In 2019, WHO published the World report on vision,²",
+"box": [
+1316,
+1984,
+1190,
+42
+]
+},
+{
+"page": 492,
+"li": 23,
+"extra": "1",
+"vmiss": "",
+"line": "2030 IN SIGHT: ENDING AVOIDABLE SIGHT LOSS",
+"box": [
+202,
+1818,
+1147,
+27
+]
+},
+{
+"page": 501,
+"li": 13,
+"extra": "1",
+"vmiss": "",
+"line": "I. Physiological cause is 'lacrimal pump' failure due to lower lid",
+"box": [
+77,
+1039,
+1210,
+42
+]
+},
+{
+"page": 501,
+"li": 15,
+"extra": "11",
+"vmiss": "",
+"line": "II. Mechanical obstruction in lacrimal passages may lie at the",
+"box": [
+77,
+1154,
+1209,
+42
+]
+},
+{
+"page": 502,
+"li": 40,
+"extra": "1",
+"vmiss": "",
+"line": "6/24",
+"box": [
+2290,
+689,
+62,
+19
+]
+},
+{
+"page": 502,
+"li": 51,
+"extra": "1",
+"vmiss": "63",
+"line": "6/ 3.8",
+"box": [
+2295,
+1594,
+67,
+12
+]
+},
+{
+"page": 503,
+"li": 62,
+"extra": "20691",
+"vmiss": "",
+"line": "Five shillings and twopence is no bad day's work, come, let us have itthen",
+"box": [
+1349,
+584,
+533,
+19
+]
+},
+{
+"page": 503,
+"li": 63,
+"extra": "1",
+"vmiss": "",
+"line": "have brought back no money\" cried Moses again. \"I have laidit all out in a",
+"box": [
+1344,
+599,
+563,
+23
+]
+},
+{
+"page": 503,
+"li": 66,
+"extra": "08",
+"vmiss": "",
+"line": "mother,\" cried the boy. \"why won't you listen to reason. I had",
+"box": [
+1344,
+672,
+563,
+27
+]
+},
+{
+"page": 503,
+"li": 71,
+"extra": "612",
+"vmiss": "",
+"line": "The rims, for they are not worth sixpence; for",
+"box": [
+1349,
+777,
+562,
+27
+]
+},
+{
+"page": 508,
+"li": 107,
+"extra": "2",
+"vmiss": "",
+"line": "cells/mm² in young adults, which decreases with advancing",
+"box": [
+1397,
+2836,
+1148,
+35
+]
+},
+{
+"page": 508,
+"li": 110,
+"extra": "2",
+"vmiss": "",
+"line": "age cells are lost (<500 cells/mm²).",
+"box": [
+1402,
+2995,
+643,
+38
+]
+},
+{
+"page": 511,
+"li": 79,
+"extra": "0",
+"vmiss": "",
+"line": "vitreous in the wound at 12 O'clock position.",
+"box": [
+67,
+2332,
+889,
+35
+]
+},
+{
+"page": 515,
+"li": 13,
+"extra": "0",
+"vmiss": "9",
+"line": "90",
+"box": [
+927,
+753,
+58,
+23
+]
+},
+{
+"page": 517,
+"li": 19,
+"extra": "0",
+"vmiss": "",
+"line": "Peripheral field of vision refers to the rest of the area beyond 30°",
+"box": [
+1320,
+477,
+1177,
+35
+]
+},
+{
+"page": 517,
+"li": 28,
+"extra": "0",
+"vmiss": "",
+"line": "field with a 5 mm white colour object is superiorly 50°, nasally",
+"box": [
+82,
+1944,
+1180,
+35
+]
+},
+{
+"page": 517,
+"li": 29,
+"extra": "000",
+"vmiss": "",
+"line": "60°, inferiorly 70° and temporally 90° (Fig. 24.16). The field",
+"box": [
+82,
+1997,
+1176,
+35
+]
+},
+{
+"page": 517,
+"li": 30,
+"extra": "0",
+"vmiss": "",
+"line": "for blue and yellow is roughly 10° less and that for red and",
+"box": [
+82,
+2050,
+1176,
+38
+]
+},
+{
+"page": 517,
+"li": 31,
+"extra": "0",
+"vmiss": "",
+"line": "green colour is about 20° less than that for white. Perimetry",
+"box": [
+82,
+2100,
+1181,
+46
+]
+},
+{
+"page": 517,
+"li": 38,
+"extra": "0",
+"vmiss": "",
+"line": "30° away. The central zone contains physiologic blind spot on",
+"box": [
+82,
+2488,
+1181,
+46
+]
+},
+{
+"page": 518,
+"li": 15,
+"extra": "0",
+"vmiss": "",
+"line": "object is registered on a chart. The arc is moved through 30°",
+"box": [
+149,
+2276,
+1186,
+42
+]
+},
+{
+"page": 518,
+"li": 19,
+"extra": "0",
+"vmiss": "",
+"line": "it is useful to evaluate the central and paracentral area (30°)",
+"box": [
+144,
+2501,
+1186,
+38
+]
+},
+{
+"page": 518,
+"li": 24,
+"extra": "0",
+"vmiss": "",
+"line": "centre, around which are marked concentric circles from 5°",
+"box": [
+144,
+2769,
+1190,
+38
+]
+},
+{
+"page": 518,
+"li": 25,
+"extra": "0",
+"vmiss": "",
+"line": "to 30°. The patient fixates at the central dot with one eye, the",
+"box": [
+144,
+2827,
+1186,
+38
+]
+},
+{
+"page": 518,
+"li": 30,
+"extra": "0",
+"vmiss": "",
+"line": "located about 1-5° temporal to the fixation point. Dimensions",
+"box": [
+144,
+3105,
+1186,
+38
+]
+},
+{
+"page": 518,
+"li": 31,
+"extra": "00",
+"vmiss": "",
+"line": "of blind spots are horizontally 7-8° and vertically 10-11°.",
+"box": [
+144,
+3162,
+1123,
+35
+]
+},
+{
+"page": 519,
+"li": 39,
+"extra": "12",
+"vmiss": "",
+"line": "per unit area (and is defined as 35' candela/m²).",
+"box": [
+82,
+2625,
+964,
+35
+]
+},
+{
+"page": 519,
+"li": 53,
+"extra": "2",
+"vmiss": "",
+"line": "(4 mm²) white target.",
+"box": [
+77,
+3412,
+418,
+38
+]
+},
+{
+"page": 520,
+"li": 106,
+"extra": "2",
+"vmiss": "",
+"line": "⚫ False negative error >33%,",
+"box": [
+1407,
+2299,
+513,
+35
+]
+},
+{
+"page": 520,
+"li": 107,
+"extra": "2",
+"vmiss": "",
+"line": "Short-term fluctuations >4.0 dB,",
+"box": [
+1412,
+2351,
+624,
+31
+]
+},
+{
+"page": 520,
+"li": 108,
+"extra": "2",
+"vmiss": "",
+"line": "⚫Total questions >400.",
+"box": [
+1407,
+2408,
+422,
+31
+]
+},
+{
+"page": 520,
+"li": 109,
+"extra": "111",
+"vmiss": "",
+"line": "III. Greyscale simulation of the test data is depicted in Zone",
+"box": [
+1407,
+2461,
+1152,
+31
+]
+},
+{
+"page": 524,
+"li": 23,
+"extra": "3",
+"vmiss": "",
+"line": "30 H, cone flicker response is seen in central retinal vein",
+"box": [
+245,
+1729,
+1124,
+38
+]
+},
+{
+"page": 525,
+"li": 17,
+"extra": "2",
+"vmiss": "",
+"line": "(Fig. 24.30B). The significant component includes N2 and P₂",
+"box": [
+1301,
+1345,
+1191,
+38
+]
+},
+{
+"page": 533,
+"li": 112,
+"extra": "5",
+"vmiss": "",
+"line": "29",
+"box": [
+2554,
+358,
+58,
+65
+]
+},
+{
+"page": 540,
+"li": 49,
+"extra": "0",
+"vmiss": "",
+"line": "preserved at 4°C in a moist chamber.",
+"box": [
+226,
+3263,
+711,
+38
+]
+},
+{
+"page": 542,
+"li": 31,
+"extra": "0",
+"vmiss": "",
+"line": "What are synechiae? Describe their types.",
+"box": [
+1397,
+640,
+874,
+35
+]
+},
+{
+"page": 542,
+"li": 41,
+"extra": "0",
+"vmiss": "",
+"line": "Annular or ring synechiae are 360°",
+"box": [
+1402,
+1435,
+692,
+54
+]
+},
+{
+"page": 543,
+"li": 31,
+"extra": "4005",
+"vmiss": "",
+"line": "shallowing",
+"box": [
+495,
+2947,
+715,
+88
+]
+},
+{
+"page": 543,
+"li": 33,
+"extra": "4005",
+"vmiss": "",
+"line": "anterior",
+"box": [
+720,
+2947,
+490,
+88
+]
+},
+{
+"page": 543,
+"li": 34,
+"extra": "4005",
+"vmiss": "",
+"line": "chamber )",
+"box": [
+907,
+2937,
+375,
+98
+]
+},
+{
+"page": 549,
+"li": 6,
+"extra": "10",
+"vmiss": "",
+"line": ".IOP is markedly elevated, usually between 40 and 70 mm",
+"box": [
+62,
+765,
+1182,
+38
+]
+},
+{
+"page": 550,
+"li": 92,
+"extra": "00",
+"vmiss": "",
+"line": ".Angle width is 35°-45°",
+"box": [
+1397,
+2609,
+451,
+31
+]
+},
+{
+"page": 550,
+"li": 97,
+"extra": "00",
+"vmiss": "",
+"line": "⚫ Angle width is 20°-35°",
+"box": [
+1397,
+2820,
+446,
+31
+]
+},
+{
+"page": 550,
+"li": 101,
+"extra": "0",
+"vmiss": "",
+"line": "•Angle width is about 20°.",
+"box": [
+1392,
+3032,
+500,
+35
+]
+},
+{
+"page": 550,
+"li": 106,
+"extra": "0",
+"vmiss": "",
+"line": ".Angle width is about 10°",
+"box": [
+1397,
+3301,
+486,
+35
+]
+},
+{
+"page": 550,
+"li": 112,
+"extra": "0",
+"vmiss": "",
+"line": "•Angle width is 0°",
+"box": [
+1397,
+3517,
+341,
+38
+]
+},
+{
+"page": 551,
+"li": 90,
+"extra": "00",
+"vmiss": "",
+"line": "10° and 20° of fixation point)",
+"box": [
+1397,
+2625,
+552,
+38
+]
+},
+{
+"page": 554,
+"li": 41,
+"extra": "4",
+"vmiss": "",
+"line": "and infiltration",
+"box": [
+1085,
+2389,
+216,
+81
+]
+},
+{
+"page": 554,
+"li": 108,
+"extra": "0",
+"vmiss": "",
+"line": "(-20°C) is applied for 20 to 25 seconds to the external lid",
+"box": [
+1464,
+3101,
+1100,
+42
+]
+},
+{
+"page": 560,
+"li": 113,
+"extra": "0",
+"vmiss": "",
+"line": "(12 O'clock point) moves medially.",
+"box": [
+1440,
+2807,
+654,
+35
+]
+},
+{
+"page": 560,
+"li": 116,
+"extra": "0",
+"vmiss": "",
+"line": "(12 O'clock point) moves laterally.",
+"box": [
+1445,
+2975,
+634,
+35
+]
+},
+{
+"page": 561,
+"li": 0,
+"extra": "5",
+"vmiss": "",
+"line": "CHAPTER 25+ Clinical Ophthalmic Cases, OSCE and Viva Questions 57",
+"box": [
+1148,
+344,
+1440,
+65
+]
+},
+{
+"page": 562,
+"li": 7,
+"extra": "00",
+"vmiss": "",
+"line": "15° and 45° when the corneal light reflex falls on the border",
+"box": [
+173,
+850,
+1157,
+31
+]
+},
+{
+"page": 570,
+"li": 42,
+"extra": "0051",
+"vmiss": "",
+"line": "Hydrocortisone acetate: 0.5% suspension and 0.2%",
+"box": [
+187,
+2830,
+975,
+77
+]
+},
+{
+"page": 570,
+"li": 43,
+"extra": "0025",
+"vmiss": "",
+"line": "solution",
+"box": [
+749,
+2830,
+423,
+77
+]
+},
+{
+"page": 570,
+"li": 45,
+"extra": "00005521",
+"vmiss": "",
+"line": "Dexamethasone",
+"box": [
+509,
+2830,
+663,
+77
+]
+},
+{
+"page": 570,
+"li": 47,
+"extra": "000552",
+"vmiss": "",
+"line": "0.1",
+"box": [
+581,
+2830,
+591,
+77
+]
+},
+{
+"page": 570,
+"li": 49,
+"extra": "0025",
+"vmiss": "",
+"line": "solution",
+"box": [
+792,
+2830,
+379,
+77
+]
+},
+{
+"page": 570,
+"li": 51,
+"extra": "02",
+"vmiss": "",
+"line": "0.5",
+"box": [
+946,
+2830,
+226,
+77
+]
+},
+{
+"page": 575,
+"li": 31,
+"extra": "2",
+"vmiss": "",
+"line": "≥50 years estimated by National Blindness and Visual",
+"box": [
+82,
+2088,
+1200,
+38
+]
+},
+{
+"page": 579,
+"li": 46,
+"extra": "0",
+"vmiss": "",
+"line": "microscope is increased to 60°, i.e. angle of incidence is equal",
+"box": [
+1335,
+745,
+1181,
+35
+]
+},
+{
+"page": 580,
+"li": 78,
+"extra": "0",
+"vmiss": "",
+"line": "40°",
+"box": [
+326,
+3178,
+58,
+19
+]
+},
+{
+"page": 580,
+"li": 81,
+"extra": "0",
+"vmiss": "",
+"line": "30°",
+"box": [
+331,
+3245,
+53,
+19
+]
+},
+{
+"page": 580,
+"li": 84,
+"extra": "0",
+"vmiss": "",
+"line": "20°",
+"box": [
+331,
+3309,
+53,
+31
+]
+},
+{
+"page": 580,
+"li": 87,
+"extra": "0",
+"vmiss": "",
+"line": "10°",
+"box": [
+331,
+3385,
+53,
+23
+]
+},
+{
+"page": 580,
+"li": 90,
+"extra": "0",
+"vmiss": "",
+"line": "<10°",
+"box": [
+326,
+3452,
+82,
+23
+]
+},
+{
+"page": 580,
+"li": 93,
+"extra": "0",
+"vmiss": "",
+"line": "0°",
+"box": [
+326,
+3528,
+34,
+19
+]
+},
+{
+"page": 583,
+"li": 34,
+"extra": "0",
+"vmiss": "",
+"line": "After 3 days of 0.5D",
+"box": [
+2031,
+888,
+365,
+31
+]
+},
+{
+"page": 583,
+"li": 56,
+"extra": "00",
+"vmiss": "",
+"line": "(0.5%, 1%",
+"box": [
+187,
+1300,
+173,
+27
+]
+},
+{
+"page": 583,
+"li": 98,
+"extra": "1",
+"vmiss": "",
+"line": "retinoscope implies myopia of more than 1D.",
+"box": [
+120,
+2915,
+921,
+46
+]
+},
+{
+"page": 585,
+"li": 22,
+"extra": "0",
+"vmiss": "",
+"line": "+2DC 180°",
+"box": [
+1930,
+997,
+183,
+23
+]
+},
+{
+"page": 585,
+"li": 32,
+"extra": "0",
+"vmiss": "",
+"line": "+5DS/+2DC 90°",
+"box": [
+1930,
+1198,
+264,
+23
+]
+},
+{
+"page": 586,
+"li": 21,
+"extra": "0",
+"vmiss": "",
+"line": "the horizontal meridian and then the arc is rotated by 90° and",
+"box": [
+149,
+3281,
+1215,
+35
+]
+},
+{
+"page": 587,
+"li": 36,
+"extra": "1",
+"vmiss": "",
+"line": "When the visual acuity does not improve, in either of the",
+"box": [
+43,
+2395,
+1234,
+38
+]
+},
+{
+"page": 587,
+"li": 42,
+"extra": "0",
+"vmiss": "",
+"line": "is placed before the eye with its axis at 45° to the axis of",
+"box": [
+48,
+2736,
+1234,
+38
+]
+},
+{
+"page": 587,
+"li": 56,
+"extra": "0",
+"vmiss": "",
+"line": "fan consists of a dial of lines radiating at 10° interval to one",
+"box": [
+1340,
+2141,
+1224,
+38
+]
+},
+{
+"page": 588,
+"li": 8,
+"extra": "0",
+"vmiss": "",
+"line": "following tests:",
+"box": [
+163,
+1828,
+298,
+31
+]
+},
+{
+"page": 588,
+"li": 10,
+"extra": "4",
+"vmiss": "",
+"line": "aberration (Fig. 26.24A). In this, the patient is asked to inform",
+"box": [
+163,
+1927,
+1191,
+46
+]
+},
+{
+"page": 588,
+"li": 38,
+"extra": "110",
+"vmiss": "",
+"line": "The pin hole allows only central rays of light, which are not",
+"box": [
+1416,
+2338,
+1152,
+38
+]
+},
+{
+"page": 589,
+"li": 46,
+"extra": "0",
+"vmiss": "",
+"line": "rarer medium is 90°.",
+"box": [
+1349,
+807,
+394,
+31
+]
+},
+{
+"page": 589,
+"li": 87,
+"extra": "0",
+"vmiss": "",
+"line": "S. No. Position of the object",
+"box": [
+91,
+3190,
+572,
+35
+]
+},
+{
+"page": 592,
+"li": 9,
+"extra": "00",
+"vmiss": "",
+"line": "angles to one another (e.g. 45° and 135°).",
+"box": [
+240,
+981,
+793,
+38
+]
+},
+{
+"page": 592,
+"li": 11,
+"extra": "0",
+"vmiss": "",
+"line": "are not at right angle to each other, e.g. one may be at 30°",
+"box": [
+240,
+1094,
+1119,
+31
+]
+},
+{
+"page": 592,
+"li": 12,
+"extra": "0",
+"vmiss": "",
+"line": "and the other at 100°.",
+"box": [
+235,
+1146,
+413,
+27
+]
+},
+{
+"page": 593,
+"li": 40,
+"extra": "1",
+"vmiss": "",
+"line": "When retinoscopy is performed after instilling a cycloplegic,",
+"box": [
+86,
+2854,
+1215,
+54
+]
+},
+{
+"page": 593,
+"li": 57,
+"extra": "1",
+"vmiss": "",
+"line": "or hypermetropia or myopia of less than 1D.",
+"box": [
+1412,
+587,
+864,
+35
+]
+},
+{
+"page": 596,
+"li": 22,
+"extra": "0",
+"vmiss": "",
+"line": "state of the eyeball. About 2.5 times magnification and 35°",
+"box": [
+154,
+2611,
+1176,
+38
+]
+},
+{
+"page": 596,
+"li": 43,
+"extra": "0",
+"vmiss": "",
+"line": "examined, e.g. to examine inferior quadrant (around 6 O'clock",
+"box": [
+1392,
+1234,
+1162,
+35
+]
+},
+{
+"page": 597,
+"li": 9,
+"extra": "78",
+"vmiss": "400",
+"line": "45600",
+"box": [
+110,
+920,
+24,
+238
+]
+},
+{
+"page": 597,
+"li": 84,
+"extra": "0",
+"vmiss": "",
+"line": "- At 73° to visualize angle of anterior chamber",
+"box": [
+120,
+3201,
+946,
+42
+]
+},
+{
+"page": 597,
+"li": 85,
+"extra": "0",
+"vmiss": "",
+"line": "- At 67° to visualize retina anterior to equator",
+"box": [
+120,
+3263,
+937,
+38
+]
+},
+{
+"page": 597,
+"li": 86,
+"extra": "0",
+"vmiss": "",
+"line": "- At 59° to visualize retina posterior to equator",
+"box": [
+120,
+3325,
+961,
+35
+]
+},
+{
+"page": 603,
+"li": 9,
+"extra": "2",
+"vmiss": "",
+"line": "Globe fixation forceps (Fig. 27.10). It has 2 x 3 or 3 × 4 teeth",
+"box": [
+134,
+1110,
+1105,
+38
+]
+},
+{
+"page": 603,
+"li": 12,
+"extra": "22710334",
+"vmiss": "",
+"line": "2. at",
+"box": [
+106,
+1110,
+1181,
+38
+]
+},
+{
+"page": 603,
+"li": 45,
+"extra": "0",
+"vmiss": "",
+"line": "to hold the lens capsule (usually at 6 O'clock position) during",
+"box": [
+1349,
+1006,
+1167,
+42
+]
+},
+{
+"page": 603,
+"li": 82,
+"extra": "0",
+"vmiss": "",
+"line": "apply pressure on the limbus at the 6 O'clock position during",
+"box": [
+1354,
+3699,
+1181,
+38
+]
+},
+{
+"page": 604,
+"li": 42,
+"extra": "0",
+"vmiss": "",
+"line": "to aspirate the lens matter from behind the iris at 12 o'clock",
+"box": [
+1402,
+562,
+1147,
+31
+]
+},
+{
+"page": 605,
+"li": 56,
+"extra": "0",
+"vmiss": "",
+"line": "5. 15° side port entry blade (Fig. 27.31). It is a fine straight",
+"box": [
+1354,
+890,
+1172,
+38
+]
+},
+{
+"page": 605,
+"li": 62,
+"extra": "0",
+"vmiss": "",
+"line": "Fig. 27.31 15° side port entry blade",
+"box": [
+1642,
+1387,
+624,
+31
+]
+},
+{
+"page": 605,
+"li": 64,
+"extra": "0",
+"vmiss": "",
+"line": "triangular knife similar to 15° side port entry blade but with",
+"box": [
+1359,
+1516,
+1180,
+54
+]
+},
+{
+"page": 605,
+"li": 65,
+"extra": "0",
+"vmiss": "",
+"line": "cutting edges on both sides. Use: Its uses are similar to 15° side",
+"box": [
+1354,
+1578,
+1186,
+27
+]
+},
+{
+"page": 607,
+"li": 66,
+"extra": "0",
+"vmiss": "",
+"line": "at 12 O'clock position during expression of nucleus in extra",
+"box": [
+1349,
+3508,
+1191,
+38
+]
+},
+{
+"page": 608,
+"li": 72,
+"extra": "0",
+"vmiss": "",
+"line": "25G, 27G or 30G cannula with a 45° angulation at about",
+"box": [
+1388,
+3583,
+1161,
+35
+]
+},
+{
+"page": 611,
+"li": 0,
+"extra": "7",
+"vmiss": "9",
+"line": "CHAPTER 27+ Ophthalmic Instruments and Operative Ophthalmology 609",
+"box": [
+1080,
+317,
+1513,
+73
+]
+},
+{
+"page": 611,
+"li": 12,
+"extra": "22222777778888811445",
+"vmiss": "0",
+"line": "OPHTHALMIC SURGICAL DEVICES 00",
+"box": [
+115,
+540,
+2397,
+829
+]
+},
+{
+"page": 611,
+"li": 38,
+"extra": "2783",
+"vmiss": "",
+"line": "2. .",
+"box": [
+82,
+2715,
+1205,
+31
+]
+},
+{
+"page": 612,
+"li": 71,
+"extra": "00",
+"vmiss": "",
+"line": "must be double-wrapped and kept at 150°C for 1 hour or 180°C",
+"box": [
+1402,
+3123,
+1172,
+35
+]
+},
+{
+"page": 613,
+"li": 13,
+"extra": "0",
+"vmiss": "",
+"line": "Autoclaving at 134°C at 34 psi preserve for 3 minutes or",
+"box": [
+144,
+1167,
+1138,
+35
+]
+},
+{
+"page": 613,
+"li": 14,
+"extra": "200",
+"vmiss": "",
+"line": "121°C under 15 lb/in² pressure for 20 min. or at 116°C under",
+"box": [
+96,
+1225,
+1186,
+35
+]
+},
+{
+"page": 613,
+"li": 15,
+"extra": "2",
+"vmiss": "10",
+"line": "10 lb/in² pressure for 40 min. kills bacteria, spores and viruses.",
+"box": [
+96,
+1278,
+1186,
+38
+]
+},
+{
+"page": 613,
+"li": 66,
+"extra": "0",
+"vmiss": "",
+"line": "6. Hydrogen peroxide. About 3% solution of H2O2 is used",
+"box": [
+1344,
+947,
+1167,
+35
+]
+},
+{
+"page": 613,
+"li": 87,
+"extra": "0",
+"vmiss": "",
+"line": "chamber which is then heated up to 40-60°C. Steam is",
+"box": [
+1349,
+2126,
+1182,
+35
+]
+},
+{
+"page": 613,
+"li": 103,
+"extra": "20",
+"vmiss": "",
+"line": "adequacy of this method, H2O, must diffuse to all parts of the",
+"box": [
+1349,
+3026,
+1186,
+50
+]
+},
+{
+"page": 614,
+"li": 18,
+"extra": "04",
+"vmiss": "",
+"line": "of potassium permanganate (KMnO) to 280 mL of formalin",
+"box": [
+187,
+1514,
+1148,
+42
+]
+},
+{
+"page": 618,
+"li": 12,
+"extra": "12",
+"vmiss": "",
+"line": "Uses of Enumerate the",
+"box": [
+168,
+912,
+1541,
+199
+]
+},
+{
+"page": 618,
+"li": 23,
+"extra": "00",
+"vmiss": "",
+"line": "extremely low temperature (-100° C to -40° C). This is achieved",
+"box": [
+168,
+1601,
+1181,
+46
+]
+}
+]

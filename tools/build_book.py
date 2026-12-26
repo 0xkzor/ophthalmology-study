@@ -51,10 +51,13 @@ def build():
         text=re.sub(r'@@IMG:fig:(\d+):([\d,]+):([\d.]+)@@',fimg,text)
         paras=text.split('\n\n')
         # split into parts at '## ' headings once a part is big enough
-        parts=[[]];size=0
+        parts=[[]];size=0;lastmark=None
         for p in paras:
-            if p.startswith('## ') and size>14000:parts.append([]);size=0
+            if p.startswith('## ') and size>14000:
+                parts.append([]);size=0
+                if lastmark and not p.startswith('[p. '):parts[-1].append(f'[p. {lastmark}]')
             parts[-1].append(p);size+=len(p)
+            for mm in re.findall(r'\[p\. ([^\]]+)\]',p):lastmark=mm
         for k,pt in enumerate(parts,1):
             h=next((p[3:] for p in pt if p.startswith('## ')),u['title'])
             fn=f"{prefix}_{k:02d}_{slug(h if k>1 else u['title'])}.md"

@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 18: Ocular Injuries. Part 4 of 4. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 433]
+
 ## I THERMAL INJURIES
 
 Thermal injuries are usually caused by fire, or hot fluids. The main brunt of such injuries lies on the lids. Conjunctiva and cornea may be affected in severe cases.

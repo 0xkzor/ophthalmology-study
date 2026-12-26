@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 4: Errors of Refraction, Accommodation and Asthenopia. Part 6 of 6. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 52]
+
 ## REFRACTIVE SURGERY
 
 Surgery to correct refractive errors has become very popular. It should be performed after the refractive error has stabilized;

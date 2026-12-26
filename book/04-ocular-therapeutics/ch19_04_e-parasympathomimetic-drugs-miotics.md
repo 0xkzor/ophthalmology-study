@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 19: Ocular Pharmacology. Part 4 of 6. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 446]
+
 ## E. PARASYMPATHOMIMETIC DRUGS (MIOTICS)
 
 Parasympathomimetics, also called as cholinergic drugs, either imitate or potentiate the effects of acetylcholine.

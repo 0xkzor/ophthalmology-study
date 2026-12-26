@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 26: Darkroom Procedures. Part 3 of 6. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 581]
+
 ## KERATOMETRY
 
 The 'keratometry' or 'ophthalmometry' is an objective method of estimating the corneal astigmatism by measuring the curvature of central cornea. The keratometry readings are not of much value in routine refraction for prescribing glasses;

@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 26: Darkroom Procedures. Part 5 of 6. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 589]
+
 ## DARKROOM APPLIANCES
 
 What is a prism and what are its uses in ophthalmology? Prism is a refracting medium, having two plane surfaces inclined at an angle. Its uses are:

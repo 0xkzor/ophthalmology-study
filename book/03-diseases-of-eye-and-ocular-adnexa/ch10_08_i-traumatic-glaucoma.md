@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 10: Glaucoma. Part 8 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 242]
+
 ## I TRAUMATIC GLAUCOMA
 
 A secondary glaucoma may complicate perforating as well as blunt injuries.

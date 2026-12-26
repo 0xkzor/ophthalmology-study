@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 17: Diseases of Orbit. Part 5 of 6. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 411]
+
 ## CAROTID-CAVERNOUS FISTULA
 
 Carotid-cavernous fistula is an acquired abnormal communication between the carotid arterial system and the venous cavernous sinus.

@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 6 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 110]
+
 ## PROTOZOAL KERATITIS ACANTHAMOEBA KERATITIS
 
 Acanthamoeba keratitis has gained importance because of its increasing incidence, difficulty in diagnosis and unsatisfactory treatment.

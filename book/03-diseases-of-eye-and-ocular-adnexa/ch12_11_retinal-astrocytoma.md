@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 12: Diseases of Retina. Part 11 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 298]
+
 ## RETINAL ASTROCYTOMA
 
 Astrocytoma, also known as astrocytic hamartoma, can rarely involve the retina or optic nerve head. It may occur as an isolated tumour of retina, or in association with:

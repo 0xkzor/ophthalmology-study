@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 8: Diseases of Uveal Tract. Part 3 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 150]
+
 ## NON-SUPPURATIVE UVEITIS
 
 The most widely adopted classification to describe uveitis is anatomical, which includes:

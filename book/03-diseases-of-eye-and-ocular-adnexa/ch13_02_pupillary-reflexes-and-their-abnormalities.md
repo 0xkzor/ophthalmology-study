@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 2 of 7. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 307]
+
 ## PUPILLARY REFLEXES AND THEIR ABNORMALITIES
 
 ## PUPILLARY REFLEXES

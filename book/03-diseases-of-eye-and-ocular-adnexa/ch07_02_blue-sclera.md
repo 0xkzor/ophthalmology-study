@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 7: Diseases of Sclera. Part 2 of 2. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 141]
+
 ## BLUE SCLERA
 
 It is an asymptomatic condition characterised by marked, generalised blue discoloration of sclera due to thinning (Fig. 7.8). It is typically associated with osteogenesis imperfecta. Its other causes are Marfan's syndrome, Ehlers- Danlos syndrome, pseudoxanthoma elasticum, buphthalmos, high myopia and healed scleritis.

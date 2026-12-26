@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 5: Diseases of Conjunctiva. Part 8 of 8. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 87]
+
 ## SYMPTOMATIC CONDITIONS OF CONJUNCTIVA
 
 Common symptomatic conditions of conjunctiva include: Hyperaemia of conjunctiva,

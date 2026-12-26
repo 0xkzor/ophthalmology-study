@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 14: Ocular Motility and Strabismus. Part 6 of 7. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 351]
+
 ## 'A' AND 'V' PATTERN HETEROTROPIA
 
 ### Terminology

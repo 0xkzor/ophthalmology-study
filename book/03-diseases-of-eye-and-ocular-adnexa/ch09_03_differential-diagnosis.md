@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 9: Diseases of Lens. Part 3 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 182]
+
 ## DIFFERENTIAL DIAGNOSIS
 
 Congenital cataracts presenting with leucocoria need to be differentiated from various other conditions presenting with leucocoria such as retinoblastoma, retinopathy of prematurity, persistent hyperplastic primary vitreous (PHPV), etc. (Also See page 297).

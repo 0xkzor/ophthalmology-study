@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 5: Diseases of Conjunctiva. Part 2 of 8. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 62]
+
 ## A. INFECTIOUS CONJUNCTIVITIS
 
 Infectious conjunctivitis, i.e. inflammation of the conjunctiva caused by micro-organisms is the commonest variety. This is in spite of the fact that the conjunctiva has been provided with natural protective mechanisms in the form of:

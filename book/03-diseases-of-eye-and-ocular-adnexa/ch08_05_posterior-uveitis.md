@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 8: Diseases of Uveal Tract. Part 5 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 158]
+
 ## POSTERIOR UVEITIS
 
 Posterior uveitis refers to inflammation of the choroid (choroiditis). Since the outer layers of retina are in close contact with the choroid and also depend on it for the nourishment, the choroidal inflammation almost always involves the adjoining retina, and the resultant lesion is called chorioretinitis.

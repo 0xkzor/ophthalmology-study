@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 3 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 99]
+
 ## CLINICAL FEATURES
 
 In bacterial infections, the outcome depends upon the virulence of organism, its toxins and enzymes, and the response of host tissue.

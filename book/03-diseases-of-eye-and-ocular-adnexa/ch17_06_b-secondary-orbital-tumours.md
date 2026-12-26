@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 17: Diseases of Orbit. Part 6 of 6. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 416]
+
 ## B. SECONDARY ORBITAL TUMOURS
 
 These may arise from the following structures:

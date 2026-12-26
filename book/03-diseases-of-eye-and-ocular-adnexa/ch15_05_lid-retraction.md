@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 15: Disorders of Eyelids. Part 5 of 5. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 377]
+
 ## LID RETRACTION
 
 Normally, the upper eyelid covers 1/6th of the cornea (about 2 mm). Lid retraction is labelled when the lid margin is either at or above the level of superior limbus.

@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 8: Diseases of Uveal Tract. Part 2 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 146]
+
 ## CORECTOPIA
 
 It refers to abnormally eccentric placed pupil. Normally pupil is placed slightly nasal to the centre.

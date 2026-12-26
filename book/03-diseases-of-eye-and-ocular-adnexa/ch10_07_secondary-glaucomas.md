@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 10: Glaucoma. Part 7 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 239]
+
 ## SECONDARY GLAUCOMAS
 
 Secondary glaucoma per se is not a disease entity, but a group of disorders in which rise of intraocular pressure is associated with some primary ocular or systemic disease. Therefore, clinical features comprise that of primary disease and that due to effects of raised intraocular pressure.

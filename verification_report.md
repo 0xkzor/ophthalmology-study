@@ -18,6 +18,10 @@ Made 2026-12-27 by program and by looking at the page pictures. This book is a P
 | Page pictures | all 660 in `pages/` |
 | Chapter openings | all 28 found and checked on the photo |
 
+| Page markers | every page has a `[p. N]` marker; every file part starts with the marker of the page it starts on |
+| Book index (PDF 630-659) | rebuilt in three columns, one entry per line (sub-entries indented). Page numbers in it were not corrected: check them in the picture |
+| Self-test | `tests/self_test.md`: 15 facts read from pictures were found in the files (a model answering questions was NOT tested) |
+
 ## 2. What this does NOT prove
 - The text of ordinary paragraphs was NOT read by eye page by page. Only the places where the two readers disagreed were looked at. Mistakes that both readers share, or that the first reader made where the second reader had nothing to compare, can remain.
 - Headings, bullets and paragraph breaks were found by program; bold and italic are not kept.

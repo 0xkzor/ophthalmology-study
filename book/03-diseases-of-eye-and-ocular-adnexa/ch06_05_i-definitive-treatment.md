@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 5 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 107]
+
 ## I. DEFINITIVE TREATMENT
 
 1. Antiviral drugs are the first choice presently. Any one of the following drugs may be given:

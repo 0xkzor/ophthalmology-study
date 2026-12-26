@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 14: Ocular Motility and Strabismus. Part 2 of 7. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 334]
+
 ## SUPRANUCLEAR CONTROL OF EYE MOVEMENTS
 
 There exists a highly accurate, still not fully elucidated, supranuclear control of eye movements which keeps the two eyes yoked together so that the image of the object of interest is simultaneously held on both fovea despite movement of the perceived object or the observer's head and/or body.

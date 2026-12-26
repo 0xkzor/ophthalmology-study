@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 4: Errors of Refraction, Accommodation and Asthenopia. Part 4 of 6. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 44]
+
 ## ANISEIKONIA
 
 Aniseikonia is defined as a condition wherein the images projected to the visual cortex from the two retinae are abnormally unequal in size and/or shape. Up to 5% aniseikonia is well tolerated.

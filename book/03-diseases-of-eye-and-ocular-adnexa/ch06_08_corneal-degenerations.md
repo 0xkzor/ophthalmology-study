@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 8 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 119]
+
 ## CORNEAL DEGENERATIONS
 
 Corneal degenerations refers to the conditions in which the normal cells undergo some degenerative changes under the influence of age or some pathological condition.

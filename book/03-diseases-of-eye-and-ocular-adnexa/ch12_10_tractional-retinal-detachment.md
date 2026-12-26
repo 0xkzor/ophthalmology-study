@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 12: Diseases of Retina. Part 10 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 292]
+
 ## TRACTIONAL RETINAL DETACHMENT
 
 Tractional retinal detachment (TRD) occurs due to retina being mechanically pulled away from its bed by the contraction of fibrous tissue in the vitreous, i.e. vitreo-retinal tractional bands The traction bands first cause posterior vitreous detachmen (PVD) which is gradual and incomplete in contrast to acute PVD seen in rhegmatogenous retinal detachment.

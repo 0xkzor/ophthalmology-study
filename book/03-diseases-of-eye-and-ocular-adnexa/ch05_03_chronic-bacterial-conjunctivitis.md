@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 5: Diseases of Conjunctiva. Part 3 of 8. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 65]
+
 ## CHRONIC BACTERIAL CONJUNCTIVITIS
 
 Chronic bacterial conjunctivitis also known as 'chronic catarrhal conjunctivitis' or 'simple chronic conjunctivitis' is characterised by mild catarrhal inflammation of the conjunctiva.

@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 11 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 131]
+
 ## CORNEAL VERTICILLATA
 
 - This is a whorl-like opacity in the corneal epithelium seen in patients on long-term treatment with medications such as corneal epithelial cells. Occasionally, the condition had been known to cause glare and surface discomfort which responds to topical lubricants.

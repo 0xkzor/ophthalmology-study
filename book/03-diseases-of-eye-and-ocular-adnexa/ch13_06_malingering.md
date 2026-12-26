@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 6 of 7. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 325]
+
 ## MALINGERING
 
 In malingering a person poses to be visually defective, while he is not. The person may do so to gain some undue advantage or compensation. Usually, one eye is said to be blind which does not show any objective sign. Rarely, a person pretends to be completely blind. In such cases, a constant watch over the behaviour may settle the issue.

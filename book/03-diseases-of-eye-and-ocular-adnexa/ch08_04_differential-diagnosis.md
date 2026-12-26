@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 8: Diseases of Uveal Tract. Part 4 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 154]
+
 ## DIFFERENTIAL DIAGNOSIS
 
 1. Differential diagnosis of acute red eye. Acute iridocyclitis must be differentiated from other causes of acute red eye, especially acute congestive glaucoma and acute conjunctivitis. The differentiating features are summarised in Table 8.1.

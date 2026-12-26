@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 5: Diseases of Conjunctiva. Part 5 of 8. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 77]
+
 ## GRANULOMATOUS CONJUNCTIVAL INFLAMMATIONS
 
 Granulomatous inflammations of the conjunctiva are characterised by proliferative lesions which usually tend to remain localized to one eye and are mostly associated with regional lymphadenitis.

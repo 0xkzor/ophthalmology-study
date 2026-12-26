@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 14: Ocular Motility and Strabismus. Part 4 of 7. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 342]
+
 ## COMITANT ESOTROPIA (CONVERGENT SQUINT)
 
 Comitant esotropia or convergent squint denotes inward deviation of one eye (Fig. 14.14) and is the most common type of squint in children. It can be unilateral (the same eye always deviates inwards and the second normal eye takes fixation) or alternating (either of the eyes deviates inwards and the other eye takes up fixation, alternately).

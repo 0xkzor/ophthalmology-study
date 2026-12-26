@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 9: Diseases of Lens. Part 5 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 192]
+
 ## MANAGEMENT OF CATARACT IN ADULTS
 
 Treatment of cataract essentially consists of its surgical removal, as there is no effective medical treatment. However, certain nonsurgical measures may be of help, in peculiar circumstances, till surgery is taken up.

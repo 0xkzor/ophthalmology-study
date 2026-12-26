@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 16: Diseases of Lacrimal Apparatus. Part 3 of 4. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 390]
+
 ## ADULT DACRYOCYSTITIS
 
 Adult dacryocystitis may occur in an acute or a chronic form. Chronic Dacryocystitis

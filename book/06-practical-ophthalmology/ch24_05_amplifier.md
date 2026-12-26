@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 24: Clinical Methods and Skill Exercises in Ophthalmology. Part 5 of 5. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 521]
+
 ## AMPLIFIER
 
 designated in numerical sequence as N,,P,,N,,P,N, and P3 (Fig. 24.30B). The significant component includes N2 and P₂ 15 recorded at 90 and 120 m sec, respectively.

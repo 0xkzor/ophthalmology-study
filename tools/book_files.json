@@ -38,6 +38,7 @@
   "dir": "00-front-matter",
   "file": "front_02_k-s-a-c-kh-sh-p-y-n.md",
   "pages": [
+   "pdf 10",
    "pdf 11",
    "pdf 12",
    "pdf 13",
@@ -96,6 +97,7 @@
   "dir": "01-anatomy-and-physiology-of-eye",
   "file": "ch01_02_lymphatic-drainage.md",
   "pages": [
+   "8",
    "9",
    "10",
    "11",
@@ -124,7 +126,9 @@
   "title": "Anatomy and Development of Eye",
   "dir": "01-anatomy-and-physiology-of-eye",
   "file": "ch01_03_important-milestones-in-the-development-of-eye.md",
-  "pages": [],
+  "pages": [
+   "13"
+  ],
   "heads": [
    "IMPORTANT MILESTONES IN THE DEVELOPMENT OF EYE"
   ],
@@ -170,6 +174,7 @@
   "dir": "01-anatomy-and-physiology-of-eye",
   "file": "ch02_02_c-krz-vr.md",
   "pages": [
+   "18",
    "19"
   ],
   "heads": [
@@ -224,6 +229,7 @@
   "dir": "02-optics-and-refraction",
   "file": "ch03_02_physiological-optics-optics-of-the-eye.md",
   "pages": [
+   "30",
    "31",
    "32",
    "33"
@@ -278,6 +284,7 @@
   "dir": "02-optics-and-refraction",
   "file": "ch04_02_pseudophakia.md",
   "pages": [
+   "38",
    "39",
    "40",
    "41"
@@ -302,6 +309,7 @@
   "dir": "02-optics-and-refraction",
   "file": "ch04_03_treatment-of-myopia.md",
   "pages": [
+   "41",
    "42",
    "43",
    "44"
@@ -326,6 +334,7 @@
   "dir": "02-optics-and-refraction",
   "file": "ch04_04_aniseikonia.md",
   "pages": [
+   "44",
    "45",
    "46",
    "47",
@@ -353,6 +362,7 @@
   "dir": "02-optics-and-refraction",
   "file": "ch04_05_spasm-of-accommodation.md",
   "pages": [
+   "48",
    "49",
    "50",
    "51",
@@ -381,6 +391,7 @@
   "dir": "02-optics-and-refraction",
   "file": "ch04_06_refractive-surgery.md",
   "pages": [
+   "52",
    "53",
    "54",
    "55"
@@ -433,6 +444,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch05_02_a-infectious-conjunctivitis.md",
   "pages": [
+   "62",
    "63",
    "64",
    "65"
@@ -457,6 +469,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch05_03_chronic-bacterial-conjunctivitis.md",
   "pages": [
+   "65",
    "66",
    "67",
    "68",
@@ -484,6 +497,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch05_04_adult-inclusion-conjunctivitis.md",
   "pages": [
+   "72",
    "73",
    "74",
    "75",
@@ -511,6 +525,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch05_05_granulomatous-conjunctival-inflammations.md",
   "pages": [
+   "77",
    "78",
    "79"
   ],
@@ -536,6 +551,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch05_06_atopic-keratoconjunctivitis-akc.md",
   "pages": [
+   "80",
    "81",
    "82",
    "83"
@@ -561,6 +577,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch05_07_stevens-johnson-syndrome-and-toxic-epidermal-nec.md",
   "pages": [
+   "83",
    "84",
    "85",
    "86"
@@ -587,6 +604,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch05_08_symptomatic-conditions-of-conjunctiva.md",
   "pages": [
+   "87",
    "89",
    "90",
    "91",
@@ -641,6 +659,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch06_02_inflammations-of-cornea.md",
   "pages": [
+   "96",
    "97",
    "98",
    "99"
@@ -666,6 +685,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch06_03_clinical-features.md",
   "pages": [
+   "99",
    "100",
    "101",
    "103"
@@ -688,6 +708,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch06_04_marginal-catarrhal-ulcer.md",
   "pages": [
+   "103",
    "104",
    "105",
    "107"
@@ -711,6 +732,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch06_05_i-definitive-treatment.md",
   "pages": [
+   "107",
    "108",
    "109"
   ],
@@ -731,6 +753,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch06_06_protozoal-keratitis-acanthamoeba-keratitis.md",
   "pages": [
+   "110",
    "111",
    "112",
    "113",
@@ -759,6 +782,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch06_07_mooren-s-ulcer.md",
   "pages": [
+   "114",
    "115",
    "116",
    "117",
@@ -788,6 +812,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch06_08_corneal-degenerations.md",
   "pages": [
+   "119",
    "120",
    "121",
    "122",
@@ -813,6 +838,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch06_09_ii-bowman-layer-dystrophies.md",
   "pages": [
+   "123",
    "124",
    "125",
    "127"
@@ -836,6 +862,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch06_10_ectatic-conditions-of-cornea.md",
   "pages": [
+   "127",
    "128",
    "129",
    "130",
@@ -861,6 +888,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch06_11_corneal-verticillata.md",
   "pages": [
+   "131",
    "132",
    "133",
    "134",
@@ -919,6 +947,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch07_02_blue-sclera.md",
   "pages": [
+   "141",
    "142"
   ],
   "heads": [
@@ -966,6 +995,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch08_02_corectopia.md",
   "pages": [
+   "146",
    "147",
    "148",
    "149",
@@ -994,6 +1024,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch08_03_non-suppurative-uveitis.md",
   "pages": [
+   "150",
    "151",
    "152",
    "153",
@@ -1019,6 +1050,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch08_04_differential-diagnosis.md",
   "pages": [
+   "154",
    "155",
    "156",
    "157",
@@ -1043,6 +1075,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch08_05_posterior-uveitis.md",
   "pages": [
+   "158",
    "159",
    "160",
    "161"
@@ -1070,6 +1103,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch08_06_toxocariasis.md",
   "pages": [
+   "162",
    "163"
   ],
   "heads": [
@@ -1095,6 +1129,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch08_07_ii-uveitis-associated-with-arthritis-uveitis-wit.md",
   "pages": [
+   "164",
    "165",
    "166",
    "167",
@@ -1123,6 +1158,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch08_08_panophthalmitis.md",
   "pages": [
+   "168",
    "169",
    "170",
    "171",
@@ -1151,6 +1187,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch08_09_tumours-of-ciliary-body.md",
   "pages": [
+   "173",
    "174"
   ],
   "heads": [
@@ -1197,6 +1234,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch09_02_cataract.md",
   "pages": [
+   "178",
    "179",
    "181",
    "182"
@@ -1222,6 +1260,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch09_03_differential-diagnosis.md",
   "pages": [
+   "182",
    "184",
    "185",
    "186",
@@ -1248,6 +1287,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch09_04_locs-iii.md",
   "pages": [
+   "188",
    "189",
    "190",
    "191"
@@ -1275,6 +1315,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch09_05_management-of-cataract-in-adults.md",
   "pages": [
+   "192",
    "193",
    "194",
    "195"
@@ -1300,6 +1341,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch09_06_surgical-techniques-for-cataract-extraction.md",
   "pages": [
+   "195",
    "196",
    "198",
    "199",
@@ -1327,6 +1369,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch09_07_surgical-techniques-of-extracapsular-cataract-ex.md",
   "pages": [
+   "201",
    "202",
    "203",
    "204",
@@ -1355,6 +1398,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch09_08_postoperative-management-following-cataract-surg.md",
   "pages": [
+   "206",
    "207",
    "210"
   ],
@@ -1375,6 +1419,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch09_09_displacements-of-lens.md",
   "pages": [
+   "210",
    "211",
    "212",
    "213",
@@ -1426,6 +1471,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch10_02_glaucoma-an-overview.md",
   "pages": [
+   "219",
    "221",
    "223"
   ],
@@ -1451,6 +1497,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch10_03_primary-open-angle-glaucoma-and-related-conditio.md",
   "pages": [
+   "223",
    "226",
    "227",
    "228",
@@ -1477,6 +1524,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch10_04_clinical-work-up-and-investigations.md",
   "pages": [
+   "229",
    "230",
    "232"
   ],
@@ -1497,6 +1545,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch10_05_ocular-hypertension.md",
   "pages": [
+   "232",
    "233",
    "234",
    "235"
@@ -1523,6 +1572,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch10_06_clinical-profile-and-management.md",
   "pages": [
+   "235",
    "236",
    "237",
    "238",
@@ -1544,6 +1594,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch10_07_secondary-glaucomas.md",
   "pages": [
+   "239",
    "240",
    "241"
   ],
@@ -1570,6 +1621,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch10_08_i-traumatic-glaucoma.md",
   "pages": [
+   "242",
    "244",
    "245",
    "246"
@@ -1595,6 +1647,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch10_09_glaucoma-drainage-device-operations.md",
   "pages": [
+   "246",
    "247"
   ],
   "heads": [
@@ -1641,6 +1694,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch11_02_vitreous-haemorrhage.md",
   "pages": [
+   "251",
    "253"
   ],
   "heads": [
@@ -1691,6 +1745,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch12_02_congenital-and-developmental-disorders-of-retina.md",
   "pages": [
+   "257",
    "258",
    "259",
    "260",
@@ -1719,6 +1774,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch12_03_retinal-veinous-occlusive-disease.md",
   "pages": [
+   "261",
    "262",
    "263",
    "264",
@@ -1746,6 +1802,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch12_04_etiopathogenesis.md",
   "pages": [
+   "267",
    "268",
    "269",
    "270",
@@ -1770,6 +1827,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch12_05_management.md",
   "pages": [
+   "271",
    "272",
    "273",
    "274",
@@ -1796,6 +1854,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch12_06_primary-retinal-telangiectasia.md",
   "pages": [
+   "275",
    "277",
    "278",
    "279"
@@ -1822,6 +1881,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch12_07_vitreoretinal-dystrophies.md",
   "pages": [
+   "279",
    "280",
    "281",
    "282",
@@ -1848,6 +1908,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch12_08_cystoid-macular-oedema-cme.md",
   "pages": [
+   "283",
    "284",
    "285",
    "286"
@@ -1869,6 +1930,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch12_09_macular-hole.md",
   "pages": [
+   "286",
    "287",
    "288",
    "289",
@@ -1896,6 +1958,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch12_10_tractional-retinal-detachment.md",
   "pages": [
+   "292",
    "293",
    "294",
    "295",
@@ -1922,6 +1985,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch12_11_retinal-astrocytoma.md",
   "pages": [
+   "298",
    "299",
    "301"
   ],
@@ -1977,6 +2041,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch13_02_pupillary-reflexes-and-their-abnormalities.md",
   "pages": [
+   "307",
    "308",
    "309",
    "310",
@@ -2004,6 +2069,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch13_03_leber-s-hereditary-optic-neuropathy.md",
   "pages": [
+   "312",
    "313",
    "314",
    "315"
@@ -2027,6 +2093,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch13_04_traumatic-optic-neuropathy.md",
   "pages": [
+   "315",
    "316",
    "317",
    "318",
@@ -2052,6 +2119,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch13_05_symptomatic-disturbances-of-the-vision.md",
   "pages": [
+   "321",
    "322",
    "323",
    "324",
@@ -2079,6 +2147,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch13_06_malingering.md",
   "pages": [
+   "325",
    "327"
   ],
   "heads": [
@@ -2103,7 +2172,9 @@
   "title": "Neuro-ophthalmology",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch13_07_ocular-signs-in-head-injury.md",
-  "pages": [],
+  "pages": [
+   "327"
+  ],
   "heads": [
    "OCULAR SIGNS IN HEAD INJURY",
    "HEADACHE",
@@ -2151,6 +2222,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch14_02_supranuclear-control-of-eye-movements.md",
   "pages": [
+   "334",
    "335",
    "336",
    "337",
@@ -2178,6 +2250,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch14_03_strabismus.md",
   "pages": [
+   "338",
    "340",
    "341",
    "342"
@@ -2201,6 +2274,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch14_04_comitant-esotropia-convergent-squint.md",
   "pages": [
+   "342",
    "343",
    "344",
    "345",
@@ -2224,6 +2298,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch14_05_treatment-of-concomitant-strabismus.md",
   "pages": [
+   "346",
    "347",
    "348",
    "349",
@@ -2247,6 +2322,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch14_06_a-and-v-pattern-heterotropia.md",
   "pages": [
+   "351",
    "352",
    "353",
    "355"
@@ -2273,7 +2349,9 @@
   "title": "Ocular Motility and Strabismus",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch14_07_management-of-nystagmus.md",
-  "pages": [],
+  "pages": [
+   "355"
+  ],
   "heads": [
    "MANAGEMENT OF NYSTAGMUS",
    "NYSTAGMUS LIKE MOVEMENTS"
@@ -2320,6 +2398,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch15_02_inflammatory-disorders-of-eyelids.md",
   "pages": [
+   "360",
    "361",
    "362",
    "363",
@@ -2346,6 +2425,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch15_03_internal-hordeolum.md",
   "pages": [
+   "364",
    "365",
    "366",
    "367",
@@ -2376,6 +2456,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch15_04_ectropion.md",
   "pages": [
+   "370",
    "371",
    "372",
    "373",
@@ -2405,6 +2486,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch15_05_lid-retraction.md",
   "pages": [
+   "377",
    "378",
    "379",
    "380",
@@ -2461,6 +2543,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch16_02_sjogren-s-syndrome.md",
   "pages": [
+   "387",
    "388",
    "389",
    "390"
@@ -2485,6 +2568,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch16_03_adult-dacryocystitis.md",
   "pages": [
+   "390",
    "391",
    "392",
    "393",
@@ -2507,6 +2591,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch16_04_surgical-technique-of-dacryocystectomy-dct.md",
   "pages": [
+   "394",
    "395"
   ],
   "heads": [
@@ -2559,6 +2644,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch17_02_investigations.md",
   "pages": [
+   "400",
    "401",
    "402",
    "403"
@@ -2586,6 +2672,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch17_03_orbital-cellulitis-and-intraorbital-abscess.md",
   "pages": [
+   "403",
    "405",
    "406",
    "407"
@@ -2608,6 +2695,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch17_04_b-non-infective-orbital-inflammations.md",
   "pages": [
+   "407",
    "408",
    "409",
    "410",
@@ -2632,6 +2720,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch17_05_carotid-cavernous-fistula.md",
   "pages": [
+   "411",
    "412",
    "413",
    "414",
@@ -2655,6 +2744,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch17_06_b-secondary-orbital-tumours.md",
   "pages": [
+   "416",
    "417",
    "419"
   ],
@@ -2709,6 +2799,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch18_02_open-globe-injuries.md",
   "pages": [
+   "425",
    "427",
    "428",
    "429",
@@ -2734,6 +2825,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch18_03_extraocular-lesions.md",
   "pages": [
+   "430",
    "431",
    "432",
    "433"
@@ -2757,6 +2849,7 @@
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
   "file": "ch18_04_i-thermal-injuries.md",
   "pages": [
+   "433",
    "434"
   ],
   "heads": [
@@ -2804,6 +2897,7 @@
   "dir": "04-ocular-therapeutics",
   "file": "ch19_02_antiviral-drugs.md",
   "pages": [
+   "440",
    "441",
    "443"
   ],
@@ -2824,6 +2918,7 @@
   "dir": "04-ocular-therapeutics",
   "file": "ch19_03_anti-glaucoma-drugs.md",
   "pages": [
+   "443",
    "444"
   ],
   "heads": [
@@ -2846,6 +2941,7 @@
   "dir": "04-ocular-therapeutics",
   "file": "ch19_04_e-parasympathomimetic-drugs-miotics.md",
   "pages": [
+   "446",
    "447",
    "448",
    "449"
@@ -2873,6 +2969,7 @@
   "dir": "04-ocular-therapeutics",
   "file": "ch19_05_immunosuppressive-and-antimitotic-drugs.md",
   "pages": [
+   "449",
    "450",
    "451"
   ],
@@ -2896,6 +2993,7 @@
   "dir": "04-ocular-therapeutics",
   "file": "ch19_06_anti-vascular-endothelial-growth.md",
   "pages": [
+   "452",
    "453",
    "454",
    "455"
@@ -2945,6 +3043,7 @@
   "dir": "04-ocular-therapeutics",
   "file": "ch20_02_laser-safety.md",
   "pages": [
+   "459",
    "460"
   ],
   "heads": [
@@ -2994,6 +3093,7 @@
   "dir": "05-systemic-and-community-ophthalmology",
   "file": "ch21_02_bacterial-infections.md",
   "pages": [
+   "468",
    "469",
    "470",
    "471",
@@ -3050,6 +3150,7 @@
   "dir": "05-systemic-and-community-ophthalmology",
   "file": "ch22_02_main-objectives.md",
   "pages": [
+   "476",
    "478",
    "479",
    "480",
@@ -3078,6 +3179,7 @@
   "dir": "05-systemic-and-community-ophthalmology",
   "file": "ch22_03_future-plan.md",
   "pages": [
+   "481",
    "482",
    "483",
    "484"
@@ -3105,6 +3207,7 @@
   "dir": "05-systemic-and-community-ophthalmology",
   "file": "ch22_04_global-initiatives-for-prevention-of-blindness.md",
   "pages": [
+   "484",
    "485",
    "486",
    "487"
@@ -3186,6 +3289,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch24_02_ocular-examination.md",
   "pages": [
+   "497",
    "498",
    "499",
    "501",
@@ -3219,6 +3323,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch24_03_record-of-an-ophthalmic-case.md",
   "pages": [
+   "511",
    "512",
    "513",
    "514",
@@ -3247,6 +3352,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch24_04_fundus-fluorescein-angiography.md",
   "pages": [
+   "517",
    "519",
    "520",
    "521"
@@ -3270,6 +3376,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch24_05_amplifier.md",
   "pages": [
+   "521",
    "522",
    "523",
    "524",
@@ -3329,6 +3436,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch25_02_a-case-of-corneal-opacity.md",
   "pages": [
+   "535",
    "536",
    "538",
    "539",
@@ -3354,6 +3462,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch25_03_diseases-of-lens.md",
   "pages": [
+   "540",
    "541",
    "542",
    "544"
@@ -3378,6 +3487,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch25_04_glaucoma.md",
   "pages": [
+   "544",
    "545",
    "547",
    "548"
@@ -3403,6 +3513,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch25_05_diseases-of-eyelids.md",
   "pages": [
+   "548",
    "549",
    "550",
    "551",
@@ -3431,6 +3542,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch25_06_diseases-of-lacrimal-apparatus.md",
   "pages": [
+   "552",
    "553",
    "554",
    "555"
@@ -3455,6 +3567,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch25_07_disorders-of-ocular-motility.md",
   "pages": [
+   "556",
    "557",
    "558",
    "559",
@@ -3479,6 +3592,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch25_08_diseases-of-vitreous.md",
   "pages": [
+   "560",
    "561",
    "562",
    "563",
@@ -3502,6 +3616,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch25_09_ocular-therapeutics.md",
   "pages": [
+   "564",
    "565",
    "566",
    "567",
@@ -3530,6 +3645,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch25_10_common-disorders-of-skin-and-mucous-membranes.md",
   "pages": [
+   "568",
    "569",
    "570",
    "571",
@@ -3585,6 +3701,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch26_02_clinical-refraction.md",
   "pages": [
+   "577",
    "578",
    "579",
    "580",
@@ -3609,6 +3726,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch26_03_keratometry.md",
   "pages": [
+   "581",
    "582",
    "584",
    "585",
@@ -3635,6 +3753,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch26_04_refractive-errors.md",
   "pages": [
+   "586",
    "587",
    "588",
    "589"
@@ -3657,6 +3776,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch26_05_darkroom-appliances.md",
   "pages": [
+   "589",
    "590",
    "592",
    "593"
@@ -3680,6 +3800,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch26_06_related-questions.md",
   "pages": [
+   "593",
    "594"
   ],
   "heads": [
@@ -3731,6 +3852,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch27_02_ophthalmic-surgical-devices-00.md",
   "pages": [
+   "607",
    "608"
   ],
   "heads": [
@@ -3755,6 +3877,7 @@
   "dir": "06-practical-ophthalmology",
   "file": "ch27_03_related-questions.md",
   "pages": [
+   "610",
    "612",
    "613",
    "614"
@@ -3963,6 +4086,7 @@
   "dir": "08-book-index",
   "file": "index_02_c.md",
   "pages": [
+   "630",
    "631",
    "632",
    "633",
@@ -3984,6 +4108,7 @@
   "dir": "08-book-index",
   "file": "index_03_d.md",
   "pages": [
+   "634",
    "635",
    "636"
   ],
@@ -4004,6 +4129,7 @@
   "dir": "08-book-index",
   "file": "index_04_f.md",
   "pages": [
+   "636",
    "637",
    "638",
    "639",
@@ -4028,6 +4154,7 @@
   "dir": "08-book-index",
   "file": "index_05_j.md",
   "pages": [
+   "641",
    "642",
    "643",
    "644"
@@ -4051,6 +4178,7 @@
   "dir": "08-book-index",
   "file": "index_06_n.md",
   "pages": [
+   "644",
    "645",
    "646",
    "647"
@@ -4072,6 +4200,7 @@
   "dir": "08-book-index",
   "file": "index_07_p.md",
   "pages": [
+   "647",
    "648",
    "649"
   ],
@@ -4091,6 +4220,7 @@
   "dir": "08-book-index",
   "file": "index_08_q.md",
   "pages": [
+   "649",
    "650",
    "651",
    "652",
@@ -4114,6 +4244,7 @@
   "dir": "08-book-index",
   "file": "index_09_t.md",
   "pages": [
+   "653",
    "654",
    "655"
   ],
@@ -4135,6 +4266,7 @@
   "dir": "08-book-index",
   "file": "index_10_w.md",
   "pages": [
+   "655",
    "656"
   ],
   "heads": [

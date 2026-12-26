@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 3 of 7. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 312]
+
 ## LEBER'S HEREDITARY OPTIC NEUROPATHY
 
 Leber's hereditary optic neuropathy (LHON) is characterized by sequential subacute optic neuropathy in males aged 11-30 years. The underlying genetic abnormality is a point mutation at 11778 in mitochondrial DNA, the MT-ND gene. Since, mitochondrial DNA is exclusively derived from mother, males do not transmit the disease. It is transmitted by carrier females. Males are four times more likely than the females to be affected. Pathogenesis is summarised in Fig. 13.12.

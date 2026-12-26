@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 9: Diseases of Lens. Part 9 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 210]
+
 ## DISPLACEMENTS OF LENS
 
 Displacements of the lens from its normal position (in patellar fossa) results from partial or complete rupture of the lens zonules.

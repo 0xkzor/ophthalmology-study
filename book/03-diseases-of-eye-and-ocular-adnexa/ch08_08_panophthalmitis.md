@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 8: Diseases of Uveal Tract. Part 8 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 168]
+
 ## PANOPHTHALMITIS
 
 It is an intense purulent inflammation of the whole eyeball including the Tenon's capsule. The disease usually begins either as purulent anterior or purulent posterior uveitis; and soon a full-fledged picture of panophthalmitis develops, following through a very short stage of endophthalmitis. Etiology

@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 1: Anatomy and Development of Eye. Part 2 of 3. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 8]
+
 ## LYMPHATIC DRAINAGE
 
 Lymphatics draining the eyelids and conjunctival tissues are arranged in two groups (Fig. 1.12):

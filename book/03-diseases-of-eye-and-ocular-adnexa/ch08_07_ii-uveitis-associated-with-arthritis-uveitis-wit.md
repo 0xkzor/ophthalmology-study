@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 8: Diseases of Uveal Tract. Part 7 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 164]
+
 ## II. UVEITIS ASSOCIATED WITH ARTHRITIS UVEITIS WITH ANKYLOSING SPONDYLITIS
 
 Ankylosing spondylitis is an idiopathic chronic inflammatory arthritis, usually involving the sacroiliac and posterior inter-vertebral joints. The disease affects young males (20-40 years) who are positive for HLA-B27. About 30 to 35% patients with ankylosing spondylitis develop uveitis.

@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 4: Errors of Refraction, Accommodation and Asthenopia. Part 5 of 6. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 48]
+
 ## SPASM OF ACCOMMODATION
 
 Spasm of accommodation refers to exertion of abnormally excessive accommodation. The condition, also called as cyclotonia, is more common in young adults, especially myopes.

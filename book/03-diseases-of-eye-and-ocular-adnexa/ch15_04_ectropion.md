@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 15: Disorders of Eyelids. Part 4 of 5. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 370]
+
 ## ECTROPION
 
 Out rolling or outward turning of the lid margin is called ectropion.

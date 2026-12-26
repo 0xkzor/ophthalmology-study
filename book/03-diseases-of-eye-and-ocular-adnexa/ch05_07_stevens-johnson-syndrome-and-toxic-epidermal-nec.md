@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 5: Diseases of Conjunctiva. Part 7 of 8. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 83]
+
 ## STEVENS-JOHNSON SYNDROME AND TOXIC EPIDERMAL NECROSIS
 
 Stevens-Johnson syndrome (SJS) and toxic epidermal necrosis (TEN) (Lyell syndrome) are acute mucocutaneous blistering diseases usually associated with severe ocular complications.

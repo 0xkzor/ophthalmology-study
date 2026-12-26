@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 15: Disorders of Eyelids. Part 2 of 5. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 360]
+
 ## INFLAMMATORY DISORDERS OF EYELIDS
 
 ## INFLAMMATIONS OF LID MARGIN

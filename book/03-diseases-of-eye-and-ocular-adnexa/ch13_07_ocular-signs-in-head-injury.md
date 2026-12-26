@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 7 of 7. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 327]
+
 ## OCULAR SIGNS IN HEAD INJURY
 
 Ocular signs related only to the intracranial damage are described here. However, direct trauma to the eyeball and/or orbit is frequently associated with the head injury. Lesions of direct ocular trauma are described in the chapter on ocular injuries (See pages 420-434).

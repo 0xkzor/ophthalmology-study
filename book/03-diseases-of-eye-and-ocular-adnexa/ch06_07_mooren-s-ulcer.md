@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 7 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 114]
+
 ## MOOREN'S ULCER
 
 Mooren's ulcer (chronic serpiginous or rodent ulcer) is a severe inflammatory peripheral ulcerative keratitis.

@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 9: Diseases of Lens. Part 8 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 206]
+
 ## POSTOPERATIVE MANAGEMENT FOLLOWING CATARACT SURGERY
 
 1. Patient is asked to lie quietly upon the back for about 2-3 hours.

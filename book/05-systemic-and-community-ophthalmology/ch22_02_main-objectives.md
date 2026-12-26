@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 22: Community Ophthalmology. Part 2 of 4. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 476]
+
 ## MAIN OBJECTIVES
 
 - To reduce the backlog of avoidable blindness through identification and treatment of curable blind at primary, secondary and tertiary levels, based on assessment of the overall burden of visual impairment in the country;

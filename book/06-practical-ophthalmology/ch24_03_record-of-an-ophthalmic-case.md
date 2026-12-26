@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 24: Clinical Methods and Skill Exercises in Ophthalmology. Part 3 of 5. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 511]
+
 ## RECORD OF AN OPHTHALMIC CASE
 
 Both right and left eye should be examined and findings should be recorded in ophthalmic clinical case sheet (See page 617, Chapter 28).

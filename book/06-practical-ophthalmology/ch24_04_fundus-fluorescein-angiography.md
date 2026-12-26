@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 24: Clinical Methods and Skill Exercises in Ophthalmology. Part 4 of 5. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 517]
+
 ## FUNDUS FLUORESCEIN ANGIOGRAPHY
 
 Fundus fluorescein angiography (FFA) is a valuable tool in

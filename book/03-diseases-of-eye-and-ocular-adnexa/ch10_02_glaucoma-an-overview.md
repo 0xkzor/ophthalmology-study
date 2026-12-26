@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 10: Glaucoma. Part 2 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 219]
+
 ## GLAUCOMA: AN OVERVIEW
 
 ## DEFINITION AND CLASSIFICATION OF GLAUCOMA

@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 5: Diseases of Conjunctiva. Part 4 of 8. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 72]
+
 ## ADULT INCLUSION CONJUNCTIVITIS
 
 It is a type of acute follicular conjunctivitis associated with mucopurulent discharge. It usually affects the sexually active young adults.

@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 5: Diseases of Conjunctiva. Part 6 of 8. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 80]
+
 ## |ATOPIC KERATOCONJUNCTIVITIS (AKC)
 
 It can be thought of as an adult equivalent of vernal keratoconjunctivitis and is often associated with atopic dermatitis. Most of the patients are young atopic adults, with male predominance.

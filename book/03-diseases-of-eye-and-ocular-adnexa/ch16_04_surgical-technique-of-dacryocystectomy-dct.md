@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 16: Diseases of Lacrimal Apparatus. Part 4 of 4. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 394]
+
 ## SURGICAL TECHNIQUE OF DACRYOCYSTECTOMY (DCT)
 
 1 to 4 steps are same as for external DCR operation (page 392).

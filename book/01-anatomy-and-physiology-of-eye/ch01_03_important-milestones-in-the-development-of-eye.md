@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 1: Anatomy and Development of Eye. Part 3 of 3. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 13]
+
 ## IMPORTANT MILESTONES IN THE DEVELOPMENT OF EYE
 
 Embryonic and fetal period

@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 4 of 7. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 315]
+
 ## TRAUMATIC OPTIC NEUROPATHY
 
 Traumatic optic neuropathy is of two types direct and indirect:

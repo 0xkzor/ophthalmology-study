@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 4: Errors of Refraction, Accommodation and Asthenopia. Part 2 of 6. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 38]
+
 ## PSEUDOPHAKIA
 
 The condition of aphakia when corrected with an intraocular lens implant (IOL) is referred to as pseudophakia or artephakia. For types of IOLs and details of implantation techniques and complications (See page 202).

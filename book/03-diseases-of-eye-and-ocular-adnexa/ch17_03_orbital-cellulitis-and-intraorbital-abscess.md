@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 17: Diseases of Orbit. Part 3 of 6. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 403]
+
 ## ORBITAL CELLULITIS AND INTRAORBITAL ABSCESS
 
 Orbital cellulitis refers to an acute infection of the soft tissues of the orbit behind the orbital septum. Orbital cellulitis may [p. 404] or may not progress to a subperiosteal abscess or orbital abscess.

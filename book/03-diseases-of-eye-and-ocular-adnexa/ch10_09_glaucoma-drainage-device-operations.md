@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 10: Glaucoma. Part 9 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 246]
+
 ## GLAUCOMA DRAINAGE DEVICE OPERATIONS
 
 Glaucoma drainage device or the so called glaucoma valve implants are plastic devices which allow aqueous outflow by creating a communication between the anterior chambe and sub-Tenon's space. The operation using glaucoma valve implant is also known as Seton operation.

@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 12: Diseases of Retina. Part 4 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 267]
+
 ## ETIOPATHOGENESIS
 
 Moderate hypertensive retinopathy patients in addition to blood pressure control benefit from further assessment of vascular risk factors (e.g. cholesterol levels) and, if indicated, risk reduction therapy (e.g. cholesterol lowering agents).

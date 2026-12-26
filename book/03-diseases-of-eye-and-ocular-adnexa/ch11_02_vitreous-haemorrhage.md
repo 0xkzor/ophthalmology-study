@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 11: Diseases of Vitreous. Part 2 of 2. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 251]
+
 ## VITREOUS HAEMORRHAGE
 
 Vitreous haemorrhage usually occurs from the retinal vessels and may present as preretinal (sub-hyaloid) or an intragel [p. 252] haemorrhage. The intragel haemorrhage may involve anterior, middle, posterior or the whole vitreous body.

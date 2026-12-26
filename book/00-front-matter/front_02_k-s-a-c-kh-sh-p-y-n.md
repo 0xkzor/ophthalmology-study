@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 0: Front matter and CBME competency contents. Part 2 of 2. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. pdf 10]
+
 ## K/S/A/C KH/SH/P (Y/N)
 
 able to Identify and demonstrate S OP6.6 Y SH the clinical features and distinguish and diagnose common clinical conditions affecting the anterior chamber Enumerate and discuss

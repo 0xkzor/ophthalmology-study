@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 6: Diseases of Cornea. Part 2 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 96]
+
 ## INFLAMMATIONS OF CORNEA
 
 Inflammation of cornea, known as, keratitis is characterised by corneal oedema, cellular infiltration and ciliary congestion.

@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 27: Ophthalmic Instruments and Operative Ophthalmology. Part 2 of 3. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 607]
+
 ## OPHTHALMIC SURGICAL DEVICES 00
 
 blunt edges attached to a handle. Use: To separate out the uveal tissue from the sclera during evisceration operation.

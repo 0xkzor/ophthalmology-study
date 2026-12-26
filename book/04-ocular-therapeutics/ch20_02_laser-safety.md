@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 20: Lasers and Cryotherapy in Ophthalmology. Part 2 of 2. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 459]
+
 ## LASER SAFETY
 
 International Electrotechnical Commission (IEC) Laser classification system have classified lasers into four classes according to their risks, with class-1 being safe and class-4 most hazardous (Table 20.2).

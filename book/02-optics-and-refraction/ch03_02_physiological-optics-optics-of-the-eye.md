@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 3: Elementary and Physiological Optics. Part 2 of 2. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 30]
+
 ## PHYSIOLOGICAL OPTICS (OPTICS OF THE EYE)
 
 ## EYE AS AN OPTICAL INSTRUMENT

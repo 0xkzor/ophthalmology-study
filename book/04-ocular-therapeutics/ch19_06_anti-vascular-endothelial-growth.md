@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 19: Ocular Pharmacology. Part 6 of 6. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 452]
+
 ## ANTI-VASCULAR ENDOTHELIAL GROWTH
 
 FACTOR (Anti-VEGF) AGENTS

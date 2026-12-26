@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 15: Disorders of Eyelids. Part 3 of 5. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 364]
+
 ## INTERNAL HORDEOLUM
 
 It is a suppurative inflammation of the meibomian gland associated with blockage of the duct.

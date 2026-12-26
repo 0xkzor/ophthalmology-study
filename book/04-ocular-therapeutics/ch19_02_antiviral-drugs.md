@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 19: Ocular Pharmacology. Part 2 of 6. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 440]
+
 ## ANTIVIRAL DRUGS
 
 These are more often used locally in the eye. Currently available antiviral agents are virostatic. They are active against DNA viruses; especially herpes simplex virus. Antiviral drugs used in ophthalmology can be grouped as below:

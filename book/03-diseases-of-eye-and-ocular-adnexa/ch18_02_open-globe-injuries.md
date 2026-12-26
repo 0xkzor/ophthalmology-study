@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 18: Ocular Injuries. Part 2 of 4. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 425]
+
 ## OPEN-GLOBE INJURIES
 
 Open-globe injury is defined as a full thickness wound of the eyewall (sclera or/and cornea). It includes:

@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 12: Diseases of Retina. Part 6 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 275]
+
 ## PRIMARY RETINAL TELANGIECTASIA
 
 Primary retinal telangiectasia refer to idiopathic congenital or acquired retinal vascular malformations. Characterized by irregular dilation of capillary bed and segmental dilation of neighbouring venules and arterioles. Primary retinal telangiectasia include:

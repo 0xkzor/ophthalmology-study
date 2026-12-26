@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 21: Systemic Ophthalmology. Part 2 of 2. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 468]
+
 ## BACTERIAL INFECTIONS
 
 - Septicaemia. Ocular involvement may occur in the form of metastatic retinitis, uveitis or endophthalmitis.

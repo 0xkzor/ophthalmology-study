@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 8: Diseases of Uveal Tract. Part 6 of 9. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 162]
+
 ## TOXOCARIASIS
 
 It is an infestation caused by an intestinal roundworm of dogs (Toxocara canis) and cats (Toxocara catis). The children (>5 years) who play with dogs and cats or eat dirt are infested by ova of these worms. These ova develop into larva in the human gut, and then produce the condition visceral larva migrans (VLM).

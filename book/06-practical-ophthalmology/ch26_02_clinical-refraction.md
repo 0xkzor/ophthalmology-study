@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 26: Darkroom Procedures. Part 2 of 6. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 577]
+
 ## CLINICAL REFRACTION
 
 The procedure of determining and correcting refractive errors is termed as clinical refraction. It is an art that can only be mastered by practice. The refraction comprises two complementary methods:

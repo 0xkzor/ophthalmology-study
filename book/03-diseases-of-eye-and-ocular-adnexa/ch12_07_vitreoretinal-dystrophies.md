@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 12: Diseases of Retina. Part 7 of 11. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 279]
+
 ## VITREORETINAL DYSTROPHIES
 
 Vitreoretinal dystrophies or vitreoretinopathies include:

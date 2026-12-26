@@ -1,5 +1,7 @@
 <!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 22: Community Ophthalmology. Part 3 of 4. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
+[p. 481]
+
 ## FUTURE PLAN
 
 - Setting up of more PHC/Vision Centres to broaden access of people to eye care facilities.

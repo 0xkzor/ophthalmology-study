@@ -38,7 +38,7 @@ Prognostic factors which need to be noted are:
 
 - Density of cataract,
 
-. Unilateral or bilateral cataract,
+- Unilateral or bilateral cataract,
 
 - Time of presentation,
 
@@ -110,7 +110,7 @@ Morphological types of senile cataract
 
 It is very common to find nuclear and cortical senile cataracts co-existing in the same eye; and for this reason, it is difficult to give an accurate assessment of their relative frequency. In general, the predominant form can be given as:
 
-. Cortical cataract 70%
+- Cortical cataract 70%
 
 Nuclear cataract 25%
 
@@ -323,7 +323,7 @@ Grading of cataract. Grading of these three components has been described by, 'L
 
 - Posterior subcapsular cataract:P1 to P5
 
-. Cortical cataract: Cl to C5
+- Cortical cataract: Cl to C5
 
 - Nuclear opacity and colour: NO1 to NO5 and NC1 to NC5. Grading of nucleus hardness in a cataractous lens is important for setting the parameters of machine in phacoemulsification technique of cataract extraction. The hardness of the nucleus depending upon its colour on slit-lamp examination, can be graded as shown in Fig. 9.19B and Table 9.2.
 

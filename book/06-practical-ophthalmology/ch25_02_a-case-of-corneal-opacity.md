@@ -332,7 +332,7 @@ What are the causes of granulomatous uveitis?
 
 - Sarcoidosis
 
-. Leprosy
+- Leprosy
 
 - Vogt-Koyanagi-Harada's disease
 

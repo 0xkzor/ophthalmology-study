@@ -282,7 +282,7 @@ Enumerate the causes of madarosis of eyebrows.
 
 Enumerate the causes of ankyloblepharon.
 
-. Ulcerative blepharitis
+- Ulcerative blepharitis
 
 - Burns of lid margins.
 
@@ -308,7 +308,7 @@ Enumerate the causes of wide palpebral aperture.
 
 - Proptosis
 
-. Buphthalmos
+- Buphthalmos
 
 - Congenital cystic eyeball
 
@@ -502,7 +502,7 @@ Spontaneous (from rubeosis iridis).
 
 Enumerate the causes of hypopyon.
 
-. Corneal ulcer
+- Corneal ulcer
 
 Iridocyclitis
 
@@ -596,7 +596,7 @@ Retinal detachment
 
 - Central retinal artery occlusion
 
-. Central retinal vein occlusion.
+- Central retinal vein occlusion.
 
 Enumerate the causes of subluxation of lens.
 
@@ -634,7 +634,7 @@ Enumerate the causes of macular oedema.
 
 - Intraocular operations
 
-. Uveitis
+- Uveitis
 
 - Diabetic maculopathy.
 
@@ -696,7 +696,7 @@ Enumerate the causes of proliferative retinopathy.
 
 Sickle cell retinopathy
 
-. Eales' disease
+- Eales' disease
 
 - Ocular trauma.
 

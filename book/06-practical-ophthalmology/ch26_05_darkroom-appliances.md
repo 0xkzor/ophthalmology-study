@@ -256,6 +256,8 @@ Biomicroscopic examination of the fundus can be performed after full mydriasis u
 
 3. Contant lens biomicroscopy can be performed by following lenses:
 
-- Posterior fundus contact lens is a modified Koeppe's lens (Fig. 26.33C). The image produced by it is virtual and erect.. Goldmann's three-mirror contact lens consists of a central contact lens and three mirrors placed in the cone, each with different angles of inclination (Fig. 26.33D). With this the central as well as peripheral parts of the fundus can be visualized with 3 mirrors as below:
+- Posterior fundus contact lens is a modified Koeppe's lens (Fig. 26.33C). The image produced by it is virtual and erect.
+
+- Goldmann's three-mirror contact lens consists of a central contact lens and three mirrors placed in the cone, each with different angles of inclination (Fig. 26.33D). With this the central as well as peripheral parts of the fundus can be visualized with 3 mirrors as below:
 
 - At 73° to visualize angle of anterior chamber - At 67° to visualize retina anterior to equator - At 59° to visualize retina posterior to equator

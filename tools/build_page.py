@@ -111,7 +111,7 @@ def fixchars(t):
     t=re.sub(r'(\d)\s?�',r'\1°',t)
     return t
 def bullet(t):
-    m=re.match(r'^([•⚫�◼■▪·]|\.(?=[A-Za-z(]))\s?',t)
+    m=re.match(r'^([•⚫�◼■▪·]|\.(?=[A-Za-z(])|\.\s(?=[A-Z][a-z]))\s?',t)
     return (m is not None, t[m.end():] if m else t)
 
 CAPS=re.compile(r"^[^a-z]*[A-Z][^a-z]*$")

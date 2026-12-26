@@ -224,13 +224,13 @@ Etiology. Neovascularization of iris (rubeosis iridis) develops following retina
 
 - Proliferative diabetic retinopathy,
 
-. Central retinal vein occlusion,
+- Central retinal vein occlusion,
 
 - Sickle-cell retinopathy, and
 
 Eales' disease.
 
-. Other rare causes are chronic intraocular inflammations, intraocular tumours, long-standing retinal detachment and central retinal artery occlusion.
+- Other rare causes are chronic intraocular inflammations, intraocular tumours, long-standing retinal detachment and central retinal artery occlusion.
 
 Clinical profile. NVG occurs in three stages:
 

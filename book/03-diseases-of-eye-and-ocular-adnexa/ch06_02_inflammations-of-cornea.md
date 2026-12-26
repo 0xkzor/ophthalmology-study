@@ -166,7 +166,7 @@ Defence mechanisms
 
 Note. Infectious keratitis, may develop when:
 
-. Either the local ocular defence mechanism is jeopardised, or
+- Either the local ocular defence mechanism is jeopardised, or
 
 - There is some local ocular predisposing disease, or
 

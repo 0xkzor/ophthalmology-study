@@ -80,7 +80,7 @@ Logbooks are widely used to set learning outcomes and to structure and standardi
 
 Logbooks assist supervisors and trainees to see at one glance which points require practice.
 
-. Logbooks assist supervisors and trainees to see at one glance which learning objectives have not yet been accomplished and to set a learning plan.
+- Logbooks assist supervisors and trainees to see at one glance which learning objectives have not yet been accomplished and to set a learning plan.
 
 Logbooks facilitate communication between the trainee and clinical teacher.
 

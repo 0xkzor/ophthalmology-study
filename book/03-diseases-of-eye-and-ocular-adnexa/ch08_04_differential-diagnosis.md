@@ -138,9 +138,9 @@ Dosage schedules. A wide variety of steroids are available. Usually, treatment i
 
 Daily therapy regime is preferred for marked inflammatory activity for at least 2 weeks.
 
-. In the absence of acute disease, alternate day therapy regime should be chosen.
+- In the absence of acute disease, alternate day therapy regime should be chosen.
 
-. Tapering of dose of steroids is done by a week's interval and tapered completely in about 6-8 weeks in both the regimes. Note. Steroids (both topical and systemic) may cause many ocular (e.g. steroid-induced glaucoma and cataract) and systemic side-effects (Dyspepsia, peptic ulceration, mental changes, worsening of diabetes, osteoporosis, Cushingoid state, electrolyte imbalance and reactivation of infections such as tuberculosis). Hence, an eagle's eye watchfulness is required for it.
+- Tapering of dose of steroids is done by a week's interval and tapered completely in about 6-8 weeks in both the regimes. Note. Steroids (both topical and systemic) may cause many ocular (e.g. steroid-induced glaucoma and cataract) and systemic side-effects (Dyspepsia, peptic ulceration, mental changes, worsening of diabetes, osteoporosis, Cushingoid state, electrolyte imbalance and reactivation of infections such as tuberculosis). Hence, an eagle's eye watchfulness is required for it.
 
 2. Non-steroidal anti-inflammatory drugs (NSAIDs) such as aspirin can be used where steroids are contraindicated. Phenylbutazone and oxyphenbutazone are potent anti-inflammatory drugs of particular value in uveitis associated with rheumatoid disease. Naproxen is useful in patients with ankylosing spondylitis.
 

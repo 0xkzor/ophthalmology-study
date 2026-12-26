@@ -89,7 +89,7 @@ Labels in the figure: Topographically, displacements of the lens may be classifi
 
 [p. 212]
 
-. Uveitis, and
+- Uveitis, and
 
 - Secondary glaucoma.
 

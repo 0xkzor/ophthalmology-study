@@ -336,7 +336,7 @@ Discontinuation of steroids, if possible, should be done at the earliest.
 
 Long-standing cases (more than 3 months).
 
-. Patients having recurrent CSR with visual loss.
+- Patients having recurrent CSR with visual loss.
 
 - Patients having permanent loss of vision in the other eye due to this condition.
 

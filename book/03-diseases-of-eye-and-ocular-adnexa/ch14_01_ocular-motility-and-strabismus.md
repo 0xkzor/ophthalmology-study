@@ -32,7 +32,7 @@
 
 ## STRABISMUS
 
-. Definition and classification
+- Definition and classification
 
 - Pseudostrabismus
 

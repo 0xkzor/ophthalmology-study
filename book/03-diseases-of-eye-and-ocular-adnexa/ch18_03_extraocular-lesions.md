@@ -148,7 +148,7 @@ Alkali burns are among the most severe chemical injuries known to the ophthalmol
 
 - Lime, usually fresh mortar or white wash, Ca(OH)2 Caustic potash (KOH),
 
-. Caustic soda (NaOH), and
+- Caustic soda (NaOH), and
 
 - Ammonia (NH2OH) (liquid ammonia is most harmful) Mechanisms of damage produced by alkalies includes:
 

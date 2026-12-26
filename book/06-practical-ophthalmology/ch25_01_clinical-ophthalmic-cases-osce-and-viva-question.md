@@ -596,7 +596,7 @@ Local causes
 
 - Misdirected cilia
 
-. An impacted foreign body
+- An impacted foreign body
 
 - Dacryocystitis
 

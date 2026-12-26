@@ -158,7 +158,7 @@ Fluorexone does not stain most of the soft contact lenses and is thus used in ey
 
 - Tear film BUT test Applanation tonometry without removing soft contact
 
-. For detecting lathe-cut index marking of toric soft contact
+- For detecting lathe-cut index marking of toric soft contact
 
 Indocyanine green Indocyanine green (ICG) has a high protein binding capacity, near infrared fluorescence and peak spectral absorption of 800-810 nm in blood.
 

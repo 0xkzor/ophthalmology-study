@@ -148,7 +148,7 @@ Clinical features Symptoms include chronic irritation, burning, itching, grittin
 
 Signs include (Fig. 15.10):
 
-. White frothy (foam like) secretions are frequently seen on the eyelid margins and canthi (meibomian seborrhoea).
+- White frothy (foam like) secretions are frequently seen on the eyelid margins and canthi (meibomian seborrhoea).
 
 - Opening of meibomian glands become prominent with thick secretions which can be expressed out by pressure on the lids giving 'toothpaste appearance'. Meibomian gland orifices may also show capping with oil globules, pouting, recession, or plugging.
 

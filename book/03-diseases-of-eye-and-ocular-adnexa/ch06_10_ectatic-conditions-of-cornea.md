@@ -180,7 +180,9 @@ Causes of corneal oedema
 
 3. Epithelial damage due to:
 
-- Mechanical injuries,. Chemical burns,
+- Mechanical injuries,
+
+- Chemical burns,
 
 - Radiational injuries,
 

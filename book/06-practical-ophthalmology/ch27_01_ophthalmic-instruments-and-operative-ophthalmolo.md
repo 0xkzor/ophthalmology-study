@@ -16,7 +16,9 @@ Regional (local) anaesthesia General anaesthesia
 
 ## OPHTHALMIC EQUIPMENT, INSTRUMENTS AND DEVICES
 
-- Essential equipment for ophthalmic operation theatre Ophthalmic instruments. Ophthalmic surgical devices
+- Essential equipment for ophthalmic operation theatre Ophthalmic instruments
+
+- Ophthalmic surgical devices
 
 ## OPHTHALMIC OPERATION THEATRE
 

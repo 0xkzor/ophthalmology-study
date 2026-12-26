@@ -46,7 +46,7 @@ Treatment is as below:
 
 - Photocoagulation or cryotherapy may check progression of the disease if applied in the early stage.
 
-. However, once the retina is detached the treatment becomes increasingly difficult and success rate declines to 33%.
+- However, once the retina is detached the treatment becomes increasingly difficult and success rate declines to 33%.
 
 ## LEBER'S MILIARY ANEURYSMS
 

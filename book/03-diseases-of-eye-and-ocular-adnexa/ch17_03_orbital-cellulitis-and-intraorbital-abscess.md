@@ -88,7 +88,7 @@ Investigations
 
 5. CT scan and MRI are useful:
 
-. In differentiating preseptal and postseptal cellulitis;
+- In differentiating preseptal and postseptal cellulitis;
 
 - In detecting subperiosteal abscesses;
 
@@ -96,7 +96,7 @@ Investigations
 
 - In detecting intracranial extension; and
 
-. In deciding when and from where to drain an orbital abscess. Treatment
+- In deciding when and from where to drain an orbital abscess. Treatment
 
 Orbital cellulitis is an emergency and so the patient should be hospitalised for aggressive management.
 

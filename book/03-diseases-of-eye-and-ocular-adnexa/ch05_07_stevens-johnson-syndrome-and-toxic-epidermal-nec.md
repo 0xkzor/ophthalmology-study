@@ -24,7 +24,7 @@ Systemic signs
 
 - Haemorrhagic inflammation of mucous membranes, e.g. haemorrhagic lip crusting.
 
-. Ulcerative stomatitis.
+- Ulcerative stomatitis.
 
 - Sloughing of epidermal surface (seen in TEN) is called Nikolsky sign.
 

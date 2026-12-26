@@ -74,7 +74,7 @@ Mechanical ocular injuries, in view of the above, can be discussed under followi
 
 - Extraocular foreign bodies,
 
-. Closed globe injuries
+- Closed globe injuries
 
 - Open globe injuries
 

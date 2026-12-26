@@ -340,7 +340,7 @@ Chloroquine:
 
 - Macular changes (Bull's eye maculopathy)
 
-. Central scotomas
+- Central scotomas
 
 - Pigmentary degeneration of the retina
 

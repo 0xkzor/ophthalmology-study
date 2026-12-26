@@ -262,7 +262,7 @@ Statistics of global blindness. According to WHO estimates (2020) is as below:²
 
 - Total number of people with vision impairment (blinds plus MSVI): 338.28 million
 
-. Of the total 338.28 million with visual impairment (blinds plus MSVI): 157.49 million have uncorrected refractive errors and 83.48 million have cataract.
+- Of the total 338.28 million with visual impairment (blinds plus MSVI): 157.49 million have uncorrected refractive errors and 83.48 million have cataract.
 
 - Over 80% of all vision impairment (blindness plus and MSVI) is avoidable.
 

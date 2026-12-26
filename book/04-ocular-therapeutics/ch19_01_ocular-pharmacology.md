@@ -110,7 +110,7 @@ Limitations
 
 - Unpredictable compliance
 
-. Corneal and conjunctival toxicity
+- Corneal and conjunctival toxicity
 
 Nasal mucosal toxicity
 

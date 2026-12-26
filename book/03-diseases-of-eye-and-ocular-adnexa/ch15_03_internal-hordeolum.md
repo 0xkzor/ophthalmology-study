@@ -103,7 +103,7 @@ Foreign body sensation
 
 - Irritation
 
-. Pain
+- Pain
 
 - Lacrimation
 
@@ -239,7 +239,7 @@ Signs are as follows:
 
 3. Signs of complications include:
 
-. Recurrent corneal abrasions,
+- Recurrent corneal abrasions,
 
 Superficial corneal opacities,
 

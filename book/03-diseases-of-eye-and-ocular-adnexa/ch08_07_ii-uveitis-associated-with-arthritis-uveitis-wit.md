@@ -229,7 +229,7 @@ Risk factors include:
 
 - Diabetes mellitus.
 
-. Patients who have received steroids.
+- Patients who have received steroids.
 
 - Patients on immunosuppressants.
 

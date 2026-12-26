@@ -429,9 +429,9 @@ Normal conjunctiva is a thin semi-transparent structure. A fine network of vesse
 
 - Trachoma
 
-. Acute follicular conjunctivitis
+- Acute follicular conjunctivitis
 
-. Chronic follicular conjunctivitis.
+- Chronic follicular conjunctivitis.
 
 - Papillae are seen as reddish raised areas with flat tops and velvety appearance. These represent areas of vascular and epithelial hyperplasia. Papillae are seen in the following conditions:
 
@@ -511,7 +511,7 @@ i. Size. The anterior surface of normal cornea is elliptical with an average hor
 
 - Microcornea, when the anterior horizontal diameter is less than 10 mm. It may occur isolated or as a part of microphthalmos.
 
-. Corneal size also decreases in patients with phthisis bulbi.
+- Corneal size also decreases in patients with phthisis bulbi.
 
 - Megalocornea is labelled when the horizontal diameter is more than 13 mm. Common causes are congenital megalocornea and buphthalmos.
 

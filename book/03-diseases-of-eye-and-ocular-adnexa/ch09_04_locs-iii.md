@@ -171,7 +171,7 @@ Cataract in neurofibromatosis Type 2
 
 Neurofibromatosis type 2 (NF 2) is less common than NF 1 and is characterized by multiple tumours in skin, nervous system and other organs.
 
-. Ocular lesions are often the first manifestation of NF2 and include: cataract develops before 30 years of age more than 60% of patients with NF2; the cataract may be in the form of subcapsular, cortical or mixed opacities.
+- Ocular lesions are often the first manifestation of NF2 and include: cataract develops before 30 years of age more than 60% of patients with NF2; the cataract may be in the form of subcapsular, cortical or mixed opacities.
 
 - Other ocular manifestations include, combined hamartoma of retina and pigmented epithelium, neurofibroma, optic nerve glioma, optic nerve sheath meningioma, ocular motor defects and unilateral Lisch nodules.
 

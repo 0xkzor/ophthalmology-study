@@ -62,7 +62,7 @@ What are the advantages of peribulbar block?
 
 - No separate facial block is required.
 
-. Complications associated with retrobulbar block are almost eliminated.
+- Complications associated with retrobulbar block are almost eliminated.
 
 ## OPHTHALMIC INSTRUMENTS AND EYE OPERATIONS
 

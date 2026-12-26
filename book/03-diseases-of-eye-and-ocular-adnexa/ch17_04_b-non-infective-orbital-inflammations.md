@@ -242,7 +242,7 @@ II. EUGOGO Classification of the Severity of the Ophthalmopathy. The management 
 
 Dysthyroid optic neuropathy
 
-. Corneal breakdown due to severe exposure
+- Corneal breakdown due to severe exposure
 
 - Ocular globe subluxation
 

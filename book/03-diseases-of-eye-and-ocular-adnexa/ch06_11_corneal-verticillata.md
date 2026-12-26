@@ -318,7 +318,7 @@ Common indications are:
 
 - Stevens-Johnson syndrome,
 
-. Chemical burns,
+- Chemical burns,
 
 - Ocular cicatricial pemphigoid,
 

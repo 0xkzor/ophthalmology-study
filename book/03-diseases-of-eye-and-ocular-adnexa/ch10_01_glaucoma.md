@@ -18,7 +18,9 @@ nley imolosig3 Applied anatomy silio chainA
 
 ## GLAUCOMA: AN OVERVIEW
 
-- Definition and classification of glaucoma. Epidemiology
+- Definition and classification of glaucoma
+
+- Epidemiology
 
 ## CONGENITAL/DEVELOPMENTAL GLAUCOMAS
 
@@ -42,7 +44,7 @@ Subject Competencies: The student should be able to
 
 - Epidemiology Etiopathogenesis
 
-. Classification Clinical profile and management
+- Classification Clinical profile and management
 
 ° Primary angle-closure suspect Primary angle-closure Primary angle-closure glaucoma
 

@@ -400,7 +400,7 @@ subretinal fluid (SRF) drainage
 
 - Failed cases with pneumatic retinopexy and scleral buckling
 
-. All tractional RDs.
+- All tractional RDs.
 
 - Presently, even in uncomplicated primary RDs (where scleral buckling may be successful), the primary vitrectomy is being used with increasing frequency by the experts in a bid to provide better results.
 

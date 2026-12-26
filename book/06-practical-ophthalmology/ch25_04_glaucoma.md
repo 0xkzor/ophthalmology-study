@@ -14,7 +14,7 @@ Presenting symptoms depend upon the stage of the disease as follows:
 
 1. Primary angle-closure suspect (PACS). Patient does not present in this stage as there are no symptoms. It is diagnosed:
 
-. On routine slit-lamp examination in patients presenting with some other eye disease, and
+- On routine slit-lamp examination in patients presenting with some other eye disease, and
 
 - In fellow eye of the patients presenting with subacute or acute angle-closure glaucoma.
 
@@ -330,7 +330,7 @@ Grade 3 (Open angle)
 
 - Structures seen are from Schwalbe's line to scleral spur
 
-. Closure impossible.
+- Closure impossible.
 
 Grade 2 (Moderately narrow angle)
 

@@ -72,7 +72,7 @@ Ocular lesions include:
 
 - Interstitial keratitis Episcleritis and scleritis
 
-. Chorioretinitis
+- Chorioretinitis
 
 - Neuroretinitis Retinal vasculitis Dacryocystitis
 
@@ -118,7 +118,7 @@ Ocular features of congenital toxoplasmosis include:
 
 - Bilateral punched out chorioretinal scars
 
-. Microcornea
+- Microcornea
 
 - Microophthalmos
 
@@ -188,7 +188,9 @@ Ocular involvement in diabetes is very common. Structure-wise ocular lesions are
 
 11. Changes in refraction. Hypermetropic shift in hypo- glycemia, myopic shift in hyperglycemia and decreased accommodation
 
-Galactosemia It is usually associated with congenital cataract (See page 189). Homocystinuria It is associated with bilateral subluxation of lens (See page 210). Mucopolysaccharidosis Ocular lesions include:. Corneal opacification,
+Galactosemia It is usually associated with congenital cataract (See page 189). Homocystinuria It is associated with bilateral subluxation of lens (See page 210). Mucopolysaccharidosis Ocular lesions include:
+
+- Corneal opacification,
 
 Pigmentary retinopathy,
 
@@ -262,7 +264,7 @@ Retinal vascular changes,
 
 - Exudative retinal detachment, and
 
-. Cortical blindness
+- Cortical blindness
 
 2. Central serous chorioretinopathy (CSCR), i.e., neurosensory detachment in macular area, is reported during pregnancy. Otherwise CSCR is ten times more common in men than women.
 
@@ -390,7 +392,7 @@ Trisomy 21 (G Trisomy or Down's syndrome)
 
 - High refractive errors
 
-. Cataract
+- Cataract
 
 - 
 
@@ -470,7 +472,9 @@ Turner syndrome (XO)
 
 - Blue sclera
 
-- Eccentric pupils. Cataract
+- Eccentric pupils
+
+- Cataract
 
 - Colour blindness
 

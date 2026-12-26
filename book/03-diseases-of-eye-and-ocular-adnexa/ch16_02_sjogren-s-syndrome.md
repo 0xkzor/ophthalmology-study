@@ -10,7 +10,7 @@ with multisystem involvement. It typically occurs in women between 40 and 50 yea
 
 Characteristic feature is an aqueous deficiency dry eye-the keratoconjunctivitis sicca (KCS), with symptoms and signs of dry eye disease described on page 384
 
-. In primary Sjogren's syndrome, patients present with sicca complex-a combination of KCS and xerostomia (dryness of mouth).
+- In primary Sjogren's syndrome, patients present with sicca complex-a combination of KCS and xerostomia (dryness of mouth).
 
 - In secondary Sjogren's syndrome, dry eye and/or dry mouth are associated with an autoimmune disease, commonly rheumatoid arthritis.
 

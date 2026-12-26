@@ -308,7 +308,7 @@ Day blindness (Hemeralopia)
 
 - Central corneal opacity
 
-. Central vitreous opacity rarely).
+- Central vitreous opacity rarely).
 
 Diminution of vision for near only
 
@@ -468,7 +468,7 @@ II. Mechanical obstruction in lacrimal passages may lie at the level of punctum,
 
 - Congenital mucous membrane folds,
 
-. Traumatic strictures,
+- Traumatic strictures,
 
 - Dacryocystitis,
 

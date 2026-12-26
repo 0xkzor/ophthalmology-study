@@ -216,7 +216,9 @@ Indications include:
 
 Early ARMD (medium drusen >63-125 um in diameter) in both eyes.
 
-- Intermediate ARMD (large drusen >125 um in diameter). Unilateral CNV
+- Intermediate ARMD (large drusen >125 um in diameter)
+
+- Unilateral CNV
 
 Recommendations as per AREDS 2 (daily dose) are:
 

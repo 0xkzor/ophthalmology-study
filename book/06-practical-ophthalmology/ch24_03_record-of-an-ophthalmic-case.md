@@ -260,7 +260,7 @@ The standard test programmes used with static threshold strategy on the Humphrey
 
 A. Central field tests
 
-. Central 30-2 test,
+- Central 30-2 test,
 
 - Central 24-2 test,
 

@@ -26,7 +26,7 @@ To secure participation of voluntary organizations/private practitioners in deli
 
 ## PROGRAMME ORGANIZATION AND IMPLEMENTATION
 
-. Since 2021, NPCB & VI is being implemented as per guidelines of the initiative 'Vision 2020: Right to Sight.13 During 12th Five Year Plan (2012-2017), from the financial year 2013-14, it has been decided to continue the NPCB & VI under the NCD flexipool within the overarching umbrella of the 'National Health Mission'. The contribution of the central government will be 75% and that of state/UT government will be 25% of the total fund requirement for
+- Since 2021, NPCB & VI is being implemented as per guidelines of the initiative 'Vision 2020: Right to Sight.13 During 12th Five Year Plan (2012-2017), from the financial year 2013-14, it has been decided to continue the NPCB & VI under the NCD flexipool within the overarching umbrella of the 'National Health Mission'. The contribution of the central government will be 75% and that of state/UT government will be 25% of the total fund requirement for
 
 ## NPCB & VI.
 
@@ -126,7 +126,7 @@ Important functions are;
 
 - To assess the magnitude and spread of blindness in the district by means of active case finding village-wise to be recorded and maintained in Blind Registers.
 
-. To organize screening camps for identifying those requiring cataract surgery and other blinding disorders, organize transportation and conduct of free medical or surgical services including cataract surgery for the poor in government facilities or NGOs supporting the programme;
+- To organize screening camps for identifying those requiring cataract surgery and other blinding disorders, organize transportation and conduct of free medical or surgical services including cataract surgery for the poor in government facilities or NGOs supporting the programme;
 
 - To plan and organize training of community level workers, teachers and ophthalmic assistants/nurses involved in eye care services;
 
@@ -222,7 +222,7 @@ The activities of "National Programme for Control of Blindness and Vision Impair
 
 Strengthening advocacy
 
-. Reduction of disease burden
+- Reduction of disease burden
 
 Human resource development, and
 

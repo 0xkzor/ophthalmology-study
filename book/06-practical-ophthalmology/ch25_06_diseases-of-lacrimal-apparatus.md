@@ -372,7 +372,7 @@ Class 1
 
 3. Congenital orbital encephalocele
 
-. Signs are limited to lid retraction with or without lid lag and mild proptosis.
+- Signs are limited to lid retraction with or without lid lag and mild proptosis.
 
 Class 2 Soft tissue involvement with signs of class I and
 

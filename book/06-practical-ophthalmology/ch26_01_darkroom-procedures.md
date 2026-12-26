@@ -299,7 +299,7 @@ Enumerate the structures which can be examined with a slit-lamp without any addi
 
 - Conjunctiva
 
-. Cornea
+- Cornea
 
 - Sclera
 

@@ -506,9 +506,9 @@ Foster-Kennedy syndrome refers to pressure optic atrophy on the side of lesion a
 
 - Midbrain
 
-. Parieto-occipital region
+- Parieto-occipital region
 
-. Cerebellum.
+- Cerebellum.
 
 Tumours arising from which part of the brain usually do not cause papilloedema?
 

@@ -22,7 +22,7 @@ Symptoms. These include severe pain, photophobia, lacrimation and defective visi
 
 Signs. Features of Mooren's ulcer are shown in Fig. 6.14.
 
-. It is a superficial ulcer which starts at the corneal margin as patches of grey infiltrates which coalesce to form a shallow furrow over the whole cornea.
+- It is a superficial ulcer which starts at the corneal margin as patches of grey infiltrates which coalesce to form a shallow furrow over the whole cornea.
 
 [p. 115]
 

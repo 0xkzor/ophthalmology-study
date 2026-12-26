@@ -216,7 +216,7 @@ Other skills to be learnt
 
 [p. 493]
 
-. Testing of binocular movement
+- Testing of binocular movement
 
 - Eversion of the upper eyelid
 

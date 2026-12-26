@@ -264,7 +264,7 @@ Epithelium of the conjunctiva
 
 - Epithelium of eyelids and its derivatives viz., cilia, tarsal glands and conjunctival glands
 
-. Epithelium lining the lacrimal apparatus.
+- Epithelium lining the lacrimal apparatus.
 
 2. Neural ectoderm
 

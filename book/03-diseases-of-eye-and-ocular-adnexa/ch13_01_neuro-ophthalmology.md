@@ -291,7 +291,7 @@ ischemic optic neuropathy and acute optic neuritis.
 
 Common causes of such lesions are:
 
-. Contralateral superotemporal quadrantanopia, this is
+- Contralateral superotemporal quadrantanopia, this is
 
 - Distension of third ventricle causing pressure on each side because while decussating in the optic chiasma some inferior nasal fibres loop in the proximal part of opposite of the chiasma and
 

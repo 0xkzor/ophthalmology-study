@@ -20,7 +20,7 @@ Low-flow fistula. These develop spontaneously in elder women, during pregnancy o
 
 Common causes of proptosis after trauma are:
 
-. Carotid-cavernous fistula
+- Carotid-cavernous fistula
 
 Retro-orbital haematoma
 

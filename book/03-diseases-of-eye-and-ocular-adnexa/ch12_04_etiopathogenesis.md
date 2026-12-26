@@ -218,7 +218,7 @@ Fig. NPDR;; E, Early PDR; F, High-risk PDR; G, Criteria of CSME; H, Focal exudat
 
 haemorrhages.
 
-. One quadrant of IRMA changes.
+- One quadrant of IRMA changes.
 
 - Two quadrants of venous beading.
 

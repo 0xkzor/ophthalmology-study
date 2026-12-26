@@ -66,7 +66,7 @@ Horizontal diameter 23.5 mm
 
 - Vertical diameter 23mm
 
-. Circumference 75 mm
+- Circumference 75 mm
 
 - Volume 6.5 mL
 

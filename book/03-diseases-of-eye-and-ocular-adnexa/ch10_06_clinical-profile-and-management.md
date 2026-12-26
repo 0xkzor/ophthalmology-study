@@ -256,7 +256,7 @@ Complications of Laser procedures:
 
 - Anterior chamber inflammation with closure of iridectomy, formation of posterior synechiae, or raised 10P
 
-. Cataract formation
+- Cataract formation
 
 - Corneal endothelial decompensation, malignant glaucoma, retinal damage, cystoid macular edema (all rare)
 

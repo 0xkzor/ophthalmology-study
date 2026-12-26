@@ -22,7 +22,7 @@ Clinical features
 
 - Patient usually presents with mild ocular irritation, pain, photophobia and watering.
 
-. Ulcer is shallow, slightly infiltrated and often multiple, usually associated with Staphylococcal conjunctivitis (Fig. 6.7).
+- Ulcer is shallow, slightly infiltrated and often multiple, usually associated with Staphylococcal conjunctivitis (Fig. 6.7).
 
 - Vascularization occurs soon and is followed by resolution.
 

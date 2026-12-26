@@ -156,7 +156,7 @@ Common causes are:
 
 - Thermal burns,
 
-. Chemical burns,
+- Chemical burns,
 
 - Membranous conjunctivitis,
 
@@ -242,7 +242,7 @@ Labels in the figure: Lagophthalmos refers to inability to close the eyelids; vo
 
 Exposure keratitis
 
-. Corneal ulcer perforation
+- Corneal ulcer perforation
 
 Treatment
 
@@ -534,7 +534,7 @@ It almost always needs surgical correction. In severe ptosis, surgery should be 
 
 - Moderate ptosis. Depending on the level of LPS function the amount of LPS to be resected is as below:
 
-. Good function 16-17 mm (minimal)
+- Good function 16-17 mm (minimal)
 
 18-22 mm (moderate)
 

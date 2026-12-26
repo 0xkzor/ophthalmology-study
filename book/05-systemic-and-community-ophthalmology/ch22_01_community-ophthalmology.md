@@ -14,7 +14,9 @@
 
 Definitions: Vision impairment and blindness
 
-- Vision impairment. Blindness Concept of prevention and control of blindness
+- Vision impairment
+
+- Blindness Concept of prevention and control of blindness
 
 ## BLINDNESS AND VISION IMPAIRMENT IN INDIA
 
@@ -194,7 +196,7 @@ Prevalence of blindness and visual impairment in overall population
 
 2.55%
 
-. Prevalence of blindness (BCVA/Pinhole <3/60 in better eye): 0.32%
+- Prevalence of blindness (BCVA/Pinhole <3/60 in better eye): 0.32%
 
 Prevalence of blindness and visual impairment in population aged ≥50 years
 
@@ -246,7 +248,9 @@ All other globe/CNS abnormalities: 0.5%
 
 7.2%
 
-66.2% Major causes of blindness in population aged 0-49 years. Corneal opacity: 37.5%
+66.2% Major causes of blindness in population aged 0-49 years
+
+- Corneal opacity: 37.5%
 
 All globe/CNS abnormality (amblyopia): 25.0%
 

@@ -206,7 +206,7 @@ The droplets appear oily but are not made of lipids. These are made up of protei
 
 In due course of time the droplets enlarge to form large corneal nodules with raised corneal epithelium (Fig. 6.21).
 
-. In marked degeneration, the vision is affected.
+- In marked degeneration, the vision is affected.
 
 Treatment includes:
 

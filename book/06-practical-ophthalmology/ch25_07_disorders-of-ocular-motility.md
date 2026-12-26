@@ -44,7 +44,7 @@ Name the various extraocular muscles.
 
 - Superior rectus
 
-. Inferior rectus
+- Inferior rectus
 
 - Medial rectus
 
@@ -360,13 +360,13 @@ Age and sex. Trauma to the eyeball may occur at any age in either sex. However, 
 
 Visual loss
 
-. Pain and swelling of varying degree.
+- Pain and swelling of varying degree.
 
 Ocular examination may reveal varying signs depending upon the extent of trauma. In general, the traumatic lesions produced by blunt trauma can be grouped as below:
 
 - Closed globe injury
 
-. Globe rupture
+- Globe rupture
 
 - Extraocular lesions.
 

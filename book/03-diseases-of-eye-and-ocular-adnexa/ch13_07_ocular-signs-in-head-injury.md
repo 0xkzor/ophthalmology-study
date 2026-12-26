@@ -108,7 +108,7 @@ Vasomotor activation phase occurs due to trigeminal innervation of the vessels. 
 
 Types of migraine
 
-. Migraine without aura (common migraine or hemicranias simplex)
+- Migraine without aura (common migraine or hemicranias simplex)
 
 - Migraine with aura (classic migraine)
 

@@ -222,7 +222,7 @@ It is very important as the adenoviral conjunctivitis, especially EKC, is highly
 
 Transmission usually occurs:
 
-. From eye to fingers to eyes.
+- From eye to fingers to eyes.
 
 - Tonometers, contact lenses and eye drops are other routes of transmission.
 

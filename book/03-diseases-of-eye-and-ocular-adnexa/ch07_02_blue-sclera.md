@@ -18,7 +18,7 @@ Anatomically, it can be divided into anterior, intercalary, ciliary, equatorial 
 
 2. Intercalary staphyloma. It is the name given to the localised bulge in limbal area lined internally by the root of iris and the anterior most part of ciliary body (Figs 7.9A and 7.10).
 
-. It results due to ectasia of weak scar tissue formed at the limbus, following healing of a perforating injury or a peripheral corneal ulcer.
+- It results due to ectasia of weak scar tissue formed at the limbus, following healing of a perforating injury or a peripheral corneal ulcer.
 
 - Secondary angle closure glaucoma, may cause progression of bulge if not treated.
 

@@ -286,7 +286,9 @@ Vitamin B6 (Pyridoxin) deficiency may produce:
 
 ## VITAMIN C DEFICIENCY
 
-Deficiency of vitamin C may be associated with:. Conjunctival haemorrhages
+Deficiency of vitamin C may be associated with:
+
+- Conjunctival haemorrhages
 
 - Haemorrhages in eyelid
 

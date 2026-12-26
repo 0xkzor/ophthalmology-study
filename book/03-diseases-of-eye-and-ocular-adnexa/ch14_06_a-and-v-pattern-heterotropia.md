@@ -358,7 +358,7 @@ If a patient with gaze-evoked nystagmus attempts to look eccentrically for a sus
 
 Causes of rebound nystagmus include:
 
-. Cerebellar diseases,
+- Cerebellar diseases,
 
 [p. 355]
 

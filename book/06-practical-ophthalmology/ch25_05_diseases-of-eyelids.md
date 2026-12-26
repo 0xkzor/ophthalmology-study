@@ -470,7 +470,7 @@ Which is the most common malignant tumour of the lids? Basal-cell carcinoma.
 
 Which is the most common site for occurrence of basal-cell carcinoma?
 
-. Lower lid.
+- Lower lid.
 
 What is the structure of an eyelid?
 

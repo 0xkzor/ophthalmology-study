@@ -324,7 +324,7 @@ Name the common topical ophthalmic NSAIDS preparations.
 
 Name the common ophthalmic indications of NSAIDs. Episcleritis and scleritis
 
-. Uveitis
+- Uveitis
 
 Cystoid macular oedema (CME)
 
@@ -560,7 +560,7 @@ What are ocular manifestations of gout?
 
 - Scleritis
 
-. Uveitis.
+- Uveitis.
 
 What is ocular manifestation of galactosaemia?
 

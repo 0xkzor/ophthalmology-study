@@ -222,7 +222,9 @@ Depending upon the cause, entropion may be of the following types:
 
 [p. 551]
 
-2. Cicatricial entropion What is a
+2. Cicatricial entropion
+
+What is a
 
 3. Spastic entropion
 
@@ -252,9 +254,7 @@ Name the surgical techniques employed for correcting cicatricial entropion.
 
 5. Modified Ketssey's operation.
 
-Name the surgical techniques used to correct a senile
-
-(involutional) entropion.
+Name the surgical techniques used to correct a senile (involutional) entropion.
 
 1. Modified Wheeler's operation
 
@@ -272,9 +272,7 @@ Name the surgical techniques used to correct a senile
 
 Presenting symptoms include watering (epiphora) and cosmetic disfigurement. Patients may also have symptoms of associated chronic conjunctivitis which include irritation, discomfort and mild photophobia.
 
-Ocular examination. The lid margin is outrolled (See Fig.
-
-15.27). Depending upon the degree of outrolling, ectropion can be divided into three grades. In grade I ectropion, only the punctum is everted. In grade II ectropion lid margin is everted and palpebral conjunctiva is visible while in grade III the fornix is also visible.
+Ocular examination. The lid margin is outrolled (See Fig. 15.27). Depending upon the degree of outrolling, ectropion can be divided into three grades. In grade I ectropion, only the punctum is everted. In grade II ectropion lid margin is everted and palpebral conjunctiva is visible while in grade III the fornix is also visible.
 
 Examination may also reveal signs of etiological condition such as scar in cicatricial ectropion (See Fig. 15.27B) and seventh nerve palsy in paralytic ectropion.
 
@@ -352,17 +350,15 @@ Blepharospasm refers to the involuntary, sustained and forceful closure of the e
 
 ## A CASE OF PTOSIS
 
-Case Description Age and sex. Ptosis may be congenital or acquired. Acquired ptosis may occur at any age in either sex.
+### Case Description
+
+Age and sex. Ptosis may be congenital or acquired. Acquired ptosis may occur at any age in either sex.
 
 History. It should include age of onset, family history, history of trauma, eye surgery, and variability in degree of ptosis. Examination should include:
 
 1. Inspection to note:
 
-True ptosis or pseudoptosis
-
-Unilateral or bilateral ptosis
-
-Eyelid crease and function of orbicularis Presence of Jaw winking phenomenon Associated weakness of extraocular muscles Bell's phenomenon
+True ptosis or pseudoptosis Unilateral or bilateral ptosis Eyelid crease and function of orbicularis Presence of Jaw winking phenomenon Associated weakness of extraocular muscles Bell's phenomenon
 
 2. Measurement of degree of ptosis
 

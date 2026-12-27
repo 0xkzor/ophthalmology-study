@@ -94,7 +94,7 @@ II. Myogenic lesions
 
 3. Inflammatory lesions. Myositis is usually viral in origin and may occur in influenza, measles and other viral fevers.
 
-4. Myopathies. These include thyroid myopathy, carcino-matous myopathy and that associated with certain drugs. Chronic progressive external ophthalmoplegia (CPEO) is a bilateral myopathy of extraocular muscles; which may be sporadic or inherited as an autosomal dominant disorder. It is the most common (75% cases) type of mitochondrial myopathy. It is characterised by:
+4. Myopathies. These include thyroid myopathy, carcinomatous myopathy and that associated with certain drugs. Chronic progressive external ophthalmoplegia (CPEO) is a bilateral myopathy of extraocular muscles; which may be sporadic or inherited as an autosomal dominant disorder. It is the most common (75% cases) type of mitochondrial myopathy. It is characterised by:
 
 - Bilateral ptosis with slowly progressive ophthalmoplegia is typical presentation.
 

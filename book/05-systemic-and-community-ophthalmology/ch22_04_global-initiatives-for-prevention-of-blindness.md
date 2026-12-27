@@ -46,23 +46,13 @@ Partners of Vision 2020: Right to Sight
 
 1. World Health Organization (WHO),
 
-II. Task Force of International NGOs, which has following
-
-## VISION FOR THE FUTURE
-
-Vision for the future (VFTF): International Ophthalmology Strategic Plan to Preserve and Restore Vision, launched in members:
-
-February 2001, was another global initiative (in addition to
+II. Task Force of International NGOs, which has following members:
 
 - International Agency for Prevention of Blindness (IAPB)
 
-Vision 2020) for prevention of blindness.18
-
 - Christopher Blindness Mission (CBM)
 
-Implementation of this programme was done by International
-
-- Helen Keller International Council of Ophthalmology (ICO).
+- Helen Keller International
 
 - Orbis International
 
@@ -86,21 +76,7 @@ Objective of this global initiative was to eliminate avoidable blindness by the 
 
 Vision 2020 was implemented through four phases of five year plans, the first one started in 2000, second in 2005, third in 2010, and fourth in 2015. This initiative culminated in 2020.
 
-Top priorities for action of this programme were:
-
-- Enhancement of ophthalmology residency training around the world, particularly through definition of principles, guidelines and curricula.
-
-Development of model guidelines and recommendations for ophthalmic clinical care in critical disease areas.
-
-- Dissemination of sample curricula for training of medical students and allied health personnel.
-
-- Advocacy and support for 'Vision 2020: Right to Sight, particularly by encouraging national ophthalmologic societies to support the initiative and become involved.
-
-- Helping national ophthalmologic societies develop more effective organizations.
-
-## GLOBAL EYE HEALTH: VISION BEYOND 2020
-
-The year 2020 marks the culmination of the global initiative Vision 2020: Right to Sight to eliminate avoidable blindness,. Strategic Approaches: Global Perspective, Strategic approaches of Vision 2020: Right to Sight (Global perspective) were:
+Strategic Approaches: Global Perspective, Strategic approaches of Vision 2020: Right to Sight (Global perspective) were:
 
 - Disease prevention and control,
 
@@ -112,9 +88,7 @@ The year 2020 marks the culmination of the global initiative Vision 2020: Right 
 
 Mobilization of resources.
 
-Disease prevention and control,
-
-Globally, WHO identified major blinding eye conditions for immediate attention to achieve the goals of Vision 2020 which were:
+Disease prevention and control, Globally, WHO identified major blinding eye conditions for immediate attention to achieve the goals of Vision 2020 which were:
 
 ,
 
@@ -132,9 +106,7 @@ Childhood blindness,
 
 Universal Eye Health: A Global Action Plan (GAP) 2014-201917 was a resolution of World Health Assembly (WHA). It builds upon VISION 2020: The Right to Sight.
 
-Global target. GAP has the global target of the reduction in prevalence of avoidable blindness and visual impairment by
-
-25% by 2019 from the baseline of 2010.
+Global target. GAP has the global target of the reduction in prevalence of avoidable blindness and visual impairment by 25% by 2019 from the baseline of 2010.
 
 Monitoring of progress. To monitor progress a small number of key indicators were to be monitored:
 
@@ -144,7 +116,27 @@ Monitoring of progress. To monitor progress a small number of key indicators wer
 
 - Cataract surgical rate (CSR) and cataract surgical coverage (CSC).
 
-This initiative provided the framework for national programmes to address the eye health care over the last 20 years. In 2019, WHO published the World report on vision,² which was endorsed by the 73rd World Health Assembly in 2020. Looking beyond 2020, the emphasis is on approach to enable delivery of eye health services within the framework of universal health coverage.
+## VISION FOR THE FUTURE
+
+Vision for the future (VFTF): International Ophthalmology Strategic Plan to Preserve and Restore Vision, launched in February 2001, was another global initiative (in addition to Vision 2020) for prevention of blindness.18
+
+Implementation of this programme was done by International Council of Ophthalmology (ICO).
+
+Top priorities for action of this programme were:
+
+- Enhancement of ophthalmology residency training around the world, particularly through definition of principles, guidelines and curricula.
+
+Development of model guidelines and recommendations for ophthalmic clinical care in critical disease areas.
+
+- Dissemination of sample curricula for training of medical students and allied health personnel.
+
+- Advocacy and support for 'Vision 2020: Right to Sight, particularly by encouraging national ophthalmologic societies to support the initiative and become involved.
+
+- Helping national ophthalmologic societies develop more effective organizations.
+
+## GLOBAL EYE HEALTH: VISION BEYOND 2020
+
+The year 2020 marks the culmination of the global initiative Vision 2020: Right to Sight to eliminate avoidable blindness,. This initiative provided the framework for national programmes to address the eye health care over the last 20 years. In 2019, WHO published the World report on vision,² which was endorsed by the 73rd World Health Assembly in 2020. Looking beyond 2020, the emphasis is on approach to enable delivery of eye health services within the framework of universal health coverage.
 
 The key proposal of the WHO World report on vision is to make integrated people-centred eye care (IPEC) the care model of choice and to ensure its widespread implementation. It is expected that by such efforts it will be possible to reduce the burden of eye conditions and vision impairment and achieve the Sustainable Development Goals (SDGs), particularly SDG target 3.8 on universal health coverage.
 

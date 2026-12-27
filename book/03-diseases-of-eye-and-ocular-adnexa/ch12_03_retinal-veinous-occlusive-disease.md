@@ -4,11 +4,13 @@
 
 ## RETINAL VEINOUS OCCLUSIVE DISEASE
 
-Signs
+### Signs
 
 Retinal vein occlusions are more common than the artery occlusions. These typically affect elderly patients in sixth or seventh decade of life.
 
-Etiopathogenesis Retinal venous occlusive disease results due to thrombus
+### Etiopathogenesis
+
+Retinal venous occlusive disease results due to thrombus
 
 Predisposing factors include:
 
@@ -28,7 +30,9 @@ Predisposing factors include:
 
 8. Local causes are orbital cellulitis, orbital tumors, facial erysipelas and cavernous sinus thrombosis.
 
-Pathogenesis Pressure on the vein by an atherosclerotic retinal artery where the two share a common adventitia (e.g. just behind the lamina cribrosa and at arteriovenous crossings), secondarily induces thrombosis in the lumen of vein in predisposed patients. According to Virchow's triad the factors which cause thrombus formation are:
+### Pathogenesis
+
+Pressure on the vein by an atherosclerotic retinal artery where the two share a common adventitia (e.g. just behind the lamina cribrosa and at arteriovenous crossings), secondarily induces thrombosis in the lumen of vein in predisposed patients. According to Virchow's triad the factors which cause thrombus formation are:
 
 Slowing of blood stream,
 
@@ -50,13 +54,21 @@ Impending central retinal vein occlusion
 
 - Hemiretinal vein occlusion,
 
-- Quadroretinal vein occlusion, and Small branch occlusion.
+- Quadroretinal vein occlusion, and
+
+Small branch occlusion.
 
 ## CENTRAL RETINAL VEIN OCCLUSION
 
-Impending central retinal venous occlusion Impending (partial) CRVO is more common in younger patients as compared to adults.
+Impending central retinal venous occlusion
 
-Clinical features Symptoms Mild blurring of vision, which is worse on waking up in the morning and improves over the day.
+Impending (partial) CRVO is more common in younger patients as compared to adults.
+
+Clinical features
+
+### Symptoms
+
+Mild blurring of vision, which is worse on waking up in the morning and improves over the day.
 
 Mild retinal venous dilatation and tortuosity; associated with few, scattered, small flame shaped haemorrhages and mild macular oedema.
 
@@ -178,6 +190,8 @@ Labels in the figure: (BRVO), and.
 
 [p. 263]
 
+![FIGURE 12.11](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p263_fig12-11.jpg)
+
 **Fig. 12.11 Superotemporal branch of retinal vein occlusion**
 
 (BRVO)
@@ -214,15 +228,11 @@ Undilated slit-lamp examination to detect neovascularization of iris (NVI).
 
 Ocular investigations should include:
 
-Goldmann perimetry and ERG evaluation is very important in differentiating between ischaemic and non-ischaemic
-
-CRVO.
+Goldmann perimetry and ERG evaluation is very important in differentiating between ischaemic and non-ischaemic CRVO.
 
 Fundus autoflourescence (FAF) in both non-ischaemic and ischaemic CRVO, shows typical fern-like perivenular hypoautofluorescence due to masking of background signal by oedema.
 
-Fundus fluorescein angiography (FFA) should be carried out
-
-(to assess state of retinal perfusion) after resolution of retinal haemorrhage.
+Fundus fluorescein angiography (FFA) should be carried out (to assess state of retinal perfusion) after resolution of retinal haemorrhage.
 
 - In ischaemic CRVO usually areas of capillary non-perfusion (CNP) of more than 10 disc area are seen.
 
@@ -230,7 +240,9 @@ Fundus fluorescein angiography (FFA) should be carried out
 
 Optical coherence tomography (OCT) is particularly useful for evaluation of macular oedema, sub-retinal fluid accumulation and development of epiretinal membrane (ERM).
 
-II. Systemic examination and investigations Systemic associations which need to be looked for are:
+II. Systemic examination and investigations
+
+Systemic associations which need to be looked for are:
 
 Hypertension, diabetes mellitus, heart diseases, dyslipidaemia,
 
@@ -238,11 +250,13 @@ Hypertension, diabetes mellitus, heart diseases, dyslipidaemia,
 
 - Homocysteinosis, especially in young patients.
 
-B. Differential diagnosis Diabetic retinopathy is generally bilateral and CRVO is usually unilateral.
+### B. Differential diagnosis
+
+Diabetic retinopathy is generally bilateral and CRVO is usually unilateral.
 
 Ocular ischaemic syndrome (OIS) due to carotid occlusive disease has only dilated veins without tortuosity (in CRVO tortuosity is also seen) and retinal haemorrhages are typically seen in the mid-periphery (also see Table 12.2).
 
-C. Treatment
+### C. Treatment
 
 I. Treatment of systemic and ocular associations such as hypertension, diabetes, hyperlipidaemias, hyperhomocysteinemia, POAG, and other conditions mentioned in predisposing factors is important in all cases. Smoking should be avoided.
 
@@ -318,7 +332,7 @@ Factors which play role in the pathogenesis of hypertensive retinopathy are:
 
 (chronic hypertension). In older patients, arteriosclerotic changes may pre-exist due to involutional sclerosis.
 
-3. Increased vascular permeability results from hypoxia causing breakdown of inner blood retinal barrier and occurs in severs hypertension and is responsible for haemorrhages, exudates, focal retinal oedema, macular oedema, focal intraretinal periarterial transudates (FIPTS), and disc oedema.
+3. Increased vascular permeability results from hypoxia causing breakdown of inner blood retinal barrier and occurs in severs hypertension and is responsible for haemorrhages, exudates, focal retinal oedema, macular oedema, focal intraretinal periarterial transudates (FIPTs), and disc oedema.
 
 4. Raised intracranial pressure occurs in malignant or accelerated hypertension and manifests as hypertensive optic neuropathy, characterized by papilloedema and optic nerve ischaemia.
 
@@ -334,7 +348,7 @@ Benign or Chronic Hypertensive Retinopathy
 
 Patients with chronic hypertensive retinopathy are usually asymptomatic. Clinical situations in which chronic hypertensive retinopathy occurs include:
 
-1. Hypertension with involutionary (senile) sclerosis. When hypertension occurs in elderly patients (after the age of 50 years) in the presence of involutionary sclerosis the fundus retinopathy. changes comprise augmented arteriosclerotic
+1. Hypertension with involutionary (senile) sclerosis. When hypertension occurs in elderly patients (after the age of 50 years) in the presence of involutionary sclerosis the fundus changes comprise augmented arteriosclerotic retinopathy.
 
 2. Chronic hypertension with compensatory arteriolar sclerosis. This condition is seen in young patients with prolonged benign hypertension usually associated with benign nephrosclerosis. The young arterioles respond by proliferative and fibrous changes in the media (compensatory arteriolar sclerosis). Advanced fundus changes in these patients earlier have been described as 'albuminuric or renal retinopathy!
 
@@ -346,7 +360,7 @@ Fundus changes of chronic hypertensive retinopathy can be summarized as below (F
 
 - Sclerotic phase occurs due to intimal thickening, hypoplasia of tunica media, and hyaline degeneration; and is characterised by arteriolar narrowing associated with tortuosity.
 
-2. Focal arteriolar narrowing is seen as areas of localized vasoconstriction on the disc and within 2 disc diameter of its margin zone.
+2. Focal arteriolar narrowing is seen as areas of localized vasoconstriction on the disc and within ½ disc diameter of its margin zone.
 
 3. Arteriovenous nicking is the hallmark of hypertensive retinopathy and occurs where arteriole crosses and compresses the vein, as the vessels share a common adventitious sheath. Also known as A-V crossing changes, these include:
 
@@ -358,13 +372,15 @@ Gunn sign, i.e. tapering of veins on either side of the crossings.
 
 [p. 265]
 
+B
+
 ### D
 
 ![FIGURE 12.12](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p265_fig12-12.jpg)
 
 **Fig. 12.12 Hypertensive retinopathy: A, Grade I; B, Grade II; C, Grade III; D, Grade IV**
 
-Labels in the figure: B; A; C.
+Labels in the figure: A; C.
 
 4. Arteriolar reflex changes. The normal light reflex of the retinal vasculature is formed by the reflection from the interface between the blood column and vessel wall.
 
@@ -394,7 +410,7 @@ Fundus changes include:
 
 - Superficial retinal haemorrhages, flame shaped, appear in the posterior pole.
 
-- Focal intraretinal periarteriolar transudates (FIPTS) are small, white, focal oval lesions occurring due to the deposition of macromolecules along the major arterioles. These result due to break down of blood-retinal barrier following dilatation of terminal arterioles as a result of sudden rise in blood pressure in malignant hypertension.
+- Focal intraretinal periarteriolar transudates (FIPTs) are small, white, focal oval lesions occurring due to the deposition of macromolecules along the major arterioles. These result due to break down of blood-retinal barrier following dilatation of terminal arterioles as a result of sudden rise in blood pressure in malignant hypertension.
 
 - Cotton wool spots are also more marked in malignant hypertensive retinopathy.
 
@@ -480,3 +496,9 @@ Mild hypertensive retinopathy requires blood pressure control only.
 | Malignant retinopathy | Moderate retinopathy plus optic disc swelling | Strong association with mortality |
 
 [p. 267]
+
+Moderate hypertensive retinopathy patients in addition to blood pressure control benefit from further assessment of vascular risk factors (e.g. cholesterol levels) and, if indicated, risk reduction therapy (e.g. cholesterol lowering agents).
+
+Malignant hypertensive retinopathy In such instances, physicians should aim for a small stepwise control of blood pressure over a few hours, and avoid a sudden reduction in blood pressure which may reduce perfusion of optic nerve head and central nervous system (causing stroke).
+
+Note. With adequate hypertension treatment, resolution of signs may occur over a period of up to a year. Thus follow-up of patients for a year may be needed.

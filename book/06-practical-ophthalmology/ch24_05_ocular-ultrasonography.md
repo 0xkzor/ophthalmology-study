@@ -2,69 +2,19 @@
 
 [p. 521]
 
-## AMPLIFIER
-
-designated in numerical sequence as N,,P,,N,,P,N, and P3 (Fig. 24.30B). The significant component includes N2 and P₂ 15 recorded at 90 and 120 m sec, respectively.
-
-Pattern-reversal VEP consists mainly of a positive wave (P100) 10 10 and two negative waves (N75 and N135) (Fig. 24.30C). The)
-
-commonest wave used for clinical cases is P, since it is a very (µ
-
-V
-
-100' robust measure with minimal interocular and intra-subject 5
-
-Amplitude measurement variation.
-
-In the lesions affecting the conduction of the nerve impulse by visual pathway (e.g. retrobulbar neuritis) the amplitude is reduced and there is delay in the transmission time. The timing of the response is more reliable than the amplitude. Increased latency A T is also common in macular dysfunction; therefore, a delayed VEP 1
-
-50 100 150 200
-
-0 250 should not be considered pathognomic of optic nerve disease. Time (msec)
-
-### Flash VEP
-
 ## OCULAR ULTRASONOGRAPHY
 
-Ultrasonography has become a very useful diagnostic tool in 10 μV-ophthalmology. The diagnostic ophthalmic ultrasound is based P2 P3 upon pulse-echo' technique. Ultrasonic frequencies in the range of 10 MHz are used for ophthalmic diagnosis. Rapidly repeating short bursts of ultrasonic energy are beamed into the ocular and P1 orbital structures. A portion of this signal is returned back to the examining probe (transducer) from areas of reflectivity. The echoes detected by the transducer are amplified and converted N1
+Ultrasonography has become a very useful diagnostic tool in ophthalmology. The diagnostic ophthalmic ultrasound is based upon pulse-echo' technique. Ultrasonic frequencies in the range of 10 MHz are used for ophthalmic diagnosis. Rapidly repeating short bursts of ultrasonic energy are beamed into the ocular and orbital structures. A portion of this signal is returned back to the examining probe (transducer) from areas of reflectivity. The echoes detected by the transducer are amplified and converted into display form. The processed signal is displayed on cathode ray tubes in one of the two modes: A-scan or B-scan (Fig. 24.31). A-scan (Time amplitude). The A-scan produces a unidimensional image and echoes are plotted as spikes.
 
-N2 into display form. The processed signal is displayed on cathode ray tubes in one of the two modes: A-scan or B-scan (Fig. 24.31). -10-
-
-### N3
-
-A-scan (Time amplitude). The A-scan produces a unidimensional B image and echoes are plotted as spikes.
-
-200 300
-
-0
-
-100
-
-Interpretation of A-scan. (i) Distance between the two echo spikes Pattern reversal VEP provides an indirect measurement of tissue such as eyeball 10 μν
-
-P100 length or anterior chamber depth and lens thickness.
+Interpretation of A-scan. (i) Distance between the two echo spikes provides an indirect measurement of tissue such as eyeball length or anterior chamber depth and lens thickness.
 
 (ii) The height of the spike indicates the strength of the tissue sending back the echo. The cornea, lens and sclera produce very high amplitude spikes, while the vitreous membrane and vitreous haemorrhage produce lower spikes.
 
-0-
+B-scan (intensity modulation). B-scan produces two dimensional dotted section of the eyeball. The location, size and configuration of the structures is easy to interpret.
 
-B-scan (intensity modulation). B-scan produces two N 135 dimensional dotted section of the eyeball. The location, size and configuration of the structures is easy to interpret.
-
-Clinical uses of ocular ultrasound
-
-N75
-
--10-
+### Clinical uses of ocular ultrasound
 
 A-scan is used for measurement of:
-
-**Fig. 24.30 Technique of recording visually evoked response (A)**
-
-Labels in the figure: C; 100; 200; 300; 0.
-
-and normal records of flash VEP (B) and pattern-reversal VEP (C)
-
-and
 
 - Axial length, mainly for IOL power calculation (biometry),
 
@@ -150,17 +100,17 @@ See page 495
 
 [p. 523]
 
+### B
+
 ![FIGURE 24.33](../../images/06-practical-ophthalmology/ch24_p523_fig24-33.jpg)
 
 **Fig. 24.33 Normal OCT scan of retina: A, Macular region; B, Optic disc region**
 
-Labels in the figure: B.
+eyes.
 
 ![FIGURE 24.34](../../images/06-practical-ophthalmology/ch24_p523_fig24-34.jpg)
 
 **Fig. 24.34 Cystoid macular oedema: A, Fundus photograph showing**
-
-Labels in the figure: eyes..
 
 honey-comb appearance; B, Fundus fluorescein angiogram showing flower petal appearance; C, OCT picture showing cystoid spaces
 
@@ -428,11 +378,7 @@ Hypermetropia
 
 - Malignant glaucoma
 
-- Postoperative shallow anterior chamber due to
-
-- Leaking wound
-
-- Ciliochoroidal detachment
+- Postoperative shallow anterior chamber due to - Leaking wound - Ciliochoroidal detachment
 
 - Corneal perforation
 
@@ -450,7 +396,9 @@ Enumerate the causes of deep anterior chamber.
 
 - Keratoglobus
 
-- Keratoconus Anterior dislocation of lens in the anterior chamber
+- Keratoconus
+
+Anterior dislocation of lens in the anterior chamber
 
 - Posterior perforation of the globe
 
@@ -752,7 +700,9 @@ Enumerate the causes of tubular vision.
 
 - Terminal stage of advanced glaucomatous field defect
 
-- Advanced stage of retinitis pigmentosa. Enumerate the causes of ring scotoma.
+- Advanced stage of retinitis pigmentosa.
+
+Enumerate the causes of ring scotoma.
 
 - Glaucoma
 
@@ -766,9 +716,7 @@ Enumerate the causes of central scotoma.
 
 - Macular hole, cyst, degeneration.
 
-Enumerate the causes of bitemporal hemianopia.
-
-Central lesions of chiasma:
+Enumerate the causes of bitemporal hemianopia. Central lesions of chiasma:
 
 - Pituitary tumours (common)
 

@@ -228,11 +228,39 @@ Labels in the figure: In closed-globe injury either there is no corneal or scler
 
 [p. 423]
 
-**Fig. 18.3 Blood staining of cornea becomes reddish brown (Fig. 18.3) or greenish in colour and invisible. in later stages simulates dislocation of the clear lens into the anterior chamber. It clears very slowly from the periphery towards the centre, the whole process may take even more than two years. II. Sclera Partial thickness scleral wounds (lamellar scleral lacerations) may occur alone or in association with other lesions of closed- globe injury. III. Anterior chamber 1. Traumatic hyphaema (blood in the anterior chamber). It occurs due to injury to the iris or ciliary body vessels (circulus iridis major) (Fig. 18.4). It is the most common manifestation of blunt trauma. ■Treatment includes: • Conservative treatment is aimed at prevention of rise in V. Lens IOP and occurrence of secondary haemorrhage (re-bleed). Treatment involves head end elevation (45 degrees) and topical steroids. •Surgical treatment. A small hyphaema usually clears up with conservative treatment. A large non-resolving hyphaema causing raised IOP should be drained to avoid blood staining of the cornea. 2. Exudates. These may collect in the anterior chamber following traumatic uveitis.**
+![FIGURE 18.3](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p423_fig18-3.jpg)
+
+**Fig. 18.3 Blood staining of cornea**
+
+becomes reddish brown (Fig. 18.3) or greenish in colour and invisible.
+
+in later stages simulates dislocation of the clear lens into the anterior chamber. It clears very slowly from the periphery towards the centre, the whole process may take even more than two years.
+
+### II. Sclera
+
+Partial thickness scleral wounds (lamellar scleral lacerations) may occur alone or in association with other lesions of closed-globe injury.
+
+III. Anterior chamber
+
+1. Traumatic hyphaema (blood in the anterior chamber). It occurs due to injury to the iris or ciliary body vessels (circulus iridis major) (Fig. 18.4). It is the most common manifestation of blunt trauma.
+
+- Treatment includes:
+
+- Conservative treatment is aimed at prevention of rise in
+
+### V. Lens
+
+IOP and occurrence of secondary haemorrhage (re-bleed). Treatment involves head end elevation (45 degrees) and topical steroids.
+
+- Surgical treatment. A small hyphaema usually clears up with conservative treatment. A large non-resolving hyphaema causing raised IOP should be drained to avoid blood staining of the cornea.
+
+2. Exudates. These may collect in the anterior chamber
 
 ![FIGURE 18.4](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p423_fig18-4.jpg)
 
 **Fig. 18.4 Photograph of a patient with hyphaema**
+
+Labels in the figure: following traumatic uveitis..
 
 IV. Iris, pupil and ciliary body
 
@@ -328,11 +356,11 @@ VIII. Retina
 
 [p. 425]
 
+![FIGURE 18.8](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p425_fig18-8.jpg)
+
 **Fig. 18.8 Commotio retinae following blunt trauma**
 
-4. Traumatic proliferative retinopathy (Retinitis proliferans).
-
-It may occur secondary to vitreous haemorrhage, forming tractional bands.
+4. Traumatic proliferative retinopathy (Retinitis proliferans). It may occur secondary to vitreous haemorrhage, forming tractional bands.
 
 5. Retinal detachment. It may follow retinal tears or vitreo-retinal tractional bands.
 

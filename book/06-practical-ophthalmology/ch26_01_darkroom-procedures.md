@@ -156,9 +156,31 @@ While performing slit-lamp biomicroscopy, following routine may be adopted (Fig.
 
 1. Patient adjustment. Patient should be positioned comfortably in front of the slit-lamp with his/her chin resting on the chin rest and forehead opposed to head rest.
 
-2. Instrument adjustment. The height of the table housing the slit-lamp should be adjusted according to patient's height.
+2. Instrument adjustment. The height of the table housing the slit-lamp should be adjusted according to patient's height. The microscope and illumination system should be aligned with the patient's eye to be examined. Fixation target should be placed at the required position.
 
-The microscope and illumination system should be aligned with the patient's eye to be examined. Fixation target should be placed at the required position.
+3. Beginning slit-lamp examination. Some points to be kept in mind are:
+
+i. Examination should be carried out in semi-darkroom so that the examiner's eyes are partially dark adapted to ensure sensitivity to low intensities of light.
+
+ii. Diffuse illumination should be used for a short time as necessary.
+
+iii. There should be a minimum exposure of retina to light.
+
+iv. Medications like ointments and anaesthetic eye drops produce corneal surface disturbances which can be mistaken for pathology.
+
+v. Low magnification should be first used to locate the pathology and higher magnification should then be used to examine it.
+
+vi. Start with diffuse illumination and examine the lid margins, bulbar conjunctiva, limbus, cornea, tear film, aqueous, iris and the lens one by one.
+
+### Methods of illumination
+
+There are 7 basic methods of illumination using the slit-lamp as described by Berliner:
+
+1. Diffuse illumination. A diffuse broad beam of light is used, and a general view of the anterior segment of eye is observed.
+
+2. Direct illumination. The slit beam and microscope are focused on the same area, and examination is performed. Changes in the corneal stroma and epithelium are better noted by this technique.
+
+3. Indirect illumination. The slit beam is focused on a position just beside the area to be examined. Corneal microcysts and vacuoles can be best observed by this method.
 
 ![FIGURE 26.5](../../images/06-practical-ophthalmology/ch26_p575_fig26-5.jpg)
 
@@ -172,6 +194,8 @@ The microscope and illumination system should be aligned with the patient's eye 
 
 7. Oscillatory illumination of Koeppe. In this, the beam is given an oscillatory movement by which it is often possible to see minute objects or filaments, especially in the aqueous which would otherwise escape detection.
 
+## GONIOSCOPY
+
 Owing to lack of transparency of corneoscleral junction and total internal reflection of light (emitted from angle structures) at anterior surface of cornea it is not possible to visualize the angle of anterior chamber directly. Therefore, a device (goniolens) is used to divert the beam of light and this technique of biomicroscopic examination of the angle of anterior chamber is called gonioscopy.
 
 Types of goniolens
@@ -180,13 +204,15 @@ i. Indirect goniolens provides a mirror image of the opposite angle, e.g. Goldma
 
 ii. Direct goniolens provides a direct view of the angle. Koeppe goniolens is the most popular type.
 
-Procedure The patient is seated upright on the slit-lamp. A drop of 1% methylcellulose is placed in the concavity of the goniolens and
+### Procedure
+
+The patient is seated upright on the slit-lamp. A drop of 1% methylcellulose is placed in the concavity of the goniolens and
 
 ![FIGURE 26.6](../../images/06-practical-ophthalmology/ch26_p575_fig26-6.jpg)
 
 **Fig. 26.6 Goldmann's goniolens (A) and technique of**
 
-Labels in the figure: 3. Beginning slit-lamp examination. Some points to be kept in; mind are:; i. Examination should be carried out in semi-darkroom; so that the examiner's eyes are partially dark adapted to; ensure sensitivity to low intensities of light.; ii. Diffuse illumination should be used for a short time as; necessary.; iii. There should be a minimum exposure of retina to light.; iv. Medications like ointments and anaesthetic eye drops; produce corneal surface disturbances which can be; mistaken for pathology.; v. Low magnification should be first used to locate the; pathology and higher magnification should then be used; to examine it.; vi. Start with diffuse illumination and examine the lid margins,; bulbar conjunctiva, limbus, cornea, tear film, aqueous, iris; and the lens one by one.; Methods of illumination; There are 7 basic methods of illumination using the slit-lamp; as described by Berliner:; 1. Diffuse illumination. A diffuse broad beam of light is used,; and a general view of the anterior segment of eye is observed.; 2. Direct illumination. The slit beam and microscope are; focused on the same area, and examination is performed.; Changes in the corneal stroma and epithelium are better; noted by this technique.; 3. Indirect illumination. The slit beam is focused on a position; just beside the area to be examined. Corneal microcysts and; vacuoles can be best observed by this method.; GONIOSCOPY; A; B.
+Labels in the figure: A; B.
 
 gonioscopy (B)
 

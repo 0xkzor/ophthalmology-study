@@ -148,7 +148,9 @@ It is also called dry ARMD and is responsible for 90% cases. It is characterized
 
 [p. 285]
 
-Larger choroidal vessels underlying the areas of RPE atrophy may become visible and pre-existing drusen may disappear. Exudative ARMD
+Larger choroidal vessels underlying the areas of RPE atrophy may become visible and pre-existing drusen may disappear.
+
+Exudative ARMD
 
 Exudative ARMD is a type of late ARMD and is also called wet or neovascular ARMD. It accounts for 10% of cases of ARMD and is associated with rapidly progressing loss of vision.
 
@@ -156,19 +158,15 @@ Neovascular ARMD is characterized by following lesions (Fig. 12.25B):
 
 - Drusens with retinal pigment epithelial detachment (PED) seen as sharply circumscribed dome-shaped elevation.
 
-- Choroidal neovascularization (CNV) proliferating in sub- plaque.
-
-RPE space (type 1) is seen as greyish green or pinkish yellow raised lesion (Fig. 12.25B). The CNV proliferating in sub-retinal space (type 2) is seen as sub-retinal halo or pigment
+- Choroidal neovascularization (CNV) proliferating in sub-RPE space (type 1) is seen as greyish green or pinkish yellow raised lesion (Fig. 12.25B). The CNV proliferating in sub-retinal space (type 2) is seen as sub-retinal halo or pigment plaque.
 
 - Haemorrhagic pigment epithelial detachment (PED). May occur which appears as dark elevated mount.
 
 - Haemorrhagic detachment of neurosensory retina which assumes diffuse outline and a lighter red colour around and adjacent to the PED, may also occur.
 
-- Disciform sub-retinal scarring in the macular region may
+- Disciform sub-retinal scarring in the macular region may result from gradual organization of blood with further fibrovascular ingrowth.
 
 Diagnosis
-
-B result from gradual organization of blood with further fibrovascular ingrowth.
 
 Clinical diagnosis is made from the typical signs described above, which are best elucidated on examination of the macula by slit-lamp biomicroscopy with a +90D/+78D non-contact lens or Mainster contact lens.
 
@@ -176,23 +174,21 @@ Fundus fluorescein angiography (FFA) in ARMD
 
 Drusen, during the early phase of FFA show punctuate hyperfluorescence, corresponding to window defects due to overlying RPE atrophy. In the late phase, the hyperfluorescence may decrease in smaller drusen and increase in larger drusen.
 
-Geographic atrophy, in early phase of FFA is seen as a well-demarcated window defect with a mild increase of hyper- C fluorescence in late phase. On ICGA, there may be moderate loss of choriocapillaris with preservation of medium and large choroidal vessels.
+Geographic atrophy, in early phase of FFA is seen as a well-demarcated window defect with a mild increase of hyperfluorescence in late phase. On ICGA, there may be moderate loss of choriocapillaris with preservation of medium and large choroidal vessels.
 
 Choroidal neovascularization (CNV) in relation to foveal avascular zone is best detected by fundus fluorescein angiography and on indocyanine green angiography (gold standard investigation) CNV may be classical or occult:
 
-Classical CNV is seen as lacy hyperfluorescence with progressive leakage (Fig. 12.25C). It may be subfoveal, juxtafoveal or extrafoveal in location.
+- Classical CNV is seen as lacy hyperfluorescence with progressive leakage (Fig. 12.25C). It may be subfoveal, juxtafoveal or extrafoveal in location.
 
-- Occult CNV is seen as stippled hyperfluorescence (type
-
-**Fig. 12.25 Age-related macular degeneration: A, Non-exudative; B,**
-
-Labels in the figure: D.
-
-Exudative; C, FFA showing leakage and lacy pattern in CNV; D, OCT picture of CNV
-
-I) or as late leakage of undetermined source (type II). Investigation of choice is ICGA.
+- Occult CNV is seen as stippled hyperfluorescence (type I) or as late leakage of undetermined source (type II). Investigation of choice is ICGA.
 
 On autofluorescence imaging, areas of geographic atrophy shows hyperfluorescence.
+
+![FIGURE 12.25](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p285_fig12-25.jpg)
+
+**Fig. 12.25 Age-related macular degeneration: A, Non-exudative; B, Exudative; C, FFA showing leakage and lacy pattern in CNV; D, OCT picture of CNV**
+
+Labels in the figure: A; B; C; D.
 
 - Focal areas of hyper and/or hypopigmentation of retinal pigment epithelium may be seen.
 

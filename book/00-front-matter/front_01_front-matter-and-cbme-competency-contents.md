@@ -56,9 +56,9 @@ JAYPEE
 
 [p. pdf 2]
 
-### Preface
+Preface stube
 
-Contents stube vii
+Contents vii
 
 Contents-As per Competency-Based Medical Education (CBME) Curriculum of Ophthalmology
 
@@ -108,7 +108,13 @@ Section IV: Ocular Therapeutics tics
 
 19. Ocular Pharmacology
 
-20. Lasers and Cryotherapy in Ophthalmology xiii
+20. Lasers and Cryotherapy in Ophthalmology
+
+Section V: Systemic and Community Ophthalmology Community
+
+21. Systemic Ophthalmology
+
+22. Community Ophthalmology ology xiii
 
 03
 
@@ -156,12 +162,6 @@ Reflexes
 
 456
 
-Section V: Systemic and Community Ophthalmology Community
-
-21. Systemic Ophthalmology
-
-22. Community Ophthalmology ology
-
 463
 
 473
@@ -172,8 +172,6 @@ Section V: Systemic and Community Ophthalmology Community
 
 Section VI: Practical Ophthalmology
 
-491
-
 23. Practical Ophthalmology and Related AETCOM Modules
 
 24. Clinical Methods and Skill Exercises in Ophthalmology
@@ -181,6 +179,14 @@ Section VI: Practical Ophthalmology
 25. Clinical Ophthalmic Cases, OSCE and Viva Questions
 
 26. Darkroom Procedures
+
+27. Ophthalmic Instruments and Operative Ophthalmology
+
+28. Ophthalmology Logbook: Concepts and Templates
+
+Annexure: NMC Guidelines for Eligibility to Appear in Examination Index
+
+491
 
 494
 
@@ -190,15 +196,9 @@ Section VI: Practical Ophthalmology
 
 595
 
-27. Ophthalmic Instruments and Operative Ophthalmology
-
-28. Ophthalmology Logbook: Concepts and Templates
-
 615
 
 623
-
-Annexure: NMC Guidelines for Eligibility to Appear in Examination Index
 
 627 veolamisdire@ytinummo
 
@@ -412,53 +412,55 @@ Lecture, Small Written/Viva 15 358 56 384 group discussion voce 16
 
 DOAP session Skill assessment 15 358 56 16 384 [p. pdf 7] xiv Contents-As per Competency-Based Medical Education (CBME)Curriculum of Ophthalmology
 
-A B C D Number COMPETENCY Domain Level K/ Core The student should be
+## A B C D E
+
+Number COMPETENCY Domain Level K/ Core The student should be
 
 ## K/S/A/C KH/SH/P (Y/N)
 
 able to
 
-OP2.3 Demonstrate under S SH supervision clinical procedures performed in the lid including: bells phenomenon, assessment of entropion/ectropion, perform the regurgitation test of lacrimal sac, massage technique in congenital dacryocystitis, and trichiatic cilia removal by epilation
+OP2.3 Demonstrate under S SH Y supervision clinical procedures performed in the lid including: bells phenomenon, assessment of entropion/ectropion, perform the regurgitation test of lacrimal sac, massage technique in congenital dacryocystitis, and trichiatic cilia removal by epilation
 
-OP2.4 Describe the etiology, K KH clinical presentation. Discuss the complications and management of orbital cellulitis
+OP2.4 Describe the etiology, K KH Y clinical presentation. Discuss the complications and management of orbital cellulitis
 
-OP2.5 Describe the clinical features K ΚΗ on ocular examination and wala management of a patient with cavernous sinus thrombosis
-
-OP2.6 Enumerate the causes and K ΚΗ describe the differentiating features, and clinical features and management of proptosis
-
-OP2.7 Classify the various types of K KH orbital tumours. Differentiate the symptoms and signs of the presentation of various types of ocular tumours
-
-OP2.8 List the investigations K KH
+OP2.5 Describe the clinical features K ΚΗ Y
 
 G
 
-E F Chapter No. Page No. Suggested Suggested assessment teaching learning method method 358 Y DOAP session, Skill assessment 15 56 16 384 Lecture
+### F
 
-Y Lecture, Small Written/Viva 17 403 group discussion voce
+Chapter No. Page No. Suggested
 
-### Y Lecture, Small
+Suggested assessment teaching learning method method 358 DOAP session, Skill assessment 15 56 16 384 Lecture
 
-Written/Viva 17 406 congroup discussion voce
+Lecture, Small Written/Viva 17 403 group discussion voce
 
-Y Lecture, Small Written/Viva 17 75 398 group discussion voce 25 554
+### Lecture, Small
 
-Y Lecture, Small 17 412 Written/Viva group discussion voce
+Written/Viva 17 406 congroup discussion voce on ocular examination and wala management of a patient with cavernous sinus thrombosis
 
-### Y Lecture, Small
+OP2.6 Enumerate the causes and K ΚΗ Y describe the differentiating features, and clinical features and management of proptosis
 
-Written/Viva 17 412 10 group discussion voce helpful in diagnosis of orbital tumours. Enumerate the indications for appropriate referral Number of Topic: Conjunctiva Competencies: (09) OP3.1 Elicit document and present S SH an appropriate history in a patient presenting with a "red eye" including congestion, discharge, pain Demonstrate document S
+OP2.7 Classify the various types of K KH Y orbital tumours. Differentiate the symptoms and signs of the presentation of various types of ocular tumours
 
-OP3.2 SH
+OP2.8 List the investigations K KH Y
 
-Y and present the correct method of examination of a "red eye" including vision assessment, corneal lustre, pupil abnormality, ciliary tenderness Describe the etiology, ΚΗ
+Lecture, Small Written/Viva 17 75 398 group discussion voce 25 554
 
-Y
+Lecture, Small 17 412 Written/Viva group discussion voce
 
-OP3.3 K pathophysiology, ocular features, differential diagnosis, complications and management of various causes of conjunctivitis
+### Lecture, Small
+
+Written/Viva 17 412 10 group discussion voce helpful in diagnosis of orbital tumours. Enumerate the indications for appropriate referral Number of
+
+Topic: Conjunctiva Competencies: (09) OP3.1 Elicit document and present S SH Y an appropriate history in a patient presenting with a "red eye" including congestion, discharge, pain Demonstrate document S
+
+OP3.2 SH Y and present the correct method of examination of a "red eye" including vision assessment, corneal lustre, pupil abnormality, ciliary tenderness Describe the etiology, ΚΗ Y OP3.3 K pathophysiology, ocular features, differential diagnosis, complications and management of various causes of conjunctivitis
 
 Number of procedures that require certification: (NIL)
 
-Y DOAP session Skill assessment 5 59 494 24
+DOAP session Skill assessment 5 59 494 24
 
 DOAP session Skill assessment 5 59 24 494
 
@@ -472,23 +474,69 @@ Contents-As per Competency-Based Medical Education (CBME) Curriculum of Ophthalm
 
 F
 
-E A B C D Number COMPETENCY Domain Level K/ Core The student should be
+E
+
+A B C D Number COMPETENCY Domain Level K/ Core The student should be
 
 ## K/S/A/C KH/SH/P (Y/N)
 
-able to Describe the etiology, Y OP3.4 K KH pathophysiology, ocular features, differential diagnosis, complications and management of trachoma
+able to Describe the etiology,
 
-OP3.5 Describe the etiology, K KH Y pathophysiology, ocular features, differential diagnosis, complications and management of vernal catarrh
+Y
 
-OP3.6 Describe the etiology, Y K ΚΗ pathophysiology, ocular features, differential diagnosis, complications and management of pterygium OP3.7 Describe the etiology, ΚΗ Y K pathophysiology, ocular features, differential diagnosis, complications and management of symblepharon
+OP3.4 K KH pathophysiology, ocular features, differential diagnosis, complications and management of trachoma
 
-OP3.8 Demonstrate correct S SH Y technique of removal of foreign body from the eye in a simulated environment S OP3.9 Demonstrate the correct SH Y H technique of instillation of eye drops in a simulated environment Number of Topic: Cornea Competencies: (10) OP4.1 Enumerate, describe and ΚΗ Y K discuss the types and causes of corneal ulceration
+OP3.5 Describe the etiology, K KH
 
-OP4.2 Enumerate and discuss the Y K ΚΗ differential diagnosis of infective keratitis K Y OP4.3 Enumerate the causes of ΚΗ corneal oedema
+Y pathophysiology, ocular features, differential diagnosis, complications and management of vernal catarrh
 
-OP4.4 Enumerate the causes and K ΚΗ Y discuss the management of dry eye
+OP3.6 Describe the etiology,
 
-OP4.5 Enumerate the causes of Y KH K corneal blindness Y OP4.6 Enumerate the indications K KH and the types of keratoplasty HI OP4.7 Enumerate the indications K ΚΗ Y and describe the methods of tarsorrhaphy
+Y
+
+K ΚΗ pathophysiology, ocular features, differential diagnosis, complications and management of pterygium OP3.7 Describe the etiology, ΚΗ
+
+Y
+
+K pathophysiology, ocular features, differential diagnosis, complications and management of symblepharon
+
+OP3.8 Demonstrate correct S SH
+
+Y technique of removal of foreign body from the eye in a simulated environment S OP3.9 Demonstrate the correct SH
+
+Y
+
+H technique of instillation of eye drops in a simulated environment Number of Topic: Cornea Competencies: (10) OP4.1 Enumerate, describe and ΚΗ
+
+Y
+
+K discuss the types and causes of corneal ulceration
+
+OP4.2 Enumerate and discuss the
+
+Y
+
+K ΚΗ differential diagnosis of infective keratitis K
+
+### Y
+
+OP4.3 Enumerate the causes of ΚΗ corneal oedema
+
+OP4.4 Enumerate the causes and K ΚΗ
+
+Y discuss the management of dry eye
+
+OP4.5 Enumerate the causes of KH
+
+Y
+
+K corneal blindness
+
+### Y
+
+OP4.6 Enumerate the indications K KH and the types of keratoplasty HI OP4.7 Enumerate the indications K ΚΗ
+
+Y and describe the methods of tarsorrhaphy
 
 G Page No. Chapter No.
 
@@ -534,9 +582,9 @@ Lecture, Small Written/Viva 373 15 group discussion voce
 
 Contents-As per Competency-Based Medical Education (CBME)Curriculum of Ophthalmology xvi
 
-B D A
+B D A E
 
-E G
+G
 
 F Chapter No.
 
@@ -548,37 +596,17 @@ Suggested assessment
 
 K/S/A/C KH/SH/P (Y/N) teaching able to
 
-OP4.8 Demonstrate technique of S SH
+OP4.8 Demonstrate technique of S SH Y removal of foreign body in the cornea in a simulated environment
 
-Y removal of foreign body in the cornea in a simulated environment
+OP4.9 Describe and discuss the Y K KH importance and protocols involved in eye donation and eye banking
 
-OP4.9 Describe and discuss the
+OP4.10 Counsel patients and family A/C SH Y about eye donation in a simulated environment Number of Topic: Sclera Competencies: (2) OP5.1 Define, enumerate and K ΚΗ Y describe the etiology, associated systemic conditions, clinical features complications indications for referral and management of episcleritis
 
-Y
+OP5.2 Define, enumerate and K ΚΗ Y describe the etiology, associated systemic conditions, clinical features, complications, indications for referral and management of scleritis Number of Topic: Iris and Anterior Chamber Competencies: (10) OP6.1 Describe clinical signs of K ΚΗ Y intraocular inflammation and enumerate the features that distinguish granulomatous from non-granulomatous inflammation. Identify acute iridocyclitis from chronic condition
 
-K KH importance and protocols involved in eye donation and eye banking
+OP6.2 Identify and distinguish K ΚΗ Y acute iridocyclitis from chronic iridocyclitis
 
-OP4.10 Counsel patients and family A/C SH
-
-Y about eye donation in a simulated environment Number of Topic: Sclera Competencies: (2) OP5.1 Define, enumerate and K ΚΗ
-
-Y describe the etiology, associated systemic conditions, clinical features complications indications for referral and management of episcleritis
-
-OP5.2 Define, enumerate and K ΚΗ describe the etiology, associated systemic conditions, clinical features, complications, indications for referral and management of scleritis Number of Topic: Iris and Anterior Chamber Competencies: (10) OP6.1 Describe clinical signs of K ΚΗ intraocular inflammation and enumerate the features that distinguish granulomatous from non-granulomatous inflammation. Identify acute iridocyclitis from chronic condition
-
-OP6.2 Identify and distinguish K ΚΗ
-
-Y acute iridocyclitis from chronic iridocyclitis
-
-OP6.3 Enumerate systemic KH
-
-Y
-
-K conditions that can present as iridocyclitis and describe their ocular manifestations
-
-### Y
-
-OP6.4 Describe and distinguish K KH hyphema and hypopyon
+OP6.3 Enumerate systemic KH Y K conditions that can present as iridocyclitis and describe their ocular manifestations Y OP6.4 Describe and distinguish K KH hyphema and hypopyon
 
 OP6.5 Describe and discuss K KH the angle of the anterior chamber and its clinical correlates learning method method 421 DOAP session Skill assessment 18
 
@@ -590,13 +618,11 @@ Number of procedures that require certification: (NIL)
 
 Lecture, Small 138 Written/Viva 7 group discussion voce
 
-139 Lecture, Small Written/Viva 7 Y group discussion voce
+139 Lecture, Small Written/Viva 7 group discussion voce
 
 Number of procedures that require certification: (NIL)
 
-Lecture, Small
-
-Y Written/Viva 8 150, 155 group discussion voce
+Lecture, Small 8 Written/Viva 150, 155 group discussion voce
 
 150, 155 Lecture, Small Written/Viva 8 group discussion voce 537 25
 

@@ -22,7 +22,7 @@
    "PART B: CLINICAL SKILL VIDEOS",
    "PART C: SURGICAL VIDEOS",
    "K/S/A/C KH/SH/P (Y/N)",
-   "K/S/A/C KH/SH/P (Y/N)",
+   "A B C D E",
    "K/S/A/C KH/SH/P (Y/N)"
   ],
   "pdf": [
@@ -48,7 +48,7 @@
    "K/S/A/C KH/SH/P (Y/N)",
    "K/S/A/C KH/SH/P (Y/N)",
    "K/S/A/C KH/SH/P (Y/N)",
-   "OP9.4 K KH Y",
+   "OP9.4 K KH",
    "K/S/A/C KH/SH/P (Y/N)",
    "SECTION",
    "ANATOMY AND",
@@ -871,6 +871,8 @@
   "heads": [
    "ECTATIC CONDITIONS OF CORNEA",
    "KERATOCONUS",
+   "KERATOGLOBUS",
+   "KERATOCONUS POSTERIOR",
    "ABNORMALITIES OF CORNEAL TRANSPARENCY",
    "CORNEAL OEDEMA",
    "CORNEAL OPACITY"
@@ -1531,6 +1533,7 @@
   ],
   "heads": [
    "CLINICAL WORK UP AND INVESTIGATIONS",
+   "DIAGNOSIS",
    "MANAGEMENT"
   ],
   "pdf": [
@@ -1801,7 +1804,7 @@
   "num": 12,
   "title": "Diseases of Retina",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch12_04_etiopathogenesis.md",
+  "file": "ch12_04_retinopathy-in-pregnancy-induced-hypertension.md",
   "pages": [
    "267",
    "268",
@@ -1810,9 +1813,9 @@
    "271"
   ],
   "heads": [
-   "ETIOPATHOGENESIS",
    "RETINOPATHY IN PREGNANCY-INDUCED HYPERTENSION",
    "DIABETIC RETINOPATHY",
+   "ETIOPATHOGENESIS",
    "CLASSIFICATION AND FEATURES"
   ],
   "pdf": [
@@ -2015,9 +2018,7 @@
   "pages": [
    "302",
    "303",
-   "305",
-   "306",
-   "307"
+   "305"
   ],
   "heads": [
    "CHAPTER",
@@ -2040,22 +2041,20 @@
   "num": 13,
   "title": "Neuro-ophthalmology",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch13_02_pupillary-reflexes-and-their-abnormalities.md",
+  "file": "ch13_02_retrochiasmal-lesions.md",
   "pages": [
+   "305",
+   "306",
    "307",
    "308",
-   "309",
-   "310",
-   "312"
+   "309"
   ],
   "heads": [
+   "RETROCHIASMAL LESIONS",
    "PUPILLARY REFLEXES AND THEIR ABNORMALITIES",
    "PUPILLARY REFLEXES",
    "EXAMINATION OF PUPILLARY REFLEXES",
-   "ABNORMALITIES OF PUPILLARY REACTIONS",
-   "ANISOCORIA",
-   "DISEASES OF OPTIC NERVE",
-   "OPTIC NEURITIS"
+   "ABNORMALITIES OF PUPILLARY REACTIONS"
   ],
   "pdf": [
    310,
@@ -2068,7 +2067,30 @@
   "num": 13,
   "title": "Neuro-ophthalmology",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch13_03_leber-s-hereditary-optic-neuropathy.md",
+  "file": "ch13_03_anisocoria.md",
+  "pages": [
+   "309",
+   "310",
+   "312"
+  ],
+  "heads": [
+   "ANISOCORIA",
+   "DISEASES OF OPTIC NERVE",
+   "OPTIC NEURITIS",
+   "LEBER'S HEREDITARY OPTIC NEUROPATHY"
+  ],
+  "pdf": [
+   310,
+   337
+  ],
+  "sec": "III"
+ },
+ {
+  "unit": "ch13",
+  "num": 13,
+  "title": "Neuro-ophthalmology",
+  "dir": "03-diseases-of-eye-and-ocular-adnexa",
+  "file": "ch13_04_other-hereditary-optic-neuropathies.md",
   "pages": [
    "312",
    "313",
@@ -2076,7 +2098,6 @@
    "315"
   ],
   "heads": [
-   "LEBER'S HEREDITARY OPTIC NEUROPATHY",
    "OTHER HEREDITARY OPTIC NEUROPATHIES",
    "TOXIC AND NUTRITIONAL OPTIC NEUROPATHIES",
    "ANTERIOR ISCHAEMIC OPTIC NEUROPATHY (AION)"
@@ -2092,7 +2113,7 @@
   "num": 13,
   "title": "Neuro-ophthalmology",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch13_04_traumatic-optic-neuropathy.md",
+  "file": "ch13_05_traumatic-optic-neuropathy.md",
   "pages": [
    "315",
    "316",
@@ -2118,7 +2139,7 @@
   "num": 13,
   "title": "Neuro-ophthalmology",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch13_05_symptomatic-disturbances-of-the-vision.md",
+  "file": "ch13_06_symptomatic-disturbances-of-the-vision.md",
   "pages": [
    "321",
    "322",
@@ -2146,7 +2167,7 @@
   "num": 13,
   "title": "Neuro-ophthalmology",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch13_06_malingering.md",
+  "file": "ch13_07_malingering.md",
   "pages": [
    "325",
    "327"
@@ -2172,7 +2193,7 @@
   "num": 13,
   "title": "Neuro-ophthalmology",
   "dir": "03-diseases-of-eye-and-ocular-adnexa",
-  "file": "ch13_07_ocular-signs-in-head-injury.md",
+  "file": "ch13_08_ocular-signs-in-head-injury.md",
   "pages": [
    "327"
   ],
@@ -2371,7 +2392,6 @@
   "file": "ch15_01_disorders-of-eyelids.md",
   "pages": [
    "356",
-   "357",
    "358",
    "359",
    "360"
@@ -3218,9 +3238,9 @@
    "INTRODUCTION",
    "WHO: PREVENTION OF BLINDNESS PROGRAMME",
    "VISION 2020: THE RIGHT TO SIGHT",
+   "UNIVERSAL EYE HEALTH: A GLOBAL ACTION PLAN (GAP) 2014-2019",
    "VISION FOR THE FUTURE",
    "GLOBAL EYE HEALTH: VISION BEYOND 2020",
-   "UNIVERSAL EYE HEALTH: A GLOBAL ACTION PLAN (GAP) 2014-2019",
    "VISION FOR EVERYONE: A UNITED NATIONS RESOLUTION"
   ],
   "pdf": [
@@ -3375,7 +3395,7 @@
   "num": 24,
   "title": "Clinical Methods and Skill Exercises in Ophthalmology",
   "dir": "06-practical-ophthalmology",
-  "file": "ch24_05_amplifier.md",
+  "file": "ch24_05_ocular-ultrasonography.md",
   "pages": [
    "521",
    "522",
@@ -3386,7 +3406,6 @@
    "527"
   ],
   "heads": [
-   "AMPLIFIER",
    "OCULAR ULTRASONOGRAPHY",
    "OPTICAL COHERENCE TOMOGRAPHY",
    "RELATED QUESTIONS",
@@ -3496,9 +3515,9 @@
   "heads": [
    "GLAUCOMA",
    "A CASE OF PRIMARY ANGLE-CLOSURE GLAUCOMA",
+   "A CASE OF PRIMARY OPEN-ANGLE GLAUCOMA",
    "A CASE OF PHACOMORPHIC GLAUCOMA",
    "A CASE OF PHACOLYTIC GLAUCOMA",
-   "A CASE OF PRIMARY OPEN-ANGLE GLAUCOMA",
    "RELATED QUESTIONS"
   ],
   "pdf": [

@@ -150,9 +150,7 @@ Religion. Recording the religion of the patient may be helpful in ascertaining t
 
 ## CHIEF PRESENTING COMPLAINTS
 
-Chief presenting complaints of the patients should always be recorded in a chronological order with their duration.
-
-Common presenting ocular complaints are:
+Chief presenting complaints of the patients should always be recorded in a chronological order with their duration. Common presenting ocular complaints are:
 
 - Defective vision
 
@@ -234,7 +232,9 @@ Sudden painless onset of defective vision
 
 - Methyl alcohol amblyopia
 
-- Nonischaemic central retinal vein occlusion. Sudden painful loss of vision
+- Nonischaemic central retinal vein occlusion.
+
+Sudden painful loss of vision
 
 - Acute congestive glaucomas (primary or secondary)
 

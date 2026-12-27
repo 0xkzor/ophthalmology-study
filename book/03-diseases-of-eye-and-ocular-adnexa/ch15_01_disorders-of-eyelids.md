@@ -96,19 +96,37 @@ Parts of eyelid. Each eyelid is divided by a horizontal furrow (sulcus) into an 
 
 Position of lids. When the eye is open, the upper lid covers about one-sixth of the cornea and the lower lid just touches the limbus.
 
-Canthi. The two lids meet each other at medial and lateral angles (or inner and outer canthi). In Caucasians with the lids open, the lateral canthus is about 2 mm higher than the medial canthus. Palpebral aperture. It is the elliptical space between the upper and the lower lid. When the eyes are open it measures about
+Canthi. The two lids meet each other at medial and lateral angles (or inner and outer canthi). In Caucasians with the lids open, the lateral canthus is about 2 mm higher than the medial canthus. Palpebral aperture. It is the elliptical space between the upper and the lower lid. When the eyes are open it measures about [p. 357] or blood.
 
-[p. 357]
+![FIGURE 15.1](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p357_fig15-1.jpg)
 
 **Fig. 15.1 Gross anatomy of the eyelid**
 
-Labels in the figure: Upper palpebral; furrow; Orbital portion; Tarsal portion; Upper punctum; or blood.; Medial canthus; Intermarginal; strip; Lower punctum; Lateral canthus; Openings of; tarsal glands; Lower palpebral; furrow.
+Labels in the figure: Upper palpebral; furrow; Orbital portion; Tarsal portion; Upper punctum; Medial canthus; Intermarginal; strip; Lower punctum; Lateral canthus; Openings of; tarsal glands; Lower palpebral; furrow.
+
+10-11 mm vertically in the centre and about 28-30 mm horizontally.
+
+Lid margin. It is about 2 mm broad and is divided into two parts by the punctum.
+
+- The medial, lacrimal portion is rounded and devoid of lashes or glands.
+
+- The lateral, ciliary portion consists of a rounded anterior border, a sharp posterior border (muco-cutaneous junction) and an intermarginal strip (between the two borders).
+
+- Gray line, also known as, the intermarginal sulcus, represents the underlying muscle Riolan just anterior to the tarsal plate. It divides the intermarginal strip into an anterior strip bearing 2-3 rows of lashes and a posterior strip on which openings of meibomian glands are arranged in a row. The splitting of the eyelids when required in operations is done at the level of gray line, into 2 parts.
+
+- Anterior lamina, comprising the skin, subcutaneous tissues and muscles;
+
+- Posterior lamina, comprising the tarsal plate and palpebral conjunctiva.
+
+## STRUCTURE
+
+Each eyelid consists (from anterior to posterior) of the
 
 ![FIGURE 15.2](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p357_fig15-2.jpg)
 
 **Fig. 15.2 Structure of the upper eyelid**
 
-Labels in the figure: 10-11 mm vertically in the centre and about 28-30 mm; horizontally.; Lid margin. It is about 2 mm broad and is divided into two; parts by the punctum.; .The medial, lacrimal portion is rounded and devoid of lashes; or glands.; •The lateral, ciliary portion consists of a rounded anterior; border, a sharp posterior border (muco-cutaneous; junction) and an intermarginal strip (between the two; borders).; • Gray line, also known as, the intermarginal sulcus, represents; the underlying muscle Riolan just anterior to the tarsal; plate. It divides the intermarginal strip into an anterior strip; bearing 2-3 rows of lashes and a posterior strip on which; openings of meibomian glands are arranged in a row. The; splitting of the eyelids when required in operations is done; at the level of gray line, into 2 parts.; - Anterior lamina, comprising the skin, subcutaneous; tissues and muscles;; - Posterior lamina, comprising the tarsal plate and palpebral; conjunctiva.; STRUCTURE; Each eyelid consists (from anterior to posterior) of the; following layers (Fig. 15.2):; Fat; Gland of Krause; Septum; Levator; Muller's muscle; Orbicularis; Peripheral arcade; Gland of Wolfring; Sweat gland.; Meibomian gland; in the tarsal plate; Marginal arcade; Mucocutaneous; junction; Lash with; Opening of; Zeis gland Gray line; meibomian gland; muscle of Rion.; Orbital septum; Lateral; palpebral; Medial palpebral; ligament; ligament; Inferior tarsus; Superior tarsus.
+Labels in the figure: following layers (Fig. 15.2):; Fat; Gland of Krause; Septum; Levator; Muller's muscle; Orbicularis; Peripheral arcade; Gland of Wolfring; Sweat gland.; Meibomian gland; in the tarsal plate; Marginal arcade; Mucocutaneous; junction; Lash with; Opening of; Zeis gland Gray line; meibomian gland; Orbital septum; Lateral; palpebral; Medial palpebral; ligament; ligament; Inferior tarsus; Superior tarsus.
 
 1. Skin. It is elastic, having a fine texture and is the thinnest in the body.
 
@@ -122,7 +140,7 @@ Orbicularis muscle which forms an oval sheet across the eyelids. It comprises th
 
 - Preseptal part lies anterior to septum orbitale and is loosely attached to it. At the junction of preseptal and pretarsal parts, the palpebral furrow is formed.
 
-- Pretarsal part is adhered firmly to the tarsus. A portion of the pretarsal fibres attaches to the anterior lacrimal crest and posterior lacrimal crest (called the Horner's muscle) plays a vital role in tear drainage. A small bundle of pretarsal muscle fibres that extends to the eyelid margin is called
+- Pretarsal part is adhered firmly to the tarsus. A portion of the pretarsal fibres attaches to the anterior lacrimal crest and posterior lacrimal crest (called the Horner's muscle) plays a vital role in tear drainage. A small bundle of pretarsal muscle fibres that extends to the eyelid margin is called muscle of Rion.
 
 Orbicularis muscle closes the eyelids and is supplied by zygomatic branch of the facial nerve. Therefore, in paralysis of facial nerve there occurs lagophthalmos which may be complicated by exposure keratitis.
 
@@ -202,9 +220,11 @@ virtually absent
 
 [p. 359]
 
-**Fig. 15.6 Cryptophthalmos**
+### Etiology
 
-Labels in the figure: Etiology.
+![FIGURE 15.6](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p359_fig15-6.jpg)
+
+**Fig. 15.6 Cryptophthalmos**
 
 8. Euryblepharon refers to unilateral or bilateral horizontal widening of palpebral fissure. It is usually associated with lateral canthal malposition and lateral ectropion. Congenital euryblepharon usually involves the lateral portion of lower eyelids.
 
@@ -262,21 +282,21 @@ Exact etiology is not known. Following factors have been implicated:
 
 - Pathological characteristic finding reported is lymphocytic infiltration of the dermis and loss of elastic fibres.
 
-Clinical features Phase of episodic eyelid inflammation is characterized by:
+### Clinical features
+
+Phase of episodic eyelid inflammation is characterized by:
 
 - Recurrent attacks of inflammation involving both upper
 
 The disease usually begins in pubertal age group and is equally common in males and females and peaks in teenage
 
-- The attack of painless eyelid swelling (non-pitting oedema)
+- The attack of painless eyelid swelling (non-pitting oedema) lasts for 2-3 days and may occur several times a year.
 
-lasts for 2-3 days and may occur several times a year.
+Quiescent phase of baggy eyelid folds
 
-Quiescent phase of baggy eyelid folds Quiescent phase occurs when, following recurrent attacks of eyelid oedema, the skin stretches and becomes atrophic. The quiescent phase occurs within 10 years of onset of active phase and is characterized by:
+Quiescent phase occurs when, following recurrent attacks of eyelid oedema, the skin stretches and becomes atrophic. The quiescent phase occurs within 10 years of onset of active phase and is characterized by:
 
-- 'Cigarette paper skin' that appear thin and finely wrinkled
-
-There occurs lid laxity, loose skin fold overhanging the lid margin and a pseudoepicanthal fold formation
+- 'Cigarette paper skin' that appear thin and finely wrinkled There occurs lid laxity, loose skin fold overhanging the lid margin and a pseudoepicanthal fold formation
 
 - Entropion, ectropion, orbital fat prolapse and lacrimal gland prolapse have also been reported to occur
 
@@ -284,7 +304,9 @@ There occurs lid laxity, loose skin fold overhanging the lid margin and a pseudo
 
 - This often makes the young patient appear much older than their actual age. At this stage, blepharochalasis can easily be mistaken for dermatochalasis, the disease of elderly, usually beginning after four decades of life.
 
-Treatment Medical treatment of active phase with systemic and topical steroid, anti-histaminic and anti-inflammatory drugs, has not been reported to change the overall course of the disease.
+### Treatment
+
+Medical treatment of active phase with systemic and topical steroid, anti-histaminic and anti-inflammatory drugs, has not been reported to change the overall course of the disease.
 
 ![FIGURE 15.7](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p359_fig15-7.jpg)
 

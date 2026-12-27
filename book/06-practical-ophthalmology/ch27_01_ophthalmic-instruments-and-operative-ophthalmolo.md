@@ -148,9 +148,13 @@ Complications encountered with it include retrobulbar haemorrhage, globe perfora
 
 [p. 597]
 
+![FIGURE 27.3](../../images/06-practical-ophthalmology/ch27_p597_fig27-3.jpg)
+
 **Fig. 27.3 A, Position of needle for retrobulbar block in the muscle cone; B, For peribulbar block in the peripheral orbital space**
 
-Labels in the figure: injuries, major operations like exenteration and the patients; willing for operation under general anaesthesia.; Important considerations. During general anaesthesia for ocular; surgery include:; • Use of relaxants, endotracheal intubation and controlled; respiration is preferred.; • It must be ensured that patient does not develop carbon; B; dioxide retention. When this occurs, choroid swells to many; times its normal value and ocular contents prolapse as soon; as the eye is opened.; •Anaesthetic agent like ketamine should be avoided for; A.
+Labels in the figure: B; A.
+
+![FIGURE 27.4](../../images/06-practical-ophthalmology/ch27_p597_fig27-4.jpg)
 
 **Fig. 27.4 Position of the needle on the skin for:**
 
@@ -166,15 +170,19 @@ This technique described in 1986 by Davis and Mandel has almost replaced the tim
 
 under:
 
-Technique, primarily involves the injection of 6 to 7 mL of local anaesthetic solution in the peripheral space of the orbit (Fig. 27.3B), from where it diffuses into the muscle cone and lids; leading to globe and orbicularis akinesia and anaesthesia. Classically, the peribulbar block is administered by two injections; first through the upper lid (at the junction of medial one-third and lateral two-thirds) and second through the lower lid (at the junction of lateral one-third and medial two-thirds) (Fig. 27.4B). After injection digital orbital compression or message is applied for 10 to 15 minutes.
-
-Anaesthetic solution used for peribulbar anaesthesia consists of a mixture of 2% lignocaine, and 0.5 to 0.75% bupivacaine
-
-(in a ratio of 2:1) with hyaluronidase 5 IU/mL and adrenaline one in one lac.
+Technique, primarily involves the injection of 6 to 7 mL of local anaesthetic solution in the peripheral space of the orbit (Fig. 27.3B), from where it diffuses into the muscle cone and lids; leading to globe and orbicularis akinesia and anaesthesia. Classically, the peribulbar block is administered by two injections; first through the upper lid (at the junction of medial one-third and lateral two-thirds) and second through the lower lid (at the junction of lateral one-third and medial two-thirds) (Fig. 27.4B). After injection digital orbital compression or message is applied for 10 to 15 minutes. Anaesthetic solution used for peribulbar anaesthesia consists of a mixture of 2% lignocaine, and 0.5 to 0.75% bupivacaine (in a ratio of 2:1) with hyaluronidase 5 IU/mL and adrenaline one in one lac.
 
 ## GENERAL ANAESTHESIA
 
-Indications include infants and children, anxious, non-cooperative and mentally retarded adults, perforating ocular intraocular surgeries, as it raises intraocular pressure
+Indications include infants and children, anxious, non-cooperative and mentally retarded adults, perforating ocular injuries, major operations like exenteration and the patients willing for operation under general anaesthesia.
+
+Important considerations. During general anaesthesia for ocular surgery include:
+
+- Use of relaxants, endotracheal intubation and controlled respiration is preferred.
+
+- It must be ensured that patient does not develop carbon dioxide retention. When this occurs, choroid swells to many times its normal value and ocular contents prolapse as soon as the eye is opened.
+
+- Anaesthetic agent like ketamine should be avoided for intraocular surgeries, as it raises intraocular pressure
 
 - In perforating injuries and other ocular emergency cases, use of suxamethonium should always be preferred over non-depolarizing relaxants as the risk of vomiting and regurgitation of stomach contents is less with it.
 
@@ -206,7 +214,9 @@ Electrolysis machine,
 
 Commonly used ophthalmic instruments can be grouped as
 
-I. Lid speculums Three types of speculums are in use:
+I. Lid speculums
+
+Three types of speculums are in use:
 
 1. Universal metallic eye speculum (Fig. 27.6). It is called universal eye speculum because it can be used for both eyes, i.e. right as well as left. It has two limbs and a spring mechanism with a screw to adjust the limbs. Its blades are open.
 
@@ -658,11 +668,7 @@ Labels in the figure: (iii) Can be used for suture tying..
 
 Labels in the figure: of hyphaema..
 
-4. Hydrodissection cannula (Fig. 27.61). It is a single bore 25G, 27G or 30G cannula with a 45° angulation at about [p. 605] 10 to 12 mm from the free end. The tip at the free end can be flattened or bevelled. Use: It is used to perform hydro dissection (separation of cortex from the posterior capsule)
-
-and hydrodelineation (separation of cortex from the nucleus)
-
-in phacoemulsification and manual SICS. This cannula is attached to the syringe carrying irrigating fluid. For hydrodissection its tip is introduced beneath the anterior capsular margin after capsulorhexis and fluid is injected to
+4. Hydrodissection cannula (Fig. 27.61). It is a single bore 25G, 27G or 30G cannula with a 45° angulation at about [p. 605] 10 to 12 mm from the free end. The tip at the free end can be flattened or bevelled. Use: It is used to perform hydro dissection (separation of cortex from the posterior capsule) and hydrodelineation (separation of cortex from the nucleus) in phacoemulsification and manual SICS. This cannula is attached to the syringe carrying irrigating fluid. For hydrodissection its tip is introduced beneath the anterior capsular margin after capsulorhexis and fluid is injected to
 
 ![FIGURE 27.61](../../images/06-practical-ophthalmology/ch27_p605_fig27-61.jpg)
 
@@ -676,11 +682,9 @@ in phacoemulsification and manual SICS. This cannula is attached to the syringe 
 
 Labels in the figure: A.
 
-6. Ring capsule polisher or posterior capsule polishing curette
+6. Ring capsule polisher or posterior capsule polishing curette (Fig. 27.63). It consists of a long handle and a bent slender neck. The tip of the instrument has a tiny circular ring. Use: It is used to clear and polish the posterior lens capsule to make it more clear in the extracapsular cataract surgery. It is specially used when a plaque or sticky cortex is adhered to
 
-(Fig. 27.63). It consists of a long handle and a bent slender neck. The tip of the instrument has a tiny circular ring. Use:
-
-It is used to clear and polish the posterior lens capsule to make it more clear in the extracapsular cataract surgery. It is specially used when a plaque or sticky cortex is adhered to
+![FIGURE 27.63](../../images/06-practical-ophthalmology/ch27_p605_fig27-63.jpg)
 
 **Fig. 27.63 Ring capsule polisher or posterior**
 
@@ -690,15 +694,17 @@ XI. Additional instruments for glaucoma surgery
 
 1. Scleral punch (Fig. 27.64). It is similar in shape to corneal scissors with spring action mechanism. Its one blade is sharp and thick which presses into the second blade which is a hollow rectangular frame. Use: To perform punch sclerectomy
 
+![FIGURE 27.64](../../images/06-practical-ophthalmology/ch27_p605_fig27-64.jpg)
+
 **Fig. 27.64 Scleral punch**
 
-2. Kelley's punch (Fig. 27.65). It consists of two blades. The inner larger blade is a stout thin rod with a cup like depression having sharp margins and facing backward. The outer smaller blade is a hollow tube which slides with a spring mechanism around the inner blade. While in use during trabeculectomy operation, its punch cuts the posterior lip of the anterior chamber entry site (Fig. 27.66). Use: It is used to punch out trabecular tissue in conventional as well as sutureless trabeculectomy operation.
+2. Kelley's punch (Fig. 27.65). It consists of two blades. The inner larger blade is a stout thin rod with a cup like depression having sharp margins and facing backward. The outer smaller blade is a hollow tube which slides with a spring mechanism around the inner blade. While in use during trabeculectomy operation, its punch cuts the posterior lip of the anterior chamber entry site (Fig. 27.66). Use: It is used to punch out trabecular tissue in conventional as well as sutureless
 
 ![FIGURE 27.65](../../images/06-practical-ophthalmology/ch27_p605_fig27-65.jpg)
 
 **Fig. 27.65 Kelley's punch**
 
-Labels in the figure: obtain subcapsular dissection..
+Labels in the figure: obtain subcapsular dissection.; trabeculectomy operation..
 
 ![FIGURE 27.66](../../images/06-practical-ophthalmology/ch27_p605_fig27-66.jpg)
 

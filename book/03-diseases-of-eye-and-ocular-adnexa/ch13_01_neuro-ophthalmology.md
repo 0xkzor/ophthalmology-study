@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 1 of 7. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 1 of 8. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 # Chapter 13 Neuro-ophthalmology
 
@@ -243,89 +243,57 @@ Labels in the figure: Sclera; Optic; -Circle; foramen; of Zinn Pial plexus Dura;
 
 [p. 305]
 
-arteries, circle of Zinn, central retinal artery and ophthalmic
-
-- Craniopharyngioma,
-
-- Chronic chiasmal arachnoiditis, and artery.
-
-- Fracture of base of skull
+arteries, circle of Zinn, central retinal artery and ophthalmic artery.
 
 ## LESIONS OF VISUAL PATHWAY
 
-3. Posterior chiasmal syndrome is produced by lesions affecting the caudal fibres in chiasma.
-
-Salient features and important causes of lesions of the visual Characteristic features are as below:
-
-pathway at different levels (Fig. 13.6) are as follows:
-
-- Paracentral bitemporal field defects occur because the
+Salient features and important causes of lesions of the visual pathway at different levels (Fig. 13.6) are as follows:
 
 ## OPTIC NERVE LESIONS
 
-1. Lesions of distal part of optic nerve macular fibres which cross more posteriorly in the chiasma are damaged in the posterior chiasmal lesions.
+1. Lesions of distal part of optic nerve
 
-- Visual acuity and colour vision may be preserved as temporal Salient features are:
+Salient features are:
 
-- Marked loss of vision or complete blindness on the affected side associated (See 1 and A in Fig. 13.6) with) with macular fibres are not, damaged.
+- Marked loss of vision or complete blindness on the affected side associated (See 1 and A in Fig. 13.6) with) with
 
-- Homonymous hemianopia on the contralateral side may Abolition of the direct light reflex on the ipsilateral side and consensual on the contralateral side.
+Abolition of the direct light reflex on the ipsilateral side and consensual on the contralateral side.
 
 - Near (accommodation) reflex is present.
 
-occur when posterior chiasmal lesions involve the optic tract (See 6 and F in Fig. 13.6).
+Common causes of optic nerve lesions are: optic atrophy, traumatic avulsion of the optic nerve, indirect optic neuropathy,
 
-Lateral chiasmal lesions
-
-Common causes of optic nerve lesions are: optic atrophy, Salient features of lateral chiasmal lesions (location 5 in Fig. traumatic avulsion of the optic nerve, indirect optic neuropathy, 13.6) are:
+13.6) are:
 
 ischemic optic neuropathy and acute optic neuritis.
 
-- Binasal hemianopia (Fig. 13.6E) associated with
-
 2. Lesions of proximal part of optic nerve.
 
-- Binasal hemianopic paralysis of the pupillary reflexes. These Salient features of such lesions are:
+Salient features of such lesions are:
 
-- Ipsilateral blindness, usually lead to partial descending optic atrophy.
+- Ipsilateral blindness,
 
-Common causes of such lesions are:
-
-- Contralateral superotemporal quadrantanopia, this is
-
-- Distension of third ventricle causing pressure on each side because while decussating in the optic chiasma some inferior nasal fibres loop in the proximal part of opposite of the chiasma and
-
-- Atheroma of the carotids or posterior communicating optic nerve (See 2 and B in Fig. 13.6).
+- Contralateral superotemporal quadrantanopia, this is because while decussating in the optic chiasma some inferior nasal fibres loop in the proximal part of opposite optic nerve (See 2 and B in Fig. 13.6).
 
 arteries.
 
 - Abolition of direct light reflex on the affected side and consensual on the contralateral side, and
 
-## RETROCHIASMAL LESIONS
-
-Retrochiasmal lesions include lesions of optic tract, lateral
-
 - Near reflex is intact.
-
-geniculate nucleus, optic radiations and occipital lobe.
 
 ## CHIASMAL LESIONS
 
-Contralateral homonymous hemianopia of different forms such as incomplete (congruous or uncongruous) or complete, Causes of chiasmal lesions depending upon the site of lesion is the predominant field
+Causes of chiasmal lesions
 
-1. Intrinsic causes, i.e. which produce thickening of chiasma defect of all retrochiasmal lesions.
+1. Intrinsic causes, i.e. which produce thickening of chiasma itself include gliomas, and multiple sclerosis.
 
-itself include gliomas, and multiple sclerosis.
-
-2. Extrinsic causes include compressive lesions such as pituitary Lesions of optic tract adenoma (most common cause), craniopharyngiomas, and Causes of optic tract lesions (location 6 and 7 in Fig. 13.6) meningioma.
+2. Extrinsic causes include compressive lesions such as pituitary adenoma (most common cause), craniopharyngiomas, and meningioma.
 
 include:
 
 3. Other causes of chiasmal syndrome include metabolic, toxic, traumatic, and inflammatory conditions (lymphoid hypophysitis and sarcoidosis).
 
-Intrinsic lesions include demyelinating diseases and infarction. Such lesions produce optic tract syndrome type II.
-
-- Extrinsic, i.e. compressive lesions include pituitary adenomas Features of chiasmal lesions
+Features of chiasmal lesions
 
 ### Chiasmal syndrome
 
@@ -333,9 +301,7 @@ Chiasmal syndrome refers to the set of signs and symptoms associated with lesion
 
 1. Anterior chiasmal syndrome is produced by lesions that affect the ipsilateral optic nerve fibres and the contralateral inferonasal fibres located in the Willebrand knee; typically producing the so-called junctional scotoma, i.e. a combination of central scotoma in one eye and temporal hemianopia defect in the other eye (See 3 and C in Fig. 13.6).
 
-2. Middle chiasmal syndrome is produced by lesions involving the decussating fibres in the body of chiasma (See 4 in Fig.
-
-13.6) typically producing:
+2. Middle chiasmal syndrome is produced by lesions involving the decussating fibres in the body of chiasma (See 4 in Fig. 13.6) typically producing:
 
 Bitemporal hemianopia (Fig. 13.6D) and
 
@@ -343,98 +309,34 @@ Bitemporal hemianopia (Fig. 13.6D) and
 
 Common causes of bitemporal hemianopia are:
 
-Pituitary adenoma, (most common cause), craniopharyngioma (common), tumours of optic thalamus, and large aneurysm of superior cerebellar or posterior cerebral arteries.
+Pituitary adenoma,
 
-- Other causes include syphilitic meningitis, gumma and tubercular meningitis.
+- Craniopharyngioma,
 
-Characteristic features include:
+- Chronic chiasmal arachnoiditis, and
 
-- Incongruous homonymous hemianopia, i.e. asymmetrical field defect involving either right halves of visual field of both eyes (right homonymous hemianopia (Fig. 13.6F) in left optic tract lesions) or left halves of visual fields of both eyes (left homonymous hemianopia due to lesions of right optic tract). This is explained anatomically by the fact that each optic tract contains fibres from the ipsilateral temporal half of retina and contralateral nasal half of retina.
+- Fracture of base of skull
 
-Contralateral hemianopic pupillary responses, i.e. Wernicke's reaction.
+3. Posterior chiasmal syndrome is produced by lesions affecting the caudal fibres in chiasma.
 
-Optic disc changes. Optic tract lesions produce descending type of partial optic atrophy characterized by temporal
+Characteristic features are as below:
 
-[p. 306]
+- Paracentral bitemporal field defects occur because the macular fibres which cross more posteriorly in the chiasma are damaged in the posterior chiasmal lesions.
 
-![FIGURE 13.6](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p306_fig13-6.jpg)
+- Visual acuity and colour vision may be preserved as temporal macular fibres are not, damaged.
 
-**Fig. 13.6 Lesions of the visual pathways at the level of: 1. optic nerve; 2. proximal part of optic nerve; 3. anterior chiasma; 4. central chiasma**
+- Homonymous hemianopia on the contralateral side may occur when posterior chiasmal lesions involve the optic tract (See 6 and F in Fig. 13.6).
 
-Labels in the figure: 5; 11; 10; A (1); B (2); C (3); D (4); DO; E 5); FL (6,7); G (8); H (9); I (10); J (11); K (12); L (13).
+### Lateral chiasmal lesions
 
-5. lateral chiasma (both sides); 6. optic tract; 7. geniculate body; 8. part of optic radiations in temporal lobe; 9. part of optic radiations in parietal lobe; 10. optic radiations; 11. visual cortex sparing the macula; 12. visual cortex, only macula; 13. bilateral visual cortex only macula pallor on the side of lesion and bow-tie atrophy on the contralateral side.
+Salient features of lateral chiasmal lesions (location 5 in Fig.
 
-- Visual acuity is usually intact in the intrinsic lesions of optic tract.
+- Binasal hemianopia (Fig. 13.6E) associated with
 
-- Ipsilateral third nerve palsy and ipsilateral hemiplegia may be associated with optic tract lesions in some cases.
+- Binasal hemianopic paralysis of the pupillary reflexes. These usually lead to partial descending optic atrophy.
 
-Lesions of lateral geniculate nucleus
+Common causes of such lesions are:
 
-Characteristic features of lateral geniculate nucleus (LGN) lesions are as below:
+- Distension of third ventricle causing pressure on each side of the chiasma and
 
-- Homonymous hemianopia produced is usually incongruous (Fig. 13.6F).
-
-- Pupillary reflexes are normal, as fibres for pupillary reflexes from the optic tract are diverted to pretectal nucleus and do not reach the LGN.
-
-Optic disc pallor may occur due to partial descending atrophy. Lesions of optic radiations
-
-Common lesions of optic radiations include:
-
-- Vascular occlusions,
-
-- Tumours (primary or secondary),
-
-- Trauma, and
-
-- Temporal lobectomy for seizures.
-
-Characteristic features include:
-
-1. Visual field defects in the lesions of optic radiations vary depending upon the site of lesion as below:
-
-- Superior quadrantic hemianopia (pie in the sky) (Fig. 13.6G) is produced when inferior fibres are involved in temporal lobe lesions (location 8 in Fig. 13.6). Anatomically, it is explained by the fact that inferior fibres of optic radiations contain fibres from ipsilateral lower temporal retina and contralateral lower nasal retina. Inferior most fibres of optic radiation form the so called Meyer's loop.
-
-- Inferior quadrantic hemianopia (pie on the floor) (Fig. 13.6H) is produced when superior fibres are involved in parietal lobe lesions (location 9 in Fig. 13.6). This is explained anatomically by the fact that superior fibres of optic radiations contain fibres from ipsilateral upper temporal retina and contralateral upper nasal retina.
-
-- Complete homonymous hemianopia, (Fig. 13.61) is produced when total fibres of optic radiations (location 10 in Fig. 13.6), are involved sometimes with sparing of macula (as macular fibres lie in the central part of optic radiations).
-
-2. Pupillary reflexes are spared in lesions of optic radiations.
-
-[p. 307]
-
-3. Optic disc atrophy does not occur in lesions of optic radiations, as the second order neurons synapse in the lateral geniculate nucleus (LGN).
-
-### Lesions of visual cortex
-
-Characteristic features of visual cortex lesions can be described as visual field defects and other manifestations.
-
-I. Visual field defects in occipital lobe lesions include:
-
-- Congruous homonymous hemianopia (Fig. 13.6J) (usually sparing the macula) is a feature of occlusion of posterior cerebral artery supplying the anterior part of visual cortex (location 11 in Fig. 13.6).
-
-- Congruous homonymous macular defects (Fig. 13.6K) occur in lesions of the tip of occipital cortex (location 12 in Fig. 13.6) following head injury or gunshot injuries.
-
-- Bilateral homonymous hemianopia with macula sparing producing a picture of ring scotoma is seen in bilateral occipital lobe lesions.
-
-- Bilateral homonymous macular defects, presenting like bilateral central scotoma (Fig. 13.6L) occur in bilateral lesions of occipital cortex (location 13 in Fig. 13.6).
-
-Note. Pupillary light reflexes are normal and optic atrophy does not occur following visual cortex lesions.
-
-II. Other manifestations of occipital lobe lesions include:
-
-- Cortical blindness can occur in bilateral occipital lobe lesions.
-
-- Anton syndrome, also known as visual anosognosia, is characterized by denial of blindness by the patients suffering from cortical blindness.
-
-- Riddoch syndrome or phenomenon refers to statokinetic dissociation (SKD), i.e., the ability to perceive kinetic targets within the defective visual field in which static targets are not seen. In other words, it is typical that patients with damaged occipital lobes can still appreciate motion in the blind field.
-
-Dyschromatopsia, i.e. acquired colour blindness.
-
-- Visual hallucinations occurring in occipital lobe lesions are unformed, while in temporal lobe lesions the visual hallucinations are formed (Charles Bonnet syndrome).
-
-- Palinopsia, i.e. persistent or recurrent perception of a visual image, may occur.
-
-- Visual anaesthesia, i.e. transpositioning of visual stimuli from one hemifield to another.
-
-- Polyopsia, i.e. multiple images of a single object, seen in occipital lobe lesions, does not disappear on closing of eye.
+- Atheroma of the carotids or posterior communicating

@@ -74,13 +74,13 @@ Localizing anterior orbital masses
 
 ![FIGURE 17.4](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p401_fig17-4.jpg)
 
-**Fig. 17.4 Luedde's exophthalmometer pathologically soft tissue masses which are radiologically**
+**Fig. 17.4 Luedde's exophthalmometer**
 
-Labels in the figure: used initial radiological investigation. Commonly required; exposures are in the Caldwell view, the Water's view, a lateral; view and the Rhese view (for optic foramina). X-ray signs; of orbital diseases include enlargement of orbital cavity,; enlargement of optic foramina, calcification and hyperostosis.; 2. Computed tomography scanning. Presently, CT is the first; line imaging modality for orbital diseases. It is very useful; for determining the location and size of an orbital mass. A; combination of axial (CAT) and coronal (CCT) cut enables; a three-dimensional visualisation. CT scan is capable of; visualising various structures like globe, extraocular muscles; and optic nerves. Further, this technique is also useful; in examining areas adjacent to the orbits such as orbital; walls, cranial cavity, paranasal sinuses and nasal cavity. 3-D; reconstructions are especially useful in trauma cases.; Disadvantage is the inability to distinguish between.
+medium.
+
+![FIGURE 17.5](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p401_fig17-5.jpg)
 
 **Fig. 17.5 Hertel's exophthalmometer**
-
-Labels in the figure: medium..
 
 exophthalmometer (Fig. 17.5) is the most commonly used instrument. Its advantage is that it measures the two eyes simultaneously.
 
@@ -88,9 +88,7 @@ exophthalmometer (Fig. 17.5) is the most commonly used instrument. Its advantage
 
 ### C. Systemic examination
 
-A thorough examination should be conducted to rule out systemic causes of proptosis such as thyrotoxicosis, histiocytosis, and primary tumours elsewhere in the body
-
-(secondaries in orbits). Otorhinolaryngological examination is necessary when the paranasal sinus or a nasopharyngeal lesions.
+A thorough examination should be conducted to rule out systemic causes of proptosis such as thyrotoxicosis, histiocytosis, and primary tumours elsewhere in the body (secondaries in orbits). Otorhinolaryngological examination is necessary when the paranasal sinus or a nasopharyngeal lesions.
 
 mass appears to be a possible etiological factor.
 
@@ -108,17 +106,23 @@ These should include:
 
 - Urine analysis for Bence Jones proteins for multiple myeloma.
 
-III. Imaging techniques
+### III. Imaging techniques
 
 A. Non-invasive techniques
 
-1. Plain X-rays. Though with the availability of CT scan the plain X-rays have little value, but it is still the most frequently isodense, radiation exposure, and reactions to contrast
+1. Plain X-rays. Though with the availability of CT scan the plain X-rays have little value, but it is still the most frequently used initial radiological investigation. Commonly required exposures are in the Caldwell view, the Water's view, a lateral view and the Rhese view (for optic foramina). X-ray signs of orbital diseases include enlargement of orbital cavity, enlargement of optic foramina, calcification and hyperostosis.
+
+2. Computed tomography scanning. Presently, CT is the first line imaging modality for orbital diseases. It is very useful for determining the location and size of an orbital mass. A combination of axial (CAT) and coronal (CCT) cut enables a three-dimensional visualisation. CT scan is capable of visualising various structures like globe, extraocular muscles and optic nerves. Further, this technique is also useful in examining areas adjacent to the orbits such as orbital walls, cranial cavity, paranasal sinuses and nasal cavity. 3-D reconstructions are especially useful in trauma cases.
+
+Disadvantage is the inability to distinguish between pathologically soft tissue masses which are radiologically isodense, radiation exposure, and reactions to contrast
 
 3. Ultrasonography. It is a non-radiational non-invasive, completely safe and extremely valuable initial scanning procedure for orbital lesions. It is superior to CT scanning in actual tissue diagnosis of orbital lesions and can usually differentiate between solid, cystic, infiltrative and spongy masses. Doppler flow studies may help in diagnosing and monitoring vascular lesions such as capillary haemangioma.
 
 4. Magnetic resonance imaging (MRI). A major advance in the imaging techniques is very sensitive for detecting differences between normal and abnormal tissues due to its excellent image resolution. The technique produces tomographic images which are superficially very similar to CT scan but rely on entirely different physical principles for their production. MRI is mainly indicated for diseases located at the orbitocranial junction, e.g. optic sheath tumours. Orbital MRI requires fat-suppression to allow delineation of the soft tissue structures. MR angiography is useful in vascular lesions of the orbit.
 
-B. Invasive procedures Before the advent of CT and MR angiography, the invasive investigations were needed for vascular lesions as below:
+### B. Invasive procedures
+
+Before the advent of CT and MR angiography, the invasive investigations were needed for vascular lesions as below:
 
 - Orbital venography for the suspected orbital varix,
 
@@ -128,11 +132,11 @@ B. Invasive procedures Before the advent of CT and MR angiography, the invasive 
 
 Note. However, because of the availability of non-invasive techniques of CT and MR angiography, most of the vascular lesions can now be easily evaluated without the need of potentially dangerous invasive procedures mentioned above.
 
-IV. Histopathological studies The exact diagnosis of many orbital lesions cannot be made without the help of histopathological studies which can be accomplished by the following techniques:
+IV. Histopathological studies
 
-1. Fine-needle aspiration biopsy (FNAB). It is a reliable, accurate
+The exact diagnosis of many orbital lesions cannot be made without the help of histopathological studies which can be accomplished by the following techniques:
 
-(95%), quick and easy technique for cytodiagnosis in orbital tumours. The biopsy aspirate is obtained under direct vision in an obvious mass and under CT scan or ultrasonographic guidance in retrobulbar mass using a 23-gauge needle.
+1. Fine-needle aspiration biopsy (FNAB). It is a reliable, accurate (95%), quick and easy technique for cytodiagnosis in orbital tumours. The biopsy aspirate is obtained under direct vision in an obvious mass and under CT scan or ultrasonographic guidance in retrobulbar mass using a 23-gauge needle.
 
 [p. 402]
 
@@ -290,8 +294,6 @@ Antimongoloid slant, and
 
 - Optic atrophy may be associated in some cases due to narrow optic canal.
 
-Etiology
-
 ## ORBITAL INFECTIONS AND INFLAMMATIONS
 
 ## CLASSIFICATION
@@ -362,9 +364,11 @@ Preseptal (or periorbital) cellulitis refers to infection of the subcutaneous ti
 
 **Fig. 17.6 Preseptal cellulitis**
 
-Labels in the figure: days..
+Labels in the figure: Etiology; days..
 
-Causative organisms are usually Staphylococcus aureus or Streptococcus pyogenes and occasionally Haemophilus influenzae. Modes of infection. The organisms may invade the preseptal tissue by any of the following modes.
+Causative organisms are usually Staphylococcus aureus or Streptococcus pyogenes and occasionally Haemophilus influenzae.
+
+Modes of infection. The organisms may invade the preseptal tissue by any of the following modes.
 
 1. Exogenous infection may result following skin lacerations, insect bites and eyelid operations.
 

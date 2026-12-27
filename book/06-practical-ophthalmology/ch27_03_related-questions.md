@@ -86,9 +86,7 @@ These instruments form the basic intraocular surgery set.
 
 Name the additional instruments required for extracapsular cataract extraction.
 
-Cystitome, Vannas' scissors, McPherson's forceps, two-way irrigation-aspiration cannula; posterior capsule polisher.
-
-Name (pick up) the additional instruments required for an intraocular lens implantation.
+Cystitome, Vannas' scissors, McPherson's forceps, two-way irrigation-aspiration cannula; posterior capsule polisher. Name (pick up) the additional instruments required for an intraocular lens implantation.
 
 Anterior chamber cannula for injecting viscoelastic substance, intraocular lens (implant) holding forceps, foldable IOL injector and intraocular lens dialer.
 
@@ -150,9 +148,13 @@ What are the advantages of phacoemulsification over the conventional ECCE operat
 
 2. Early visual rehabilitation of the patient.
 
-3. Very less astigmatism. What is femtosecond laser-assisted cataract surgery (FLACS)?
+3. Very less astigmatism.
 
-FLACS is the most recent technique of micro-incision cataract surgery (MICS) in which femtosecond laser is used to perform certain steps which include capsulotomy, primary and secondary clear corneal incisions, astigmatic arcuate incisions and nuclear fragmentation. What are advantages of FLACS over conventional microphacoemulsification?
+What is femtosecond laser-assisted cataract surgery (FLACS)?
+
+FLACS is the most recent technique of micro-incision cataract surgery (MICS) in which femtosecond laser is used to perform certain steps which include capsulotomy, primary and secondary clear corneal incisions, astigmatic arcuate incisions and nuclear fragmentation.
+
+What are advantages of FLACS over conventional microphacoemulsification?
 
 - Capsulotomy is precise, accurate and predictable. Especially useful in mature and hypermature cataracts and when premium IOLs are planned.
 
@@ -348,9 +350,7 @@ What is Seton operation?
 
 In this operation, a valvular synthetic tube is implanted which drains the aqueous humour from the anterior chamber into the subconjunctival space.
 
-It is performed for neovascular glaucoma and intractable cases of primary and other secondary glaucomas where medical treatment and conventional filtration surgery fail.
-
-What are cycloablative procedures?
+It is performed for neovascular glaucoma and intractable cases of primary and other secondary glaucomas where medical treatment and conventional filtration surgery fail. What are cycloablative procedures?
 
 In these procedures, ciliary epithelium is destroyed to control the intraocular pressure. These procedures are used for absolute glaucoma. Commonly employed cycloablative procedures include: cyclocryopexy, cyclophotocoagulation and cyclodiathermy.
 
@@ -362,19 +362,11 @@ Argon
 
 - Glaucoma in aphakes.
 
-Krypton Diode
-
 ## ENUCLEATION AND EVISCERATION OPERATIONS
-
-Nd-YAG
 
 What is enucleation operation?
 
-Nd-YAG
-
 It is complete excision of the eyeball.
-
-Excimer
 
 Enumerate indications of enucleation.
 
@@ -394,17 +386,13 @@ Relative indications are:
 
 Anterior staphyloma.
 
-Indication for eye donation. Removal of eyes from the cadaver is presently the most common indication for enucleation.
-
-What precautions should be taken while performing enucleation in a patient with retinoblastoma?
+Indication for eye donation. Removal of eyes from the cadaver is presently the most common indication for enucleation. What precautions should be taken while performing enucleation in a patient with retinoblastoma?
 
 During enucleation, the longest possible piece of optic nerve should be excised.
 
 What is evisceration operation?
 
-It is removal of the contents of the eyeball leaving behind the sclera. Frill evisceration is preferred over simple evisceration.
-
-In this, only about 3 mm frill of the sclera is left around the optic nerve.
+It is removal of the contents of the eyeball leaving behind the sclera. Frill evisceration is preferred over simple evisceration. In this, only about 3 mm frill of the sclera is left around the optic nerve.
 
 What are the indications of evisceration?
 
@@ -418,9 +406,15 @@ How can the cosmetic appearance be improved after enucleation or evisceration op
 
 For best results, an orbital implant should be implanted at the time of surgery and an artificial eye of plastic should be worn after about 2 weeks of surgery. A delay in the use of artificial eye may lead to a contracted socket.
 
-Operations on Eyelids For important questions related to eyelid operations See pages 548-552.
+### Operations on Eyelids
 
-Lacrimal Apparatus Operations Questions related to operations on the lacrimal apparatus are described on pages 552-554.
+For important questions related to eyelid operations
+
+See pages 548-552.
+
+Lacrimal Apparatus Operations
+
+Questions related to operations on the lacrimal apparatus are described on pages 552-554.
 
 ## LASERS AND CRYOTHERAPY IN OPHTHALMOLOGY
 
@@ -436,13 +430,19 @@ Name the different types of lasers and their mechanism
 
 Mechanism of action
 
-Type of laser
+Type of laser Photocoagulation
 
-Photocoagulation Photocoagulation Photocoagulation
+Krypton Photocoagulation
 
-Frequency doubled
+Diode Photocoagulation
 
-Photocoagulation Photodisruption Photoablation
+### Frequency doubled
+
+Nd-YAG Photocoagulation
+
+Nd-YAG Photodisruption
+
+### Excimer Photoablation
 
 Enumerate uses of argon/diode laser.
 
@@ -454,7 +454,9 @@ In glaucoma:
 
 3. Laser iridotomy for narrow-angle glaucoma.
 
-4. Cyclophotocoagulation for absolute glaucoma. In lesions of retina:
+4. Cyclophotocoagulation for absolute glaucoma.
+
+In lesions of retina:
 
 1. Diabetic retinopathy
 
@@ -464,11 +466,15 @@ In glaucoma:
 
 4. Sickle-cell retinopathy
 
-5. Exudative age-related macular degeneration. What are the therapeutic uses of Nd-YAG laser?
+5. Exudative age-related macular degeneration.
+
+What are the therapeutic uses of Nd-YAG laser?
 
 1. Capsulotomy for thickened posterior capsule.
 
-2. Membranectomy for pupillary membranes. What are therapeutic applications of excimer laser?
+2. Membranectomy for pupillary membranes.
+
+What are therapeutic applications of excimer laser?
 
 1. LASIK for correction of refractive errors.
 

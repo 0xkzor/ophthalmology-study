@@ -96,71 +96,59 @@ Selective alpha 2 agonist
 
 - Brimonidine (0.2%). Mechanism of action. It is a selective alpha- 2 adrenergic agonist and lowers IOP by decreasing aqueous production and enhancing uveoscleral outflow. It has an additive effect to beta-blockers. Dosage: It has a peak effect of 2 hours and action lasts for 12 hours; so it is administered twice daily.
 
-- Apraclonidine (0.5%, 1%). It is also alpha-2 adrenergic agonist like brimonidine. It is an extremely potent ocular hypotensive drug and is commonly used prophylactically for prevention of IOP elevation following laser trabeculoplasty, YAG laser iridotomy and posterior capsulotomy. It is of limited use for [p. 445] once or twice daily. The drug is very effective, however, the long-term administration because of the high rate of ocular side-effects.
-
-phenomenon of 'short-term escape' and 'long-term drift' are well known. 'Short-term escape' implies marked initial fall in
+- Apraclonidine (0.5%, 1%). It is also alpha-2 adrenergic agonist like brimonidine. It is an extremely potent ocular hypotensive drug and is commonly used prophylactically for prevention of IOP elevation following laser trabeculoplasty, YAG laser iridotomy and posterior capsulotomy. It is of limited use for [p. 445] long-term administration because of the high rate of ocular side-effects.
 
 ## C. BETA-ADRENERGIC BLOCKERS
 
-IOP, followed by a transient rise with continued moderate These are, presently, the most frequently used antiglaucoma drugs. The commonly used preparations are timolol and betaxolol. Other available preparations include levobunolol, therapy.
+These are, presently, the most frequently used antiglaucoma drugs. The commonly used preparations are timolol and betaxolol. Other available preparations include levobunolol, therapy.
 
 carteolol and metipranolol.
 
-fall in IOP. The 'long-term drift' implies a slow rise in IOP in patients who were well controlled with many months of
+### Mechanism of action
 
-- Betaxolol. It is a cardioselective beta-blocker and thus can be Mechanism of action used safely in patients prone to attack of bronchial asthma; an advantage over timolol. It is available as 0.5% suspension, Timolol and levobunolol are nonselective beta-1 (cardiac)
-
-and beta-2 (smooth muscle, pulmonary) receptor blocking and 0.25% suspension, and is used twice daily. Its action starts within 30 minutes, reaches peak in 2 hours and lasts for 12 agents. Betaxolol has 10 times more affinity for beta-1 than hours. It is slightly less effective than timolol in lowering the beta-2 receptors.
+Timolol and levobunolol are nonselective beta-1 (cardiac) and beta-2 (smooth muscle, pulmonary) receptor blocking agents. Betaxolol has 10 times more affinity for beta-1 than beta-2 receptors.
 
 IOP.
 
-The drugs timolol and levobunolol lower IOP by blockade
+The drugs timolol and levobunolol lower IOP by blockade of beta-2 receptors in the ciliary processes, resulting in decreased aqueous production. The exact mechanism of action of betaxolol (cardioselective beta-blocker) is unknown. Additive effects. Beta-blockers have very good synergistic effect when combined with miotics; and are thus often used in combination in patients with POAG, unresponsive to the single drug.
 
-- Levobunolol. It is available as 0.5% solution and its salient of beta-2 receptors in the ciliary processes, resulting in features are almost similar to timolol.
+Indication and contraindication
 
-decreased aqueous production. The exact mechanism of
+Indications. Beta adrenergic blockers are useful in all types of glaucomas, viz., developmental, primary and secondary; narrow as well as open angle. Unless contraindicated due to systemic diseases, beta-blockers are frequently used as the first choice drug in POAG and all secondary glaucomas.
 
-- Carteolol. It is available as 1% and 2% solution and is almost action of betaxolol (cardioselective beta-blocker) is unknown.
+Contraindications. These drugs should be used with caution or not at all, depending on the severity of the systemic disease in patients with bronchial asthma, emphysema, COPD, heart blocks, congestive heart failure or cardiomyopathy. Betaxolol is the beta-blocker, of choice in patients at risk for pulmonary diseases. The other contraindication includes known drug allergies.
 
-similar to timolol except that it induces comparatively less Additive effects. Beta-blockers have very good synergistic bradycardia.
+Side-effects
 
-effect when combined with miotics; and are thus often used
-
-- Metipranolol. It is available as 0.1%, 0.3% and 0.6% solution in combination in patients with POAG, unresponsive to the and is almost similar to timolol in all aspects.
-
-single drug.
-
-### Indication and contraindication
-
-Indications. Beta adrenergic blockers are useful in all types
-
-D. CARBONIC ANHYDRASE INHIBITORS (CAIs)
-
-These are potent and most commonly used systemic antiglaucoma drugs. These include acetazolamide (most of glaucomas, viz., developmental, primary and secondary;
-
-frequently used), methazolamide, dichlorphenamide narrow as well as open angle. Unless contraindicated due to and ethoxzolamide. CAIS available for topical are include systemic diseases, beta-blockers are frequently used as the dorzolamide and brinzolamide.
-
-first choice drug in POAG and all secondary glaucomas.
-
-Contraindications. These drugs should be used with caution or Mechanism of action not at all, depending on the severity of the systemic disease As the name indicates CAIS inhibit the enzyme carbonic in patients with bronchial asthma, emphysema, COPD, heart anhydrase which is related to the process of aqueous humour blocks, congestive heart failure or cardiomyopathy. Betaxolol production. Thus, CAIs lower the IOP by reducing the aqueous is the beta-blocker, of choice in patients at risk for pulmonary humour formation.
-
-diseases. The other contraindication includes known drug Indications allergies.
-
-Orally used as additive therapy for short-term in the Side-effects management of all types of acute and chronic glaucomas.
-
-1. Ocular side-effects are not frequent. These include burning Their long-term use is reserved for patients with high risk of and conjunctival hyperaemia, superficial punctate keratopathy visual loss, where all other treatments fail.
-
-and corneal anaesthesia.
+1. Ocular side-effects are not frequent. These include burning and conjunctival hyperaemia, superficial punctate keratopathy and corneal anaesthesia.
 
 2. Systemic side-effects are also unusually low. However, these therapy.
 
-are reported more often than ocular side-effects. These include (i) Cardiovascular effects which result from blockade of beta-1 receptors. These are bradycardia, arrhythmias, heart failure and syncope. (ii) Respiratory reactions: These include bronchospasm and airway obstruction, especially in asthmatics. These occur due to blockade of beta-2 receptors;
-
-and thus are not known with betaxolol. (iii) Central nervous system effects. These include depression, anxiety, confusion, drowsiness, disorientation, hallucinations, emotional lability, dysarthria and so on. (iv) Miscellaneous effects are nausea, diarrhoea, decreased libido, skin rashes, alopecia and exacerbation of myasthenia gravis.
+are reported more often than ocular side-effects. These include (i) Cardiovascular effects which result from blockade of beta-1 receptors. These are bradycardia, arrhythmias, heart failure and syncope. (ii) Respiratory reactions: These include bronchospasm and airway obstruction, especially in asthmatics. These occur due to blockade of beta-2 receptors; and thus are not known with betaxolol. (iii) Central nervous system effects. These include depression, anxiety, confusion, drowsiness, disorientation, hallucinations, emotional lability, dysarthria and so on. (iv) Miscellaneous effects are nausea, diarrhoea, decreased libido, skin rashes, alopecia and exacerbation of myasthenia gravis.
 
 ### Preparations
 
-Timolol. It is a nonselective beta-1 and beta-2 blocker. It is available as 0.25% and 0.5% eye drops. The salt used is timolol maleate. Its action starts within 30 minutes, peak reaches in 2 hours and effects last up to 24 hours. Therefore, it is used Topical CAIS are used as second line of drug and also as adjunct
+Timolol. It is a nonselective beta-1 and beta-2 blocker. It is available as 0.25% and 0.5% eye drops. The salt used is timolol maleate. Its action starts within 30 minutes, peak reaches in 2 hours and effects last up to 24 hours. Therefore, it is used once or twice daily. The drug is very effective, however, the phenomenon of 'short-term escape' and 'long-term drift' are well known. 'Short-term escape' implies marked initial fall in IOP, followed by a transient rise with continued moderate fall in IOP. The 'long-term drift' implies a slow rise in IOP in patients who were well controlled with many months of
+
+- Betaxolol. It is a cardioselective beta-blocker and thus can be used safely in patients prone to attack of bronchial asthma; an advantage over timolol. It is available as 0.5% suspension, and 0.25% suspension, and is used twice daily. Its action starts within 30 minutes, reaches peak in 2 hours and lasts for 12 hours. It is slightly less effective than timolol in lowering the
+
+- Levobunolol. It is available as 0.5% solution and its salient features are almost similar to timolol.
+
+- Carteolol. It is available as 1% and 2% solution and is almost similar to timolol except that it induces comparatively less bradycardia.
+
+- Metipranolol. It is available as 0.1%, 0.3% and 0.6% solution and is almost similar to timolol in all aspects.
+
+D. CARBONIC ANHYDRASE INHIBITORS (CAIs) These are potent and most commonly used systemic antiglaucoma drugs. These include acetazolamide (most frequently used), methazolamide, dichlorphenamide and ethoxzolamide. CAIS available for topical are include dorzolamide and brinzolamide.
+
+### Mechanism of action
+
+As the name indicates CAIS inhibit the enzyme carbonic anhydrase which is related to the process of aqueous humour production. Thus, CAIs lower the IOP by reducing the aqueous humour formation.
+
+### Indications
+
+Orally used as additive therapy for short-term in the management of all types of acute and chronic glaucomas. Their long-term use is reserved for patients with high risk of visual loss, where all other treatments fail.
+
+Topical CAIS are used as second line of drug and also as adjunct
 
 Side-effects. Unfortunately, 40-50% of patients are unable to tolerate oral CAIs for long-term because of various disabling side-effects. These include:
 

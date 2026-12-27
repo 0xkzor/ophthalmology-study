@@ -10,9 +10,7 @@ A. History and comprehensive ocular examination with slit-lamp biomicroscopy to 
 
 B. Specific evaluation techniques for glaucoma include:
 
-1. Tonometry, i.e. measurement of intraocular pressure.
-
-Applanation tonometry should be preferred over Schiotz tonometry (See Chapter 24).
+1. Tonometry, i.e. measurement of intraocular pressure. Applanation tonometry should be preferred over Schiotz tonometry (See Chapter 24).
 
 2. Central corneal thickness (CCT) measurement is essential in the workup for glaucoma since a thinner cornea underestimates and a thicker cornea overestimates the IOP on applanation tonometry. A low CCT (<545 microns) is an independent risk factor for conversion of ocular hypertension to POAG. It has been suggested that a correction factor should be applied to the IOP readings in patients with CCT less than 545 microns and more than 600 microns.
 
@@ -32,13 +30,15 @@ Applanation tonometry should be preferred over Schiotz tonometry (See Chapter 24
 
 Water drinking test. It is based on the theory that glaucomatous eyes have a greater response to water drinking. In it after an 8 hours fast, baseline IOP is noted and the patient is asked to drink one litre of water, following which IOP is noted every 15 minutes for 1 hour. The maximum rise in IOP occurs in 15-30 minutes and returns to baseline level after 60 minutes in both normal and the glaucomatous eyes. A rise of 8 mm of Hg or more is said to be diagnostic of POAG.
 
-Depending upon the level of intraocular pressure (IOP), glaucomatous cupping of the optic disc and the visual field changes (Fig. 10.15) the patients are assigned to one of the following diagnostic entities:
+## DIAGNOSIS
 
-**Fig. 10.15 Triad of abnormalities in disc, field and intraocular**
+Depending upon the level of intraocular pressure (IOP), glaucomatous cupping of the optic disc and the visual field changes (Fig. 10.15) the patients are assigned to one of the
 
-Labels in the figure: DIAGNOSIS; IOP >21 mm Hg; D; Ocular hypertension; C B; Glaucoma; Glaucoma; A; Established; glaucoma; E; Low tension; glaucoma; Typical disc changes; Typical field changes.
+![FIGURE 10.15](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p229_fig10-15.jpg)
 
-pressure (IOP) for the diagnosis of glaucoma
+**Fig. 10.15 Triad of abnormalities in disc, field and intraocular pressure (IOP) for the diagnosis of glaucoma**
+
+Labels in the figure: following diagnostic entities:; IOP >21 mm Hg; D; Ocular hypertension; C B; Glaucoma; Glaucoma; A; Established; glaucoma; E; Low tension; glaucoma; Typical disc changes; Typical field changes.
 
 [p. 230]
 
@@ -156,12 +156,6 @@ In mild glaucomatous damage: 30%
 
 - In advanced glaucomatous damage: 40%
 
-In ocular hypertension: 20%, and
-
-- In normal tension glaucoma: 30%
-
-3. Initiation of medical therapy is done as below:
-
 **Table 10.2: Severity of glaucoma damage**
 
 ![picture of TABLE 10.2](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p231_table10-2.jpg)
@@ -171,6 +165,12 @@ In ocular hypertension: 20%, and
 | Mild | Characteristic optic-nerve head abnormalities are consistent with glaucoma but with normal visual field |
 | Moderate | Visual-field abnormalities in one hemifield but not within 5 degrees of fixation |
 | Severe | Visual-field abnormalities in both hemifields and within 5 degrees of fixation |
+
+In ocular hypertension: 20%, and
+
+- In normal tension glaucoma: 30%
+
+3. Initiation of medical therapy is done as below:
 
 I. Monotherapy. Should be initiated with topical prostaglandins (latanoprost, bimatoprost or travoprost) or topical beta blocker (0.5% timolol or betaxolol).
 

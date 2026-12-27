@@ -68,13 +68,9 @@ I. Ocular examination. A thorough examination of eyes including slit-lamp biomic
 
 - Perception of light (PL) must be noted. Absence of PL indicates nil visual prognosis.
 
-- Projection of light rays (PR). It is a crude but an important and easy test for function of the peripheral retina. It is tested in a semi-dark room with the opposite eye covered. A thin beam of light is thrown in the patient's eye from four directions
+- Projection of light rays (PR). It is a crude but an important and easy test for function of the peripheral retina. It is tested in a semi-dark room with the opposite eye covered. A thin beam of light is thrown in the patient's eye from four directions (up, down, medial and lateral) and the patient is asked to look straight ahead and point out the direction from which the light seems to come. Inaccurate PR may be due to old retinal detachment, visual pathway defects, advanced glaucoma, large area of chorio-retinal atrophy and indicates poor visual prognosis. However, sometimes in dense cataract PR may be inaccurate with good visual prognosis.
 
-(up, down, medial and lateral) and the patient is asked to look straight ahead and point out the direction from which the light seems to come. Inaccurate PR may be due to old retinal detachment, visual pathway defects, advanced glaucoma, large area of chorio-retinal atrophy and indicates poor visual prognosis. However, sometimes in dense cataract PR may be inaccurate with good visual prognosis.
-
-- Potential visual acuity tests which may be required in the presence of dense opaque media (advanced stages of cataract)
-
-include:
+- Potential visual acuity tests which may be required in the presence of dense opaque media (advanced stages of cataract) include:
 
 - Laser interferometry (LI), and
 
@@ -92,25 +88,17 @@ include:
 
 - Keratic precipitates (KPs) noted at the back of cornea suggest management of subtle uveitis before the cataract surgery.
 
-- Cataractous lens should be evaluated for morphology and maturity of cataract and for grade of nuclear sclerosis
-
-(especially important for planning phacoemulsification surgery, See Fig. 9.19B, page 188).
+- Cataractous lens should be evaluated for morphology and maturity of cataract and for grade of nuclear sclerosis (especially important for planning phacoemulsification surgery, See Fig. 9.19B, page 188).
 
 - Other signs to be particularly looked for include posterior synechiae, pseudoexfoliation, iridodonesis, pigments over the anterior lens capsule, and anterior chamber depth.
 
 4. Intraocular pressure (IOP) should be measured in each case, preferably by applanation tonometry. Presence of a raised IOP needs a priority management.
 
-5. Examination of lids, conjunctiva and lacrimal apparatus.
-
-Search for local source of infection should be made by ruling out conjunctival infections, meibomitis, blepharitis and lacrimal sac infection.
+5. Examination of lids, conjunctiva and lacrimal apparatus. Search for local source of infection should be made by ruling out conjunctival infections, meibomitis, blepharitis and lacrimal sac infection.
 
 - Conjunctival swab culture and sensitivity should be carried out in doubtful cases. Lacrimal sac should receive special attention.
 
-- Lacrimal syringing should be carried out in patients with history of persistent watering from the eyes. In cases where chronic dacryocystitis is discovered, either DCR
-
-(dacryocystorhinostomy) or DCT (dacryocystectomy)
-
-operation should be performed, before the cataract surgery.
+- Lacrimal syringing should be carried out in patients with history of persistent watering from the eyes. In cases where chronic dacryocystitis is discovered, either DCR (dacryocystorhinostomy) or DCT (dacryocystectomy) operation should be performed, before the cataract surgery.
 
 6. Dilated fundus examination, wherever possible, should be carried out with special attention on macula, to rule out other causes of decreased vision, such as age-related macular degeneration (ARMD), which is a common cause of decreased vision in elderly. Indirect ophthalmoscopy may be useful in hazy media.
 
@@ -138,7 +126,9 @@ Hypertension
 
 - Cardiac problems
 
-- Obstructive lung disorders and Any potential source of infection in the body such as septic gums, urinary tract infection, etc.
+- Obstructive lung disorders and
+
+Any potential source of infection in the body such as septic gums, urinary tract infection, etc.
 
 History of current medication is important, for example:
 

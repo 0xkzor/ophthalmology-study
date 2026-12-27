@@ -94,21 +94,15 @@ Labels in the figure: Ora serrata; Wieger's ligament; Space of Berger; Anterior 
 
 remains loosely attached to the internal limiting membrane of the retina throughout life with a potential space called subhyaloid space. These membranes cannot be discerned in a normal eye unless the lens has been extracted and posterior vitreous detachment has occurred.
 
-2. Main vitreous body (medulla or nucleus). It has a less dense fibrillar structure and is a true biological gel. It is here where liquefactions of the vitreous gel start first. Microscopically the vitreous body is homogenous, but exhibits wavy lines as of watered silk in the slit-lamp beams. Running down the centre of the vitreous body from the optic disc to the posterior pole of the lens is the hyaloid canal (Cloquet's canal) of doubtful existence in adults. It is 1-2 mm in diameter and "S" shaped.
-
-Down this canal ran the hyaloid artery of the foetus.
+2. Main vitreous body (medulla or nucleus). It has a less dense fibrillar structure and is a true biological gel. It is here where liquefactions of the vitreous gel start first. Microscopically the vitreous body is homogenous, but exhibits wavy lines as of watered silk in the slit-lamp beams. Running down the centre of the vitreous body from the optic disc to the posterior pole of the lens is the hyaloid canal (Cloquet's canal) of doubtful existence in adults. It is 1-2 mm in diameter and "S" shaped. Down this canal ran the hyaloid artery of the foetus.
 
 ### Attachments
 
-Outer surface of vitreous cortex is attached to the surrounding structures strongest to the weakest attachments are (Fig.
-
-11.1):
+Outer surface of vitreous cortex is attached to the surrounding structures strongest to the weakest attachments are (Fig. 11.1):
 
 Vitreous base. The part of the vitreous about 4 mm across the ora serrata is called as vitreous base, where the attachment of the vitreous is strongest.
 
-Anterior face of vitreous cortex is attached to the posterior surface of lens hyaloideocapsular ligament (ligament of
-
-Weigert).
+Anterior face of vitreous cortex is attached to the posterior surface of lens hyaloideocapsular ligament (ligament of Weigert).
 
 vitreous.
 

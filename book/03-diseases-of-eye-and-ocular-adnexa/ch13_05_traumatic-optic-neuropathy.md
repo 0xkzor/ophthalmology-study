@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 4 of 7. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 5 of 8. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 [p. 315]
 
@@ -140,9 +140,7 @@ B. Ocular features
 
 2. Pupillary reactions are normal except in atrophic stage when light reflex is impaired.
 
-3. Diplopia may occur in some cases due to pressure palsy of
-
-6th cranial nerve (false localizing sign).
+3. Diplopia may occur in some cases due to pressure palsy of 6th cranial nerve (false localizing sign).
 
 4. Fundus changes/signs seen on ophthalmoscopy vary depending on the degree of papilledema. These have been divided in to 5 stages by Frisen. A modified grading system is depicted in Table 13.2 (Fig. 13.15) Stage 0 is labelled when optic disc is normal.
 

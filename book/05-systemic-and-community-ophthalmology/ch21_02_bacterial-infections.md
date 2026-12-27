@@ -184,9 +184,15 @@ Ocular involvement in diabetes is very common. Structure-wise ocular lesions are
 
 10. Extraocular muscles. Ophthalmoplegia due to diabetic neuropathy.
 
-11. Changes in refraction. Hypermetropic shift in hypo- glycemia, myopic shift in hyperglycemia and decreased accommodation
+11. Changes in refraction. Hypermetropic shift in hypoglycemia, myopic shift in hyperglycemia and decreased accommodation
 
-Galactosemia It is usually associated with congenital cataract (See page 189). Homocystinuria It is associated with bilateral subluxation of lens (See page 210). Mucopolysaccharidosis Ocular lesions include:
+### Galactosemia
+
+It is usually associated with congenital cataract (See page 189). Homocystinuria
+
+It is associated with bilateral subluxation of lens (See page 210). Mucopolysaccharidosis
+
+Ocular lesions include:
 
 - Corneal opacification,
 
@@ -194,19 +200,33 @@ Pigmentary retinopathy,
 
 - Glaucoma, and
 
-- Optic atrophy. Hyperthyroidism Ocular lesions include:
+- Optic atrophy.
+
+Hyperthyroidism
+
+Ocular lesions include:
 
 Thyroid ophthalmopathy (See pages 409-411),
 
 - Superior limbic keratoconjunctivitis (See page 116), and
 
-- Optic disc oedema. Hypoparathyroidism Ocular lesions include:
+- Optic disc oedema.
+
+Hypoparathyroidism
+
+Ocular lesions include:
 
 - Fasciculation,
 
 - Cataract, and
 
-- Optic disc oedema. Thyroid eye disease (See pages 409-411). Wilson disease Ocular lesions include:
+- Optic disc oedema.
+
+Thyroid eye disease (See pages 409-411).
+
+Wilson disease
+
+Ocular lesions include:
 
 - Kayser-Fleischer ring
 
@@ -214,9 +234,7 @@ Sunflower cataract.
 
 ## OCULAR CHANGES IN PREGNANCY
 
-Ocular changes in pregnancy can be divided in three groups:
-
-Physiological changes,
+Ocular changes in pregnancy can be divided in three groups: Physiological changes,
 
 - Pregnancy specific eye diseases, and
 
@@ -494,9 +512,7 @@ Oxprenolol: Photophobia, Ocular irritation.
 
 GIT drugs
 
-- Anticholinergic agents: Risk of angle-closure glaucoma due to mydriasis, Blurring of vision due to cycloplegia (Occasional).
-
-CNS drugs
+- Anticholinergic agents: Risk of angle-closure glaucoma due to mydriasis, Blurring of vision due to cycloplegia (Occasional). CNS drugs
 
 - Barbiturates: Extraocular muscle palsies with diplopia, Ptosis, Cortical blindness
 

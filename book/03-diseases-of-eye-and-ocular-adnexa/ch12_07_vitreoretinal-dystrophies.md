@@ -168,9 +168,7 @@ A. Congenital anomalies. These include aplasia, hypoplasia and coloboma (See pag
 
 [p. 281]
 
-B. Hereditary dystrophies. These include Best's disease,
-
-Stargardt's disease, butterfly-shaped dystrophy, bull's eye dystrophy and central areolar dystrophy (See page 279).
+B. Hereditary dystrophies. These include Best's disease, Stargardt's disease, butterfly-shaped dystrophy, bull's eye dystrophy and central areolar dystrophy (See page 279).
 
 C. Acquired maculopathies include:
 
@@ -222,7 +220,7 @@ Causes of photic retinopathy, other than solar retinopathy, are:
 
 Photoretinitis results from photochemical reaction following exposure of the retina to shorter wave-length in the visible spectrum, i.e. blue/violet-blue light with a small contribution by UV-A rays (and not by the infrared rays as was thought earlier). Therefore, photoretinitis is also called as blue-light retinal injury.
 
-Clinical features
+### Clinical features
 
 Symptoms. These include:
 
@@ -232,13 +230,19 @@ Symptoms. These include:
 
 Signs. Initially, the fundus may appear normal. Shortly after exposure a small yellow spot with grey margin may be noted in the foveolar and parafoveolar region. The typical lesion, which appears later, consists of a central burnt-out hole in the pigment epithelium surrounded by aggregation of mottled pigment. Ophthalmoscopically, it appears as a bean- or kidney-shaped pigmented spot with yellowish white centre in the foveal region. In worst cases, typical macular hole may
 
-Treatment No effective treatment is known for photoretinitis, so emphasis should be on prevention. Eclipse viewing should be discouraged unless there is proper use of protective eye wear filters (which absorb UV and infrared wavelengths). Prognosis is guarded, since some scotoma and loss in visual acuity by one or two lines mostly persists.
+Treatment
+
+No effective treatment is known for photoretinitis, so emphasis should be on prevention. Eclipse viewing should be discouraged unless there is proper use of protective eye wear filters (which absorb UV and infrared wavelengths).
+
+Prognosis is guarded, since some scotoma and loss in visual acuity by one or two lines mostly persists.
 
 ## CENTRAL SEROUS CHORIORETINOPATHY
 
 Central serous chorioretinopathy (CSCR) or also known as central serous choroidopathy (CSC) or earlier known as central serous retinopathy (CSR) is characterised by spontaneous serous detachment of neurosensory retina in the macular region, with or without retinal pigment epithelium detachment.
 
-Etiopathogenesis Risk factors include:
+Etiopathogenesis
+
+Risk factors include:
 
 - Age and sex. The idiopathic disease affects typically young adult (20-50 years), males more than females,
 
@@ -258,7 +262,9 @@ Systemic lupus atheromatosis (SLE)
 
 Pathogenesis is not known exactly. Various theories have been postulated. Presently, the most accepted theory is of 'choroidal vascular hyperpermeability'. This theory correlates the clinical findings with indocyanine green (ICG) angiography findings. It proposes that sympathetic drive, sympathomimetics and corticosteroids alter the choroidal vascular permeability either directly or indirectly by affecting its autoregulation. This, in turn, increases the tissue hydrostatic pressure in the choroid causing pigment epithelial defect (PED) resulting in a breach in the outer blood retinal barrier. Leakage of fluid across this area results in development of localized serous detachment of neurosensory retina.
 
-Clinical features Symptoms. Patient may present with:
+### Clinical features
+
+Symptoms. Patient may present with:
 
 - Sudden painless loss of vision (6/9-6/24)
 

@@ -1,40 +1,6 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 3 of 7. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 4 of 8. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 [p. 312]
-
-## LEBER'S HEREDITARY OPTIC NEUROPATHY
-
-Leber's hereditary optic neuropathy (LHON) is characterized by sequential subacute optic neuropathy in males aged 11-30 years. The underlying genetic abnormality is a point mutation at 11778 in mitochondrial DNA, the MT-ND gene. Since, mitochondrial DNA is exclusively derived from mother, males do not transmit the disease. It is transmitted by carrier females. Males are four times more likely than the females to be affected. Pathogenesis is summarised in Fig. 13.12.
-
-Presenting symptoms
-
-- Visual defects. Affected individuals are usually entirely asymptomatic in early phase until they develop blurring affecting the central visual field of one eye. Fellow eye is involved after weeks to years. Bilateral, painless, subacute visual failure usually develops during young adult life. Thus, ultimately, patients generally have bilateral impairment of visual acuity.
-
-- Pupillary reactions are often normal.
-
-- Ophthalmoscopic examination shows fundus abnormalities in acute phase like hyperemia, swelling of disc, and peripapillary retinal telangiectasia. But, characteristically there is no leak from the optic disc during fluorescein angiography. Later the disc becomes atrophic and pale (primary optic atrophy).
-
-- Visual fields show centrocecal scotoma that begins nasal to the blind spot and extends to involve fixation of both sides of the vertical meridian.
-
-Investigations
-
-- OCT optic disc may show:
-
-- In affected carriers; thickening of temporal retinal fibers is seen - In patients, thickening of superior and inferior fibers is seen in acute phase When OA supervenes, pathognomonic sign is nerve fibre layer dropout of small fibres of the papillomacular bundle
-
-- Fluorescein angiography shows no leakage from the disc or microangiopathic vessel.
-
-- Genetic testing is required to look for the three common causative mutations.
-
-Treatment
-
-- No effective treatment is known.
-
-- Avoid smoking and excessive alcohol consumption, to reduce risk of precipitation of visual loss.
-
-- Avoid dietary deficiency, particularly B12"
-
-- Low vision aids may be of some use.
 
 ## OTHER HEREDITARY OPTIC NEUROPATHIES
 
@@ -54,21 +20,19 @@ Labels in the figure: •; Acquired; Congenital; Mitochondrial; Nutritional; Tox
 
 Behr Hereditary Optic Neuropathy
 
-Inheritance: AR
+### Inheritance: AR
 
 Age at presentation: 1st decade
 
 Systemic associations: Ataxia, nystagmus. MR
 
-### Wolfram Hereditary Optic Neuropathy
+Wolfram Hereditary Optic Neuropathy
 
 Inheritance: AR (autosomal recessive) with gene defect localized at chromosome 4.
 
 ### Age at presentation: 5-21 years
 
-Syndrome is characterized by association of Diabetes insipidus, Diabetes Mellitus, Optic Atrophy and Deafness (DIDMOAD)
-
-### Autosomal Heredity Optic Atrophy
+Syndrome is characterized by association of Diabetes insipidus, Diabetes Mellitus, Optic Atrophy and Deafness (DIDMOAD) Autosomal Heredity Optic Atrophy
 
 Autosomal hereditary optic atrophy is of two types.
 
@@ -92,17 +56,11 @@ Associations, include congenital or progressive deafness or [unclear: blurred wo
 
 ## TOXIC AND NUTRITIONAL OPTIC NEUROPATHIES
 
-Toxic and nutritional optic neuropathy (previously known as toxic amblyopia) is basically chronic optic neuropathy.
+Toxic and nutritional optic neuropathy (previously known as toxic amblyopia) is basically chronic optic neuropathy. Wherein visual loss results from damage to the optic nerve fibres (papillomacular bundle due to the effects of exogenous (commonly) or endogenous (rarely) toxins. The effect of toxins is usually exaggerated, if the patient has concurrent deficiency of vitamin B12 B, and folic acid and that is why the condition is commonly addressed as toxic nutritional optic neuropathy. It is frequently bilateral and has a chronic course with permanent visual deterioration.
 
-Wherein visual loss results from damage to the optic nerve fibres (papillomacular bundle due to the effects of exogenous
+Toxic agents involved may be tobacco, ethyl alcohol, methyl alcohol, ethylene glycol, lead, arsenic, cannabis, indica, carbon disulphide, various drugs like quinine, chloroquine, ethambutol, isoniazid, streptomycin, digitalis (digoxin) amiodarone, NSAIDs, vigabatrin and disulfiram.,
 
-(commonly) or endogenous (rarely) toxins. The effect of toxins is usually exaggerated, if the patient has concurrent deficiency of vitamin B12 B, and folic acid and that is why the condition is commonly addressed as toxic nutritional optic neuropathy. It is frequently bilateral and has a chronic course with permanent visual deterioration.
-
-Toxic agents involved may be tobacco, ethyl alcohol, methyl alcohol, ethylene glycol, lead, arsenic, cannabis, indica, carbon disulphide, various drugs like quinine, chloroquine, ethambutol, isoniazid, streptomycin, digitalis (digoxin) amiodarone, NSAIDs, vigabatrin and disulfiram.
-
-,
-
-### Pathogenesis
+Pathogenesis
 
 Factors involved in the pathogenesis of toxic and nutritional optic neuropathy have a common mode of damage by impacting mitochondrial oxidative phosphorylation. Thus, the toxic and nutritional optic neuropathies are actually acquired mitochondrial optic neuropathies; and so their pathogenesis is akin to congenital mitochondrial optic neuropathies (Leber's hereditary optic neuropathy and Kjer's optic neuropathy), as summarized in Fig. 13.12.
 
@@ -114,7 +72,13 @@ Bilateral, insidious progressive visual loss with dyschromatopsia
 
 - Optic disk usually normal, until primary optic atrophy occurs
 
-Treatment 1,000 units of hydroxocobalamin weekly for 10 weeks. Acquired Mitochondrial Optic Neuropathies Described briefly here include:
+Treatment
+
+1,000 units of hydroxocobalamin weekly for 10 weeks.
+
+Acquired Mitochondrial Optic Neuropathies
+
+Described briefly here include:
 
 - Tobacco-alcohol-nutritional optic neuropathy
 
@@ -124,11 +88,17 @@ Ethyl alcohol toxic optic neuropathy
 
 - Quinine toxic optic neuropathy
 
-- Ethambutol toxic optic neuropathy Tobacco-alcohol/Nutritional-amblyopia Tobacco optic neuropathy typically occurs in men who are generally pipe smokers, heavy drinkers and have a diet deficient in proteins and vitamin B complex; and hence also labelled as 'tobacco-alcohol-optic neuropathy.
+- Ethambutol toxic optic neuropathy
+
+Tobacco-alcohol/Nutritional-amblyopia
+
+Tobacco optic neuropathy typically occurs in men who are generally pipe smokers, heavy drinkers and have a diet deficient in proteins and vitamin B complex; and hence also labelled as 'tobacco-alcohol-optic neuropathy.
 
 - Nutritional optic neuropathy, a more accurate term for this entity.
 
-Pathogenesis. It is caused by excessive use of tabacco by smoking and chewing. The toxic agent involved is cyanide found in tobacco. The pathogenesis is summarised in Fig. 13.12. Clinical features. The condition usually occurs in men between 40 and 60 years and is characterised by:
+Pathogenesis. It is caused by excessive use of tabacco by smoking and chewing. The toxic agent involved is cyanide found in tobacco. The pathogenesis is summarised in Fig. 13.12.
+
+Clinical features. The condition usually occurs in men between 40 and 60 years and is characterised by:
 
 - Impairment of central vision, which is bilateral and gradually progressive. Patients usually complain of fogginess and difficulty in doing near work
 

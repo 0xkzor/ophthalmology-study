@@ -1,132 +1,6 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 2 of 7. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
-
-[p. 307]
-
-## PUPILLARY REFLEXES AND THEIR ABNORMALITIES
-
-## PUPILLARY REFLEXES
-
-### Pupillary light reflex
-
-When light is shone in one eye, both the pupils constrict. Constriction of the pupil to which light is shone is called direct light reflex and that of the other pupil is called consensual (indirect) light reflex. Light reflex is initiated by rods and cones. Pathway of light reflex include (Fig. 13.7):
-
-Optic nerve is afferent and oculomotor nerve is efferent for pupillary light reflex.
-
-![FIGURE 13.7](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p307_fig13-7.jpg)
-
-**Fig. 13.7 Pathway of pupillary light reflex**
-
-Labels in the figure: Ciliary ganglion; Third nerve; Optic tract; Edinger-; Central grey matter; Westphal; nucleus; Aqueduct; Pretectal; Lateral geniculate; nucleus; body; Posterior; commissure.
-
-1. Afferent fibres extend from retina to the pretectal nucleus in the midbrain. These travel along the optic nerve to the optic chiasma where fibres from the nasal retina decussate and travel along the opposite optic tract to terminate in the contralateral pretectal nucleus. While the fibres from the temporal retina remain uncrossed and travel along the optic tract of the same side to terminate in the ipsilateral pretectal nucleus.
-
-2. Internuncial fibres connect each pretectal nucleus with Edinger-Westphal nuclei of both sides. This connection forms the basis of consensual light reflex.
-
-3. Efferent pathway consists of the parasympathetic fibres which arise from the Edinger-Westphal nucleus in the midbrain and travel along the third (oculomotor) cranial nerve. The preganglionic fibres enter the inferior division of the third nerve and via the nerve to the inferior oblique reach the ciliary ganglion to relay. Post-ganglionic fibres travel along the short ciliary nerves to innervate the sphincter pupillae. Near reflex
-
-Near reflex occurs on looking at a near object and is a synkinesis rather than true reflex. It consists of three components:
-
-- Convergence of eyes
-
-- Constriction of pupil
-
-- Accommodation reflex, i.e., increased convexity of the lens to increase its refractive power.
-
-Pathway of near reflex (Fig. 13.8, also see Fig. 4.15)
-
-1. Afferent impulses extend from the retina to the parastriate cortex via the optic nerve, chiasma, optic tract, lateral geniculate body, optic radiations, and striate cortex.
-
-2. Internuncial fibres. From the parastriate cortex, the impulses are relayed to the Edinger-Westphal nucleus of both sides via the occipitomesencephalic tract and the pontine centre. The exact pathway of internuncial fibres from parastriate cortex to the medial rectus subnucleus of the oculomotor nuclear complex is still not elucidated.
-
-3. Efferent pathway of the three components of near reflex is as below:
-
-i. Efferent pathway for pupillary constriction. Efferent parasympathetic fibres from the Edinger-Westphal (E-W) nucleus project via the oculomotor nerve to the ciliary ganglion and then through short ciliary nerves to the sphincter papillae muscle to cause papillary constriction.
-
-[p. 308]
-
-![FIGURE 13.8](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p308_fig13-8.jpg)
-
-**Fig. 13.8 Pathway**
-
-Labels in the figure: Accessory; ganglion; Medial rectus; Third nerve; Mesencephalic nucleus of V nerve:; Convergence centre-; Occipitomesencephalic tract; Afferent pathway of near reflex.
-
-ii. Efferent pathway for lens accommodation (changes in the lens). Efferent parasympathetic fibres from E-W nucleus project via the oculomotor nerves to the ciliary ganglion and then via short ciliary nerves to the ciliary muscles to cause their contraction. Contraction of circular fibers of the ciliary muscles leads to shortening of ciliary ring along with slackening of ciliary zonules leading to increase in curvature and central thickening of crystalline lens (See Fig. 4.14).
-
-iii. Efferent pathway for convergence begins from the medial rectus subnuclei of the oculomotor nuclear complex and projects via both the oculomotor nerves to the medial recti muscles through the supplying branch.
-
-### Psychosensory reflex
-
-It refers to dilatation of the pupil in response to sensory and psychic stimuli. It is very complex and its mechanism is still not elucidated.
-
-## EXAMINATION OF PUPILLARY REFLEXES
-
-See Chapter 24.
-
-## ABNORMALITIES OF PUPILLARY REACTIONS
-
-A. Afferent defects
-
-1. Amaurotic light reflex. Also known as absolute afferent pupillary defect (AAPD) or Amaurotic Pupil or Total afferent
-
-Ciliary ganglion
-
-Optic nerve Chiasma
-
-Optic tract
-
-Edinger-Westphal nucleus Nucleus for medial rectus Aqueduct Lateral geniculate body
-
-Optic radiation Pontine centre Parastriate area (19)
-
-Striate cortex (17)
-
-Efferent pathway of convergence Efferent pathway of pupillary constriction Efferent pathway of accommodation of the near reflex pupillary defect (TAPD) refers to the absence of direct light reflex on the affected side (say right eye) and absence of consensual light reflex on the normal side (i.e. right eye) (Fig. 13.9). This indicates lesions of the optic nerve or retina on the affected side (i.e. left eye), leading to complete blindness. In diffuse illumination both pupils are of equal size.
-
-2. Wernicke's hemianopic pupil. It indicates lesion of the optic tract. In this condition, light reflex (ipsilateral direct and contralateral consensual) is absent when light is thrown on the temporal half of the retina of the affected side and nasal half of the opposite side; while it is present when the light is thrown on the nasal half of the affected side and temporal half of the opposite side.
-
-3. Marcus Gunn pupil. It is the paradoxical response of a pupil to light in the presence of a relative afferent pathway defect (RAPD).
-
-Causes of Marcus Gunn pupil include incomplete optic nerve lesions, e.g. optic neuritis and severe retinal diseases, e.g. CRAO, CRVO and retinal detachment.
-
-Tests. It is tested by swinging flash light test (Fig. 13.10) (For details See Chapter 24).
-
-Note. Marcus Gunn pupil is the earliest indication of optic nerve disease even in the presence of normal visual acuity in the affected eye.
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 3 of 8. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 [p. 309]
-
-**Fig. 13.9 Total afferent pupillary defect (TAPD); A, At presentation, equal pupil size in both eyes (isocoria); B, Both pupils constrict with light on normal eye (LE); and C, Both pupils do not constrict with light on abnormal eye (RE)**
-
-Labels in the figure: L; R; Isocoria; A; (Equal pupil size in both eyes); R L; Light on normal eye (LE); tectum.; B; Both pupils constrict; R L; Light on abnormal eye (RE); C.
-
-**Fig. 13.10 Relative afferent pupillary defect (RAPD): A, At**
-
-Labels in the figure: R; Causes; Isocoria; A; (Equal pupil size in both eyes); R; Light on normal eye (LE); ↓; B; Both pupils constrict; Ro; Light on abnormal eye (RE); C.
-
-presentation, equal pupil size in both eyes (Isocorea); B, Both pupils constrict with light on normal eye (LE); and C, Both pupils dilate
-
-(paradoxical dilation), with light on abnormal eye (R/E)
-
-B. Efferent defects
-
-1. Efferent pathway defect. Absence of both direct and size.
-
-consensual light reflex on the affected side (say right eye)
-
-and presence of both direct and consensual light reflex on the normal side (i.e. left eye) indicates efferent pathway defect (sphincter paralysis). Near reflex is also absent on the affected side. Its causes include: effect of parasympatholytic drugs (e.g. atropine, homatropine), internal ophthalmoplegia, and third nerve paralysis.
-
-2. Argyll Robertson pupil (ARP) or Prostitute's pupil. Here the both pupils are slightly irregular and small in size and reaction to near reflex is present but light reflex (both direct and consensual) is absent, i.e. there is light near dissociation (to remember, the acronym ARP may stand for 'accommodation reflex present'). Both pupils are involved and dilate poorly with mydriatics. It is caused by a lesion (usually neurosyphilis, tabes dorsalis) in the region of periaqueductal tectal region
-
-3. Adie's tonic pupil. The affected pupil is tonically dilated (anisocoria). In this condition, reaction to light is absent and to near reflex is very slow and tonic.
-
-Caused by post-ganglionic parasympathetic pupillomotor damage as in HZV ganglionitis, orbital trauma, neuropathic, diabetes, aneurysm. It is usually unilateral:
-
-- Associated with absent knee jerk
-
-- Occurs more often in young women
-
-- Adie's pupil constricts with weak pilocarpine (0.125%)
-
-drops, while normal pupil does not, because the denervated iris sphincter is supersensitive to topical parasympathomimetics.
 
 ## ANISOCORIA
 
@@ -339,3 +213,37 @@ Visual loss in both eyes simultaneously or subsequently within hours or days of 
 Controlled high risk avonex multiple sclerosis prevention (CHAMPS) Study-advocated use of ẞ-interferon in high risk patients after steroid regimen to reduce subsequent risk of multiple sclerosis in patients with optic neuritis.
 
 4. Glatiramer acetate, 20 mg subcutaneously daily has also been recommended.
+
+## LEBER'S HEREDITARY OPTIC NEUROPATHY
+
+Leber's hereditary optic neuropathy (LHON) is characterized by sequential subacute optic neuropathy in males aged 11-30 years. The underlying genetic abnormality is a point mutation at 11778 in mitochondrial DNA, the MT-ND gene. Since, mitochondrial DNA is exclusively derived from mother, males do not transmit the disease. It is transmitted by carrier females. Males are four times more likely than the females to be affected. Pathogenesis is summarised in Fig. 13.12.
+
+Presenting symptoms
+
+- Visual defects. Affected individuals are usually entirely asymptomatic in early phase until they develop blurring affecting the central visual field of one eye. Fellow eye is involved after weeks to years. Bilateral, painless, subacute visual failure usually develops during young adult life. Thus, ultimately, patients generally have bilateral impairment of visual acuity.
+
+- Pupillary reactions are often normal.
+
+- Ophthalmoscopic examination shows fundus abnormalities in acute phase like hyperemia, swelling of disc, and peripapillary retinal telangiectasia. But, characteristically there is no leak from the optic disc during fluorescein angiography. Later the disc becomes atrophic and pale (primary optic atrophy).
+
+- Visual fields show centrocecal scotoma that begins nasal to the blind spot and extends to involve fixation of both sides of the vertical meridian.
+
+Investigations
+
+- OCT optic disc may show:
+
+- In affected carriers; thickening of temporal retinal fibers is seen - In patients, thickening of superior and inferior fibers is seen in acute phase When OA supervenes, pathognomonic sign is nerve fibre layer dropout of small fibres of the papillomacular bundle
+
+- Fluorescein angiography shows no leakage from the disc or microangiopathic vessel.
+
+- Genetic testing is required to look for the three common causative mutations.
+
+Treatment
+
+- No effective treatment is known.
+
+- Avoid smoking and excessive alcohol consumption, to reduce risk of precipitation of visual loss.
+
+- Avoid dietary deficiency, particularly B12"
+
+- Low vision aids may be of some use.

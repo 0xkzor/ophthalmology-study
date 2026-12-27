@@ -100,6 +100,7 @@ Collected by program from the text ("long form (ABBR)"). Use them as extra searc
 | DCT | Dacryocystectomy |
 | DES | Digital eye strain |
 | DEWS | Dry Eye Workshop |
+| DGHS | Director General Health Services |
 | DLCP | Diode laser cyclophotocoagulation |
 | DLE | Disseminated lupus erythematosus |
 | DLK | Deep lamellar keratoplasty |
@@ -136,7 +137,7 @@ Collected by program from the text ("long form (ABBR)"). Use them as extra searc
 | FDT | Forced duction test |
 | FECD | Fuchs endothelial corneal dystrophy |
 | FFA | Fundus fluorescein angiography |
-| FIPTS | Focal intraretinal periarteriolar transudates |
+| FIPTs | Focal intraretinal periarteriolar transudates |
 | FLACS | Femtosecond laser assisted cataract surgery |
 | FMNS | Fusion maldevelopment nystagmus syndrome |
 | GAG | Glycosaminoglycans |
@@ -147,6 +148,7 @@ Collected by program from the text ("long form (ABBR)"). Use them as extra searc
 | GHT | Glaucoma hemifield test |
 | GOI | Government of India |
 | GPC | Giant papillary conjunctivitis |
+| HFA | Humphrey field analyser |
 | HGF | hepatocyte growth factor |
 | HM | hand movements |
 | HRT | Heidelberg retinal tomograph |
@@ -203,6 +205,7 @@ Collected by program from the text ("long form (ABBR)"). Use them as extra searc
 | MDMOU | multipurpose district mobile ophthalmic units |
 | MED | monocular elevation deficiency |
 | MEWDS | Multiple evanescent white dot syndrome |
+| MGD | mebomion gland dysfunction |
 | MIGS | Minimally Invasive Glaucoma Surgery |
 | MLF | medial longitudinal fasciculus |
 | MOP | Myopia of prematurity |

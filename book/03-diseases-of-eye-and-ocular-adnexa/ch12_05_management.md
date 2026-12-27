@@ -152,7 +152,7 @@ These are seen in patients suffering from sickle cell anaemias, leucaemias and p
 
 ## SICKLE-CELL RETINOPATHY
 
-Retinal changes in patients suffering from sickle cell haemo-globinopathies (abnormal haemoglobins) are primarily caused by retinal hypoxia; which results from blockage of small blood vessels by the abnormal-shaped rigid red blood cells.
+Retinal changes in patients suffering from sickle cell haemoglobinopathies (abnormal haemoglobins) are primarily caused by retinal hypoxia; which results from blockage of small blood vessels by the abnormal-shaped rigid red blood cells.
 
 ### Clinical features
 
@@ -338,7 +338,7 @@ Treatment of well-established disease is unsatisfactory.
 
 [p. 275]
 
-Screening protocol
+### Screening protocol
 
 Indication of screening include:
 
@@ -352,9 +352,7 @@ Indication of screening include:
 
 Screening by indirect ophthalmoscopy, should always be done in a neonatal ICU, as low birth weight babies are highly prone to infection:
 
-- First screening: For retinopathy of prematurity (ROP)
-
-should be performed at 4 weeks postnatal age (PNA). In neonates <28 weeks of gestation (up to 27+6 weeks) or with birth weight <1,200 g if gestation at birth is not confirmed conclusively, the first examination for ROP should be preponed to 2-3 weeks PNA.
+- First screening: For retinopathy of prematurity (ROP) should be performed at 4 weeks postnatal age (PNA). In neonates <28 weeks of gestation (up to 27+6 weeks) or with birth weight <1,200 g if gestation at birth is not confirmed conclusively, the first examination for ROP should be preponed to 2-3 weeks PNA.
 
 - Next examination: Every 1-2 weeks till the retina is fully vascularized.
 
@@ -362,11 +360,7 @@ If ROP is detected, it should be classified as it is stage, zone and extent of i
 
 ### When to follow and treat
 
-Early treatment of retinopathy of prematurity (ETROP) group has classified disease for the purpose of treatment as below:
-
-Threshold disease refers to stage 3+ROP with plus disease located in zone I or II and involving 5 continuous or 8 discontinuous clock hours. This stage needs laser therapy in less than 72 hours.
-
-Type 1 or high-risk prethreshold disease, which needs laser treatment within 72 hours. It includes:
+Early treatment of retinopathy of prematurity (ETROP) group has classified disease for the purpose of treatment as below: Threshold disease refers to stage 3+ROP with plus disease located in zone I or II and involving 5 continuous or 8 discontinuous clock hours. This stage needs laser therapy in less than 72 hours. Type 1 or high-risk prethreshold disease, which needs laser treatment within 72 hours. It includes:
 
 - Zone I: Plus disease, any stage,
 
@@ -384,9 +378,7 @@ Type 2 or low-risk prethreshold disease which requires weekly follow-up. It incl
 
 After ETROP groups recommendations. Laser ablation of avascular peripheral retina has largely replaced cryotherapy because of better visual and anatomical outcome.
 
-1. Laser treatment. Laser photocoagulation using diode laser 810 nm or frequency doubled Nd:YAG (532 nm) with LIO
-
-(laser indirect ophthalmoscope) delivery should be carried out in all type I patients with high-risk pre-threshold, threshold, and aggressive posterior ROP.
+1. Laser treatment. Laser photocoagulation using diode laser 810 nm or frequency doubled Nd:YAG (532 nm) with LIO (laser indirect ophthalmoscope) delivery should be carried out in all type I patients with high-risk pre-threshold, threshold, and aggressive posterior ROP.
 
 Post-laser treatment and follow-up. Antibiotic and steroid eye drops should be prescribed for a week. Post-laser treatment follow-up should be done weekly for 3 weeks and if required retreatment should be done. Subsequent follow-up examination should be continued at 3, 6 and 12 weeks after treatment. Long-term follow-up is must for timely management of complications if any.
 

@@ -352,9 +352,7 @@ Name the common viscoelastic preparations.
 
 - Chondroitin sulphate-20%.
 
-What are the clinical uses of viscoelastic substances?
-
-Viscoelastic substances are used during cataract surgery with or without IOL implantation and other intraocular surgery for:
+What are the clinical uses of viscoelastic substances? Viscoelastic substances are used during cataract surgery with or without IOL implantation and other intraocular surgery for:
 
 - Maintenance of anterior chamber
 
@@ -390,7 +388,7 @@ X3A Corneal ulceration/keratomalacia affecting less than one-third corneal surfa
 
 X3B Corneal ulceration/keratomalacia affecting more than one-third corneal surface: Corneal scar due to xerophthalmia
 
-XS
+### XS
 
 XF: Xerophthalmic fundus.
 

@@ -110,7 +110,7 @@ Posterior segment signs include:
 
 HAART is recommended to reduce retroviral load and to increase CD4+ count in patients with AIDS.
 
-- Specific anti-CMV treatment includes: valgan-ciclovir, ganciclovir, foscarnet, and intravenous injections of cidofovir individually or in combination.
+- Specific anti-CMV treatment includes: valganciclovir, ganciclovir, foscarnet, and intravenous injections of cidofovir individually or in combination.
 
 ## ACUTE RETINAL NECROSIS
 

@@ -80,15 +80,11 @@ III. Binocular balancing
 
 I. Subjective adjustment of baseline refraction
 
-"Trial-and-error' method. For this, the patient is seated at a distance of 6 meters from the Snellen's vision chart. A trial frame is put on the face of the patient and the visual acuity is noted for both the eyes, separately. Then an occluder is put in front of one eye and the baseline lens combination (as indicated by retinoscopy or automated refractometry or old spectacles) is placed in front of the other eye. By increasing the most suitable spherical lens is chosen or decreasing the power of lens the strongest convex lens and the weakest concave lens providing best vision should be chosen in patients with [p. 583] hypermetropia and myopia, respectively. Axis of the cylinder and finally its strength should then be finalized using the same
+"Trial-and-error' method. For this, the patient is seated at a distance of 6 meters from the Snellen's vision chart. A trial frame is put on the face of the patient and the visual acuity is noted for both the eyes, separately. Then an occluder is put in front of one eye and the baseline lens combination (as indicated by retinoscopy or automated refractometry or old spectacles) is placed in front of the other eye. By increasing the most suitable spherical lens is chosen or decreasing the power of lens the strongest convex lens and the weakest concave lens providing best vision should be chosen in patients with [p. 583] hypermetropia and myopia, respectively. Axis of the cylinder and finally its strength should then be finalized using the same 'trial-and-error' method. The similar procedure is repeated for the second eye.
 
-'trial-and-error' method. The similar procedure is repeated for the second eye.
+Fogging technique. After the cylinder power and axis have been refined, the eye to be tested is fogged by insertion of about +2D spherical lens in myopic patients and about +4D in hypermetropic patients over the previously verified sphere. The patient is instructed to see the distant test types through this, and gradually the additional convex lens is reduced (by about 1/2 D at a time) until full vision is restored. This method is more useful in hypermetropia.
 
-Fogging technique. After the cylinder power and axis have been refined, the eye to be tested is fogged by insertion of about +2D spherical lens in myopic patients and about +4D in hypermetropic patients over the previously verified sphere.
-
-The patient is instructed to see the distant test types through this, and gradually the additional convex lens is reduced (by about 1/2 D at a time) until full vision is restored. This method is more useful in hypermetropia.
-
-### II. Subjective refinement of refraction
+II. Subjective refinement of refraction
 
 The most suitable combination of lenses chosen after the subjective adjustment in baseline refraction, are then refined before the final prescription is made. It is always better to first refine the cylinder and then sphere.
 
@@ -100,19 +96,11 @@ i. Jackson's cross cylinder test
 
 It is used to verify the strength and axis of the cylinder prescribed. The cross cylinder is a combination of two cylinders of equal strength but with opposite sign placed with their axes at right angles to each other and mounted in a handle (Fig. 26.21). The commonly used cross cylinders are of ±0.25D and ±0.5D.
 
-Verification of strength of the cylinder. To check the power of the cylinder, the cross cylinder of ±0.25D is placed with its axis parallel to the axis of the cylinder in the trial frame first with the same sign and then with opposite sign. In the first position, the cylindrical correction is enhanced by 0.25D and in the second, it is diminished by the same amount.
+Verification of strength of the cylinder. To check the power of the cylinder, the cross cylinder of ±0.25D is placed with its axis parallel to the axis of the cylinder in the trial frame first with the same sign and then with opposite sign. In the first position, the cylindrical correction is enhanced by 0.25D and in the second, it is diminished by the same amount. When the visual acuity does not improve, in either of the positions, the power of cylinder in trial frame is correct. However, if the visual acuity improves in any of the positions, a corresponding correction should be made and reverified till final correction is attained.
 
-When the visual acuity does not improve, in either of the positions, the power of cylinder in trial frame is correct.
+Verification of axis of the cylinder. Cross cylinder (±0.5D) is placed before the eye with its axis at 45° to the axis of cylinder in trial frame (first with -0.5D cylinder and then +0.5D cylinder or vice versa) and the patient is asked to tell about any change in the visual acuity. If the patient notices no difference between the two positions, the axis of the
 
-However, if the visual acuity improves in any of the positions, a corresponding correction should be made and reverified till final correction is attained.
-
-Verification of axis of the cylinder. Cross cylinder (±0.5D)
-
-is placed before the eye with its axis at 45° to the axis of cylinder in trial frame (first with -0.5D cylinder and then
-
-+0.5D cylinder or vice versa) and the patient is asked to tell about any change in the visual acuity. If the patient notices no difference between the two positions, the axis of the
-
-B A
+A
 
 ![FIGURE 26.21](../../images/06-practical-ophthalmology/ch26_p583_fig26-21.jpg)
 
@@ -124,7 +112,7 @@ Labels in the figure: +0.5; -0.5.
 
 **Fig. 26.22 Astigmatic fan: A, As seen by an emmetropic person; B, As seen by a patient with astigmatism at horizontal axis**
 
-Labels in the figure: correcting cylinder in the trial frame is correct. However, if; the visual improvement is attained in one of the positions, a; 'plus' correcting cylinder should be rotated in the direction; of the plus cylindrical components of the cross cylinder (and; vice-versa). The test is then repeated several times until the; neutral point is reached.; ii. The astigmatic fan test; It is used to confirm the cylindrical correction. The astigmatic; fan consists of a dial of lines radiating at 10° interval to one; another (Fig. 26.22). In this test, the patient is asked to see; the fan after fogging by +0.5D added over and above the best; suitable combination of lenses chosen. The stigmatic patient; will see all the lines equally clear (Fig. 26.22A). In the presence; of astigmatism, some lines will be seen more sharply defined; (Fig. 26.22B). The concave cylinder is then added with its; axis at right angles to the clearest line until all the lines are; equally sharp.; iii. A stenopaeic slit-test; Though not practically used now, this test also helps in; checking the correction of astigmatism. The 1 mm wide; stenopaeic slit (Fig. 26.23) when placed in front of the eye; allows clearest vision when it is rotated into the axis of; astigmatism and the refraction will then be indicated by the.
+Labels in the figure: B; correcting cylinder in the trial frame is correct. However, if; the visual improvement is attained in one of the positions, a; 'plus' correcting cylinder should be rotated in the direction; of the plus cylindrical components of the cross cylinder (and; vice-versa). The test is then repeated several times until the; neutral point is reached.; ii. The astigmatic fan test; It is used to confirm the cylindrical correction. The astigmatic; fan consists of a dial of lines radiating at 10° interval to one; another (Fig. 26.22). In this test, the patient is asked to see; the fan after fogging by +0.5D added over and above the best; suitable combination of lenses chosen. The stigmatic patient; will see all the lines equally clear (Fig. 26.22A). In the presence; of astigmatism, some lines will be seen more sharply defined; (Fig. 26.22B). The concave cylinder is then added with its; axis at right angles to the clearest line until all the lines are; equally sharp.; iii. A stenopaeic slit-test; Though not practically used now, this test also helps in; checking the correction of astigmatism. The 1 mm wide; stenopaeic slit (Fig. 26.23) when placed in front of the eye; allows clearest vision when it is rotated into the axis of; astigmatism and the refraction will then be indicated by the.
 
 [p. 584]
 

@@ -120,7 +120,9 @@ Treatment consists of:
 
 - Surgical treatment is required for the residual esotropia (non-accommodative part).
 
-3. Essential acquired or late onset esotropia It is a common variety of concomitant convergent squint. It typically occurs during first few years of life any time after six months of age. It is of three types:
+3. Essential acquired or late onset esotropia
+
+It is a common variety of concomitant convergent squint. It typically occurs during first few years of life any time after six months of age. It is of three types:
 
 Basic type. In it, the deviation is usually equal at distance and near.
 

@@ -246,7 +246,7 @@ Gross pathology. The tumour may arise from a pre-existing naevus or denovo from 
 
 ### Clinical features
 
-For the purpose of description only the clinical features can A be divided into four stages (not always occur in chronological order).
+For the purpose of description only the clinical features can be divided into four stages (not always occur in chronological order).
 
 1. Quiescent stage. Symptoms during this stage, depend upon the location and size of tumour:
 
@@ -258,7 +258,7 @@ Tumours arising from the posterior pole present with early visual loss.
 
 Signs. Fundus examination during quiescent stage may reveal following signs:
 
-- A small tumour limited to the choroid appears as an elevated pigmented oval mass (Fig. 8.23). Rarely the tumour may be amelanotic. The earliest pathognomic sign at this stage is appearance of orange patches in the pigment epithelium B due to accumulation of the lipofuscin.
+- A small tumour limited to the choroid appears as an elevated pigmented oval mass (Fig. 8.23). Rarely the tumour may be amelanotic. The earliest pathognomic sign at this stage is appearance of orange patches in the pigment epithelium due to accumulation of the lipofuscin.
 
 - A large tumour which penetrates through the Bruch's membrane and grows in the subretinal space as a
 
@@ -268,15 +268,13 @@ Signs. Fundus examination during quiescent stage may reveal following signs:
 
 dome-shaped mass and is characterised by a large exudative retinal detachment (Fig. 8.24). At the central summit, the retina is in contact with the tumour. Ribbon-like wide vessels are seen coursing over the tumour surface in the area.
 
-ges yd bewollo
-
-Home A
-
 ![FIGURE 8.24](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p171_fig8-24.jpg)
 
-**Fig. 8.24 Malignant melanoma of the choroid causing exudative retinal detachment: A, Diagrammatic depiction in cut section;**
+**Fig. 8.24 Malignant melanoma of the choroid causing exudative**
 
-B, Fundus photograph
+Labels in the figure: A; B; ges yd bewollo; Home A.
+
+retinal detachment: A, Diagrammatic depiction in cut section; B, Fundus photograph
 
 [p. 172]
 

@@ -32,7 +32,7 @@ Dose. It is the only FDA approved non-selective anti-VEGF agent for the treatmen
 
 ### Pegaptanib
 
-Pegaptanib (marketed as Macugen by Eyetech Pharma-ceuticals, USA) is a pegylated aptamer (i.e. an oligonucleotide with polyethylene glycol covalently attached). Its molecular weight is 50 KD.
+Pegaptanib (marketed as Macugen by Eyetech Pharmaceuticals, USA) is a pegylated aptamer (i.e. an oligonucleotide with polyethylene glycol covalently attached). Its molecular weight is 50 KD.
 
 Mechanism of action. It binds with high affinity to VEGF-165 isoform of VEGF-A and inhibits its activity thereby inhibiting angiogenesis.
 
@@ -84,13 +84,11 @@ Aflibercept is a fusion protein and act as soluble decoy receptor that binds VEG
 
 Available under trade name. Eylea and Zaltrap.
 
-Dose. Its intravitreal dose is 2 mg/0.05 mL every 2 months.
+Dose. Its intravitreal dose is 2 mg/0.05 mL every 2 months. Uses of anti-VEGF agents
 
-Uses of anti-VEGF agents Uses
+### Uses
 
-Uses of anti-VEGF agents include neovascular age-related macular degeneration (common indication), diabetic retinopathy, retinal vein occlusion, neovascular glaucoma, myopic CNV, inflammatory CNV, choroidal osteoma, juxtafoveal telangiectasia, ROP, idiopathic polypoidal choroidopathy, pseudophakic cystoid oedema and central serous retinopathy.
-
-Complications of anti-VEGFs lens
+Uses of anti-VEGF agents include neovascular age-related macular degeneration (common indication), diabetic retinopathy, retinal vein occlusion, neovascular glaucoma, myopic CNV, inflammatory CNV, choroidal osteoma, juxtafoveal telangiectasia, ROP, idiopathic polypoidal choroidopathy, pseudophakic cystoid oedema and central serous retinopathy. Complications of anti-VEGFs lens
 
 Complications of anti-VEGFS intravitreal injections include lenses.
 
@@ -122,13 +120,13 @@ Methylene blue
 
 Fluorescein sodium, a water soluble dibasic acid dye, is the most essential and commonly use in ophthalmology. It is orange red in powder form and yellow in solution.
 
-Uses and preparations Topical formulations include 2% aqueous solution and fluorescein impregnated strips. Presently, use of strips is preferred as the solution may harbor Pseudomonas pyocyanea
+### Uses and preparations
+
+Topical formulations include 2% aqueous solution and fluorescein impregnated strips. Presently, use of strips is preferred as the solution may harbor Pseudomonas pyocyanea
 
 Uses include:
 
-- Corneal staining to detect abrasion and ulcers. Epithelial defect of cornea stain bright green in white light and opaque green with cobalt blue light and thus are easily visualized
-
-(also See Practical Ophthalmology, Section 2).
+- Corneal staining to detect abrasion and ulcers. Epithelial defect of cornea stain bright green in white light and opaque green with cobalt blue light and thus are easily visualized (also See Practical Ophthalmology, Section 2).
 
 - Applanation tonometry is the most frequent procedure in which tear film is stained.
 
@@ -142,21 +140,25 @@ Intravenous fluorescein (10% and 25%) is used for:
 
 Fundus fluorescein angiography (See Chapter 24)
 
-- Iris angiography for evaluation of vasculature
+- Iris angiography for evaluation of vasculature Vitreous fluorophotometry.
 
-Vitreous fluorophotometry.
+### Fluorexone
 
-Fluorexone It is a high molecular weight fluorescent solution (N-bis-aminomethyl fluorescein tetrasodium).
+It is a high molecular weight fluorescent solution (N-bis-aminomethyl fluorescein tetrasodium).
 
 Fluorexone does not stain most of the soft contact lenses and is thus used in eyes when fluorescein is contraindicated to avoid staining of soft contact lenses:
 
 - Evaluation of corneal integrity of patients wearing hydrogel contact lenses
 
-- Tear film BUT test Applanation tonometry without removing soft contact
+- Tear film BUT test
+
+Applanation tonometry without removing soft contact
 
 - For detecting lathe-cut index marking of toric soft contact
 
-Indocyanine green Indocyanine green (ICG) has a high protein binding capacity, near infrared fluorescence and peak spectral absorption of 800-810 nm in blood.
+Indocyanine green
+
+Indocyanine green (ICG) has a high protein binding capacity, near infrared fluorescence and peak spectral absorption of 800-810 nm in blood.
 
 - ICG fundus angiography (dose 25 mg in 2 mL) is particularly useful for disorders involving choroidal vasculature, e.g. neovascularization (age-related macular degeneration), idiopathic polypoidal choroidal vasculopathy (IPCV), pigmented choroidal melanomas, choroidal haemangioma, central serous chorioretinopathy, and various types of choroiditis.
 
@@ -212,7 +214,7 @@ and fexofenadine (anti
 
 8. Angle closure glaucoma. Loratidine allergic drugs) and Topiramate (anti-epileptic) cause forward displacement of iris-lens diaphragm due to uveal effusion/ciliary oedema, loading to angle closure glaucoma.
 
-9. Uveitis. Latanoprost-(topical), Metipranolol (topical), Pilocarpine (topical), Rifabutin, Terbinafine, Trime-thoprim, Bisphosphonates, Diethylcarbamazine, Oral contraceptive pills, Cidofovir, and Urokinase.
+9. Uveitis. Latanoprost-(topical), Metipranolol (topical), Pilocarpine (topical), Rifabutin, Terbinafine, Trimethoprim, Bisphosphonates, Diethylcarbamazine, Oral contraceptive pills, Cidofovir, and Urokinase.
 
 10. Bull's eye maculopathy (bilateral, irreversible) is caused by antimalarials-Hydroxychloroquine and Chloroquine.
 

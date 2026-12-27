@@ -20,7 +20,9 @@ Open normal appearing anterior chamber angle,
 
 Etiopathogenesis of POAG is not known exactly. Some of the known facts are as follows:
 
-A. Predisposing and risk factors These include the following:
+A. Predisposing and risk factors
+
+These include the following:
 
 1. Intraocular pressure (IOP), is the most important risk factor for development of POAG.
 
@@ -288,11 +290,7 @@ Labels in the figure: scotoma; E F; Roenne's; Double arcuate; nasal; (ring) scot
 
 [p. 229]
 
-9. Advanced glaucomatous field defects. The visual field loss gradually spreads centrally as well as peripherally, and eventually only a small island of central vision (tubular vision)
-
-(Fig. 10.14G). With the continued damage, these islands of vision also progressively diminish in size until the tiny central island is totally extinguished. The temporal island of the vision
-
-(Fig. 10.14H) is more resistant and is lost in the end leaving the patient with no light perception.
+9. Advanced glaucomatous field defects. The visual field loss gradually spreads centrally as well as peripherally, and eventually only a small island of central vision (tubular vision) (Fig. 10.14G). With the continued damage, these islands of vision also progressively diminish in size until the tiny central island is totally extinguished. The temporal island of the vision (Fig. 10.14H) is more resistant and is lost in the end leaving the patient with no light perception.
 
 Characteristics of glaucomatous visual field
 
@@ -304,11 +302,7 @@ Characteristics of glaucomatous visual field
 
 - Almost always detectable within the central 30°
 
-Diagnosis of glaucoma field defects on Humphrey field analyser
-
-(HFA) single field printout is described on See Practical
-
-Ophthalmology, Section 4. Glaucomatous field defects should always be interpreted in conjunction with clinical features (IOP and optic disc changes). Further, before final interpretation, the fields must be tested twice, as there is often a significant improvement in the field when plotted second time (because patients become more familiar with the machine and test process).
+Diagnosis of glaucoma field defects on Humphrey field analyser (HFA) single field printout is described on See Practical Ophthalmology, Section 4. Glaucomatous field defects should always be interpreted in conjunction with clinical features (IOP and optic disc changes). Further, before final interpretation, the fields must be tested twice, as there is often a significant improvement in the field when plotted second time (because patients become more familiar with the machine and test process).
 
 Assessing visual field progression in glaucoma. Progression in visual defects can be judged by any of the following methods:
 

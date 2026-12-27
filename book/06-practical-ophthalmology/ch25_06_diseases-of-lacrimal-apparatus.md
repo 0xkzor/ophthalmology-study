@@ -22,7 +22,7 @@ A swelling may be seen at the medial canthus (See Fig. 16.12). Milky or gelatino
 
 [p. 553]
 
-Related Questions
+### Related Questions
 
 What are the causes of a watering eye?
 
@@ -50,11 +50,7 @@ What is regurgitation test?
 
 In regurgitation test, a steady pressure with index finger is applied over the lacrimal sac area above the medial palpebral brought.
 
-ligament. Reflux of mucopurulent discharge (a positive regurgitation test) indicates chronic dacryocystitis with obstruction at the lower end of sac or nasolacrimal duct.
-
-What are the causes of a negative regurgitation test?
-
-Causes of a negative regurgitation test are:
+ligament. Reflux of mucopurulent discharge (a positive regurgitation test) indicates chronic dacryocystitis with obstruction at the lower end of sac or nasolacrimal duct. What are the causes of a negative regurgitation test? Causes of a negative regurgitation test are:
 
 - Normal sac (no dacryocystitis)
 
@@ -92,9 +88,7 @@ Describe the procedure and interpretations of the results of lacrimal syringing.
 
 - A free passage of saline through lacrimal passages into the nose indicates either no obstruction or partial obstruction.
 
-- In the presence of obstruction no fluid passes into the nose.
-
-When obstruction is in the nasolacrimal duct, the sac fills with the normal saline which refluxes from the upper punctum.
+- In the presence of obstruction no fluid passes into the nose. When obstruction is in the nasolacrimal duct, the sac fills with the normal saline which refluxes from the upper punctum.
 
 - In case of lower canalicular obstruction, there will be immediate reflux of the saline through the lower punctum.
 
@@ -120,9 +114,7 @@ What is the treatment of choice in adulthood chronic dacryocystitis?
 
 Dacryocystorhinostomy (DCR) operation is the operation of choice since it re-establishes the lacrimal drainage. When DCR is contraindictated, dacryocystectomy may be performed. What is dacryocystectomy? Enumerate its indications. Dacryocystectomy is the excision of the lacrimal sac. It should be performed only when DCR is contraindicated as in following conditions:
 
-1. Too young (less than 4 years) or too old (more than 60 years)
-
-a patient.
+1. Too young (less than 4 years) or too old (more than 60 years) a patient.
 
 2. Markedly shrunken and fibrosed sac.
 
@@ -264,9 +256,7 @@ Hydatid cyst Cysticercus cellulosae.
 
 Secondary tumours (invading from the surrounding structures)
 
-Metastatic tumours from the distant primary tumours.
-
-Enumerate the causes of bilateral proptosis.
+Metastatic tumours from the distant primary tumours. Enumerate the causes of bilateral proptosis.
 
 1. Developmental anomalies of the skull:
 
@@ -276,9 +266,7 @@ Oxycephaly
 
 - Mikulicz's syndrome Late stage of cavernous sinus thrombosis
 
-3. Endocrine exophthalmos (most common cause) (See Fig.
-
-17.11)
+3. Endocrine exophthalmos (most common cause) (See Fig. 17.11)
 
 4. Orbital tumours, e.g.:
 
@@ -307,6 +295,38 @@ What are the causes of intermittent proptosis?
 2. Periodic orbital oedema
 
 3. Highly vascular tumour.
+
+What are the causes of pulsatile proptosis?
+
+1. Caroticocavernous fistula (most common cause)
+
+Class 1
+
+2. Saccular aneurysm of ophthalmic artery
+
+3. Congenital orbital encephalocele
+
+4. Hiatus in the orbital roof due to trauma, operation or that associated with neurofibromatosis.
+
+### Class 3
+
+How will you investigate a case of proptosis?
+
+### Class 4
+
+Evaluation of a case of proptosis includes the following:
+
+I. Clinical evaluation
+
+Class 5
+
+a. History
+
+b. Local examination: (1) Inspection; (2) palpation; (3) auscultation; (4) transillumination; (5) visual acuity; (6) papillary reactions; (7) fundoscopy; (8) ocular motility; (9) exophthalmometry mopathy?
+
+c. Systemic examination.
+
+II. Laboratory investigations Thyroid function tests Haematological tests Stool examination for cysts and ova Urine analysis.
 
 III. Roentgen examination
 
@@ -342,9 +362,7 @@ Enophthalmos is the inward displacement of the eyeball. Its common causes are:
 
 5. Paralytic enophthalmos as seen in Horner's syndrome.
 
-6. Atrophy of the orbital contents, e.g. senile atrophy of orbital fat, atrophy following irradiation of malignant tumours.
-
-What is Graves' ophthalmopathy?
+6. Atrophy of the orbital contents, e.g. senile atrophy of orbital fat, atrophy following irradiation of malignant tumours. What is Graves' ophthalmopathy?
 
 This is a term coined to denote typical ocular changes which include: lid retraction, lid lag and proptosis (See Fig. 17.11). These changes are also known as endocrine exophthalmos, dysthyroid ophthalmopathy, thyroid ophthalmopathy and ocular Graves' disease (OGD).
 
@@ -360,45 +378,7 @@ American Thyroid Association (ATA) has classified Graves' ophthalmopathy irrespe
 
 Class 0 No signs and symptoms.
 
-What are the causes of pulsatile proptosis?
-
-1. Caroticocavernous fistula (most common cause)
-
-Class 1
-
-2. Saccular aneurysm of ophthalmic artery
-
-3. Congenital orbital encephalocele
-
-- Signs are limited to lid retraction with or without lid lag and mild proptosis.
-
-Class 2 Soft tissue involvement with signs of class I and
-
-4. Hiatus in the orbital roof due to trauma, operation or that associated with neurofibromatosis.
-
-Class 3
-
-How will you investigate a case of proptosis?
-
-Class 4
-
-Evaluation of a case of proptosis includes the following:
-
-I. Clinical evaluation Class 5
-
-a. History
-
-b. Local examination: (1) Inspection; (2) palpation;
-
-(3) auscultation; (4) transillumination; (5) visual acuity;
-
-(6) papillary reactions; (7) fundoscopy; (8) ocular motility; (9) exophthalmometry mopathy?
-
-c. Systemic examination.
-
-II. Laboratory investigations Thyroid function tests Haematological tests Stool examination for cysts and ova Urine analysis.
-
-symptoms including lacrimation, photophobia, lid or conjunctival swelling.
+- Signs are limited to lid retraction with or without lid lag and mild proptosis. Class 2 Soft tissue involvement with signs of class I and symptoms including lacrimation, photophobia, lid or conjunctival swelling.
 
 Proptosis is well established.
 
@@ -412,7 +392,7 @@ What are the two clinical types of Graves' ophthal-
 
 1. Thyrotoxic exophthalmos (exophthalmic goitre): In this form, a mild exophthalmos is associated with lid signs and all signs of thyrotoxicosis which include: tachycardia, muscle tremors and raised basal metabolism.
 
-2. Thyrotropic exophthalmos (exophthalmic ophthalmo- plegia): In this marked exophthalmos and an [p. 556] infiltrative ophthalmoplegia is associated with euthyroidism or hypothyroidism.
+2. Thyrotropic exophthalmos (exophthalmic ophthalmoplegia): In this marked exophthalmos and an [p. 556] infiltrative ophthalmoplegia is associated with euthyroidism or hypothyroidism.
 
 What are the causes of pseudoproptosis?
 

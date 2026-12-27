@@ -24,11 +24,15 @@ Uses and indications in ophthalmology
 
 - Prevention of corneal graft rejection in prone patients.
 
-3. Immune-mediated corneal ulcer Mooren's ulcer.
+3. Immune-mediated corneal ulcer
+
+Mooren's ulcer.
 
 4. Glaucoma filtration surgery
 
-- Prevention of bleb failure in high-risk cases. Treatment of bleb failure.
+- Prevention of bleb failure in high-risk cases.
+
+Treatment of bleb failure.
 
 5. Recurrent pterygium
 
@@ -40,13 +44,15 @@ Uses and indications in ophthalmology
 
 Commonly used immunosuppressive drugs in ophthalmology
 
-I. Immunomodulators Immunomodulators, e.g. cyclosporine, tacrolimus. Mechanism of action. These drugs bind to cytoplasmic receptors termed immunophilines in T-cells, thereby selectively inhibiting T-cell activity.
+### I. Immunomodulators
+
+Immunomodulators, e.g. cyclosporine, tacrolimus.
+
+Mechanism of action. These drugs bind to cytoplasmic receptors termed immunophilines in T-cells, thereby selectively inhibiting T-cell activity.
 
 Cyclosporine. It can be used topically as well as systemically.
 
-- Systemic dose and indications. Systemically, in a dose of
-
-3-5 mg/kg body weight it is indicated in cases of uveitis, scleritis, Graves ophthalmopathy, cicatricial pemphigoid and myasthenia gravis as given below.
+- Systemic dose and indications. Systemically, in a dose of 3-5 mg/kg body weight it is indicated in cases of uveitis, scleritis, Graves ophthalmopathy, cicatricial pemphigoid and myasthenia gravis as given below.
 
 Topically, cyclosporine is used as 0.05% bd in patient with refractory vernal keratoconjunctivitis, and dry eye syndrome.
 
@@ -216,15 +222,7 @@ These are aqueous solutions which sub-serve the following functions:
 
 - Provide cellular nutrients required for intercellular and intracellular functions during prolonged intraocular surgery.
 
-- Maintain corneal transparency during intraocular surgery by
-
-3. Balanced salt solution (BSS) plus Composition: The concentration of constituents of BSS Plus, also known as GBR (glutathione, bicarbonate, Ringers) in mmol/L is NaCl (122.2), KCl (5.08), MgCl₂ (0.98), disodium phosphate (2.5), dextrose (5.11), oxidized glutathione (0.30), and sodium bicarbonate (25).
-
-pH of BSS plus is 7.4, Osmolality (mosm) is 305.
-
-Advantages of BSS plus are as below:
-
-maintaining endothelial cell metabolism and then avoiding corneal clouding.
+- Maintain corneal transparency during intraocular surgery by maintaining endothelial cell metabolism and then avoiding corneal clouding.
 
 - Maintain intraocular pressure during the surgery.
 
@@ -238,19 +236,15 @@ Indications/Uses
 
 - Vitrectomy and posterior segment surgery.
 
-### Commercially available intraocular irrigating solutions
+Commercially available intraocular irrigating solutions Commercially available irrigating solutions suitable for intraocular use include:
 
-Commercially available irrigating solutions suitable for intraocular use include:
+### Lactated Ringers solution
 
-Lactated Ringers solution
-
-Balanced salt solution (BSS)
+### Balanced salt solution (BSS)
 
 Balanced salt solution plus (BSS-Plus).
 
 Salient features of commercially available irrigating solutions
-
-1. Lactated Ringers solution),
 
 *Composition* in mMoles/liter is: NaCl (102), KCl (4), CaCl₂ (3), and sodium lactate (28).
 
@@ -258,13 +252,9 @@ pH of lactate Ringers solution is 7.2.
 
 Osmolality is 279.
 
-Advantages: Maintains the integrity of intraocular tissues.
-
-Disadvantages: Since, it contains sodium lactate in much higher concentration than aqueous humour, so prolonged perfusion causes endothelial cell break down and corneal swelling.
+Advantages: Maintains the integrity of intraocular tissues. Disadvantages: Since, it contains sodium lactate in much higher concentration than aqueous humour, so prolonged perfusion causes endothelial cell break down and corneal swelling.
 
 2. Balanced salt solution (BSS)
-
-),
 
 *Composition* in mmol/liter is: NaCl (110), KCl (10), CaCl₃ (3), MgCl₂-(1.5), sodium citrate (8) and sodium acetate (29).
 
@@ -282,6 +272,16 @@ Polymegathism, i.e. a significant increase in the coefficient of variation of ce
 
 - Stressed endothelial monolayer, which may be more susceptible to additional surgical trauma.
 
+3. Balanced salt solution (BSS) plus
+
+Composition: The concentration of constituents of BSS Plus, also known as GBR (glutathione, bicarbonate, Ringers) in mmol/L is NaCl (122.2), KCl (5.08), MgCl₂ (0.98), disodium phosphate (2.5), dextrose (5.11), oxidized glutathione (0.30), and sodium bicarbonate (25).
+
+pH of BSS plus is 7.4,
+
+Osmolality (mosm) is 305.
+
+Advantages of BSS plus are as below:
+
 - Iso-osmotic with intraocular tissues.
 
 - Corneal endothelium functioning is maintained even on prolonged irrigation and thus minimal changes occur in endothelial morphologic characteristics.
@@ -292,7 +292,9 @@ Polymegathism, i.e. a significant increase in the coefficient of variation of ce
 
 ## VISCOELASTIC SUBSTANCES
 
-Use of viscous or viscoelastic substances has become almost mandatory in the modern microphthalmic surgery, especially intraocular lens implantation, which involves a risk of involuntary tissue damage due to intraocular manipulations. Properties of viscoelastic substances An ideal viscoelastic substance should have the following properties:
+Use of viscous or viscoelastic substances has become almost mandatory in the modern microphthalmic surgery, especially intraocular lens implantation, which involves a risk of involuntary tissue damage due to intraocular manipulations. Properties of viscoelastic substances
+
+An ideal viscoelastic substance should have the following properties:
 
 1. Chemically, the material should be inert, iso-osmotic, free from particulate matter, non-pyrogenic, non-antigenic, non-toxic and sterile
 
@@ -306,9 +308,7 @@ Use of viscous or viscoelastic substances has become almost mandatory in the mod
 
 Preparations
 
-1. Methylcellulose. It is the most commonly used substance.
-
-It is only a viscous and not a viscoelastic substance. Its active ingredient is highly purified 2% hydroxypropyl methylcellulose.
+1. Methylcellulose. It is the most commonly used substance. It is only a viscous and not a viscoelastic substance. Its active ingredient is highly purified 2% hydroxypropyl methylcellulose.
 
 2. Sodium hyaluronate (1%) (Healon). Being extremely viscoelastic and non-inflammatory, it is the best available viscoelastic substance. However, being expensive, it is less popular than methylcellulose.
 
@@ -316,7 +316,9 @@ It is only a viscous and not a viscoelastic substance. Its active ingredient is 
 
 4. Chondroitin sulfate (20% and 50%). It is a viscoelastic substance similar to sodium hyaluronate. It is also available as 1:3 mixture of 4% chondroitin sulfate and 3% sodium hyaluronate (Viscoat) and in combination with methylcellulose (Ocugel).
 
-Alternatives to viscoelastic substances Substances used as alternative to viscoelastics for maintenance of anterior chamber are air, serum and other blood products [p. 452] and balanced salt solution. However, none of these match the properties of viscoelastic substances.
+Alternatives to viscoelastic substances
+
+Substances used as alternative to viscoelastics for maintenance of anterior chamber are air, serum and other blood products [p. 452] and balanced salt solution. However, none of these match the properties of viscoelastic substances.
 
 Clinical uses
 

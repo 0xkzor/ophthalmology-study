@@ -212,15 +212,11 @@ orally.
 
 ## ANTIBACTERIAL AGENTS
 
-Antimicrobial drugs are the greatest contribution to therapeutics. As there are a wide range of microorganisms, there are also specific antibiotics for almost each organism.
-
-Depending on the type of action, these can be either bacteriostatic or bactericidal. A few common antimicrobials described here are grouped on the basis of their chemical structure.
+Antimicrobial drugs are the greatest contribution to therapeutics. As there are a wide range of microorganisms, there are also specific antibiotics for almost each organism. Depending on the type of action, these can be either bacteriostatic or bactericidal. A few common antimicrobials described here are grouped on the basis of their chemical structure.
 
 ### Sulphonamides
 
-These are bacteriostatic agents that act by competing with
-
-PABA (para-aminobenzoic acid) which is essential for the bacterial cell nutrition. Thus, they prevent susceptible microorganisms from synthesizing folic acid.
+These are bacteriostatic agents that act by competing with PABA (para-aminobenzoic acid) which is essential for the bacterial cell nutrition. Thus, they prevent susceptible microorganisms from synthesizing folic acid.
 
 In ophthalmic practice, these are used topically and systemically in the treatment of chlamydial infections, viz., trachoma and inclusion conjunctivitis. They are also helpful as an adjunct to pyrimethamine in the treatment of toxoplasmosis.
 
@@ -240,9 +236,7 @@ In deep-seated inflammations of the orbit or lids, penicillin is given parentera
 
 4. Carbenicillin. It is resistant to the penicillinase produced by some strains of Proteus, Pseudomonas and coliform organisms. It is ineffective by mouth.
 
-5. Ampicillin. It is a broad-spectrum penicillinase-sensitive penicillin. It is acid resistant and usually administered orally.
-
-Its dosage is 0.25-2 g oral/IM/IV depending upon the severity of infection every 6 hours. Paediatric dose is 25-50 mg/kg/day.
+5. Ampicillin. It is a broad-spectrum penicillinase-sensitive penicillin. It is acid resistant and usually administered orally. Its dosage is 0.25-2 g oral/IM/IV depending upon the severity of infection every 6 hours. Paediatric dose is 25-50 mg/kg/day.
 
 6. Amoxicillin. Its spectrum is similar to ampicillin except that it is less effective against Shigella and H. influenzae. Its oral absorption is better than ampicillin and thus higher and more sustained blood levels are produced. Incidence of diarrhoea is less with it than with ampicillin and is thus better tolerated
 
@@ -254,7 +248,11 @@ B. Cephalosporins. These drugs have a similar structure and mode of action as pe
 
 3. Third-generation (wide spectrum) cephalosporins. These are mainly effective against Gram-negative organisms but not against Staphylococci. These include: cefotaxime, cefixime and cefotetan.
 
-Side-effects. Cephalosporins have a low frequency of adverse effects in comparison to antimicrobials in general. The most usual are allergic reactions of the penicillin type. If these are continued for more than 2 weeks, thrombocytopenia, neutropenia, interstitial nephritis or abnormal liver function tests may occur. These resolve on stopping the drug. Aminoglycosides These are bactericidal and act primarily against Gram-negative bacilli. These are not absorbed orally, distributed mainly extracellularly and are excreted unchanged in the urine. These are ototoxic and nephrotoxic. Certain aminoglycosides are too toxic for systemic use and hence used only topically. Commonly used preparations are as follows:
+Side-effects. Cephalosporins have a low frequency of adverse effects in comparison to antimicrobials in general. The most usual are allergic reactions of the penicillin type. If these are continued for more than 2 weeks, thrombocytopenia, neutropenia, interstitial nephritis or abnormal liver function tests may occur. These resolve on stopping the drug.
+
+### Aminoglycosides
+
+These are bactericidal and act primarily against Gram-negative bacilli. These are not absorbed orally, distributed mainly extracellularly and are excreted unchanged in the urine. These are ototoxic and nephrotoxic. Certain aminoglycosides are too toxic for systemic use and hence used only topically. Commonly used preparations are as follows:
 
 1. Streptomycin. It is used mainly in tuberculosis.
 

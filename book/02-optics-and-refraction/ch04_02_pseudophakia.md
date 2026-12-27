@@ -226,23 +226,19 @@ a. Optic disc appears large and pale and at its temporal edge a characteristic m
 
 b. Degenerative changes in retina and choroid are common in progressive myopia (Fig. 4.8). These are characterized by:
 
-- Tessellated/Tigroid fundus—diffuse attenuation of RPE leads to visible choroidal vessels.
-
-![FIGURE 4.6](../../images/02-optics-and-refraction/ch04_p040_fig4-6.jpg)
+- Tessellated/Tigroid fundus—diffuse attenuation of RPE leads
 
 **Fig. 4.6 Elongation of the eyeball posterior to equator in pathological myopia**
-
-![FIGURE 4.7](../../images/02-optics-and-refraction/ch04_p040_fig4-7.jpg)
 
 **Fig. 4.7 Myopic crescent**
 
 Labels in the figure: Choroid Temporal; -myopic; Sclera crescent; Retina; Pigment epithelium; Choroid; Sclera.
 
-![FIGURE 4.8](../../images/02-optics-and-refraction/ch04_p040_fig4-8.jpg)
-
 **Fig. 4.8 Fundus changes in pathological myopia**
 
-- Chorioretinal atrophic patches at the macula with a little heaping up of pigment around them.
+- Chorioretinal atrophic patches at the macula with a little to visible choroidal vessels.
+
+heaping up of pigment around them.
 
 [p. 41]
 

@@ -63,11 +63,11 @@ It refers to inward misdirection of cilia (which rub against the eyeball) with n
 
 [p. 365]
 
+### A
+
 ![FIGURE 15.16](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p365_fig15-16.jpg)
 
 **Fig. 15.16 Molluscum contagiosum**
-
-Labels in the figure: A.
 
 Pseudotrichiasis. The inward turning of lashes along with the lid margin (seen in entropion) is called pseudotrichiasis. Etiology
 

@@ -116,6 +116,8 @@ Visual acuity equivalents in some common notations are depicted in Table 24.2.
 
 [p. 499]
 
+saw that
+
 **Table 24.1: Commonly used visual assessment tests at various age groups**
 
 ![picture of TABLE 24.1](../../images/06-practical-ophthalmology/ch24_p499_table24-1.jpg)
@@ -128,8 +130,6 @@ Visual acuity equivalents in some common notations are depicted in Table 24.2.
 | 1–3 years | • Cardiff acuity tests<br>• Marble game test<br>• TYCAR ball test<br>• E game test<br>• Boeck candy test | • Resolution + recognition acuity<br>• Detection acuity |
 | 3–5 years | • Broken wheel test<br>• Landolt C test<br>• Isolated hand figure test<br>• Pictorial vision chart tests<br>• Tumbling E test<br>• HOTV test<br>• Snellen's numbers<br>• Snellen's letters | Recognition acuity |
 | Above 5 years | • Snellen's numbers<br>• Snellen's letters chart<br>• LogMAR chart | Recognition acuity |
-
-A
 
 **Table 24.2: Visual acuity equivalents in some common notations**
 
@@ -151,19 +151,43 @@ Pin hole test should be performed if the distant visual acuity is found abnormal
 
 6/24, and after pin hole but it improves, it indicates presence of refractive error. If vision does not improve with pin hole, some other ocular pathology is present. For details of pin hole test See page 584.
 
-are wrong, my deception. He sold the
+J. 1(Sn. 0.5) N5.
 
-![FIGURE 24.3](../../images/06-practical-ophthalmology/ch24_p499_fig24-3.jpg)
+tiger
+
+As she shoke Moses came shey) on foot, and sweething under the deal N 36 9 you brought us bm the fair M have brought
+
+J. 2 (Sn, 0.6) N6
+
+Five shillings and twopence is no bad day's work, come, let us have itthen have brought back no money" cried Moses again. "I have laidit all out in a bargain and here it is, "pulling out a bundle from
+
+J. 4 (Sn. 0.8) N9 mother," cried the boy. "why won't you listen to reason. I had them a na dead b ad bargain, or I should not have brought them. The decade silver rims alone will sell for double the moneyA fig for J.6 (Sn. I) N12 18 employ
+
+The rims, for they are not worth sixpence; for
+
+I perceivethey are only copper varnished over.
+
+"-"What! Criedmy wife," not silver! the rims not silver?"-"No,"
+
+heater J.8 (Sn. 1.25) N18 with copper rims and shagreen cases?
+
+endear theft A murrain take such trumpery! The abide defect blockhead has been imposed upon, and should have know his J.10 (Sn. 1.5) N24 heaven mirror The idiot!" returned she, "to bring me prank party such stuff: if I had them I would throw carrier switch them in the fire. "-"There again you are wrong, my VISTE noble receive
+
+J. 12 (SN. 1.75) N36
+
+By this time the unfortunate vision hinder Moseswas undeceived. He now chief elusive
+
+J.14 (Sn. 2.25) N48 throw porter asked the circumstances ofhis N table 6 supreme deception. He sold the symbol worthy
+
+A B
 
 **Fig. 24.3 Near vision chart: A, Jaeger's chart; B, Roman test types**
 
-Labels in the figure: saw that; J. 1(Sn. 0.5) N5.; tiger; As she shoke Moses came shey) on foot, and sweething under the deal; N 36 9; you brought us bm the fair M have brought; J. 2 (Sn, 0.6) N6; Five shillings and twopence is no bad day's work, come, let us have itthen; have brought back no money" cried Moses again. "I have laidit all out in a; bargain and here it is, "pulling out a bundle from; J. 4 (Sn. 0.8) N9; mother," cried the boy. "why won't you listen to reason. I had; them a na dead b ad bargain, or I should not have brought them. The; decade; silver rims alone will sell for double the moneyA fig for; J.6 (Sn. I) N12; 18 employ; The rims, for they are not worth sixpence; for; I perceivethey are only copper varnished over.; "-"What! Criedmy wife," not silver! the rims not; silver?"-"No,"; heater; J.8 (Sn. 1.25) N18; with copper rims and shagreen cases?; endear theft; A murrain take such trumpery! The; abide defect; blockhead has been imposed upon, and; should have know his; J.10 (Sn. 1.5) N24; heaven mirror; The idiot!" returned she, "to bring me; prank party; such stuff: if I had them I would throw; carrier switch; them in the fire. "-"There again you; VISTE noble receive; J. 12 (SN. 1.75) N36; By this time the unfortunate; vision; hinder; Moseswas undeceived. He now; chief; elusive; J.14 (Sn. 2.25) N48; throw; porter; asked the circumstances ofhis; N; table; 6 supreme; symbol; worthy; B.
+Visual acuity for near
 
-Visual acuity for near Near vision is tested by asking the patient to read the near vision chart (Fig. 24.3), kept at a distance of 35 cm in good illumination, with each eye separately. In near vision charts, a series of different sizes of printer type are arranged in increasing order and marked accordingly. Commonly used near vision charts are as follows:
+Near vision is tested by asking the patient to read the near vision chart (Fig. 24.3), kept at a distance of 35 cm in good illumination, with each eye separately. In near vision charts, a series of different sizes of printer type are arranged in increasing order and marked accordingly. Commonly used near vision charts are as follows:
 
-1. Jaeger's chart. In this chart, prints are marked from 1 to 7 and accordingly patient's acuity is labelled as Jl to J7 depending upon the print he can read (Fig. 24.3A).
-
-
+1. Jaeger's chart. In this chart, prints are marked from 1 to 7 and accordingly patient's acuity is labelled as Jl to J7 depending upon the print he can read (Fig. 24.3A). 
 
 2. Roman test types. According to this chart, the near vision is recorded as N5, N8, N10, N12 and N18 (Printer's point system)
 
@@ -864,69 +888,35 @@ Evaluation of anisocoria.
 
 [p. 507]
 
-and a narrow beam of light is shown to other pupil and its
+2. Pupillary light reflex should be tested after noting the pupil size.
 
-2. Pupillary light reflex should be tested after noting the pupil response is noted. The procedure is repeated for the second size.
+- Poor light reaction indicates defect in parasympathetic system (3rd nerve palsy, tonic pupil, anticholinergic drugs).
 
-eye. A normal pupil reacts briskly and its constriction to light
+- Normal light reaction (constriction) followed by dilation lag indicates Horner's syndrome (in physiological anisocoria there is no dilation lag).
 
-- Poor light reaction indicates defect in parasympathetic is well maintained.
+3. Pharmacological tests are conducted after noting the pupillary light reaction.
 
-system (3rd nerve palsy, tonic pupil, anticholinergic drugs).
+Pharmacological tests for suspected parasympathetic palsy. Pilocarpine test is used to determine if a dilated pupil is due to 3rd nerve palsy, pharmacological mydriasis, or tonic pupil. - Pupil constricts to low concentration of pilocarpine (0.125%): Adie's tonic pupil.
 
-- Consensual light reflex. To determine consensual reaction to
+Pupil constricts to usual concentration of pilocarpine (1 to 2%): 3rd nerve palsy.
 
-- Normal light reaction (constriction) followed by dilation lag light, patient is seated in a dimly lit room and the two eyes are indicates Horner's syndrome (in physiological anisocoria there is no dilation lag).
+Pupil does not constrict with pilocarpine: Mydriasis due to parasympathetic drugs. Other conditions where dilated pupil does not constrict with pilocarpine are traumatic mydriasis and fixed pupil in irits.
 
-separated from each other by an opaque curtain kept at the
+- Pharmacological tests for suspected sympathetic palsy include: - Cocaine test (2-4%). Small pupil fails to dilate in Horner's syndrome.
 
-3. Pharmacological tests are conducted after noting the level of nose (either hand of examiner or a piece of cardboard). pupillary light reaction.
-
-Then one eye is exposed to a beam of light and pupillary response is observed in the other eye. The same procedure is Pharmacological tests for suspected parasympathetic palsy.
-
-repeated for the second eye. Normally, the contralateral pupil Pilocarpine test is used to determine if a dilated pupil is due should also constrict when light is thrown on to one pupil. to 3rd nerve palsy, pharmacological mydriasis, or tonic pupil.
-
-- Swinging flash light test. It is performed when relative afferent - Pupil constricts to low concentration of pilocarpine (0.125%): Adie's tonic pupil.
-
-pathway defect is suspected in one eye (unilateral optic Pupil constricts to usual concentration of pilocarpine (1 to nerve lesion with good vision). To perform this test, a bright 2%): 3rd nerve palsy.
-
-flash light is shone on to one pupil and constriction is noted. Pupil does not constrict with pilocarpine: Mydriasis due to Then the flash light is quickly moved to the contralateral parasympathetic drugs. Other conditions where dilated pupil and response is noted. This swinging to-and-fro of pupil does not constrict with pilocarpine are traumatic flash light is repeated several times while observing the mydriasis and fixed pupil in irits.
-
-pupillary response. Normally, both pupils constrict equally
-
-- Pharmacological tests for suspected sympathetic palsy include:
-
-and the pupil to which light is transferred remains tightly - Cocaine test (2-4%). Small pupil fails to dilate in Horner's constricted. In the presence of relative afferent pathway syndrome.
-
-defect in one eye, the affected pupil will dilate when the flash - Hydroxyamphetamine test (1%). Small pupil dilates in light is moved from the normal eye to the abnormal eye. central and pre-ganglionic and does not dilate in post- This response is called 'Marcus Gunn pupil' or a relative ganglionic Horner's syndrome.
-
-afferent pupillary defect (RAPD). It is the earliest indication
+- Hydroxyamphetamine test (1%). Small pupil dilates in central and pre-ganglionic and does not dilate in post-ganglionic Horner's syndrome.
 
 iv. Shape. Normal pupil is circular in shape.
 
-of optic nerve disease even in the presence of normal visual Irregular narrow, pupil is seen in iridocyclitis.
+Irregular narrow, pupil is seen in iridocyclitis.
 
 acuity.
 
-- Festooned pupil is the name given to irregular pupil obtained
+- Festooned pupil is the name given to irregular pupil obtained after patchy dilatation (effect of mydriatics in the presence of segmental posterior synechiae).
 
-- Near reflex. In it, pupil constricts while looking at a near after patchy dilatation (effect of mydriatics in the presence object. This reflex is largely determined by the reaction to of segmental posterior synechiae).
+- Vertically oval pupil (pear-shaped pupil or updrawn pupil) may occur postoperatively due to incarceration of iris or vitreous in the wound at 12 O'clock position.
 
-convergence but accommodation also plays a part.
-
-- Vertically oval pupil (pear-shaped pupil or updrawn pupil)
-
-may occur postoperatively due to incarceration of iris or
-
-To determine the near reflex, patient is asked to focus on a far object and then instructed suddenly to focus at an object vitreous in the wound at 12 O'clock position.
-
-(pencil or tip of index finger) held about 15 cm from patient's
-
-v. Colour. Of course, pupil is a hole in the iris, but the pupillary eye. While the patient's eye converges and focuses the near area does exhibit colour depending upon the condition of the object, observe the constriction of pupil.
-
-structures located behind it. Pupil looks:
-
-Abnormal pupillary reactions include:
+v. Colour. Of course, pupil is a hole in the iris, but the pupillary area does exhibit colour depending upon the condition of the structures located behind it. Pupil looks:
 
 - Greyish black normally,
 
@@ -936,31 +926,15 @@ cataract;
 
 - Greyish white in immature senile cortical
 
-- Amaurotic pupil
-
-- Efferent pathway defect
-
-- Wernicke's hemianopic pupil
-
 - Pearly white in mature cortical cataract;
 
 - Milky white in hypermature cataract;
-
-- Marcus Gunn pupil
-
-- Argyll Robertson pupil
 
 - Brown in cataracta brunescens, and
 
 - Brownish black in cataracta nigra.
 
-Leucocoria (white reflex in pupil) in children is seen in
-
-- The tonic pupil
-
-13. Examination of the lens A thorough examination of the lens can be accomplished with congenital cataract, retinoblastoma, retrolental fibroplasia
-
-(retinopathy of prematurity), persistent primary hyperplastic vitreous and toxocara endophthalmitis. The yellowish white, semidilated, non-reacting pupil seen in retinoblastoma and pseudogliomas is also called as amaurotic cat's eye reflex.
+Leucocoria (white reflex in pupil) in children is seen in congenital cataract, retinoblastoma, retrolental fibroplasia (retinopathy of prematurity), persistent primary hyperplastic vitreous and toxocara endophthalmitis. The yellowish white, semidilated, non-reacting pupil seen in retinoblastoma and pseudogliomas is also called as amaurotic cat's eye reflex.
 
 - Greenish hue is observed in pupillary area in some patients with glaucoma.
 
@@ -968,7 +942,33 @@ Leucocoria (white reflex in pupil) in children is seen in
 
 vi. Pupillary reflexes. Examination of pupillary reflexes should be mastered as "Skill Exercise". Elicit following reflexes:
 
-- Direct light reflex. To elicit this reflex the patient is seated in a dimly lit room. With the help of a palm one eye is closed the help of oblique illumination, slit-lamp biomicroscopy and distant direct ophthalmoscopy with fully-dilated pupils. Following points should be noted:
+- Direct light reflex. To elicit this reflex the patient is seated in a dimly lit room. With the help of a palm one eye is closed and a narrow beam of light is shown to other pupil and its response is noted. The procedure is repeated for the second eye. A normal pupil reacts briskly and its constriction to light is well maintained.
+
+- Consensual light reflex. To determine consensual reaction to light, patient is seated in a dimly lit room and the two eyes are separated from each other by an opaque curtain kept at the level of nose (either hand of examiner or a piece of cardboard). Then one eye is exposed to a beam of light and pupillary response is observed in the other eye. The same procedure is repeated for the second eye. Normally, the contralateral pupil should also constrict when light is thrown on to one pupil.
+
+- Swinging flash light test. It is performed when relative afferent pathway defect is suspected in one eye (unilateral optic nerve lesion with good vision). To perform this test, a bright flash light is shone on to one pupil and constriction is noted. Then the flash light is quickly moved to the contralateral pupil and response is noted. This swinging to-and-fro of flash light is repeated several times while observing the pupillary response. Normally, both pupils constrict equally and the pupil to which light is transferred remains tightly constricted. In the presence of relative afferent pathway defect in one eye, the affected pupil will dilate when the flash light is moved from the normal eye to the abnormal eye. This response is called 'Marcus Gunn pupil' or a relative afferent pupillary defect (RAPD). It is the earliest indication of optic nerve disease even in the presence of normal visual
+
+- Near reflex. In it, pupil constricts while looking at a near object. This reflex is largely determined by the reaction to convergence but accommodation also plays a part.
+
+To determine the near reflex, patient is asked to focus on a far object and then instructed suddenly to focus at an object (pencil or tip of index finger) held about 15 cm from patient's eye. While the patient's eye converges and focuses the near object, observe the constriction of pupil.
+
+Abnormal pupillary reactions include:
+
+- Amaurotic pupil
+
+- Efferent pathway defect
+
+- Wernicke's hemianopic pupil
+
+- Marcus Gunn pupil
+
+- Argyll Robertson pupil
+
+- The tonic pupil
+
+13. Examination of the lens
+
+A thorough examination of the lens can be accomplished with the help of oblique illumination, slit-lamp biomicroscopy and distant direct ophthalmoscopy with fully-dilated pupils. Following points should be noted:
 
 i. Position. A normal lens is positioned in the patellar fossa (space between the vitreous and back of iris) by the zonules. Abnormalities of position may be:
 
@@ -1040,7 +1040,25 @@ vi. Purkinje images test. This test does not have much significance and thus is 
 
 The measurement of IOP (ocular tension) should be made in all suspected cases of glaucoma and in routine after the age of 40 years. A rough estimate of IOP can be made by digital tonometry (manual checking of IOP using fingers. It is an important "Skill Exercise" to be learnt. For this procedure patient is asked to look down and the eyeball is palpated by index fingers of both the hands, through the upper lid, beyond the tarsal plate. One finger is kept stationary which [p. 509] down.
 
-postoperative wound leak and traumatic ciliary body shut
+red glow.
+
+![FIGURE 24.11](../../images/06-practical-ophthalmology/ch24_p509_fig24-11.jpg)
+
+**Fig. 24.11 Purkinje images**
+
+Labels in the figure: 411.
+
+2. Optic disc myopes.
+
+![FIGURE 24.12](../../images/06-practical-ophthalmology/ch24_p509_fig24-12.jpg)
+
+**Fig. 24.12 Technique of digital tonometry using fingers**
+
+feels the fluctuation produced by indentation of globe by the other finger (Fig. 24.12). It is a subjective method and needs experience. When IOP is raised, fluctuation produced is feeble or absent and the eyeball feels firm to hard. When IOP is very low eye feels soft like a partially filled water bag. The exact measurement of IOP is done by an instrument called tonometer. Indentation (Schiotz tonometer) and applanation (e.g. Goldmann's tonometer) tonometers are frequently used (for detailed techniques See pages 511-513).
+
+- Normal IOP range is 10-21 mm of Hg with an average tension of 16 ± 5.0 mm of Hg.
+
+Hypotony is labelled when IOP is less than 10 mm Hg. Causes of hypotony include ruptured globe, phthisis bulbi, retinal/ choroidal detachment, iridocyclitis, ocular ischaemia, postoperative wound leak and traumatic ciliary body shut
 
 Glaucoma should be suspected when IOP is more than 21 mm of Hg and such patients should be thoroughly investigated.
 
@@ -1056,17 +1074,11 @@ Observations during fundus examination
 
 During fundus examination following observations should be made in both eyes right as well as left separately:
 
-1. Media. Normally, the ocular media is transparent. Opacities in the media are best diagnosed by distant direct 411 ophthalmoscopy, where the opacities look black against the red glow.
+1. Media. Normally, the ocular media is transparent. Opacities in the media are best diagnosed by distant direct ophthalmoscopy, where the opacities look black against the
 
 Causes of opacities in media are: corneal opacity, lenticular opacity, vitreous opacities (may be exudates, haemorrhage, degeneration, foreign bodies and vitreous membranes).
 
-**Fig. 24.11 Purkinje images**
-
-2. Optic disc
-
-- Size (diameter) of the optic disc is 1.5 mm which looks myopes.
-
-roughly 15 times magnified during direct ophthalmoscopy. Disc is slightly smaller in hypermetropes and larger in
+- Size (diameter) of the optic disc is 1.5 mm which looks roughly 15 times magnified during direct ophthalmoscopy. Disc is slightly smaller in hypermetropes and larger in
 
 - Shape of the normal disc is circular. In very high astigmatism, disc looks oblong.
 
@@ -1074,31 +1086,19 @@ Margins of the disc are well defined in normal cases. Blurring of the margins ma
 
 Colour. Normal disc is pinkish with central pallor area. (i) Hyperaemia of disc is seen in papilloedema and papillitis, (ii) Paler disc is a sign of partial optic atrophy, (iii) Chalky-white disc is seen in primary optic atrophy, (iv) Yellow-waxy disc is typical of consecutive opticatrophy.
 
-- Cup-disc ratio. Normal cup disc ratio is 0.3. (i) Large cup may
+- Cup-disc ratio. Normal cup disc ratio is 0.3. (i) Large cup may be physiological or glaucomatous. (ii) Cup becomes full in papilloedema and papillitis.
 
-**Fig. 24.12 Technique of digital tonometry using fingers**
+- Splinter haemorrhages on the disc may be seen in primary open angle glaucoma, normal tension glaucoma and papilloedema.
 
-feels the fluctuation produced by indentation of globe by be physiological or glaucomatous. (ii) Cup becomes full in papilloedema and papillitis.
-
-- Splinter haemorrhages on the disc may be seen in primary the other finger (Fig. 24.12). It is a subjective method and needs experience. When IOP is raised, fluctuation produced is feeble or absent and the eyeball feels firm to hard. When open angle glaucoma, normal tension glaucoma and papilloedema.
-
-- Neovascularization of the disc may occur in diabetic IOP is very low eye feels soft like a partially filled water bag.
-
-The exact measurement of IOP is done by an instrument retinopathy, CRVO and sickle-cell retinopathy.
+- Neovascularization of the disc may occur in diabetic retinopathy, CRVO and sickle-cell retinopathy.
 
 Opticociliary shunt is a sign of orbital meningioma.
 
 - Peripapillary crescent is seen in myopia.
 
-called tonometer. Indentation (Schiotz tonometer) and
+- Kesten-Baum index refers to ratio of large blood vessels versus small blood vessels on the disc. Normal ratio is 4:16. This ratio is decreased in patients with optic atrophy and interested in papilloedema.
 
-- Kesten-Baum index refers to ratio of large blood vessels applanation (e.g. Goldmann's tonometer) tonometers are frequently used (for detailed techniques See pages 511-513).
-
-- Normal IOP range is 10-21 mm of Hg with an average tension of 16 ± 5.0 mm of Hg.
-
-Hypotony is labelled when IOP is less than 10 mm Hg. Causes versus small blood vessels on the disc. Normal ratio is 4:16. This ratio is decreased in patients with optic atrophy and interested in papilloedema.
-
-3. Macula. The macula is situated at the posterior pole with of hypotony include ruptured globe, phthisis bulbi, retinal/ its centre (foveola) being about 2 disc diameters lateral to choroidal detachment, iridocyclitis, ocular ischaemia, temporal margin of disc. Normal macula is slightly darker [p. 510] than the surrounding retina. Its centre imparts a bright reflex (foveal reflex). Following abnormalities may be seen on the macula:
+3. Macula. The macula is situated at the posterior pole with its centre (foveola) being about 2 disc diameters lateral to temporal margin of disc. Normal macula is slightly darker [p. 510] than the surrounding retina. Its centre imparts a bright reflex (foveal reflex). Following abnormalities may be seen on the macula:
 
 - Macular hole. It looks red in colour with punched-out margins.
 

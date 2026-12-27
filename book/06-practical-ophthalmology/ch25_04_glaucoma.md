@@ -52,35 +52,19 @@ Acute primary angle-closure. Signs areas follows:
 
 [p. 545]
 
-- Angle of anterior chamber is completely closed as seen on dilated pupils are seen in absolute glaucoma. Diagnosis is gonioscopy.
-
-usually made from triad of raised intraocular pressure (IOP),
+- Angle of anterior chamber is completely closed as seen on gonioscopy.
 
 - Iris may be discolored.
 
-glaucomatous optic disc changes and visual field changes.
-
-- Pupil is semidilated, vertically oval and fixed. It is non- In a case of POAG operated for trabeculectomy, a filteration reactive to both light and accommodation.
-
-conjunctival bleb is seen at the site of operation near the limbus.
+- Pupil is semidilated, vertically oval and fixed. It is non-reactive to both light and accommodation.
 
 - IOP is markedly elevated, usually between 40 and 70 mm of Hg.
 
-## A CASE OF PHACOMORPHIC GLAUCOMA
-
-Presenting symptoms. Patient presents with a sudden onset
-
 - Optic disc is oedematous and hyperaemic.
 
-of severe pain, redness, watering from the eyes and marked
+- Fellow eye shows shallow anterior chamber and a narrow angle.
 
-- Fellow eye shows shallow anterior chamber and a narrow loss of vision. Usually, there is associated nausea, vomiting, angle.
-
-headache and prostration. Patient always gives history of
-
-3. Primary angle-closure glaucoma (PACG). Signs are as preceding gradual painless loss of vision.
-
-follows:
+3. Primary angle-closure glaucoma (PACG). Signs are as follows:
 
 - The IOP remains constantly raised.
 
@@ -91,16 +75,6 @@ follows:
 - Optic disc may show glaucomatous cupping.
 
 - Visual acuity is decreased.
-
-Ocular examination reveals following signs (See Fig. 10.21):
-
-- Lids may be oedematous.
-
-- Conjunctiva is chemosed and congested (both conjunctival and ciliary vessels are congested).
-
-- Cornea becomes oedematous and insensitive.
-
-- Anterior chamber is very shallow (opposite eye normal).
 
 - Gonioscopy reveals angle closed by peripheral anterior synechiae.
 
@@ -114,29 +88,13 @@ Palpebral aperture is slightly narrow.
 
 In long-standing cases, few prominent and enlarged vessels are seen in the form of 'caput medusae!
 
-).
-
-Aqueous flare and cells may be seen in the anterior chamber.
-
-- Pupil is semidilated, vertically oval and fixed.
-
-- Lens is cataractous, swollen and bulging forward (intumescent cataract).
-
-- IOP is markedly elevated.
-
-## A CASE OF PHACOLYTIC GLAUCOMA
-
-Case Description The presenting symptoms and signs are similar to phaco-
-
-- Cornea in early cases is clear but insensitive. Slowly it morphic glaucoma except for following differences: becomes hazy and may develop epithelial bullae (bullous keratopathy) or filaments (filamentary keratitis).
+- Cornea in early cases is clear but insensitive. Slowly it becomes hazy and may develop epithelial bullae (bullous keratopathy) or filaments (filamentary keratitis).
 
 - Anterior chamber is very shallow.
 
 - Iris becomes atrophic.
 
-- Pupil becomes fixed and dilated and gives a greenish hue.
-
-Optic disc shows glaucomatous optic atrophy.
+- Pupil becomes fixed and dilated and gives a greenish hue. Optic disc shows glaucomatous optic atrophy.
 
 - Intraocular pressure is high; eyeball becomes stony hard.
 
@@ -144,21 +102,7 @@ Optic disc shows glaucomatous optic atrophy.
 
 Case Description
 
-- Anterior chamber is not shallow. It is normal or slightly deep. Aqueous is turbid.
-
-- Lens shows hypermature Morgagnian senile cataract.
-
-## RELATED QUESTIONS
-
-What are normal values of intraocular pressure?
-
-- Range: 10 to 21 mm of Hg
-
-- Mean: 16 ± 2.5 mm of Hg.
-
-What is the normal amount of aqueous humour present An early case of primary open-angle glaucoma (POAG) is in the eye?
-
-Normal amount of aqueous humour present in the anterior usually not given in undergraduate examinations. However, chamber is about 0.25 mL and in posterior chamber is an advanced or a case of POAG which has been operated for trabeculectomy may be kept as short or long case.
+An early case of primary open-angle glaucoma (POAG) is usually not given in undergraduate examinations. However, an advanced or a case of POAG which has been operated for trabeculectomy may be kept as short or long case.
 
 0.06 mL.
 
@@ -174,9 +118,53 @@ Presenting symptoms. The disease is insidious and usually asymptomatic. Mild sym
 
 - Occasionally, an observant patient may notice a defect in the visual field (scotoma).
 
-- In late stages patient may complain of delayed dark adaptation.
+- In late stages patient may complain of delayed dark adaptation. Ocular examination. Anterior segment is usually normal. In advanced cases, the pupils are sluggishly reacting. Fixed and dilated pupils are seen in absolute glaucoma. Diagnosis is usually made from triad of raised intraocular pressure (IOP), glaucomatous optic disc changes and visual field changes. In a case of POAG operated for trabeculectomy, a filteration conjunctival bleb is seen at the site of operation near the limbus.
 
-Ocular examination. Anterior segment is usually normal. In advanced cases, the pupils are sluggishly reacting. Fixed and What is the normal rate of aqueous production? .2.3 µL/minute.
+## A CASE OF PHACOMORPHIC GLAUCOMA
+
+Presenting symptoms. Patient presents with a sudden onset of severe pain, redness, watering from the eyes and marked loss of vision. Usually, there is associated nausea, vomiting, headache and prostration. Patient always gives history of preceding gradual painless loss of vision.
+
+Ocular examination reveals following signs (See Fig. 10.21):
+
+- Lids may be oedematous.
+
+- Conjunctiva is chemosed and congested (both conjunctival and ciliary vessels are congested).
+
+- Cornea becomes oedematous and insensitive.
+
+- Anterior chamber is very shallow (opposite eye normal).). Aqueous flare and cells may be seen in the anterior chamber..
+
+- Pupil is semidilated, vertically oval and fixed.
+
+- Lens is cataractous, swollen and bulging forward (intumescent cataract).
+
+- IOP is markedly elevated.
+
+## A CASE OF PHACOLYTIC GLAUCOMA
+
+### Case Description
+
+The presenting symptoms and signs are similar to phacomorphic glaucoma except for following differences:
+
+- Anterior chamber is not shallow. It is normal or slightly deep. Aqueous is turbid.
+
+- Lens shows hypermature Morgagnian senile cataract.
+
+## RELATED QUESTIONS
+
+What are normal values of intraocular pressure?
+
+- Range: 10 to 21 mm of Hg
+
+- Mean: 16 ± 2.5 mm of Hg.
+
+What is the normal amount of aqueous humour present in the eye?
+
+Normal amount of aqueous humour present in the anterior chamber is about 0.25 mL and in posterior chamber is
+
+What is the normal rate of aqueous production?
+
+.2.3 µL/minute.
 
 What is the site of aqueous production?
 
@@ -374,9 +362,7 @@ What is the incidence of primary congenital/ developmental glaucoma?
 
 - Male to female ratio is 3:1.
 
-What is the pathogenesis of developmental glaucoma?
-
-Failure in the absorption of mesodermal tissue resulting in failure of development of the angle structures.
+What is the pathogenesis of developmental glaucoma? Failure in the absorption of mesodermal tissue resulting in failure of development of the angle structures.
 
 What are gonioscopic findings of developmental glaucoma?
 
@@ -442,9 +428,7 @@ V. Miscellaneous conditions
 
 5. Congenital rubella syndrome (10% cases).
 
-What is the incidence of primary open-angle glaucoma?
-
-It affects 1 in 100 population (of either sex) above the age of 40 years.
+What is the incidence of primary open-angle glaucoma? It affects 1 in 100 population (of either sex) above the age of 40 years.
 
 - It forms about one-third cases of all glaucomas.
 
@@ -482,7 +466,11 @@ What is the characteristic triad of POAG?
 
 What is ocular hypertension?
 
-Ocular hypertension or glaucoma suspect is the term used when a patient has an IOP constantly more than 23 mm of Hg but no optic disc or visual field changes. What is low tension glaucoma (LTG)? This term is used when typical glaucomatous disc cupping with or without visual field changes is associated with an IOP constantly below 21 mm of Hg.
+Ocular hypertension or glaucoma suspect is the term used when a patient has an IOP constantly more than 23 mm of Hg but no optic disc or visual field changes.
+
+What is low tension glaucoma (LTG)?
+
+This term is used when typical glaucomatous disc cupping with or without visual field changes is associated with an IOP constantly below 21 mm of Hg.
 
 What are the other ocular associations of POAG?
 
@@ -510,11 +498,11 @@ What are glaucomatous field defects?
 
 6. Roenne's central nasal step
 
-7. Advanced field defects with tubular vision. What is the treatment for primary open-angle glaucoma?
+7. Advanced field defects with tubular vision.
 
-1. Medical treatment: It is still the initial therapy. Topical timolol maleate 0.25% BD which may be increased to 0.5% BD Pilocarpine TDS 2% which may be increased to 4% BD was previously used as drug of second choice. Recently latanoprost (0.005%, OD) is being considered the drug of first choice
+What is the treatment for primary open-angle glaucoma?
 
-(provided patients can afford to buy it. Dorzolamide (2%, 2-3 times/day) has replaced pilocarpine as the second drug of choice and even as adjunct drug. If the patient does not respond to a single drug the two drugs can be combined. If still the IOP is not controlled, tablet acetazolamide 250 mg TDS may be added.
+1. Medical treatment: It is still the initial therapy. Topical timolol maleate 0.25% BD which may be increased to 0.5% BD Pilocarpine TDS 2% which may be increased to 4% BD was previously used as drug of second choice. Recently latanoprost (0.005%, OD) is being considered the drug of first choice (provided patients can afford to buy it. Dorzolamide (2%, 2-3 times/day) has replaced pilocarpine as the second drug of choice and even as adjunct drug. If the patient does not respond to a single drug the two drugs can be combined. If still the IOP is not controlled, tablet acetazolamide 250 mg TDS may be added.
 
 [p. 548]
 

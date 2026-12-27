@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 7 of 7. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 8 of 8. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 [p. 327]
 
@@ -6,7 +6,9 @@
 
 Ocular signs related only to the intracranial damage are described here. However, direct trauma to the eyeball and/or orbit is frequently associated with the head injury. Lesions of direct ocular trauma are described in the chapter on ocular injuries (See pages 420-434).
 
-A. Concussion injuries to the brain These are usually associated with subdural haemorrhage and unconsciousness which may produce the following ocular
+A. Concussion injuries to the brain
+
+These are usually associated with subdural haemorrhage and unconsciousness which may produce the following ocular
 
 1. Hutchinson's pupil. It is characterised by initial ipsilateral miosis followed by dilatation with no light reflex due to raised intracranial pressure. If the pressure rises still further, similar changes occur in the contralateral pupil. Therefore, presence of bilateral fixed and dilated pupils is an indication of immediate cerebral decompression.
 

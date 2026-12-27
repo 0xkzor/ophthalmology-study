@@ -4,11 +4,11 @@
 
 [p. 435]
 
+OCULAR
+
 IV
 
 ## SECTION
-
-OCULAR
 
 ## THERAPEUTICS
 

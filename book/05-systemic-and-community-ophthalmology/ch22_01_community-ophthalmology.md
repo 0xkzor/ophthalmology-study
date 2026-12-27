@@ -192,9 +192,7 @@ Prevalence of blindness and visual impairment in overall population
 
 - Prevalence of blindness (PVA <3/60 in better eye): 0.36%
 
-- Prevalence of visual impairment (PVA <6/18 in better eye):
-
-2.55%
+- Prevalence of visual impairment (PVA <6/18 in better eye): 2.55%
 
 - Prevalence of blindness (BCVA/Pinhole <3/60 in better eye): 0.32%
 
@@ -202,17 +200,13 @@ Prevalence of blindness and visual impairment in population aged ≥50 years
 
 - Prevalence of blindness (PVA <3/60 in better eye): 1.99%
 
-- Prevalence of visual impairment (PVA <6/18 in better eye):
-
-13.76%
+- Prevalence of visual impairment (PVA <6/18 in better eye): 13.76%
 
 - Prevalence of blindness (BCVA/Pinhole <3/60 in better eye): 1.75%
 
 Causes of blindness and visual impairment in India
 
-- As per latest National Blindness and Visual Impairment
-
-Survey India 2015-2019, the causes of visual impairment and blindness are depicted below (Fig. 22.1):
+- As per latest National Blindness and Visual Impairment Survey India 2015-2019, the causes of visual impairment and blindness are depicted below (Fig. 22.1):
 
 Major causes of blindness in population aged ≥50 years
 
@@ -240,15 +234,9 @@ ARMD: 0.7%
 
 All other globe/CNS abnormalities: 0.5%
 
-0.5% -0.1% 5.9% -1.7% 0.7%- 1.2% 5.5% 2.8%-
+66.2%
 
-7.4%
-
-0.8%
-
-7.2%
-
-66.2% Major causes of blindness in population aged 0-49 years
+Major causes of blindness in population aged 0-49 years
 
 - Corneal opacity: 37.5%
 
@@ -256,7 +244,9 @@ All globe/CNS abnormality (amblyopia): 25.0%
 
 Phthisis: 12.5%
 
-- Other/undetermined: 25.0% Major causes of visual impairment in population aged ≥50 years
+- Other/undetermined: 25.0%
+
+Major causes of visual impairment in population aged ≥50 years
 
 - Cataract: 71.2%
 
@@ -268,7 +258,17 @@ Major causes of visual impairment in population aged 0-49 years
 
 - Refractive error: 29.6%
 
+- Cataract: 25.4%
+
+- All globe/CNS abnormality (amblyopia): 15.5%
+
+- Corneal opacity: 14%
+
 ## VISUAL DISABILITY IN INDIA
+
+Categories and percentage of visual disability
+
+As per National Programme for Control of Blindness and Visual Impairment (NPCB & VI) of India 12-a new criteria of visual disability categories and percentage has been evolved in 2017 (Fig. 22.2 and Table 22.2).
 
 ## NATIONAL PROGRAMME FOR CONTROL OF BLINDNESS AND VISUAL IMPAIRMENT (NPCB & VI) IN INDIA
 
@@ -276,7 +276,7 @@ Major causes of visual impairment in population aged 0-49 years
 
 ## INCEPTION OF NPCB
 
-100% centrally sponsored programme with the goals:
+India was the first country in the world to launch the 'National Programme for Control of Blindness (NPCB)' in year 1976 as 100% centrally sponsored programme with the goals:
 
 - To provide comprehensive eye care facilities for primary, secondary and tertiary levels of eye health care, and
 
@@ -310,7 +310,7 @@ All other globe/CNS abnormalities (0.5)
 
 **Fig. 22.1 Causes of blindness (PVA<3/60 better eye) in population aged ≥ 50 years'**
 
-Labels in the figure: .Cataract: 25.4%; ⚫All globe/CNS abnormality (amblyopia): 15.5%; •Corneal opacity: 14%; Categories and percentage of visual disability; As per National Programme for Control of Blindness and; Visual Impairment (NPCB & VI) of India 12-a new criteria of; visual disability categories and percentage has been evolved; in 2017 (Fig. 22.2 and Table 22.2).; India was the first country in the world to launch the 'National; Programme for Control of Blindness (NPCB)' in year 1976 as.
+Labels in the figure: 0.5%; -0.1%; 5.9%; -1.7%; 0.7%-; 1.2%; 5.5%; 2.8%-; 7.4%; 0.8%; 7.2%.
 
 [p. 476]
 

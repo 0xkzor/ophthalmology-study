@@ -192,6 +192,10 @@ Short Answer Questions
 
 4. Optical aberrations of the normal eye.
 
+I and II.
+
+Candle
+
 **Fig. 3.25 Four Purkinje figures**
 
-Labels in the figure: Pachymeter (corneal thickness measurement) uses images; I and II.; ЯНТЧАЙ; IV; Candle.
+Labels in the figure: Pachymeter (corneal thickness measurement) uses images; ЯНТЧАЙ; IV.

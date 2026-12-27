@@ -8,7 +8,7 @@ Carotid-cavernous fistula is an acquired abnormal communication between the caro
 
 Clinical types of carotid-cavernous fistula:
 
-There are two type
+### There are two type
 
 High-flow fistula. These are secondary to trauma, which is the most common cause; seen in 75% cases or iatrogenic and present acutely with pain, proptosis (often pulsatile exophthalmos). Chemosis, congestion, bruit, ophthalmoplegia (III-VI nerve palsies), headache, and objective pulsatile tinnitus. The classical triad of presentation is proptosis, chemosis, and bruit. It presents within days or weeks following trauma.
 
@@ -108,23 +108,23 @@ These are the most common primary benign tumours of the orbit. These can be eith
 
 **Fig. 17.13 Lipodermoid**
 
-**Fig. 17.14 Congenital teratoma**
+males.
 
-Labels in the figure: males.; types:.
+types:
+
+![FIGURE 17.14](../../images/03-diseases-of-eye-and-ocular-adnexa/ch17_p413_fig17-14.jpg)
+
+**Fig. 17.14 Congenital teratoma**
 
 Haemangiomas are further divided into two types-capillary and cavernous.
 
 1. Capillary haemangioma
 
-It is commonly seen at birth or during the first month. It appears as periocular swelling in the anterior part of the orbit.
-
-It tends to increase in size on straining or crying. This tumour may initially grow in size followed by stabilization and then regression and disappearance.
+It is commonly seen at birth or during the first month. It appears as periocular swelling in the anterior part of the orbit. It tends to increase in size on straining or crying. This tumour may initially grow in size followed by stabilization and then regression and disappearance.
 
 Treatment. These tumours usually do not require any treatment.
 
-- Indications for treatment are: optic nerve compression, exposure keratitis, ocular dysfunction or cosmetic blemish.
-
-Modes of therapy include:
+- Indications for treatment are: optic nerve compression, exposure keratitis, ocular dysfunction or cosmetic blemish. Modes of therapy include:
 
 - Systemic and/or intralesional steroids,
 
@@ -142,9 +142,15 @@ It is the commonest benign orbital tumour among adults with female preponderance
 
 Treatment. Surgical excision of the tumour is undertaken via lateral orbitotomy approach. Since the tumour is well encapsulated, complete removal is generally possible.
 
-3. Lymphangioma It is an uncommon tumour presenting with slowly progressive proptosis in a young person. It often enlarges suddenly because of spontaneous bleed within the vascular spaces, leading to formation of 'chocolate cysts' which may regress spontaneously.
+3. Lymphangioma
 
-III. Mesenchymal tumours Rhabdomyosarcoma It is a highly malignant tumour of the orbit arising from the pluripotent mesenchymal cells which have the potential to differentiate into striated muscles. It is the most common primary orbital tumour among children, usually occurring below the age of 15 years (90%), slightly more common in
+It is an uncommon tumour presenting with slowly progressive proptosis in a young person. It often enlarges suddenly because of spontaneous bleed within the vascular spaces, leading to formation of 'chocolate cysts' which may regress spontaneously.
+
+III. Mesenchymal tumours
+
+### Rhabdomyosarcoma
+
+It is a highly malignant tumour of the orbit arising from the pluripotent mesenchymal cells which have the potential to differentiate into striated muscles. It is the most common primary orbital tumour among children, usually occurring below the age of 15 years (90%), slightly more common in
 
 Histopathologically rhabdomyosarcoma may be of following
 
@@ -158,9 +164,7 @@ Botryoid (6%),
 
 - Anaplastic, previously called as pleomorphic sarcoma (least common).
 
-Clinical features. It classically presents as rapidly progressive proptosis of sudden onset in a child of 7-8 years (Fig. 17.15).
-
-The clinical presentation mimics an acute inflammatory process. The tumour commonly involves the superonasal quadrant; but may invade any part of the orbit.
+Clinical features. It classically presents as rapidly progressive proptosis of sudden onset in a child of 7-8 years (Fig. 17.15). The clinical presentation mimics an acute inflammatory process. The tumour commonly involves the superonasal quadrant; but may invade any part of the orbit.
 
 Diagnosis. The clinical suspicion is supported by X-rays showing bone destruction and CT/MRI scan demonstrating irregular but well-defined tumour with adjacent bone destruction. Diagnosis is confirmed by biopsy.
 

@@ -174,9 +174,11 @@ Commonly asked questions
 
 - Complications, which can occur if this disease is not treated in time.
 
-Commonly used clinical photographs for OSCE, are same as listed above in the list of long and short cases. OSCE vs clinical case discussion Ideally speaking OSCE is not an alternate but supplementary and complimentary to clinical case discussion method of assessing the students clinical skills. In OSCE, students are also judged for the ability to make spot diagnosis. So, use of
+Commonly used clinical photographs for OSCE, are same as listed above in the list of long and short cases.
 
-OSCE as a tool to assess the student is increasing. Further, OSCE becomes specially relevant and useful in the situation of lack of clinical material (real patients) and also in the event of compulsions to hold online examination, as the situation arose during COVID-19 crises in the year 2020.
+### OSCE vs clinical case discussion
+
+Ideally speaking OSCE is not an alternate but supplementary and complimentary to clinical case discussion method of assessing the students clinical skills. In OSCE, students are also judged for the ability to make spot diagnosis. So, use of OSCE as a tool to assess the student is increasing. Further, OSCE becomes specially relevant and useful in the situation of lack of clinical material (real patients) and also in the event of compulsions to hold online examination, as the situation arose during COVID-19 crises in the year 2020.
 
 ## DESCRIPTION OF CLINICAL CASES AND VIVA QUESTIONS
 
@@ -350,7 +352,7 @@ Corneal ulcer may be defined as discontinuation in the normal epithelial surface
 
 Keratitis can be classified in two ways: topographically and etiologically.
 
-### Topographical (morphological) classification
+Topographical (morphological) classification
 
 A. Ulcerative keratitis (corneal ulcer): It can be further classified variously as follows:
 
@@ -448,11 +450,11 @@ c. Superficial punctate keratitis of Thygeson.
 
 Name the common bacteria responsible for corneal ulceration.
 
-Common bacteria associated with corneal ulceration are: Pseudomonas pyocyanea, streptococcus pneumoniae, E. coli, Proteus, Klebsiella, Neisseria gonorrhoeae, Neisseria meningitidis and Corynebacterium diphtheriae. What is the prerequisite for most of the infecting agents to produce corneal ulceration?
+Common bacteria associated with corneal ulceration are: Pseudomonas pyocyanea, streptococcus pneumoniae, E. coli, Proteus, Klebsiella, Neisseria gonorrhoeae, Neisseria meningitidis and Corynebacterium diphtheriae.
 
-Damage to the corneal epithelium is a prerequisite for most of the infecting organisms to produce corneal ulceration.
+What is the prerequisite for most of the infecting agents to produce corneal ulceration?
 
-Damage to corneal epithelium may occur in following forms:
+Damage to the corneal epithelium is a prerequisite for most of the infecting organisms to produce corneal ulceration. Damage to corneal epithelium may occur in following forms:
 
 - Corneal abrasion due to small foreign body, misdirected cilia, trivial trauma, etc.
 
@@ -654,13 +656,7 @@ coughing, passing stool, etc.
 
 7. Therapeutic keratoplasty, when available, is considered the best mode of treatment.
 
-How will you treat a case of perforated corneal ulcer?
-
-The best treatment is an immediate therapeutic keratoplasty.
-
-However, short of it, depending upon the size and location of the perforation measures like, use of a tissue glue
-
-(cyanoacrylate), bandage soft contact lens or conjunctival flap may be used over and above the conservative management with pressure bandage.
+How will you treat a case of perforated corneal ulcer? The best treatment is an immediate therapeutic keratoplasty. However, short of it, depending upon the size and location of the perforation measures like, use of a tissue glue (cyanoacrylate), bandage soft contact lens or conjunctival flap may be used over and above the conservative management with pressure bandage.
 
 What is a marginal catarrhal ulcer?
 
@@ -706,7 +702,9 @@ II. Imidazole antifungal drugs, e.g. ketoconazole, fluconazole miconazole, clotr
 
 Pyrimidine, e.g. flucytosine.
 
-IV. Silver compounds, e.g. silver sulphadiazine eye drops. Enumerate the ocular lesions of herpes simplex. Ocular involvement by herpes simplex virus (HSV) occurs in two forms:
+IV. Silver compounds, e.g. silver sulphadiazine eye drops. Enumerate the ocular lesions of herpes simplex.
+
+Ocular involvement by herpes simplex virus (HSV) occurs in two forms:
 
 I. Primary herpes: It is characterized by:
 

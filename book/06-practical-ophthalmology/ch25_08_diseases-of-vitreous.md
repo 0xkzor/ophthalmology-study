@@ -130,9 +130,7 @@ What is the blood supply of the retina?
 
 area
 
-Outer layers of retina, viz. pigment epithelium, layer of rods and cones, external limiting membrane and outer nuclear layer get their nutrition from the choroidal vessels. The six inner layers get their supply from the central retinal artery.
-
-Name common congenital and developmental disorders of retina.
+Outer layers of retina, viz. pigment epithelium, layer of rods and cones, external limiting membrane and outer nuclear layer get their nutrition from the choroidal vessels. The six inner layers get their supply from the central retinal artery. Name common congenital and developmental disorders of retina.
 
 - Coloboma of the optic disc
 
@@ -152,9 +150,7 @@ What is Eales' disease?
 
 Eales' disease is an idiopathic inflammation of the peripheral retinal veins (primary periphlebitis retinae). It is characterized by recurrent vitreous haemorrhages and so is also referred to as primary vitreous haemorrhage.
 
-Describe fundus changes in hypertensive retinopathy.
-
-Fundus changes in hypertensive retinopathy are classified into four grades:
+Describe fundus changes in hypertensive retinopathy. Fundus changes in hypertensive retinopathy are classified into four grades:
 
 Grade I changes: These include mild generalized narrowing of arterioles.
 
@@ -168,11 +164,7 @@ Grade II changes: These comprise marked generalized narrowing of arterioles asso
 
 Grade III changes: These include-changes of grade II associated with hard exudates, superficial haemorrhages and cotton wool spots (soft exudates). Copper wiring of vessels is present.
 
-Grade IV changes: These consist of all changes of grade III along with papilloedema. Silver wiring of vessels is present.
-
-What is diabetic retinopathy? How do you classify it?
-
-Diabetic retinopathy refers to retinal changes seen in patients with diabetes mellitus. It can be classified as:
+Grade IV changes: These consist of all changes of grade III along with papilloedema. Silver wiring of vessels is present. What is diabetic retinopathy? How do you classify it? Diabetic retinopathy refers to retinal changes seen in patients with diabetes mellitus. It can be classified as:
 
 1. Background diabetic retinopathy
 
@@ -400,15 +392,11 @@ The optic nerve is about 47-50 mm in length. It can be divided into four parts:
 
 4. Intracranial part (10 mm).
 
-Name and define the components of visual perception.
-
-Visual perception is a complex integration of following components:
+Name and define the components of visual perception. Visual perception is a complex integration of following components:
 
 1. The light sense: It is the awareness of light. The minimum brightness required to evoke a sensation of light is called the light minimum.
 
-2. The form sense: It is the ability to discriminate between the shapes of the objects. Cones play a major role in this faculty.
-
-Visual acuity recorded by Snellen's test chart is a measure of the form sense.
+2. The form sense: It is the ability to discriminate between the shapes of the objects. Cones play a major role in this faculty. Visual acuity recorded by Snellen's test chart is a measure of the form sense.
 
 3. Sense of contrast: It is the ability of the eye to perceive slight changes in the luminance between regions which are not separated by definite borders.
 
@@ -456,7 +444,9 @@ What is Marcus Gunn pupil?
 
 It is the paradoxical response of a pupil to light in the presence of a relative afferent pathway defect (RAPD). It is tested by swinging flashlight test. In it the pupil of the affected side dilates when the flashlight is moved from the normal eye to the abnormal eye.
 
-What is Argyll Robertson pupil (ARP)? In it there is light near dissociation, i.e. reaction to near reflex is present but that to light reflex is absent (to remember, the acronym ARP). It is caused by a lesion (usually neurosyphilis) in the region of tectum.
+What is Argyll Robertson pupil (ARP)?
+
+In it there is light near dissociation, i.e. reaction to near reflex is present but that to light reflex is absent (to remember, the acronym ARP). It is caused by a lesion (usually neurosyphilis) in the region of tectum.
 
 What is Adie's tonic pupil?
 

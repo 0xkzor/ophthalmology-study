@@ -8,9 +8,7 @@
 
 1. Anomalies of the optic disc. These include crescents, sites inverses, congenital pigmentation, coloboma, drusen and hypoplasia of the optic disc.
 
-2. Anomalies of the nerve fibres, e.g. medullated (opaque)
-
-nerve fibres
+2. Anomalies of the nerve fibres, e.g. medullated (opaque) nerve fibres
 
 3. Anomalies of vascular elements, such as persistent hyaloid artery and congenital tortuosity of retinal vessels.
 
@@ -86,13 +84,59 @@ Usually occurs as chorioretinitis or neuroretinitis (See page 158).
 
 ![FIGURE 12.5](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p259_fig12-5.jpg)
 
-**Fig. 12.5 Fundus photograph showing typical cytomegalovirus (CMV) retinitis in a patient with AIDS. Note white necrotic retinal associated with retina haemorrhages**
+**Fig. 12.5 Fundus photograph showing typical cytomegalovirus**
 
-Labels in the figure: RETINAL VASCULITIS; Inflammation of the retinal vessels wall may be primary (Eales'; disease) or secondary to uveitis.; Eales' disease; It is an idiopathic inflammation of the peripheral retinal veins.; It is characterised by recurrent vitreous haemorrhage; so also; referred to as primary vitreous haemorrhage. It is an important; cause of visual morbidity in young Asian males.; Etiology. It is not known; exactly. Many workers consider it to; be a hypersensitivity reaction to tubercular proteins.; Clinical features. It is a bilateral disease, typically affecting; young adult males (20-30 years).; Symptoms. The common presenting symptoms are:; •Sudden appearance of floaters (black spots) in front of the; eye due to small haemorrhages.; •Sudden painless loss of vision due to large vitreous; haemorrhage. The haemorrhage clears up but recurrences; are very common.; Clinical signs of the Eales' disease can be described in four stages:; 1. Stage of active inflammation (active retinal vasculitis); (Fig. 12.6).; Etiology; •The affected peripheral veins are congested and perivascular; exudates and sheathing are seen along their surface.; Superficial haemorrhages ranging from flame-shaped to sheets; •; of haemorrhages may be present near the affected veins.; 2. Stage of ischaemia or vascular occlusion is characterized; by obliteration of the involved vessels and development of; areas of capillary non-perfusion (CNP) in the periphery as; evidenced on fundus fluorescein angiography.; 3. Stage of retinal neovascularization is marked by:; •Development of abnormal fragile vessels at the junction of; perfused and non-perfused retina.; •Recurrent vitreous haemorrhage occurs due to bleeding from; these vessels.; 4. Stage of sequelae or advance stage of disease is charac-; terized by development of complications, which include:; ⚫Proliferative vitreoretinopathy,; •Tractional retinal detachment,.
+Labels in the figure: Etiology.
+
+(CMV) retinitis in a patient with AIDS. Note white necrotic retinal associated with retina haemorrhages
+
+## RETINAL VASCULITIS
+
+Inflammation of the retinal vessels wall may be primary (Eales' disease) or secondary to uveitis.
+
+### Eales' disease
+
+It is an idiopathic inflammation of the peripheral retinal veins. It is characterised by recurrent vitreous haemorrhage; so also referred to as primary vitreous haemorrhage. It is an important cause of visual morbidity in young Asian males.
+
+Etiology. It is not known exactly. Many workers consider it to be a hypersensitivity reaction to tubercular proteins.
+
+Clinical features. It is a bilateral disease, typically affecting young adult males (20-30 years).
+
+Symptoms. The common presenting symptoms are:
+
+- Sudden appearance of floaters (black spots) in front of the eye due to small haemorrhages.
+
+- Sudden painless loss of vision due to large vitreous haemorrhage. The haemorrhage clears up but recurrences are very common.
+
+Clinical signs of the Eales' disease can be described in four stages:
+
+1. Stage of active inflammation (active retinal vasculitis) (Fig. 12.6).
+
+- The affected peripheral veins are congested and perivascular exudates and sheathing are seen along their surface.
+
+Superficial haemorrhages ranging from flame-shaped to sheets
+
+- of haemorrhages may be present near the affected veins.
+
+2. Stage of ischaemia or vascular occlusion is characterized by obliteration of the involved vessels and development of areas of capillary non-perfusion (CNP) in the periphery as evidenced on fundus fluorescein angiography.
+
+3. Stage of retinal neovascularization is marked by:
+
+- Development of abnormal fragile vessels at the junction of perfused and non-perfused retina.
+
+- Recurrent vitreous haemorrhage occurs due to bleeding from these vessels.
+
+4. Stage of sequelae or advance stage of disease is characterized by development of complications, which include:
+
+- Proliferative vitreoretinopathy,
+
+- Tractional retinal detachment,
 
 ![FIGURE 12.6](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p259_fig12-6.jpg)
 
-**Fig. 12.6 Fundus photograph of a patient with Eales' disease (stage of inflammation). Note venous congestion, perivascular exudates and sheets of haemorrhages present near the affected veins**
+**Fig. 12.6 Fundus photograph of a patient with Eales' disease (stage**
+
+of inflammation). Note venous congestion, perivascular exudates and sheets of haemorrhages present near the affected veins
 
 - Rubeosis iridis, and
 
@@ -132,7 +176,7 @@ Occlusive disorders of retinal vessels are more common in patients suffering fro
 
 [p. 260]
 
-3. Retinal arteritis with obliteration (associated with giant cell arteritis) and periarteritis (associated with polyarteritis nodosa, systemic lupus erythematosus, Wegner's granulomatosis and scleroderma) are other causes of CRAO. Usually cause CRAO with anterior ischemic optic neuropathy (AION)—1-2%. -1-2%.
+3. Retinal arteritis with obliteration (associated with giant cell arteritis) and periarteritis (associated with polyarteritis nodosa, systemic lupus erythematosus, Wegner's granulomatosis and scleroderma) are other causes of CRAO. Usually cause CRAO with anterior ischemic optic neuropathy (AION)—1-2%.
 
 4. Angiospasm is a rare cause of retinal artery occlusion. It is commonly associated with amaurosis.
 
@@ -142,7 +186,7 @@ Occlusive disorders of retinal vessels are more common in patients suffering fro
 
 7. Susac syndrome. It comprises CRAO, sensorineural hearing loss and encephalopathy.
 
-8. Other rare causes are retinal migraine, sickling haemogl-obinopathies and hypercoagulation disorders such as oral contraceptives, polycythemia, and antiphospholipid syndrome.
+8. Other rare causes are retinal migraine, sickling haemoglobinopathies and hypercoagulation disorders such as oral contraceptives, polycythemia, and antiphospholipid syndrome.
 
 ### Clinical features
 
@@ -152,9 +196,7 @@ I. Central retinal artery occlusion (CRAO)
 
 It occurs due to obstruction at the level of lamina cribrosa. Symptoms. Patient complains of sudden painless unilateral loss of vision occurring over seconds. Patient may give history of transient visual loss (amaurosis fugax) in the past.
 
-below:
-
-Signs of CRAO are as
+Signs of CRAO are as below:
 
 1. Visual acuity is markedly reduced (<3/60 in 90% cases) except in a few cases with cilioretinal artery supplying the macula (Fig. 12.7).
 
@@ -172,15 +214,13 @@ Signs of CRAO are as
 
 - Rubeosis iridis (NVI)-seen after 6 weeks. Neovascularization of retina is rare seen in 2% patients.
 
-- Atrophic changes. In most cases retinal oedema resolves over a period of 4-6 weeks and atrophic changes in the form of
+- Atrophic changes. In most cases retinal oedema resolves over a period of 4-6 weeks and atrophic changes in the form of grossly attenuated thread like arteries atrophic appearing retina and consecutive optic atrophy occur in long standing cases.
 
 ![FIGURE 12.7](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p260_fig12-7.jpg)
 
-**Fig. 12.7 Fundus photograph showing marked retinal pallor in acute**
+**Fig. 12.7 Fundus photograph showing marked retinal pallor in acute central retinal artery occlusion (CRAO): A, With sparing of the territory supplied by cilioretinal artery; B, Cherry-red spot in the absence of cilioretinal artery**
 
-Labels in the figure: B.
-
-central retinal artery occlusion (CRAO): A, With sparing of the territory supplied by cilioretinal artery; B, Cherry-red spot in the absence of cilioretinal artery grossly attenuated thread like arteries atrophic appearing retina and consecutive optic atrophy occur in long standing cases.
+Labels in the figure: A; B.
 
 4. Fundus imaging studies include:
 
@@ -200,9 +240,11 @@ Treatment of central retinal artery occlusion is unsatisfactory, as retinal tiss
 
 [p. 261]
 
-**Fig. 12.8 Superotemporal branch of retinal artery occlusion (BRAO).**
+formation.
 
-Labels in the figure: formation..
+![FIGURE 12.8](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p261_fig12-8.jpg)
+
+**Fig. 12.8 Superotemporal branch of retinal artery occlusion (BRAO).**
 
 Note retinal pallor in superotemporal area and whitish emboli on the optic disc and in superior temporal branch of retinal artery
 
@@ -220,9 +262,7 @@ Intravenous acetazolamide 500 mg should be given immediately.
 
 2. Inhalation of amyl nitrate or a mixture of 5% carbon dioxide and 95% oxygen (practically patient should be asked to breathe in a polythene bag) may help by relieving element of angiospasm.
 
-3. Vasodilators like sublingual or transdermal nitroglycerine and oral isosorbide dinitrate should be given immediately.
-
-Retrobulbar injection of acetylcholine may also produce vasodilatation.
+3. Vasodilators like sublingual or transdermal nitroglycerine and oral isosorbide dinitrate should be given immediately. Retrobulbar injection of acetylcholine may also produce vasodilatation.
 
 4. Fibrinolytic therapy may be helpful in some cases.
 

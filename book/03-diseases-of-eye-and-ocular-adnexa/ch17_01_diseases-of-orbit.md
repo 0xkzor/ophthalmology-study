@@ -116,17 +116,13 @@ Inferior orbital wall (floor) is triangular in shape and the shortest of the orb
 
 - Zygomatic bone forms the anterolateral part of the floor
 
-- Palatine bone forms the posterior most part of the floor.
-
-Applied aspects. Floor of the orbit is traversed by the infraorbital groove, bridged by thin lamina of bone to form infra-orbital canal which houses the infraorbital nerve and vessels.
+- Palatine bone forms the posterior most part of the floor. Applied aspects. Floor of the orbit is traversed by the infraorbital groove, bridged by thin lamina of bone to form infra-orbital canal which houses the infraorbital nerve and vessels.
 
 -out
 
 - Being quite thin, it is commonly involved in blow fractures and may damage the infraorbital nerve producing numbness of the lower eyelid, cheek, side of nose, upper lip, and upper gums
 
-It is easily invaded by tumours from the maxillary antrum.
-
-### Lateral orbital wall
+It is easily invaded by tumours from the maxillary antrum. Lateral orbital wall
 
 Lateral wall of the orbit is triangular in shape and is formed by two bones:
 
@@ -134,21 +130,17 @@ Lateral wall of the orbit is triangular in shape and is formed by two bones:
 
 - Greater wing of sphenoid posteriorly
 
-Applied aspects. It covers only posterior half of the eyeball.
+Applied aspects. It covers only posterior half of the eyeball. Therefore, palpation of the retrobulbar tumours is easier from this side. Because of its advantageous anatomical position, a surgical approach to the orbit by lateral orbitotomy is popular. Orbital roof fissure:
 
-Therefore, palpation of the retrobulbar tumours is easier from this side. Because of its advantageous anatomical position, a surgical approach to the orbit by lateral orbitotomy is popular.
-
-Orbital roof fissure:
-
-Roof of the orbit is triangular in shape and is formed mainly by the orbital plate of frontal bone, with a small contribution by lesser wing of sphenoid bone posteriorly at the apex of orbit
-
-Applied aspects. Orbital roof separates the orbit from the cranial fossa and a defect in it results in pulsatile proptosis due to transmission of CSF fluid pulsations.
+Roof of the orbit is triangular in shape and is formed mainly by the orbital plate of frontal bone, with a small contribution by lesser wing of sphenoid bone posteriorly at the apex of orbit Applied aspects. Orbital roof separates the orbit from the cranial fossa and a defect in it results in pulsatile proptosis due to transmission of CSF fluid pulsations.
 
 ### Base of the orbit
 
 Base of the orbit is the anterior end which opens in the face and is bounded by thick orbital margins. Supraorbital foramen located at the junction of medial 1/3rd and lateral 2/3rd of superior orbital margin transmits the supraorbital nerve and artery (not vein).
 
-Orbital apex It (Fig. 17.2) is the posterior end of orbit where the four orbital walls converge. It has two orifices.
+### Orbital apex
+
+It (Fig. 17.2) is the posterior end of orbit where the four orbital walls converge. It has two orifices.
 
 Optic canal which transmits optic nerve and ophthalmic artery, lies between roof and medial wall of orbit. Optic canal is formed by the lesser wing and greater wing of sphenoid.
 
@@ -162,7 +154,9 @@ Structures passing through the upper part of the superior orbital fissure:
 
 - Superior ophthalmic vein
 
-- Recurrent branch of ophthalmic artery Structures passing through the middle part of the superior orbital fissure:
+- Recurrent branch of ophthalmic artery
+
+Structures passing through the middle part of the superior orbital fissure:
 
 - Oculomotor nerve (III)-superior and inferior divisions
 
@@ -170,9 +164,7 @@ Structures passing through the upper part of the superior orbital fissure:
 
 - Nasociliary nerve (branch of ophthalmic division of trigeminal nerve)
 
-Structures passing through lower part of the superior orbital
-
-### Inferior ophthalmic vein
+Structures passing through lower part of the superior orbital Inferior ophthalmic vein
 
 Inferior orbital fissure. It lies just below the superior orbital fissure as its continuation between the lateral wall and orbital floor. It transmits following structures:
 

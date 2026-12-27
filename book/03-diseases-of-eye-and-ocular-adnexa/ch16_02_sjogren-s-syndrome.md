@@ -18,9 +18,7 @@ Pathological features include focal accumulation and infiltration by lymphocytes
 
 ## THE WATERING EYE
 
-It is characterised by overflow of tears from the conjunctival sac. The condition may occur either due to excessive secretion of tears (hyperlacrimation) or may result from inadequate drainage (outflow) of normally secreted tears (epiphora).
-
-Etiology
+It is characterised by overflow of tears from the conjunctival sac. The condition may occur either due to excessive secretion of tears (hyperlacrimation) or may result from inadequate drainage (outflow) of normally secreted tears (epiphora). Etiology
 
 A. Causes of hyperlacrimation
 
@@ -36,7 +34,9 @@ A. Causes of hyperlacrimation
 
 - Affections of the sclera: Episcleritis and scleritis.
 
-Affections of uveal tissue: Iritis, cyclitis, iridocyclitis. Acute glaucomas.
+Affections of uveal tissue: Iritis, cyclitis, iridocyclitis.
+
+Acute glaucomas.
 
 - Endophthalmitis and panophthalmitis.
 
@@ -46,7 +46,9 @@ Affections of uveal tissue: Iritis, cyclitis, iridocyclitis. Acute glaucomas.
 
 4. Gustatory hyperlacrimation/crocodile tears. Abnormal regeneration of seventh nerve fibres, which get misdirected from the lacrimal gland to the salivary gland, leading to lacrimation with mastication.
 
-B. Causes of epiphora Inadequate drainage of tears may occur due to physiological or anatomical (mechanical) causes.
+### B. Causes of epiphora
+
+Inadequate drainage of tears may occur due to physiological or anatomical (mechanical) causes.
 
 I. Physiological cause is 'lacrimal pump' failure due to lower lid laxity or weakness of orbicularis muscle.
 
@@ -66,9 +68,7 @@ Traumatic strictures,
 
 - Dacryocystitis,
 
-- Specific infections like tuberculosis and syphilis,
-
-,
+- Specific infections like tuberculosis and syphilis,,
 
 ### Dacryolithiasis, and
 
@@ -82,11 +82,11 @@ Tumours (Atonia of the sac is a physiological cause).
 
 Clinical evaluation of a case of Watering eye'
 
-1. Ocular examination with diffuse illumination using magnification should be carried to rule out any cause of reflex hypersecretion located in lids, conjunctiva, cornea, sclera, anterior chamber, uveal tract and so on. This examination should also exclude punctal causes of epiphora and any swelling in the sac area.
+1. Ocular examination with diffuse illumination using magnification should be carried to rule out any cause of reflex hypersecretion located in lids, conjunctiva, cornea, sclera, anterior chamber, uveal tract and so on. This examination should also exclude punctal causes of epiphora and any swelling in the sac area. (Regurgitation On Pressure Over
 
-(Regurgitation On Pressure Over
+2. Regurgitation test [ROPLAS
 
-2. Regurgitation test [ROPLAS Lacrimal Sac) test]. A steady pressure with index finger is applied over the lacrimal sac area above the medial palpebral ligament. Reflux of mucopurulent discharge indicates chronic dacryocystitis with obstruction at lower end of the sac or the nasolacrimal duct.
+Lacrimal Sac) test]. A steady pressure with index finger is applied over the lacrimal sac area above the medial palpebral ligament. Reflux of mucopurulent discharge indicates chronic dacryocystitis with obstruction at lower end of the sac or the nasolacrimal duct.
 
 3. Fluorescein dye disappearance test (FDDT). In this test, 2 drops of fluorescein dye are instilled in both the conjunctival sacs and observations are made after 2 minutes. Normally, no dye is seen in the conjunctival sac. A prolonged retention of dye in conjunctival sac indicates inadequate drainage which may be due to atonia of sac or mechanical obstruction.
 
@@ -152,51 +152,31 @@ excretory system on right side; B, Obstruction at the junction of lacrimal sac a
 
 ## DISORDERS OF PUNCTA AND CANALICULI
 
-**Fig. 16.11 Child having congenital dacryocystitis**
+Disorders of puncta
 
-infants after birth; and thus also known as dacryocystitis neonatorum or infantile dacryocystitis.
-
-Disorders of puncta Etiology
-
-Eversion of lower punctum: It is commonly seen in old age It follows stasis of secretions in the lacrimal sac due to due to laxity of the lids. It may also occur following chronic congenital blockage in the nasolacrimal duct. It is of very conjunctivitis, chronic blepharitis and due to any cause of common occurrence. As many as 30% of newborn infants are ectropion.
-
-believed to have closure of nasolacrimal duct at birth. Treatment includes:
-
-- Membranous occlusion, at its lower end, near the valve of
-
-- Retropunctal cautery to cause inward pull of punctum by inducing shrinkage Hasner is the commonest cause.
-
-- Other causes of congenital NLD block are: presence of
-
-- Medial conjunctivoplasty (See page 370)
-
-Punctal obstruction: There may be congenital absence of puncta or cicatricial closure following injuries, burns or infections.
-
-Rarely, a small foreign body, concretion or cilia may also block epithelial debris, membranous occlusion at its upper end near lacrimal sac, complete noncanalisation and rarely bony occlusion.
-
-- Common bacteria associated with congenital dacryo-the punctum. Prolonged use of drugs like idoxuridine and pilocarpine is also associated with punctal stenosis.
+Eversion of lower punctum: It is commonly seen in old age due to laxity of the lids. It may also occur following chronic conjunctivitis, chronic blepharitis and due to any cause of ectropion.
 
 Treatment includes:
 
-●Punctal dilatation with the help of Nettleship punctum cystitis are Staphylococci, Pneumococci and Streptococci, Haemophilus influenzae and enterobacteriaceae species. Clinical features dilator in mild cases.
+- Retropunctal cautery to cause inward pull of punctum by inducing shrinkage
 
-Congenital dacryocystitis usually presents as a mild grade Punctoplasty by three snip operation is done, if dilatation chronic inflammation. It is characterised by:
+- Medial conjunctivoplasty (See page 370)
 
-doesn't help.
+Punctal obstruction: There may be congenital absence of puncta or cicatricial closure following injuries, burns or infections. Rarely, a small foreign body, concretion or cilia may also block the punctum. Prolonged use of drugs like idoxuridine and pilocarpine is also associated with punctal stenosis.
 
-Punctoplasty with monocanalicular intubation such as Mini
+Treatment includes:
 
-Monoka stent.
+●Punctal dilatation with the help of Nettleship punctum dilator in mild cases.
 
-1. Epiphora, usually developing after seven days of birth. It is followed by mucopurulent discharge from the eyes.
+Punctoplasty by three snip operation is done, if dilatation doesn't help.
 
-2. Regurgitation test is usually positive, i.e. when pressure is Canalicular obstruction
+Punctoplasty with monocanalicular intubation such as Mini Monoka stent.
+
+### Canalicular obstruction
 
 Canalicular obstruction may be congenital or acquired due to:
 
-- Canaliculitis, commonest cause is actinomycetes and is characterized by presence of concretions (sulfur granules)
-
-and pouting punctum.
+- Canaliculitis, commonest cause is actinomycetes and is characterized by presence of concretions (sulfur granules) and pouting punctum.
 
 Treatment with antibiotics and manual removal of concretions is rarely effective. Posterior canaliculectomy with a linear incision on conjunctival side is effective.
 
@@ -206,23 +186,49 @@ Treatment includes:
 
 - Canalicular trephining and canalicular intubation with Mini Monoka may be useful
 
-- Canaliculodacryocystorhinostomy (CDCR). Lester Jones tube Treatment insertion from inner canthus into the nose through a DCR opening may be helpful when trephining fails.
+- Canaliculodacryocystorhinostomy (CDCR). Lester Jones tube insertion from inner canthus into the nose through a DCR opening may be helpful when trephining fails.
 
 ## DACRYOCYSTITIS
 
-Inflammation of the lacrimal sac is not an uncommon condition.
-
-It may occur in two forms: congenital and adult dacryocystitis.
+Inflammation of the lacrimal sac is not an uncommon condition. It may occur in two forms: congenital and adult dacryocystitis.
 
 ## CONGENITAL DACRYOCYSTITIS
 
-The term congenital dacryocystitis is a misnomer since the infection and inflammation of lacrimal sac occur in newborn applied over the lacrimal sac area, mucopurulent discharge regurgitates from the lower punctum.
+The term congenital dacryocystitis is a misnomer since the infection and inflammation of lacrimal sac occur in newborn
 
-3. Swelling on the sac area may appear eventually (Fig. 16.11). Differential diagnosis Congenital dacryocystitis needs to be differentiated from other causes of watering in early childhood especially: Ophthalmia neonatorum, and
+![FIGURE 16.11](../../images/03-diseases-of-eye-and-ocular-adnexa/ch16_p389_fig16-11.jpg)
+
+**Fig. 16.11 Child having congenital dacryocystitis**
+
+Labels in the figure: Etiology; Treatment.
+
+infants after birth; and thus also known as dacryocystitis neonatorum or infantile dacryocystitis.
+
+It follows stasis of secretions in the lacrimal sac due to congenital blockage in the nasolacrimal duct. It is of very common occurrence. As many as 30% of newborn infants are believed to have closure of nasolacrimal duct at birth.
+
+- Membranous occlusion, at its lower end, near the valve of Hasner is the commonest cause.
+
+- Other causes of congenital NLD block are: presence of epithelial debris, membranous occlusion at its upper end near lacrimal sac, complete noncanalisation and rarely bony occlusion.
+
+- Common bacteria associated with congenital dacryocystitis are Staphylococci, Pneumococci and Streptococci, Haemophilus influenzae and enterobacteriaceae species. Clinical features
+
+Congenital dacryocystitis usually presents as a mild grade chronic inflammation. It is characterised by:
+
+1. Epiphora, usually developing after seven days of birth. It is followed by mucopurulent discharge from the eyes.
+
+2. Regurgitation test is usually positive, i.e. when pressure is applied over the lacrimal sac area, mucopurulent discharge regurgitates from the lower punctum.
+
+3. Swelling on the sac area may appear eventually (Fig. 16.11). Differential diagnosis
+
+Congenital dacryocystitis needs to be differentiated from other causes of watering in early childhood especially:
+
+Ophthalmia neonatorum, and
 
 - Congenital glaucoma.
 
-Complications When not treated in time, congenital dacryocystitis may be complicated by recurrent conjunctivitis, acute on chronic dacryocystitis, lacrimal abscess and fistulae formation.
+### Complications
+
+When not treated in time, congenital dacryocystitis may be complicated by recurrent conjunctivitis, acute on chronic dacryocystitis, lacrimal abscess and fistulae formation.
 
 It depends upon the age at which the child is brought. The treatment modalities employed are as follows:
 

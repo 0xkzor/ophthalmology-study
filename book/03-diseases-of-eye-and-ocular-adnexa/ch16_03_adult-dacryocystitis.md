@@ -76,7 +76,9 @@ Labels in the figure: encysted mucocele..
 
 [p. 391]
 
-3. Stage of chronic suppurative dacryocystitis. Due to pyogenic Etiology infection, the mucoid discharge becomes purulent, converting the mucocele into 'pyocoele
+3. Stage of chronic suppurative dacryocystitis. Due to pyogenic
+
+Etiology infection, the mucoid discharge becomes purulent, converting the mucocele into 'pyocoele
 
 - The condition is characterised by epiphora, associated recurrent conjunctivitis and swelling at the inner canthus with mild erythema of the overlying skin.
 
@@ -110,9 +112,7 @@ Treatment
 
 3. Dacryocystorhinostomy (DCR) is the operation of choice as it re-establishes the lacrimal drainage. However, before performing surgery, the infection especially in pyocoele should be controlled by topical antibiotics and systemic antibiotics.
 
-4. Dacryocystectomy (DCT). It should be performed only when
-
-DCR is contraindicated.
+4. Dacryocystectomy (DCT). It should be performed only when DCR is contraindicated.
 
 Indications of DCT include:
 
@@ -140,7 +140,9 @@ Acute dacryocystitis may develop in two ways:
 
 - Causative organisms. Commonly involved are Streptococcus haemolyticus, Pneumococcus and Staphylococcus.
 
-Clinical features Clinical features of acute dacryocystitis can be divided into
+### Clinical features
+
+Clinical features of acute dacryocystitis can be divided into
 
 1. Stage of cellulitis. It is characterised by a painful swelling in the region of lacrimal sac associated with epiphora and constitutional symptoms such as fever and malaise. The swelling is red, hot, firm and tender. Redness and oedema also spread to the lids and cheek. When treated resolution may occur at this stage. However, if untreated, self-resolution
 
@@ -148,7 +150,9 @@ Clinical features Clinical features of acute dacryocystitis can be divided into
 
 3. Stage of fistula formation. When the lacrimal abscess is left unattended, it discharges spontaneously, leaving an external fistula below the medial palpebral ligament (Fig. 16.14). Rarely, the abscess may open up into the nasal cavity forming an internal fistula.
 
-Complications These include:
+Complications
+
+These include:
 
 - Acute conjunctivitis,
 
@@ -162,9 +166,11 @@ Complications These include:
 
 - Facial cellulitis and acute ethmoiditis.
 
-**Fig. 16.13 Acute dacryocystitis: Stage of lacrimal abscess**
+Rarely cavernous sinus thrombosis and very rarely generalized septicaemia may also develop.
 
-Labels in the figure: Rarely cavernous sinus thrombosis and very rarely; generalized septicaemia may also develop..
+![FIGURE 16.13](../../images/03-diseases-of-eye-and-ocular-adnexa/ch16_p391_fig16-13.jpg)
+
+**Fig. 16.13 Acute dacryocystitis: Stage of lacrimal abscess**
 
 [p. 392]
 

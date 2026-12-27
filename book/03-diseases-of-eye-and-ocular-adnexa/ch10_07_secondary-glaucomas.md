@@ -6,7 +6,7 @@
 
 Secondary glaucoma per se is not a disease entity, but a group of disorders in which rise of intraocular pressure is associated with some primary ocular or systemic disease. Therefore, clinical features comprise that of primary disease and that due to effects of raised intraocular pressure.
 
-Classification
+### Classification
 
 A. Depending upon the mechanism of rise in IOP
 
@@ -18,7 +18,9 @@ A. Depending upon the mechanism of rise in IOP
 
 - Post-trabecular elevated episcleral venous pressure.
 
-2. Secondary angle closure glaucomas which may occur: With pupillary block, or
+2. Secondary angle closure glaucomas which may occur:
+
+With pupillary block, or
 
 - Without pupillary block
 
@@ -64,7 +66,9 @@ Lens-induced secondary angle closure glaucoma
 
 - Phacoanaphylactic glaucoma.
 
-1. Phacomorphic Glaucoma Causes. Phacomorphic glaucoma is an acute secondary angle-closure glaucoma caused by:
+1. Phacomorphic Glaucoma
+
+Causes. Phacomorphic glaucoma is an acute secondary angle-closure glaucoma caused by:
 
 Intumescent lens, i.e. swollen cataractous lens due to rapid maturation of cataract or sometimes following traumatic rupture of capsule is the main cause of phacomorphic glaucoma.
 

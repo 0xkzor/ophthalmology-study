@@ -120,11 +120,7 @@ Pseudophakia refers to presence of an intraocular lens in the pupillary area.
 
 myopia.
 
-What is the refractive position of the pseudophakic eye?
-
-A pseudophakic eye may be emmetropic, myopic or hypermetropic depending upon the power of the IOL implanted.
-
-What is the average standard power of the posterior chamber IOL?
+What is the refractive position of the pseudophakic eye? A pseudophakic eye may be emmetropic, myopic or hypermetropic depending upon the power of the IOL implanted. What is the average standard power of the posterior chamber IOL?
 
 Exact power of an IOL to be implanted varies from individual to individual and is calculated by biometry using keratometer and A-scan ultrasound.
 
@@ -138,9 +134,7 @@ Power of an IOL in air is much more (about +60D) than that in the aqueous humour
 
 What is the difference in the power of an anterior chamber IOL versus posterior chamber IOL?
 
-Equivalent power of an anterior chamber IOL is less (say about
-
-+18D) than that of posterior chamber IOL (+20D).
+Equivalent power of an anterior chamber IOL is less (say about +18D) than that of posterior chamber IOL (+20D).
 
 What is myopia (short-sightedness)?
 
@@ -148,7 +142,13 @@ Myopia is a refractive error in which parallel rays of light coming from infinit
 
 Name the clinical varieties of myopia.
 
-1. Congenital myopia myopia (following overcorrection of aphakia by intraocular lens).
+1. Congenital myopia
+
+2. Simple myopia
+
+3. Pathological or degenerative myopia
+
+4. Acquired myopia which may be: (i) post-traumatic, (ii) post-keratitis, (iii) space myopia, and (iv) consecutive myopia (following overcorrection of aphakia by intraocular lens).
 
 Enumerate the fundus changes in pathological myopia.
 
@@ -206,7 +206,9 @@ In radial keratotomy operation, multiple radial incisions are given in the perip
 
 What is the principle of photorefractive keratectomy (PRK) operation for myopia?
 
-In it, superficial keratectomy (reshaping) is performed in the central part of cornea with the help of excimer laser. What is ALK operation for myopia?
+In it, superficial keratectomy (reshaping) is performed in the central part of cornea with the help of excimer laser.
+
+What is ALK operation for myopia?
 
 It is automated lamellar keratectomy. In it, a small disc of corneal stroma is removed with the help of an automated machine.
 
@@ -216,13 +218,7 @@ It is laser-assisted in-situ keratomileusis. It is performed using ALK machine a
 
 Define astigmatism.
 
-2. Simple myopia Astigmatism is a type of refractive error, wherein the refraction
-
-3. Pathological or degenerative myopia
-
-4. Acquired myopia which may be: (i) post-traumatic, (ii)
-
-post-keratitis, (iii) space myopia, and (iv) consecutive varies in the different meridia. Consequently, the rays of light entering in the eye cannot converge to a point focus but form focal lines.
+Astigmatism is a type of refractive error, wherein the refraction varies in the different meridia. Consequently, the rays of light entering in the eye cannot converge to a point focus but form focal lines.
 
 [p. 588]
 

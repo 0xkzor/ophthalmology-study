@@ -206,21 +206,43 @@ Cones also contain a photosensitive substance and are primarily responsible for 
 
 [p. 257]
 
-geniculate body. Neurons of geniculate body constitutes the Usually single layered except multilayered in macula and absent at foveola. There are two types of ganglion cells. The midget ganglion cells are present in the macular region and the dendrite of each such cell synapses with the axon of single bipolar cell. Polysynaptic ganglion cells lie predominantly in third order neurons in visual pathway (See Fig. 13.1).
+Usually single layered except multilayered in macula and absent at foveola. There are two types of ganglion cells. The midget ganglion cells are present in the macular region and the dendrite of each such cell synapses with the axon of single bipolar cell. Polysynaptic ganglion cells lie predominantly in peripheral retina and each such cell may synapse with up to a hundred bipolar cells.
 
-Blood supply Outer four layers of the retina, viz, pigment epithelium, layer of rods and cones, external limiting membrane and outer nuclear peripheral retina and each such cell may synapse with up to layer are avascular and get their nutrition from the choroidal a hundred bipolar cells.
+9. Nerve fibre layer (stratum opticum) consists of unmyelinated axons of the ganglion cells, which pass through the lamina cribrosa to form the optic nerve. For distribution and arrangement of retinal nerve fibres See Figures 10.12 and 10.13, respectively and page 228.
 
-and vascular system formed by contribution from anterior
+10. Internal limiting membrane. It is the innermost layer and separates the retina from vitreous. It is formed by the union of terminal expansions of the Muller's fibres, and is essentially
 
-9. Nerve fibre layer (stratum opticum) consists of unmyelinated ciliary arteries and posterior ciliary arteries.
+(CRAO).
 
-axons of the ganglion cells, which pass through the lamina Inner six layers of retina are vascular and get their supply from cribrosa to form the optic nerve. For distribution and the central retinal artery, which is a branch of the ophthalmic
+a PAS positive basement membrane.
+
+### Structure of fovea centralis
+
+In this area (Fig. 12.3), there are no rods, cones are tightly packed and other layers of retina are very thin. Its central part (foveola) largely consists of cones and their nuclei covered by a thin internal limiting membrane. All other retinal layers are absent in this region. In the foveal region surrounding the foveola, the cone axons are arranged obliquely (Henle's layer) to reach the margin of the fovea.
+
+### Functional divisions of retina
+
+Functionally, retina can be divided into temporal retina and nasal retina by a line drawn vertically through the centre of fovea. Nerve fibres arising from temporal retina pass through the optic nerve and optic tract of the same side to terminate in the ipsilateral geniculate body while the nerve fibres originating from the nasal retina after passing through the optic nerve cross in the optic chiasma and travel through the contralateral optic tract to terminate in the contralateral
+
+![FIGURE 12.3](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p257_fig12-3.jpg)
 
 **Fig. 12.3 Microscopic structure of the fovea centralis**
 
-Labels in the figure: arrangement of retinal nerve fibres See Figures 10.12 and 10.13,; artery. In some individuals, cilioretinal artery (branch from; respectively and page 228.; posterior ciliary arteries) is present as a congenital variation; 10. Internal limiting membrane. It is the innermost layer and; and supplies the macular area. In such cases central vision is; separates the retina from vitreous. It is formed by the union; retained in the eventuality of central retinal artery occlusion; of terminal expansions of the Muller's fibres, and is essentially; (CRAO).; a PAS positive basement membrane.; Central retinal artery emerges from centre of the physiological; Structure of fovea centralis; cup of the optic disc and divides into four branches, namely―; the superior-nasal, superior-temporal, inferior-nasal and; In this area (Fig. 12.3), there are no rods, cones are tightly; inferior-temporal. These are end arteries, i.e. they do not; packed and other layers of retina are very thin. Its central part; (foveola) largely consists of cones and their nuclei covered; anastomose with each other. However, anastomosis between; the retinal vessels and ciliary system of vessels (short posterior; by a thin internal limiting membrane. All other retinal layers; ciliary arteries) does exist with the vessels which enter the; are absent in this region. In the foveal region surrounding the; optic nerve head from the arterial circle of Zinn or Haller.; foveola, the cone axons are arranged obliquely (Henle's layer); Branches of this circle invade lamina cribrosa and also; to reach the margin of the fovea.; send branches to the optic nerve head (optic disc) and the; Functional divisions of retina; surrounding retina.; Functionally, retina can be divided into temporal retina and; Retinal veins follow the pattern of the retinal arteries.; nasal retina by a line drawn vertically through the centre of; • Central retinal vein drains into the cavernous sinus directly; fovea. Nerve fibres arising from temporal retina pass through; the optic nerve and optic tract of the same side to terminate; in the ipsilateral geniculate body while the nerve fibres; originating from the nasal retina after passing through the; optic nerve cross in the optic chiasma and travel through; the contralateral optic tract to terminate in the contralateral; Inner plexiform layer; Nerve fibre layer; Internal limiting membrane; Fovea; FAZ; -Foveola; Ganglion; cell layer; Bipolar cell; Outer; nuclear; layer; Choriocapillaries; Retinal pigmented epithelium; Elongated cones; Henle (outer plexiform) layer; Inner nuclear layer.
+Labels in the figure: Inner plexiform layer; Nerve fibre layer; Internal limiting membrane; Fovea; FAZ; -Foveola; Ganglion; cell layer; Bipolar cell; Outer; nuclear; layer; Choriocapillaries; Retinal pigmented epithelium; Elongated cones; Henle (outer plexiform) layer; Inner nuclear layer.
 
-or through the superior ophthalmic vein.
+geniculate body. Neurons of geniculate body constitutes the third order neurons in visual pathway (See Fig. 13.1).
+
+### Blood supply
+
+Outer four layers of the retina, viz, pigment epithelium, layer of rods and cones, external limiting membrane and outer nuclear layer are avascular and get their nutrition from the choroidal and vascular system formed by contribution from anterior ciliary arteries and posterior ciliary arteries.
+
+Inner six layers of retina are vascular and get their supply from the central retinal artery, which is a branch of the ophthalmic artery. In some individuals, cilioretinal artery (branch from posterior ciliary arteries) is present as a congenital variation and supplies the macular area. In such cases central vision is retained in the eventuality of central retinal artery occlusion
+
+Central retinal artery emerges from centre of the physiological cup of the optic disc and divides into four branches, namely― the superior-nasal, superior-temporal, inferior-nasal and inferior-temporal. These are end arteries, i.e. they do not anastomose with each other. However, anastomosis between the retinal vessels and ciliary system of vessels (short posterior ciliary arteries) does exist with the vessels which enter the optic nerve head from the arterial circle of Zinn or Haller. Branches of this circle invade lamina cribrosa and also send branches to the optic nerve head (optic disc) and the surrounding retina.
+
+Retinal veins follow the pattern of the retinal arteries.
+
+- Central retinal vein drains into the cavernous sinus directly or through the superior ophthalmic vein.
 
 Only place where the retinal system anastomosis with ciliary system is in the region of lamina cribrosa.
 

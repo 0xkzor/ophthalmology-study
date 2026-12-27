@@ -26,7 +26,7 @@ print('empty bullets removed',eb)
 
 for f in glob.glob('book/0[0-7]*/*.md'):
     t=open(f,encoding='utf-8').read();o=t
-    t=re.sub(r"(?m)^(#{1,4}) ?\| ?",r"\1 ",t);t=re.sub(r"\bKPS\b","KPs",t);t=re.sub(r"(?m)^(#{1,4}) ?☐ ?",r"\1 ",t)   # the book prints KPs (keratic precipitates); the small s was read as S       # the dark heading bar was read as a vertical stroke
+    t=re.sub(r"(?m)^(#{1,4}) ?\| ?",r"\1 ",t);t=re.sub(r"\bKPS\b","KPs",t);t=t.replace('(FIPTS)','(FIPTs)');t=t.replace('haemo-globinopathies','haemoglobinopathies').replace('ventrom-edial','ventromedial').replace('carcino-matous','carcinomatous').replace('Pharma-ceuticals','Pharmaceuticals').replace('Trime-thoprim','Trimethoprim').replace('valgan-ciclovir','valganciclovir').replace('epidid- ymo-orchitis','epididymo-orchitis');t=re.sub(r"(?m)^(#{1,4}) ?☐ ?",r"\1 ",t)   # the book prints KPs (keratic precipitates); the small s was read as S       # the dark heading bar was read as a vertical stroke
     if t!=o:open(f,'w',encoding='utf-8',newline='').write(t)
 P='tools/post_fixes.json'
 if os.path.exists(P):

@@ -238,11 +238,7 @@ The main aim of the examiner during the session of viva questions is to assess t
 
 ## AETCOM MODULES RELATED TO CLINICAL TRAINING
 
-The Medical Council of India (National Medical Commission)
-
-has introduced AETCOM (Attitude, Ethics and communication skills under the new Competency-Based Medical Education
-
-(CBME) curriculum. The learning modules on AETCOM related to clinical training are described below.
+The Medical Council of India (National Medical Commission) has introduced AETCOM (Attitude, Ethics and communication skills under the new Competency-Based Medical Education (CBME) curriculum. The learning modules on AETCOM related to clinical training are described below.
 
 AETCOM learning modules related to clinical training, i.e. history taking and clinical examination include:
 
@@ -252,19 +248,15 @@ AETCOM learning modules related to clinical training, i.e. history taking and cl
 
 - Module 2.3: Health care as a right.
 
-Learning objectives
+### Learning objectives
 
-### Module 1.3: The doctor patient relationship
+Module 1.3: The doctor patient relationship
 
 Learning objectives: After attaining competency, the student should be able to:
 
 - Enumerate and describe professional qualities and roles of a physician (Level: KH)
 
-- Demonstrate empathy in patient encounters (Level: SH).
-
-Module 1.4, 2.1, 3.1, 3.3, and 4.1: The foundation of communication-1, 2, 3, 4, and 5 respectively (AETCOM)
-
-After attaining competency, the student should be able to:
+- Demonstrate empathy in patient encounters (Level: SH). Module 1.4, 2.1, 3.1, 3.3, and 4.1: The foundation of communication-1, 2, 3, 4, and 5 respectively (AETCOM) After attaining competency, the student should be able to:
 
 - Demonstrate ability to communicate to patients in a patient, respectful, non-threatening, non-judgmental and empathetic manner
 
@@ -280,7 +272,9 @@ After attaining competency, the student should be able to:
 
 - Demonstrate ability to communicate with patients, colleagues and families in a manner that encourages participation and shared decision-making.
 
-Module 2.3: Health care as a right After attaining competency, the student should be able to:
+Module 2.3: Health care as a right
+
+After attaining competency, the student should be able to:
 
 - Describe and discuss the role of justice as a guiding principle in patient care.
 
@@ -290,6 +284,10 @@ Assessment is a vital component of competency-based education. In addition to ma
 
 ## OPHTHALMOLOGY LOGBOOK
 
-Essentiality and utility As per new CBME curriculum the students are supposed to maintain the record of the acquisition of competencies and essential skills including the Attitude, Ethics and Communications skills (AETCOM) during practical as well as clinical training. So, it is mandatory for each student to maintain a logbook, which will be checked by the examiners during final practical examination.
+### Essentiality and utility
 
-Templates for logbook Templates for maintaining the logbook have been described in Chapter 28.
+As per new CBME curriculum the students are supposed to maintain the record of the acquisition of competencies and essential skills including the Attitude, Ethics and Communications skills (AETCOM) during practical as well as clinical training. So, it is mandatory for each student to maintain a logbook, which will be checked by the examiners during final practical examination.
+
+### Templates for logbook
+
+Templates for maintaining the logbook have been described in Chapter 28.

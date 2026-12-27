@@ -140,9 +140,7 @@ Define synergists, antagonists and yoke muscles.
 
 2. Antagonists are the muscles which have opposite actions in the same eye, e.g. superior and inferior recti are the antagonists to each other in the same eye.
 
-3. Yoke muscles (contralateral synergists) are a pair of muscles
-
-(one from each eye) which contract simultaneously during version movements.
+3. Yoke muscles (contralateral synergists) are a pair of muscles (one from each eye) which contract simultaneously during version movements.
 
 Different pairs of yoke muscles are as follows:
 
@@ -178,13 +176,9 @@ These are the positions assumed by the eyes while looking straight up, and down 
 
 What are the cardinal positions of gaze?
 
-These are the positions which allow examination of each of the 12 extraocular muscles in their main field of action.
+These are the positions which allow examination of each of the 12 extraocular muscles in their main field of action. There are six cardinal positions of gaze, viz. dextroversion, levoversion, dextroelevation, levoelevation, dextrodepression and levodepression.
 
-There are six cardinal positions of gaze, viz. dextroversion, levoversion, dextroelevation, levoelevation, dextrodepression and levodepression.
-
-What are the three grades of binocular single vision?
-
-Grade I. Simultaneous macular perception (SMP):
+What are the three grades of binocular single vision? Grade I. Simultaneous macular perception (SMP):
 
 It is the power to see two dissimilar objects which can be superimposed to form a joint picture. For example, when the picture of a lion is projected onto the right eye and that of a cage to the left eye, an individual with presence of SMP will see the lion in the cage.
 

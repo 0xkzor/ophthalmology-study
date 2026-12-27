@@ -178,9 +178,7 @@ To deal with other eye banks and exert with efficiency regarding donor's corresp
 
 - To distribute cornea to eye surgeons/eye banks.
 
-4. Medical social worker or public relation officer is required:
-
-To supply publicity material to common public.
+4. Medical social worker or public relation officer is required: To supply publicity material to common public.
 
 - To promote voluntary eye donation. He may be a voluntary or paid worker.
 
@@ -188,13 +186,9 @@ To supply publicity material to common public.
 
 To maintain vehicle of the eye bank.
 
-To screen films of eye donation promotion in the community.
+To screen films of eye donation promotion in the community. Eye collection centres
 
-### Eye collection centres
-
-Eye collection centres are the peripheral satellites of an eye bank for better functioning. One collection centre is viably located at an urban area with a population of more than
-
-200,000. About 4-5 collection centres are attached with each eye bank. Functions of eye collection centre are:
+Eye collection centres are the peripheral satellites of an eye bank for better functioning. One collection centre is viably located at an urban area with a population of more than 200,000. About 4-5 collection centres are attached with each eye bank. Functions of eye collection centre are:
 
 - Local publicity for eye donation.
 
@@ -212,7 +206,9 @@ Local honorary workers/voluntary agencies like Lions Club, Rotary Club, etc. to 
 
 - Services of honorary ophthalmic surgeon or medical officer trained in enucleation available on call.
 
-Legal aspect The collection and use of donated eyes come under the preview of 'The Transplantation of Human Organs Act, 1994. Facts about eye donation
+### Legal aspect
+
+The collection and use of donated eyes come under the preview of 'The Transplantation of Human Organs Act, 1994. Facts about eye donation
 
 - Almost anyone at any age can pledge to donate eyes after death; all that is needed is a clear healthy cornea.
 

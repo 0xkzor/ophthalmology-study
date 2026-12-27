@@ -88,7 +88,11 @@ Labels in the figure: ectropion associated with horizontal lid laxity..
 
 [p. 371]
 
+![FIGURE 15.30](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p371_fig15-30.jpg)
+
 **Fig. 15.30 Medial conjunctivoplasty**
+
+![FIGURE 15.31](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p371_fig15-31.jpg)
 
 **Fig. 15.31 Horizontal lid shortening**
 
@@ -118,7 +122,9 @@ Permanent measures include:
 
 - Palpebral sling operation, in which a fascia lata sling is passed in the subcutaneous layer all around the lid margins.
 
-4. Cicatricial ectropion It occurs due to scarring of the skin and can involve both the lids (Fig. 15.33).
+4. Cicatricial ectropion
+
+It occurs due to scarring of the skin and can involve both the lids (Fig. 15.33).
 
 Common causes of skin scarring are: thermal burns, chemical burns, lacerating injuries skin ulcers, scarring skin tumours and medication allergies.
 
@@ -130,7 +136,9 @@ ii. Z-plasty (Elschnig's operation). It is useful in mild to moderate degree of 
 
 iii. Excision of scar tissue and full thickness skin grafting. It is performed in severe cases. Skin graft may be taken from the upper lid, behind the ear, or inner side of upper arm.
 
-5. Mechanical ectropion It occurs in conditions where either the lower lid is pulled down (as in tumours) or pushed out and down (as in proptosis and marked chemosis of the conjunctiva).
+5. Mechanical ectropion
+
+It occurs in conditions where either the lower lid is pulled down (as in tumours) or pushed out and down (as in proptosis and marked chemosis of the conjunctiva).
 
 ![FIGURE 15.33](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p371_fig15-33.jpg)
 
@@ -212,11 +220,7 @@ Etiology. Ankyloblepharon may occur as:
 
 - Congenital anomaly (see page 358) and
 
-- Acquired adhesions after healing of chemical burns, thermal burns, ulcers and traumatic wounds of the lid margins.
-
-Clinically ankyloblepharon may be complete or incomplete.
-
-It is usually associated with symblepharon.
+- Acquired adhesions after healing of chemical burns, thermal burns, ulcers and traumatic wounds of the lid margins. Clinically ankyloblepharon may be complete or incomplete. It is usually associated with symblepharon.
 
 Treatment. Lids should be separated by excision of adhesions between the lid margins and kept apart during healing process. When adhesions extend to the angles, epithelial grafts should be given to prevent recurrences.
 
@@ -224,21 +228,43 @@ Treatment. Lids should be separated by excision of adhesions between the lid mar
 
 In this condition, the extent of the palpebral fissure is decreased. It appears contracted at the outer canthus.
 
-Etiology. It may be congenital (See page 374) or acquired, due to formation of a vertical skin fold at the lateral canthus
-
-(epicanthus lateralis) following eczematous contractions.
-
-Treatment. Usually no treatment is required for acquired blepharophimosis. In marked cases, canthoplasty operation is performed for treatment of congenital blepharophimosis
-
-(See page 377).
+Etiology. It may be congenital (See page 374) or acquired, due to formation of a vertical skin fold at the lateral canthus (epicanthus lateralis) following eczematous contractions. Treatment. Usually no treatment is required for acquired blepharophimosis. In marked cases, canthoplasty operation is performed for treatment of congenital blepharophimosis (See page 377).
 
 ## LAGOPHTHALMOS (FIG. 15.36)
+
+Lagophthalmos refers to inability to close the eyelids voluntarily. So, in this condition palpebral aperture remains partially or completely open after an effort to close the lids. Causes
+
+.•
+
+Paralysis of orbicularis oculi (facial nerve palsy)
+
+- Marked proptosis (thyroid eye disease, orbital tumour, orbital cellulitis)
+
+- Cicatricial ectropion
+
+- Surgical overcorrection of ptosis
+
+Symblepharon
+
+- Comatose patient
+
+Clinical features
+
+- Inability to close the lids
+
+- Dryness of conjunctiva and cornea due to lack of tear film resurfacing owing to absence of blinking
+
+- Clinical signs of causative disease
+
+Complications
+
+- Dessication of conjunctiva and cornea
 
 ![FIGURE 15.36](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p373_fig15-36.jpg)
 
 **Fig. 15.36 Lagophthalmos**
 
-Labels in the figure: Lagophthalmos refers to inability to close the eyelids; voluntarily. So, in this condition palpebral aperture remains; partially or completely open after an effort to close the lids.; Causes; .•; Paralysis of orbicularis oculi (facial nerve palsy); • Marked proptosis (thyroid eye disease, orbital tumour,; orbital cellulitis); • Cicatricial ectropion; •Surgical overcorrection of ptosis; Symblepharon; .Comatose patient; Clinical features; •Inability to close the lids; •Dryness of conjunctiva and cornea due to lack of tear film; resurfacing owing to absence of blinking; • Clinical signs of causative disease; Complications; • Dessication of conjunctiva and cornea; H.
+Labels in the figure: H.
 
 Exposure keratitis
 
@@ -270,7 +296,9 @@ i. Incision. For paramedian tarsorrhaphy, about 5 mm long incision site is marke
 
 ii. Suturing. The raw surfaces thus created on the opposing parts of the lid margins are then sutured with double-armed 6-0 silk sutures passed through a rubber bolster.
 
-2. Permanent tarsorrhaphy Indications. (i) Established cases of VII nerve palsy where there is no chance of recovery; and (ii) established cases of neuroparalytic keratitis with severe loss of corneal sensations. Technique. It is performed at the lateral canthus to create permanent adhesions. The eyelids are overlapped after
+2. Permanent tarsorrhaphy
+
+Indications. (i) Established cases of VII nerve palsy where there is no chance of recovery; and (ii) established cases of neuroparalytic keratitis with severe loss of corneal sensations. Technique. It is performed at the lateral canthus to create permanent adhesions. The eyelids are overlapped after
 
 ![FIGURE 15.37](../../images/03-diseases-of-eye-and-ocular-adnexa/ch15_p373_fig15-37.jpg)
 

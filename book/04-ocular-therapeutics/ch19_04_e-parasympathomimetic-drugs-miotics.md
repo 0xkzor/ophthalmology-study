@@ -36,15 +36,9 @@ Preparations
 
 [p. 447]
 
-Preparations: It is available as 0.75% and 3% eye drops. Dosage:
+Preparations: It is available as 0.75% and 3% eye drops. Dosage: The action ensues in 40 minutes and lasts for about 12 hours. Therefore, the drops are instilled 2 or 3 times a day.
 
-The action ensues in 40 minutes and lasts for about 12 hours.
-
-Therefore, the drops are instilled 2 or 3 times a day.
-
-3. Echothiophate iodide (Phospholine iodide). It is a long-acting cholinesterase inhibitor. Indications: It is very effective in
-
-POAG. Preparations: Available as 0.03, 0.06 and 0.125% eye drops. Dosage: The onset of action occurs within 2 hours and lasts up to 24 hours. Therefore, it is instilled once or twice daily.
+3. Echothiophate iodide (Phospholine iodide). It is a long-acting cholinesterase inhibitor. Indications: It is very effective in POAG. Preparations: Available as 0.03, 0.06 and 0.125% eye drops. Dosage: The onset of action occurs within 2 hours and lasts up to 24 hours. Therefore, it is instilled once or twice daily.
 
 4. Demecarium bromide. It is similar to ecothiopate iodide and is used as 0.125% or 0.25% eye drops.
 
@@ -52,9 +46,7 @@ POAG. Preparations: Available as 0.03, 0.06 and 0.125% eye drops. Dosage: The on
 
 ## F. RHO KINASE INHIBITORS
 
-Mechanism of action. These drugs lower the IOP mainly by relaxing the cytoskeleton of trabecular meshwork and
-
-Schlemm's canal cells; thereby reducing the cell stiffness and increasing the conventional outflow. Netarsudil also have same neuroprotective role.
+Mechanism of action. These drugs lower the IOP mainly by relaxing the cytoskeleton of trabecular meshwork and Schlemm's canal cells; thereby reducing the cell stiffness and increasing the conventional outflow. Netarsudil also have same neuroprotective role.
 
 Preparations approved for clinical use are Ripasudil 0.4% formulations to be applied twice daily and Netarsudil 0.02% to be applied once daily.
 
@@ -62,9 +54,7 @@ Indications include: Primary open angle glaucoma, ocular hypertension and cornea
 
 ## G. HYPEROSMOTIC AGENTS
 
-These are the second class of compounds, which are administered systemically to lower the IOP. These include:
-
-glycerol, mannitol, isosorbide and urea.
+These are the second class of compounds, which are administered systemically to lower the IOP. These include: glycerol, mannitol, isosorbide and urea.
 
 ### Mechanism of action
 
@@ -72,9 +62,7 @@ Hyperosmotic agents increase the plasma tonicity. Thus, the osmotic pressure gra
 
 ### Indications
 
-These are used as additive therapy for rapidly lowering the
-
-IOP in emergency situations, such as acute angle-closure glaucoma or secondary glaucomas with very high IOP. They are also used as a prophylactic measure prior to intraocular surgery.
+These are used as additive therapy for rapidly lowering the IOP in emergency situations, such as acute angle-closure glaucoma or secondary glaucomas with very high IOP. They are also used as a prophylactic measure prior to intraocular surgery.
 
 19.4.
 
@@ -92,17 +80,23 @@ Preparations and doses
 
 Omidenepag isopropyl (ODP) is a prodrug. It is activated by corneal esterases into a free form omindenepag isopropyl which binds to EP2 receptors.
 
-Mechanism of action It binds to EP2 receptors and increases both trabecular and uveoscleral outflow by modulation of ECM and MMP. It also improves deep superior sulcus.
+### Mechanism of action
+
+It binds to EP2 receptors and increases both trabecular and uveoscleral outflow by modulation of ECM and MMP. It also improves deep superior sulcus.
 
 ## ANTIGLAUCOMA DRUGS: MECHANISM OF LOWERING IOP AT A GLANCE
 
-Drugs which increase trabecular outflow Miotics (e.g. pilocarpine)
+Drugs which increase trabecular outflow
+
+Miotics (e.g. pilocarpine)
 
 - Epinephrine, Dipivefrine
 
 - Bimatoprost.
 
-Ripasudil and Netarsudil Drugs which increase uveoscleral outflow
+### Ripasudil and Netarsudil
+
+Drugs which increase uveoscleral outflow
 
 - Prostaglandins (latanoprost)
 
@@ -118,9 +112,7 @@ Carbonic anhydrase inhibitors (e.g. acetazolamide, dorzolamide).
 
 ,
 
-- Alpha receptor stimulators in ciliary process (e.g.
-
-epinephrine dipivefrine, clonidine, brimonidine, apraclonidine.
+- Alpha receptor stimulators in ciliary process (e.g. epinephrine dipivefrine, clonidine, brimonidine, apraclonidine.
 
 - Beta blockers (e.g. timolol, betaxolol, levobunolol).
 
@@ -129,6 +121,8 @@ glycerol, mannitol, urea).
 Hyperosmotic agents (e.g.
 
 ## CYCLOPLEGIC DRUGS
+
+Commonly used cycloplegic drugs are summarised in Table
 
 **Table 19.4: Cycloplegic drugs**
 
@@ -140,8 +134,6 @@ Hyperosmotic agents (e.g.
 | Homatropine | 2% and 5% solution | • Cycloplegia<br>• Mydriasis | • Photosensitivity<br>• Blurred vision |
 | Cyclopentolate | 0.5% and 1% solution | • Cycloplegia<br>• Mydriasis | • Photosensitivity<br>• Blurred vision |
 | Tropicamide | 0.5% and 1% solution | • Cycloplegia<br>• Mydriasis | • Photosensitivity<br>• Blurred vision |
-
-Commonly used cycloplegic drugs are summarised in Table
 
 [p. 448]
 

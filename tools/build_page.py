@@ -74,7 +74,7 @@ def regroup(L,W):
         if out:
             c=out[-1];last=c['words'][-1]
             same=abs(l['y0']-last[2])<=3 or (abs(l['y0']-last[2])<28 and l['x0']>=last[1]+last[3]-30 and l['x0']-(last[1]+last[3])<320)
-            gutter=(c['x0']<0.47*W<=l['x0']) or (l['x0']<0.47*W<=c['x0'])
+            gutter=(c['x0']<GF*W<=l['x0']) or (l['x0']<GF*W<=c['x0'])
             lone=l['words'][0][0] in BUL or (len(l['words'])==1 and l['words'][0][0]=='.')
             if same and not gutter and not lone:
                 c['words']+=l['words'];c['t']=' '.join(w[0] for w in c['words'] if w[0]);c['x1']=max(c['x1'],l['x1']);c['y1']=max(c['y1'],l['y1']);continue
@@ -91,7 +91,7 @@ def tables_on(n):
 def reorder(L,W):
     """reading order: full-width lines split the page into bands; inside a band the left column (top to bottom) comes before the right column."""
     def kind(l):
-        if l['x0']<0.46*W and l['x1']>0.54*W:return 'F'
+        if l['x0']<(GF-0.01)*W and l['x1']>(GF+0.07)*W:return 'F'
         return 'L' if (l['x0']+l['x1'])/2<0.5*W else 'R'
     if not any(kind(l)=='R' for l in L) or not any(kind(l)=='L' for l in L):
         return sorted(L,key=lambda l:(l['y0'],l['x0']))
@@ -117,9 +117,27 @@ def bullet(t):
 CAPS=re.compile(r"^[^a-z]*[A-Z][^a-z]*$")
 def is_caps(t):
     s=re.sub(r'[^A-Za-z]','',t);return len(s)>=3 and s.isupper() and (len(s)>=7 or (len(t.split())>=2 and len(s)>=5))
+GF=0.47
+def page_gf(j):
+    """the gutter between the two columns of THIS page (pages are shifted by the camera: it is between 0.44 and 0.55 of the width, not always 0.47)"""
+    W,H=j['w'],j['h']
+    ws=[w for w in j['words'] if w[0].strip() and 0.14*H<w[2]<0.92*H and w[3]<0.42*W]
+    cov=[0]*(W+2)
+    for w in ws:
+        for i in range(int(max(0,w[1])),int(min(W,w[1]+w[3]))+1):cov[i]+=1
+    a,b=int(0.36*W),int(0.62*W);best=None;i=a
+    while i<b:
+        if cov[i]<=1:
+            k=i
+            while k<b and cov[k]<=1:k+=1
+            if best is None or k-i>best[1]-best[0]:best=(i,k)
+            i=k
+        else:i+=1
+    return (best[0]+best[1])/2/W if best and best[1]-best[0]>=22 else 0.47
 def blocks(n):
     """returns (blocks,info). block = dict(kind,text,y0,x0,col,lines=[idx])"""
-    j=load('vflat',n);W,H=j['w'],j['h'];L,info=strip_furniture(apply_fixes(vlines(n),n),H);L=regroup(L,W)
+    global GF
+    j=load('vflat',n);W,H=j['w'],j['h'];GF=page_gf(j);L,info=strip_furniture(apply_fixes(vlines(n),n),H);L=regroup(L,W)
     TB=tables_on(n)
     if TB:
         def inside(l):
@@ -130,7 +148,7 @@ def blocks(n):
     for l in L:
         l['t']=fixchars(l['t'])
     # column margins from long lines
-    def col(l):return 0 if l['x0']<0.47*W else 1
+    def col(l):return 0 if l['x0']<GF*W else 1
     cm={}
     for c in (0,1):
         xs=[l for l in L if col(l)==c and (l['x1']-l['x0'])>0.18*W]
@@ -151,7 +169,7 @@ def blocks(n):
         while j>=0:
             l=L[j]
             if CAPRE.match(l['t']):break
-            if not wide and col(l)!=cc and not (l['x0']<0.46*W and l['x1']>0.54*W):j-=1;continue
+            if not wide and col(l)!=cc and not (l['x0']<(GF-0.01)*W and l['x1']>(GF+0.07)*W):j-=1;continue
             width=l['x1']-l['x0']
             if is_caps(l['t']) and width>0.3*colw:break
             if width>=0.55*colw and l['x0']<=m[0]+40:break          # a real text line of the body

@@ -20,7 +20,7 @@ Mode of trauma
 
 See page 422.
 
-Types of globe rupture
+### Types of globe rupture
 
 Globe rupture may occur in two ways:
 
@@ -28,15 +28,15 @@ Globe rupture may occur in two ways:
 
 2. Indirect rupture is more common and occurs because of the compression force. The impact results in momentary increase in the intraocular pressure and an inside-out injury at the weakest part of eyewall, i.e. in the vicinity of canal of Schlemm concentric to the limbus. The superonasal limbus is the most common site of globe rupture (contrecoup effect-the lower temporal quadrant being most exposed to trauma).
 
-Clinical features Rupture of the globe may be associated with:
+### Clinical features
+
+Rupture of the globe may be associated with:
 
 Prolapse of uveal tissue, vitreous loss, intraocular haemorrhage and dislocation of the lens.
 
 - Intraocular pressure may be raised initially, but ultimately it is decreased.
 
-- Accompanying signs include irregular pupil, hyphaema, commotio retinae, choroidal rupture, and retinal tears.
-
-Treatment
+- Accompanying signs include irregular pupil, hyphaema, commotio retinae, choroidal rupture, and retinal tears. Treatment
 
 - Repair of tear in the eyewall should be done meticulously under general anaesthesia to save the eyeball whenever possible.
 
@@ -64,9 +64,9 @@ Modes of injury
 
 1. Trauma by sharp and pointed instruments like needles, knives, nails, arrows, screw-drivers, pens, pencils, compasses, glass pieces and so on.
 
-2. Trauma by foreign bodies travelling at very high speed such as bullet injuries and iron foreign bodies in lathe workers.
+2. Trauma by foreign bodies travelling at very high speed such as bullet injuries and iron foreign bodies in lathe workers. Mechanisms of damage
 
-Mechanisms of damage Damage to the ocular structures may occur by following
+Damage to the ocular structures may occur by following
 
 1. Mechanical effects of the trauma or physical changes. These are discussed later in detail.
 
@@ -154,19 +154,21 @@ Locations of IOFB. Having entered the eye through the cornea or sclera a foreign
 
 [p. 427]
 
+![FIGURE 18.10](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p427_fig18-10.jpg)
+
 **Fig. 18.10 Common sites for retention of an intraocular foreign body:**
 
 Labels in the figure: 4.
 
 1. anterior chamber; 2, iris; 3, lens; 4, vitreous; 5, retina; 6, choroid;
 
+![FIGURE 18.11](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p427_fig18-11.jpg)
+
 **Fig. 18.11 Logarithmic (A) and diagrammatic (B) depiction of routes of**
 
 Labels in the figure: 7, sclera; 8, orbital cavity; F.B.; Sclera; Cornea; 4; Pupil; Choroid; Iris; 3; 2; Zonules Retina; Lens; Vitreous cavity; A; 1; 2; 3; B.
 
-access of a foreign body in the vitreous, through: 1, cornea, iris, lens;
-
-2, cornea, pupil, lens; 3, cornea, iris, zonules; 4, sclera, choroid, retina
+access of a foreign body in the vitreous, through: 1, cornea, iris, lens; 2, cornea, pupil, lens; 3, cornea, iris, zonules; 4, sclera, choroid, retina
 
 6. Retina, choroid and sclera. A foreign body may obtain access to these structures through corneal route or directly from scleral perforation.
 
@@ -188,9 +190,7 @@ Depending upon its chemical nature following 4 types of reactions are noted in t
 
 3. Suppurative reaction is excited by pure copper, zinc, nickel and mercury particles.
 
-4. Specific reactions are produced by iron (Siderosis bulbi)
-
-and copper alloys (Chalcosis).
+4. Specific reactions are produced by iron (Siderosis bulbi) and copper alloys (Chalcosis).
 
 ### Siderosis bulbi
 
@@ -282,23 +282,35 @@ Labels in the figure: at the site of perforation..
 
 [p. 429]
 
+iii. CT scan. With axial and coronal cuts, CT scan is presently the best method of IOFB localization. It provides cross-sectional images with a sensitivity and specificity that are superior to plain radiography and ultrasonography.
+
+iv. Magnetic resonance imaging (MRI) is not recommended as a general screening tool, since it can cause further damage by producing movement of a magnetic IO foreign body. So, MRI is contraindicated in the presence of metallic Intraocular ocular foreign body. However, after the CT has excluded the presence of a metallic IO foreign body; MRI has a special role in localizing small plastic or wooden IO foreign bodies.
+
+### Treatment
+
+IOFB should always be removed, except:
+
+- When it is inert and probably sterile
+
+- When little damage has been done to the vision and the process of removal may be risky and destroy sight (e.g. minute FB in the retina).
+
+Removal of magnetic IOFB is easier than the removal of non-magnetic FB. Usually a hand-held electromagnet (Fig. 18.15) is used for the removal of magnetic foreign body. Method of removal depends upon the site (location) of the IOFB as follows:
+
+1. Foreign body in the anterior chamber. It is removed through a corresponding corneal incision directed straight towards the foreign body. It should be 3 mm internal to the limbus and in the quadrant of the cornea lying over the foreign body
+
 ![FIGURE 18.15](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p429_fig18-15.jpg)
 
 **Fig. 18.15 Hand-held magnet**
 
-Labels in the figure: iii. CT scan. With axial and coronal cuts, CT scan is presently the; best method of IOFB localization. It provides cross-sectional; images with a sensitivity and specificity that are superior to; plain radiography and ultrasonography.; iv. Magnetic resonance imaging (MRI) is not recommended as; a general screening tool, since it can cause further damage; by producing movement of a magnetic IO foreign body. So,; MRI is contraindicated in the presence of metallic Intraocular; ocular foreign body. However, after the CT has excluded the; presence of a metallic IO foreign body; MRI has a special role; in localizing small plastic or wooden IO foreign bodies.; Treatment; IOFB should always be removed, except:; ⚫When it is inert and probably sterile; ⚫When little damage has been done to the vision and the; process of removal may be risky and destroy sight (e.g.; minute FB in the retina).; Removal of magnetic IOFB is easier than the removal of non-; magnetic FB. Usually a hand-held electromagnet (Fig. 18.15); is used for the removal of magnetic foreign body. Method; of removal depends upon the site (location) of the IOFB as; follows:; 1. Foreign body in the anterior chamber. It is removed through; a corresponding corneal incision directed straight towards; the foreign body. It should be 3 mm internal to the limbus; and in the quadrant of the cornea lying over the foreign body; (Fig. 18.16).; 0990 275; B.
+Labels in the figure: (Fig. 18.16).; 0990 275; B.
 
 ![FIGURE 18.16](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p429_fig18-16.jpg)
 
-**Fig. 18.16 Removal of a magnetic intraocular foreign body from the**
+**Fig. 18.16 Removal of a magnetic intraocular foreign body from the anterior chamber: A, The wrong incision; B, Correct incision**
 
 Labels in the figure: EE; A; B.
 
-anterior chamber: A, The wrong incision; B, Correct incision
-
-- Magnetic foreign body is removed with a hand-held magnet.
-
-It may come out with a gush of aqueous.
+- Magnetic foreign body is removed with a hand-held magnet. It may come out with a gush of aqueous.
 
 Non-magnetic foreign body is picked up with toothless forceps.
 

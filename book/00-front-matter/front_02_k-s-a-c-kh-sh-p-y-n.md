@@ -108,53 +108,47 @@ Domain Level K/ Core Number COMPETENCY The student should be
 
 able to Enumerate, describe and
 
-## OP9.4 K KH Y
+## OP9.4 K KH
 
 discuss the causes of avoidable blindness and the National Programmes for Control of Blindness (including vision 2020)
 
-Describe the evaluation K KH
-
-OP9.5 and enumerate the steps involved in the stabilisation, initial management and indication for referral in a patient with ocular injury
+Describe the evaluation K KH OP9.5 and enumerate the steps involved in the stabilisation, initial management and indication for referral in a patient with ocular injury
 
 ### Integration
 
-Chapter No. Page No Suggested Suggested teaching assessment learning method method 474 Lecture, Small Written/Viva 22 group discussion voce
+AN30.5 Explain effect of pituitary K KH tumours on visual pathway
+
+AN31.3 Describe anatomical basis of K KH Horner's syndrome
+
+AN31.5 Explain the anatomical basis K KH of oculomotor, trochlear and abducent nerve palsies along with strabismus
+
+AN41.1 Describe and demonstrate K/S SH parts and layers of eyeball
+
+AN41.2 Describe the anatomical K KH aspects of cataract, glaucoma and central retinal artery occlusion
+
+AN41.3 Describe the position, K KH nerve supply and actions of intraocular muscles
+
+PY10.17 Describe and discuss KH functional anatomy of eye, physiology of image formation, physiology of vision including colour vision, refractive errors, colour blindness, physiology of pupil and light reflex
+
+PY10.18 Describe and discuss the K KH physiological basis of lesion in visual pathway KH PY10.19 Describe and discuss K auditory and visual evoke potentials
+
+Chapter No. Page No Suggested Suggested teaching assessment learning method method 474 Y Lecture, Small Written/Viva 22 group discussion voce
 
 420 Lecture, Small Written/Viva 18 group discussion voce 25 558
 
-Human Anatomy AN30.5 Explain effect of pituitary K KH N tumours on visual pathway
+Human Anatomy 304 N Lecture Written 13
 
-AN31.3 Describe anatomical basis of K KH N Horner's syndrome
+8 N Lecture Written 1 13 309 375 15 330 Y Lecture Written 14
 
-AN31.5 Explain the anatomical basis K KH Y of oculomotor, trochlear and abducent nerve palsies along with strabismus
+3 Y Practical, Lecture, Written/Viva Small group voce discussion 175 N Lecture Written 9 215 10 254 12
 
-AN41.1 Describe and demonstrate K/S SH Y parts and layers of eyeball
+330 N Lecture Written 14
 
-AN41.2 Describe the anatomical K KH N aspects of cataract, glaucoma and central retinal artery occlusion
+Physiology 3 Y Lecture, Small Written/Viva 1 14 group discussion voce 2 23 3 34 4 307,321 13
 
-AN41.3 Describe the position, K KH N nerve supply and actions of intraocular muscles
+Y Lecture, Small Written/Viva 13 302 group discussion voce
 
-PY10.17 Describe and discuss KH Y functional anatomy of eye, physiology of image formation, physiology of vision including colour vision, refractive errors, colour blindness, physiology of pupil and light reflex
-
-PY10.18 Describe and discuss the K KH Y physiological basis of lesion in visual pathway KH Y PY10.19 Describe and discuss K auditory and visual evoke potentials
-
-304 Lecture Written 13
-
-8 Lecture Written 1 13 309 375 15 330 Lecture Written 14
-
-3 Practical, Lecture, Written/Viva
-
-Small group voce discussion 175 Lecture Written 9 215 10 254 12
-
-330 Lecture Written 14
-
-Physiology
-
-3 Lecture, Small Written/Viva 1 14 group discussion voce 2 23 3 34 4 307,321 13
-
-Lecture, Small Written/Viva 13 302 group discussion voce
-
-494 Lecture, Small Written/Viva 24 group discussion
+494 Y Lecture, Small Written/Viva 24 group discussion
 
 [p. pdf 13]
 

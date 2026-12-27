@@ -100,9 +100,7 @@ c. Copper-induced and iron-induced cataracts (in chalcosis and siderosis respect
 
 9. Cataract associated with osseous diseases.
 
-10. Cataract associated with miscellaneous syndromes, e.g.
-
-Dystrophic myotonica - Down's syndrome.
+10. Cataract associated with miscellaneous syndromes, e.g. Dystrophic myotonica - Down's syndrome.
 
 B. Morphological classification (See Fig. 9.5)
 
@@ -134,9 +132,7 @@ Name the stages of maturation of senile cortical cataract.
 
 Stage of incipient cataract
 
-- Stage of immature senile cataract (cuneiform or cupuliform)
-
-Stage of mature senile cataract
+- Stage of immature senile cataract (cuneiform or cupuliform) Stage of mature senile cataract
 
 - Stage of hypermature senile cataract (Morgagnian or sclerotic type).
 
@@ -146,9 +142,7 @@ Nuclear sclerosis is an aging process in which lens nucleus becomes inelastic an
 
 How will you differentiate immature senile cataract
 
-(ISC) from nuclear sclerosis without cataract changes?
-
-See Table 9.3.
+(ISC) from nuclear sclerosis without cataract changes? See Table 9.3.
 
 Name the complications which can occur during maturation of cortical cataract.
 
@@ -156,15 +150,15 @@ a. Lens-induced glaucoma, which may be:
 
 1. Phacomorphic glaucoma (secondary narrow-angle glaucoma). It occurs due to intumescent (swollen) lens causing blockage of the angle of anterior chamber and pupil.
 
-2. Phacolytic glaucoma (secondary open-angle glaucoma).
-
-It occurs due to blockage of trabecular meshwork by macrophages laden with lens proteins leaked from the Morgagnian hypermature cataract.
+2. Phacolytic glaucoma (secondary open-angle glaucoma). It occurs due to blockage of trabecular meshwork by macrophages laden with lens proteins leaked from the Morgagnian hypermature cataract.
 
 b. Phacoanaphylaxis
 
 c. Subluxation or dislocation of the lens.
 
-What are the characteristics of diabetic cataract? A true diabetic cataract is characterized by appearance of bilateral snowflake-like opacities hence the name 'snowflake cataract' or 'snow-storm cataract.
+What are the characteristics of diabetic cataract?
+
+A true diabetic cataract is characterized by appearance of bilateral snowflake-like opacities hence the name 'snowflake cataract' or 'snow-storm cataract.
 
 What are the characteristics of a complicated cataract? A typical complicated cataract is characterized by 'bread-crumb' appearance of the opacities situated in the posterior subcapsular area, which exhibit 'polychromatic lustre' on slit-lamp examination.
 
@@ -174,15 +168,17 @@ Enumerate the indications for extraction of a cataractous lens.
 
 2. Medical indications, e.g.
 
-- Lens-induced glaucoma Phacoanaphylaxis Patient having diabetic retinopathy or retinal detachment, treatment of which is hampered by the presence of lens opacities
+- Lens-induced glaucoma
+
+### Phacoanaphylaxis
+
+Patient having diabetic retinopathy or retinal detachment, treatment of which is hampered by the presence of lens opacities
 
 3. Cosmetic indication. Some patients may insist for cataract extraction (even with no hope of getting useful vision) in order to obtain a black pupil.
 
 What preoperative evaluation would you like to carry out before cataract surgery?
 
-1. General physical and systemic examination to rule out:
-
-diabetes mellitus, hypertension, obstructive lung disorders and any potential source of infection in the body such as septic gums, urinary tract infection, etc.
+1. General physical and systemic examination to rule out: diabetes mellitus, hypertension, obstructive lung disorders and any potential source of infection in the body such as septic gums, urinary tract infection, etc.
 
 2. Ocular examination with special reference to:
 
@@ -216,7 +212,9 @@ Name the objective tests for evaluating posterior segment of eye in a cataract p
 
 4. Visually-evoked response.
 
-Surgical management of adulthood cataracts For questions related to surgical management of cataract, See pages 610-612.
+Surgical management of adulthood cataracts
+
+For questions related to surgical management of cataract, See pages 610-612.
 
 [p. 542]
 
@@ -334,15 +332,11 @@ How should paediatric aphakia be corrected?
 
 ### Case Description
 
-Presenting symptoms. Patient usually gives history of cataract extraction operation (postoperative aphakia). Sometimes, patient may present with such a situation following trauma to the eye (aphakia due to traumatic posterior dislocation of lens)
-
-and rarely without any cause (aphakia due to spontaneous posterior dislocation of lens).
+Presenting symptoms. Patient usually gives history of cataract extraction operation (postoperative aphakia). Sometimes, patient may present with such a situation following trauma to the eye (aphakia due to traumatic posterior dislocation of lens) and rarely without any cause (aphakia due to spontaneous posterior dislocation of lens).
 
 - Patient usually has marked loss of vision both for distance and near due to high hypermetropia and absence of accommodation, respectively.
 
-- Patient may complain of seeing red (erythropsia) and blue
-
-(cyanopsia) images. This occurs due to excessive entering of ultraviolet and infrared rays in the absence of crystalline lens.
+- Patient may complain of seeing red (erythropsia) and blue (cyanopsia) images. This occurs due to excessive entering of ultraviolet and infrared rays in the absence of crystalline lens.
 
 Signs of aphakia seen on ocular examination:
 
@@ -374,27 +368,23 @@ also be aware of the intraocular lens (IOL) implantation.
 
 - Some patients may give history of normal near vision but defective far vision (due to 2-3 D myopia produced by a high power IOL).
 
-- Some patients are uncomfortable due to defective vision both for distance and near. This occurs due to hypermetropia produced by a low power IOL and loss of accommodation.
-
-Signs of pseudophakia
+- Some patients are uncomfortable due to defective vision both for distance and near. This occurs due to hypermetropia produced by a low power IOL and loss of accommodation. Signs of pseudophakia
 
 - Surgical limbal scar may be seen.
 
 - Anterior chamber is slightly deeper than normal.
 
-- When implanted, the angle supported anterior chamber
+- When implanted, the angle supported anterior chamber IOL (See Fig. 9.30) and iris claw IOL (See Fig. 9.31) are seen in the anterior chamber.
 
-IOL (See Fig. 9.30) and iris claw IOL (See Fig. 9.31) are seen in the anterior chamber.
-
-- Mild iridodonesis (tremulousness of iris) may be demonstrated.
-
-Purkinje image test shows four images.
+- Mild iridodonesis (tremulousness of iris) may be demonstrated. Purkinje image test shows four images.
 
 - Pupil is blackish in colour. When light is thrown in pupillary area, shining reflexes are observed. When examined under magnification after dilating the pupil, the presence of posterior chamber IOL when implanted is confirmed (See Fig. 9.32).
 
 - Visual status and refraction of the patient will vary depending upon the power of IOL implanted as described above.
 
-Related Questions Define aphakia.
+Related Questions
+
+Define aphakia.
 
 Aphakia literally means absence of the crystalline lens from the eye. However, from the optical point of view, it may be considered as a condition in which the lens is absent from the pupillary area and does not take part in refraction. Optically aphakia may be:
 
@@ -416,17 +406,25 @@ Enumerate the refractive changes which occur in an aphakic eye.
 
 6. There is complete loss of accommodation due to absence of lens.
 
-7. Astigmatism is induced due to corneal/limbal scar. Name the various modalities for correction of aphakia and enumerate advantages and disadvantages of each.
+7. Astigmatism is induced due to corneal/limbal scar.
 
-1. Spectacles Advantages: It is cheap, easy and safe method of correcting
+Name the various modalities for correction of aphakia and enumerate advantages and disadvantages of each.
+
+1. Spectacles
+
+Advantages: It is cheap, easy and safe method of correcting
 
 Disadvantages: (i) Image is magnified by 30 per cent, so not useful in unilateral aphakia (produces diplopia), (ii) problems of spherical and chromatic aberrations may be troublesome, (iii) field of vision is limited, (iv) prismatic effect of thick glasses causes, 'roving ring scotoma' and 'jack in the box' phenomenon, (v) cosmetic blemish, especially in young aphakics.
 
-2. Contact lenses Advantages: (i) Less magnification (5%) of the image, (ii) elimination of aberrations and prismatic effect of thick glasses, (iii) wider and better field of vision, (iv) cosmetically better accepted by young persons.
+2. Contact lenses
+
+Advantages: (i) Less magnification (5%) of the image, (ii) elimination of aberrations and prismatic effect of thick glasses, (iii) wider and better field of vision, (iv) cosmetically better accepted by young persons.
 
 Disadvantages: (i) more cost, (ii) cumbersome to wear, especially in old age and in childhood, (iii) corneal complications may occur.
 
-3. Intraocular lens implantation It is the best available method of treatment.
+3. Intraocular lens implantation
+
+It is the best available method of treatment.
 
 Advantages: It offers all the advantages which the contact lenses offer over the spectacles. In addition, the disadvantages of contact lenses are also taken care of.
 

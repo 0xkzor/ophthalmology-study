@@ -2,14 +2,6 @@
 
 [p. 267]
 
-## ETIOPATHOGENESIS
-
-Moderate hypertensive retinopathy patients in addition to blood pressure control benefit from further assessment of vascular risk factors (e.g. cholesterol levels) and, if indicated, risk reduction therapy (e.g. cholesterol lowering agents).
-
-Malignant hypertensive retinopathy In such instances, physicians should aim for a small stepwise control of blood pressure over a few hours, and avoid a sudden reduction in blood pressure which may reduce perfusion of optic nerve head and central nervous system (causing stroke).
-
-Note. With adequate hypertension treatment, resolution of signs may occur over a period of up to a year. Thus follow-up of patients for a year may be needed.
-
 ## RETINOPATHY IN PREGNANCY-INDUCED HYPERTENSION
 
 Pregnancy-induced hypertension (PIH), previously known as 'toxaemia of pregnancy, is a disease of unknown etiology in type 2.
@@ -24,9 +16,7 @@ Retinal changes are liable to occur in this condition when blood pressure rises 
 
 - Further progression of retinopathy occurs rapidly if pregnancy is allowed to continue and changes of hypertensive optic neuropathy and acute choroidopathy (Elschnig spots and other RPE lesions) can occur.
 
-- Retinal oedema and exudation is usually marked and may be associated with 'macular star' or 'flat macular detachment.
-
-Rarely, it may be complicated by bilateral exudative retinal detachment.
+- Retinal oedema and exudation is usually marked and may be associated with 'macular star' or 'flat macular detachment. Rarely, it may be complicated by bilateral exudative retinal detachment.
 
 - Prognosis for retinal reattachment is good, as it occurs spontaneously within a few days of termination of pregnancy.
 
@@ -38,9 +28,9 @@ Management. Changes of retinopathy are reversible and disappear after the delive
 
 ## DIABETIC RETINOPATHY
 
-Diabetic retinopathy (DR) refers to retinal changes seen in patients with diabetes mellitus. With increase in the life expectancy of diabetics, the incidence of diabetic retinopathy
+Diabetic retinopathy (DR) refers to retinal changes seen in patients with diabetes mellitus. With increase in the life expectancy of diabetics, the incidence of diabetic retinopathy (DR) has increased. Diabetic retinopathy is a leading cause of blindness.
 
-(DR) has increased. Diabetic retinopathy is a leading cause of blindness.
+## ETIOPATHOGENESIS
 
 Risk factors
 
@@ -66,7 +56,9 @@ Risk factors
 
 11. Other risk factors include obesity, anaemia and hyperlipidaemia.
 
-Pathogenesis Chronic hyperglycaemia, in uncontrolled diabetes mellitus, is the fundamental underlying cause for development of DR. Diabetic retinopathy is essentially a microangiopathy, affecting retinal pre-capillary arterioles, capillaries and venules, produced by the hyperglycaemia.
+### Pathogenesis
+
+Chronic hyperglycaemia, in uncontrolled diabetes mellitus, is the fundamental underlying cause for development of DR. Diabetic retinopathy is essentially a microangiopathy, affecting retinal pre-capillary arterioles, capillaries and venules, produced by the hyperglycaemia.
 
 Mechanisms by which chronic hyperglycemia produces microangiopathy include:
 
@@ -88,9 +80,7 @@ Hematological changes:
 
 Platelet adhesiveness increase,
 
-- increase,
-
-Blood viscosity
+- increase, Blood viscosity
 
 - Red blood cells deformation and Rouleaux formation,
 

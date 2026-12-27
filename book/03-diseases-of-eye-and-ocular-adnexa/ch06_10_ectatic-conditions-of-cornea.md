@@ -118,23 +118,39 @@ Complications. Keratoconus may be complicated by development of acute hydrops du
 
 [p. 129]
 
-Treatment
+### Treatment
 
 Treatment modalities include:
 
-1. Spectacle correction may improve vision in early cases.
-
-However, later in the course of disease the falling vision may not be corrected by glasses due to irregular astigmatism.
+1. Spectacle correction may improve vision in early cases. However, later in the course of disease the falling vision may not be corrected by glasses due to irregular astigmatism.
 
 2. Contact lenses (rigid gas permeable) usually improve the vision in early cases. In early to moderate cases, a specially scleral contact lens (Rose-K) may be useful. designed
 
-3. Corneal collagen cross linking with riboflavin (CXL or C3R)
+3. Corneal collagen cross linking with riboflavin (CXL or C3R) and UV-A rays may slow the progression of disease.
 
-and UV-A rays may slow the progression of disease.
+- It increases biochemical strength and rigidity of the cornea by inducing new chemical bonds. It is reported to halt progression of the keratoconus in 60-70% of the cases.
+
+- Procedure. Corneal epithelium is debrided in the central 8 mm zone and riboflavin 0.1% drops are instilled every 2 minutes for about 30 minutes. The riboflavin saturated cornea is then exposed to UVA radiations. A bandage soft contact lens is then applied till epithelium heals.
+
+4. Intracorneal ring segments (Intacs) are reported to be useful in early to moderate cases by the flattening affect.
+
+5. Toric phakic IOL's are useful in correcting the stable high myopia and astigmatism.
+
+6. Topography guided photorefractive keratectomy (PRK) combined with collagen cross-linking (C3R), may be useful in a few selected cases.
+
+7. Keratoplasty may be required in later stages. Deep anterior lamellar keratoplasty (DALK) or penetrating keratoplasty (PK) may be performed.
+
+## KERATOGLOBUS
+
+It is a familial and hereditary bilateral congenital disorder characterised by thinning and hemispherical protrusion of the entire cornea (Fig. 6.30). It is non-progressive and inherited as an autosomal recessive trait. It must be differentiated from congenital buphthalmos, where increased corneal size is associated with raised intraocular pressure, angle anomaly and/or cupping of optic disc.
+
+## KERATOCONUS POSTERIOR
+
+In this extremely rare condition, there is slight cone-like bulging of the posterior surface of the cornea. It is non-progressive.
+
+![FIGURE 6.30](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p129_fig6-30.jpg)
 
 **Fig. 6.30 Keratoglobus**
-
-Labels in the figure: • It increases biochemical strength and rigidity of the cornea; by inducing new chemical bonds. It is reported to halt; progression of the keratoconus in 60-70% of the cases.; •Procedure. Corneal epithelium is debrided in the central; 8 mm zone and riboflavin 0.1% drops are instilled every; 2 minutes for about 30 minutes. The riboflavin saturated; cornea is then exposed to UVA radiations. A bandage soft; contact lens is then applied till epithelium heals.; 4. Intracorneal ring segments (Intacs) are reported to be; useful in early to moderate cases by the flattening affect.; 5. Toric phakic IOL's are useful in correcting the stable high; myopia and astigmatism.; 6. Topography guided photorefractive keratectomy (PRK); combined with collagen cross-linking (C3R), may be useful; in a few selected cases.; 7. Keratoplasty may be required in later stages. Deep anterior; lamellar keratoplasty (DALK) or penetrating keratoplasty; (PK) may be performed.; KERATOGLOBUS; It is a familial and hereditary bilateral congenital disorder; characterised by thinning and hemispherical protrusion of the; entire cornea (Fig. 6.30). It is non-progressive and inherited; as an autosomal recessive trait. It must be differentiated from; congenital buphthalmos, where increased corneal size is; associated with raised intraocular pressure, angle anomaly; and/or cupping of optic disc.; KERATOCONUS POSTERIOR; In this extremely rare condition, there is slight cone-like bulging; of the posterior surface of the cornea. It is non-progressive..
 
 ## ABNORMALITIES OF CORNEAL TRANSPARENCY
 
@@ -150,7 +166,9 @@ Corneal oedema
 
 - Inflammations of cornea
 
-- Corneal degenerations Dystrophies of cornea
+- Corneal degenerations
+
+Dystrophies of cornea
 
 - Vascularization of cornea
 
@@ -190,7 +208,7 @@ Causes of corneal oedema
 
 Inflammation and infections.
 
-Clinical features
+### Clinical features
 
 Initially, there occurs stromal haze with reduced vision. In long-standing cases with chronic endothelial failure there occurs permanent oedema with epithelial vesicles and bullae formation (bullous keratopathy).
 

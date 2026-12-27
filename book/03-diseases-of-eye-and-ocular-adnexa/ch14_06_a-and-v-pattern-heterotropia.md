@@ -146,9 +146,7 @@ Nystagmus is defined as regular and rhythmic to-and-fro involuntary oscillatory 
 
 - Amplitude of nystagmus may be small, medium or large.
 
-- Rate or frequency of nystagmus may be fast (rapid), or slow.
-
-Generally speaking faster the rate, smaller is the amplitude and vice versa.
+- Rate or frequency of nystagmus may be fast (rapid), or slow. Generally speaking faster the rate, smaller is the amplitude and vice versa.
 
 - Conjugacy. Nystagmus may be conjugate (symmetrical in both eyes), disconjugate (in different directions and different frequencies in two eyes) or disassociative (unidirectional but asymmetrical).
 
@@ -158,9 +156,7 @@ Generally speaking faster the rate, smaller is the amplitude and vice versa.
 
 Nystagmus occurs due to disturbance of the factors responsible for maintaining normal ocular posture. These include disorders of sensory visual pathway, vestibular apparatus, semicircular canals, midbrain and cerebellum.
 
-Many classifications are in vogue for nystagmus. A simple classification modified from "Classification of Eye Movements
-
-Abnormalities and Strabismus (CEMAS)" is as below:
+Many classifications are in vogue for nystagmus. A simple classification modified from "Classification of Eye Movements Abnormalities and Strabismus (CEMAS)" is as below:
 
 A. Physiological nystagmus
 
@@ -172,7 +168,7 @@ A. Physiological nystagmus
 
 - Voluntary nystagmus.
 
-B. Pathological nystagmus
+### B. Pathological nystagmus
 
 I. Early onset (childhood) nystagmus
 
@@ -182,7 +178,7 @@ I. Early onset (childhood) nystagmus
 
 - Spasmus nutans syndrome (SNS)
 
-II. Acquired nystagmus
+### II. Acquired nystagmus
 
 Nystagmus due to disorders of visual fixation
 
@@ -192,13 +188,9 @@ Nystagmus caused by vestibular imbalance
 
 ## A. PHYSIOLOGICAL NYSTAGMUS
 
-Physiological nystagmus occurs normally in a variety of situations including optokinetic nystagmus (OKN), end gaze nystagmus (EGN) and physiological vestibular nystagmus
+Physiological nystagmus occurs normally in a variety of situations including optokinetic nystagmus (OKN), end gaze nystagmus (EGN) and physiological vestibular nystagmus (vestibulo-ocular reflex, i.e. VOR)
 
-(vestibulo-ocular reflex, i.e. VOR)
-
-1. Optokinetic nystagmus. It is a physiological jerk nystagmus induced by presenting to gaze the objects moving serially in one direction, such as strips of a spinning optokinetic drum.
-
-The eyes will follow a fixed strip momentarily and then jerk back to reposition centrally to fix up a new strip. Similar condition occurs while looking at outside things from a moving train.
+1. Optokinetic nystagmus. It is a physiological jerk nystagmus induced by presenting to gaze the objects moving serially in one direction, such as strips of a spinning optokinetic drum. The eyes will follow a fixed strip momentarily and then jerk back to reposition centrally to fix up a new strip. Similar condition occurs while looking at outside things from a moving train.
 
 2. End-gaze nystagmus. It is a fine jerk horizontal nystagmus seen in normal persons on extreme right or left gaze.
 
@@ -206,7 +198,9 @@ The eyes will follow a fixed strip momentarily and then jerk back to reposition 
 
 ## B. PATHOLOGICAL NYSTAGMUS
 
-I. Early onset (childhood) Nystagmus Three most common forms of nystagmus seen in childhood begin in infancy and therefore, are not congenital as believed earlier. These include:
+I. Early onset (childhood) Nystagmus
+
+Three most common forms of nystagmus seen in childhood begin in infancy and therefore, are not congenital as believed earlier. These include:
 
 - Infantile nystagmus syndrome,
 
@@ -230,9 +224,7 @@ Characteristic features. It is characterized by erratic waveform with or without
 
 - Infantile onset,
 
-- Ocular motor recordings show accelerating slow phases
-
-(diagnostic)
+- Ocular motor recordings show accelerating slow phases (diagnostic)
 
 - Wave forms may change in early infancy,
 

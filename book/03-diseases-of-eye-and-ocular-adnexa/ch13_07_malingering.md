@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 6 of 7. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 7 of 8. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 [p. 325]
 
@@ -62,7 +62,7 @@ Types of visual agnosia include:
 
 Object agnosia. In this patient is not able to name and indicate the use of a seen object by spoken or written words or by gestures.
 
-Site of lesion in visual agnosia is bilateral inferior (ventrom-edial) occipitotemporal junction.
+Site of lesion in visual agnosia is bilateral inferior (ventromedial) occipitotemporal junction.
 
 Associated features include:
 
@@ -190,7 +190,7 @@ These occur due to the effect of raised intracranial pressure and displacement o
 
 4. Homonymous hemianopia. It may result from occipital herniation through the tentorium cerebelli with compression of the posterior cerebral artery.
 
-### III. Focal signs of intracranial mass lesions
+III. Focal signs of intracranial mass lesions
 
 These depend upon the site of the lesion. Focal signs of ophthalmological interest are as follows:
 
@@ -214,9 +214,7 @@ lower homonymous quadrantanopia due to involvement of the upper fibres of the op
 
 i. Tumours of the upper part produce spasmodic contraction of the upper lid followed by ptosis and loss of upward conjugate movements. In about 25% cases, an upper motor neuron facial paralysis and ipsilateral hemiplegia may also develop.
 
-ii. Tumours of the intermediate level may be associated with the following syndromes: (i) Weber's syndrome. It is characterised by ipsilateral third nerve palsy, contralateral hemiplegia and facial palsy of upper motor neuron type. (ii)
-
-Benedikt's syndrome. It is characterised by ipsilateral third nerve palsy associated with tremors and jerky movements of the contralateral side which occur due to involvement of the red nucleus.
+ii. Tumours of the intermediate level may be associated with the following syndromes: (i) Weber's syndrome. It is characterised by ipsilateral third nerve palsy, contralateral hemiplegia and facial palsy of upper motor neuron type. (ii) Benedikt's syndrome. It is characterised by ipsilateral third nerve palsy associated with tremors and jerky movements of the contralateral side which occur due to involvement of the red nucleus.
 
 6. Tumours of the pons. Lesions in the upper part are characterised by ipsilateral third nerve palsy, contralateral hemiplegia and upper motor neuron type facial palsy. While the lesions in the lower part of the pons produce Millard- signs:
 
@@ -230,7 +228,9 @@ Gubler syndrome which consists of ipsilateral sixth nerve palsy, contralateral h
 
 These include multiple sclerosis, neuromyelitis optica and diffuse sclerosis. Ocular involvement may occur in all these conditions. Their salient features are as follows:
 
-Multiple sclerosis It is a demyelinating disorder of unknown etiology, affecting women more often than men, usually in the 15-50 years age
+### Multiple sclerosis
+
+It is a demyelinating disorder of unknown etiology, affecting women more often than men, usually in the 15-50 years age
 
 Pathologically, the condition is characterised by a patchy destruction of the myelin sheaths throughout the central nervous system.
 

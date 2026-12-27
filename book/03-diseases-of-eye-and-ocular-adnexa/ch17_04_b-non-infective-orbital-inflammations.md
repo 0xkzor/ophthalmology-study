@@ -326,9 +326,7 @@ Redness:
 
 3. Redness of lids,
 
-4. Redness (congestion) of conjunctiva,
-
-Swelling:
+4. Redness (congestion) of conjunctiva, Swelling:
 
 5. Swelling of lids,
 
@@ -372,17 +370,9 @@ B. Non-surgical management
 
 ### C. Surgical management
 
-During active phase, orbital decompression may be required for an acutely progressive optic neuropathy and/or exposure keratitis, in patients who do not respond to energetic steroid therapy.
+During active phase, orbital decompression may be required for an acutely progressive optic neuropathy and/or exposure keratitis, in patients who do not respond to energetic steroid therapy. During quiescent burn-out phase, the surgical management is required to improve function and cosmesis.
 
-During quiescent burn-out phase, the surgical management is required to improve function and cosmesis.
-
-A stepwise surgical approach, starting with orbital decompression
-
-(if required to restore normal globe position) followed by extraocular muscle surgery (for diplopia if still persisting)
-
-followed by eyelid surgery is recommended. Alteration of this results.
-
-sequence may lead to unpredictable
+A stepwise surgical approach, starting with orbital decompression (if required to restore normal globe position) followed by extraocular muscle surgery (for diplopia if still persisting) followed by eyelid surgery is recommended. Alteration of this results. sequence may lead to unpredictable
 
 1. Orbital decompression may be carried out by an external or endoscopic approach and may involve 2, 3 or 4 walls:
 

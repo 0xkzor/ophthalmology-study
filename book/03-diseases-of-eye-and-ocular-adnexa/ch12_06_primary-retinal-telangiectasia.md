@@ -14,9 +14,7 @@ Primary retinal telangiectasia refer to idiopathic congenital or acquired retina
 
 ## IDIOPATHIC JUXTAFOVEOLAR RETINAL TELANGIECTASIA
 
-Idiopathic juxtafoveolar retinal telangiectasia also known as 'idiopathic macular telangiectasia' is a rare condition presenting with mild decrease in visual acuity due to exudation from the juxtafoveal telangiectatic retinal capillaries.
-
-Histologically, not a true telangiectasia, rather consists of structural vessel abnormalities like loss of pericytes and deposits of excess basement membrane. This condition has been divided into three groups: 1, 2 and 3.
+Idiopathic juxtafoveolar retinal telangiectasia also known as 'idiopathic macular telangiectasia' is a rare condition presenting with mild decrease in visual acuity due to exudation from the juxtafoveal telangiectatic retinal capillaries. Histologically, not a true telangiectasia, rather consists of structural vessel abnormalities like loss of pericytes and deposits of excess basement membrane. This condition has been divided into three groups: 1, 2 and 3.
 
 Characterized by:
 

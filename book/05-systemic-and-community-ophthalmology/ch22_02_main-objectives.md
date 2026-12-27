@@ -30,7 +30,9 @@ To secure participation of voluntary organizations/private practitioners in deli
 
 ## NPCB & VI.
 
-- Strategic plan April 2016 to March 2021 was aimed at Functions explaining and consolidating the Vision 2020 India network.
+- Strategic plan April 2016 to March 2021 was aimed at
+
+Functions explaining and consolidating the Vision 2020 India network.
 
 - Strategic plan April 2021 to March 2026 is an attempt to build upon the strength and success of the previous strategic plan.
 
@@ -40,11 +42,7 @@ Various programme activities implemented at central, state and district levels a
 
 1. Central level
 
-At the central level, programme organization is the responsibility of the 'National Programme Management Cell' located in the office of Director General Health Services
-
-(DGHS), Department of Health, Government of India (GOI).
-
-To oversee the implementation of the programme, three national bodies have been constituted as below:
+At the central level, programme organization is the responsibility of the 'National Programme Management Cell' located in the office of Director General Health Services (DGHS), Department of Health, Government of India (GOI). To oversee the implementation of the programme, three national bodies have been constituted as below:
 
 - National Blindness Control Board, chaired by Secretary Health to GOI.
 
@@ -70,9 +68,7 @@ Central level activities include formulation of policies and guidelines for all 
 
 2. State level
 
-The NPCB is implemented through the State Government
-
-Via 'State Ophthalmic Cell'. All the work related to blindness control shall be routed through State Programme Officer/Joint Director (ophthalmology) in-charge of NPCB & VI. The Joint Director shall submit it to Director Health Services for final approval in accordance with the latest norms and parameters laid down.
+The NPCB is implemented through the State Government Via 'State Ophthalmic Cell'. All the work related to blindness control shall be routed through State Programme Officer/Joint Director (ophthalmology) in-charge of NPCB & VI. The Joint Director shall submit it to Director Health Services for final approval in accordance with the latest norms and parameters laid down.
 
 'State Blindness Control Society' (SBCS) has been merged with State Health Society after launch of National Health Mission (NHM) for implementing the programme at the state level. State Health Society (Blindness Division)
 
@@ -86,9 +82,7 @@ Composition
 
 - Member Secretary: Joint/Dy. Director (from the state cadre)
 
-To coordinate and monitor with all the District Health
-
-Society.
+To coordinate and monitor with all the District Health Society.
 
 To conduct regular review meeting with districts in coordination with centre.
 
@@ -216,9 +210,9 @@ The activities of "National Programme for Control of Blindness and Vision Impair
 
 [p. 479]
 
-2020: The Right to Sight launched in October 2001, 13 will now Targets be guided for next five years as per objectives of" Strategic Plan
+2020: The Right to Sight launched in October 2001, 13 will now
 
-2021-2026,15 with same strategies which include:
+Targets be guided for next five years as per objectives of" Strategic Plan 2021-2026,15 with same strategies which include:
 
 Strengthening advocacy
 
@@ -230,9 +224,7 @@ Human resource development, and
 
 ### I. Strengthening advocacy
 
-To strengthen advocacy and generate public awareness various activities are proposed at national, state, and district level.
-
-National and state level
+To strengthen advocacy and generate public awareness various activities are proposed at national, state, and district level. National and state level
 
 "Public awareness and information about eye care and prevention of blindness by:
 
@@ -242,21 +234,17 @@ National and state level
 
 Introduction of topics on eye care in school curricula.
 
-- Involvement of professional organisations such as All India Abhiyan)
+- Involvement of professional organisations such as All India
 
-### Ophthalmological Society (AIOS), Eye Bank Association of
+### Abhiyan)
 
-India (EBAI) and Indian Medical Association (IMA) in the
-
-National Programme for Control of Blindness.
+Ophthalmological Society (AIOS), Eye Bank Association of India (EBAI) and Indian Medical Association (IMA) in the National Programme for Control of Blindness.
 
 - Publishing quarterly newsletters, articles in scientific journals and developments of prototype print materials.
 
 District level
 
-- To strengthen the functioning of District Blindness Control
-
-Society (DBCS).
+- To strengthen the functioning of District Blindness Control Society (DBCS).
 
 - To enhance involvement of NGOs, local community societies and community leaders.
 
@@ -288,11 +276,7 @@ Childhood blindness,
 
 1. Cataract
 
-Cataract continues to be the single largest cause of blindness.
-
-According to latest National Survey in India (2015-2019),"
-
-66.2% of blindness in 50+ population of India was found to be cataract related.
+Cataract continues to be the single largest cause of blindness. According to latest National Survey in India (2015-2019)," 66.2% of blindness in 50+ population of India was found to be cataract related.
 
 Objective. To improve the quantity and quality of cataract surgery.
 
@@ -312,13 +296,15 @@ Strategic activities to clear backlog of cataract include:
 
 - Cataract extraction with IOL implantation to be done free of cost for bilateral cases and underserved poor people, especially women.
 
-- Reduction in disparities based on geographical, socio- economic and gender based.
+- Reduction in disparities based on geographical, socio-economic and gender based.
 
 Mission Mode Cataract Surgery campaign (Netra Jyoti
 
 Under National Programme for Control of Blindness and Visual Impairment (NPCBVI), a Mission Mode Cataract Surgery campaign (Netra Jyoti Abhiyan) has been launched (2022-2025) to clear backlog of eligible cataract cases by allotting yearly targets to each State and Union Territory. For the FY-2022-23, a target of 75,00,000 cataract surgery was kept against which 83,44,824 cataract surgeries were done. This drive is a major step taken to reduce the prevalence of avoidable blindness to 0.25% by 2025.
 
-2. Childhood blindness Childhood blindness is an important public health problem in developing countries due to its social and economic implications. Though prevalence of childhood blindness is low as compared to blindness in the aged, it assumes significance due to large number of disability years of every child remaining blind.
+2. Childhood blindness
+
+Childhood blindness is an important public health problem in developing countries due to its social and economic implications. Though prevalence of childhood blindness is low as compared to blindness in the aged, it assumes significance due to large number of disability years of every child remaining blind.
 
 Extent and causes of problem. Prevalence of childhood blindness in India has been projected to be 0.8/1000 children by using the correlation between under five mortality rate and prevalence. Currently, there are about 270,000 blind children in India. Common causes of childhood blindness are vitamin A deficiency, measles, conjunctivitis, ophthalmia neonatorum, injuries, congenital cataract, retinopathy of prematurity (ROP), and childhood glaucoma.
 
@@ -328,7 +314,9 @@ Aim is to eliminate avoidable causes of childhood blindness. Strategies and acti
 
 i. Detection of eye disorders. Following schedule of ophthalmic examination of children is recommended to identify early childhood disorders, refractive errors, squint, amblyopia and corneal diseases:
 
-- At the time of primary immunization, At school entry, and
+- At the time of primary immunization,
+
+At school entry, and
 
 - Periodic check up every 3 years for normal and every year for those with defects.
 

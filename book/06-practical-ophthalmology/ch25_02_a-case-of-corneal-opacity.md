@@ -8,13 +8,25 @@
 
 Presenting symptoms. A patient with corneal opacity usually presents with a whitish scar, causing defective vision as well as cosmetic blemish.
 
-History may reveal a history of trauma to the eye or symptoms suggestive of healed corneal ulceration. Examination reveals an opacity on the cornea (See Fig. 6.32) which may be nebular, macular or leucomatous. The location, size, shape and density of the opacity must be described. Related Questions What is a corneal opacity? The term corneal opacity is used for the loss of corneal transparency due to scarring. What are common causes of corneal opacity?
+History may reveal a history of trauma to the eye or symptoms suggestive of healed corneal ulceration.
+
+Examination reveals an opacity on the cornea (See Fig. 6.32) which may be nebular, macular or leucomatous. The location, size, shape and density of the opacity must be described.
+
+### Related Questions
+
+What is a corneal opacity?
+
+The term corneal opacity is used for the loss of corneal transparency due to scarring.
+
+What are common causes of corneal opacity?
 
 1. Congenital opacities
 
 2. Healed corneal wounds
 
-3. Healed corneal ulcers. What are the types of corneal opacity?
+3. Healed corneal ulcers.
+
+What are the types of corneal opacity?
 
 1. Nebular corneal opacity. It is a faint opacity which results due to scars involving up to a few superficial lamellae of corneal stroma.
 
@@ -226,9 +238,9 @@ History of noninfectious systemic disorders such as diabetes, gout, rheumatoid a
 
 History of allergic and autoimmune disorders.
 
-General physical and systemic examination should be conducted to rule out systemic diseases enumerated in the history. Special care should be given to dental, ENT, lymph nodes and joint examinations. Ocular examination may reveal following signs (See Fig. 8.8B):
+General physical and systemic examination should be conducted to rule out systemic diseases enumerated in the history. Special care should be given to dental, ENT, lymph nodes and joint examinations.
 
-Visual acuity is diminished.
+Ocular examination may reveal following signs (See Fig. 8.8B): Visual acuity is diminished.
 
 Lids may show slight oedema.
 
@@ -468,9 +480,7 @@ c. Physical measures
 
 ### II. Specific treatment
 
-It consists of treatment of the cause when discovered, e.g.
-
-antitubercular drugs for the underlying Koch's disease, adequate treatment of associated syphilis, toxoplasmosis, etc.
+It consists of treatment of the cause when discovered, e.g. antitubercular drugs for the underlying Koch's disease, adequate treatment of associated syphilis, toxoplasmosis, etc.
 
 What are the features of Fuchs' uveitis?
 
@@ -510,7 +520,9 @@ What is sympathetic ophthalmitis?
 
 Sympathetic ophthalmitis is rare bilateral granulomatous panuveitis which occurs following penetrating ocular trauma usually associated with incarceration of uveal tissue in the wound. The injured eye is called exciting eye and the fellow eye which also develops uveitis is called sympathizing eye.
 
-What are Dalen-Fuchs' nodules? Dalen-Fuchs' nodules are proliferation of the pigment epithelium of iris and ciliary body to form nodular aggregations in sympathetic ophthalmitis.
+What are Dalen-Fuchs' nodules?
+
+Dalen-Fuchs' nodules are proliferation of the pigment epithelium of iris and ciliary body to form nodular aggregations in sympathetic ophthalmitis.
 
 What is Behcet's disease?
 

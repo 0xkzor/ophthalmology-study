@@ -393,5 +393,45 @@
 "file": "ch11_",
 "old": "Terson's syndrome.\n\n- .\n",
 "new": "Terson's syndrome.\n\n- Blood from adjacent source as in ARMD.\n"
+},
+{
+"file": "ch12_",
+"old": "(AION)—1-2%. -1-2%.",
+"new": "(AION)—1-2%."
+},
+{
+"file": "ch12_",
+"old": "in the past.\n\nbelow:\n\nSigns of CRAO are as\n\n1. Visual",
+"new": "in the past.\n\nSigns of CRAO are as below:\n\n1. Visual"
+},
+{
+"file": "ch12_",
+"old": "haemogl-obinopathies",
+"new": "haemoglobinopathies"
+},
+{
+"file": "ch12_",
+"old": "atrophic changes in the form of\n\n![FIGURE 12.7](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p260_fig12-7.jpg)\n\n**Fig. 12.7 Fundus photograph showing marked retinal pallor in acute**\n\nLabels in the figure: B.\n\ncentral retinal artery occlusion (CRAO): A, With sparing of the territory supplied by cilioretinal artery; B, Cherry-red spot in the absence of cilioretinal artery grossly attenuated thread like arteries atrophic appearing retina and consecutive optic atrophy occur in long standing cases.",
+"new": "atrophic changes in the form of grossly attenuated thread like arteries atrophic appearing retina and consecutive optic atrophy occur in long standing cases.\n\n![FIGURE 12.7](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p260_fig12-7.jpg)\n\n**Fig. 12.7 Fundus photograph showing marked retinal pallor in acute central retinal artery occlusion (CRAO): A, With sparing of the territory supplied by cilioretinal artery; B, Cherry-red spot in the absence of cilioretinal artery**\n\nLabels in the figure: A; B."
+},
+{
+"file": "ch",
+"old": "phosphatidy-linositol",
+"new": "phosphatidylinositol"
+},
+{
+"file": "ch12_",
+"old": "within 2 disc diameter of its margin zone",
+"new": "within ½ disc diameter of its margin zone"
+},
+{
+"file": "ch12_",
+"old": "the fundus retinopathy. changes comprise augmented arteriosclerotic",
+"new": "the fundus changes comprise augmented arteriosclerotic retinopathy."
+},
+{
+"file": "ch12_",
+"old": "12.25B):\n\nplaque.\n\nDiagnosis\n\n![FIGURE 12.25](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p285_fig12-25.jpg)\n\n**Fig. 12.25 Age-related macular degeneration: A, Non-exudative; B,**\n\nLabels in the figure: B; C; D.\n\nExudative; C, FFA showing leakage and lacy pattern in CNV; D, OCT picture of CNV\n\n- Focal areas of hyper and/or hypopigmentation of retinal pigment epithelium may be seen.\n\n- Geographic atrophy typically refers to the well-demarcated area >175 μm in diameter of progressive atrophy of RPE and photoreceptor cells.\n\nLarger choroidal vessels underlying the areas of RPE atrophy may become visible and pre-existing drusen may disappear. Exudative ARMD\n\nExudative ARMD is a type of late ARMD and is also called wet or neovascular ARMD. It accounts for 10% of cases of ARMD and is associated with rapidly progressing loss of vision.\n\nNeovascular ARMD is characterized by following lesions (Fig.\n\n- Drusens with retinal pigment epithelial detachment (PED) seen as sharply circumscribed dome-shaped elevation.\n\n- Choroidal neovascularization (CNV) proliferating in sub- RPE space (type 1) is seen as greyish green or pinkish yellow raised lesion (Fig. 12.25B). The CNV proliferating in sub-retinal space (type 2) is seen as sub-retinal halo or pigment\n\n- Haemorrhagic pigment epithelial detachment (PED). May occur which appears as dark elevated mount.\n\n- Haemorrhagic detachment of neurosensory retina which assumes diffuse outline and a lighter red colour around and adjacent to the PED, may also occur.\n\n- Disciform sub-retinal scarring in the macular region may result from gradual organization of blood with further fibrovascular ingrowth.\n\nClinical diagnosis is made from the typical signs described above, which are best elucidated on examination of the macula by slit-lamp biomicroscopy with a +90D/+78D non-contact lens or Mainster contact lens.\n\nFundus fluorescein angiography (FFA) in ARMD\n\nDrusen, during the early phase of FFA show punctuate hyperfluorescence, corresponding to window defects due to overlying RPE atrophy. In the late phase, the hyperfluorescence may decrease in smaller drusen and increase in larger drusen.\n\nGeographic atrophy, in early phase of FFA is seen as a well-demarcated window defect with a mild increase of hyper-fluorescence in late phase. On ICGA, there may be moderate loss of choriocapillaris with preservation of medium and large choroidal vessels.\n\nChoroidal neovascularization (CNV) in relation to foveal avascular zone is best detected by fundus fluorescein angiography and on indocyanine green angiography (gold standard investigation) CNV may be classical or occult:\n\nClassical CNV is seen as lacy hyperfluorescence with progressive leakage (Fig. 12.25C). It may be subfoveal, juxtafoveal or extrafoveal in location.\n\n- Occult CNV is seen as stippled hyperfluorescence (type\n\nI) or as late leakage of undetermined source (type II). Investigation of choice is ICGA.\n\nOn autofluorescence imaging, areas of geographic atrophy shows hyperfluorescence.\n\n",
+"new": "Larger choroidal vessels underlying the areas of RPE atrophy may become visible and pre-existing drusen may disappear.\n\nExudative ARMD\n\nExudative ARMD is a type of late ARMD and is also called wet or neovascular ARMD. It accounts for 10% of cases of ARMD and is associated with rapidly progressing loss of vision.\n\nNeovascular ARMD is characterized by following lesions (Fig. 12.25B):\n\n- Drusens with retinal pigment epithelial detachment (PED) seen as sharply circumscribed dome-shaped elevation.\n\n- Choroidal neovascularization (CNV) proliferating in sub-RPE space (type 1) is seen as greyish green or pinkish yellow raised lesion (Fig. 12.25B). The CNV proliferating in sub-retinal space (type 2) is seen as sub-retinal halo or pigment plaque.\n\n- Haemorrhagic pigment epithelial detachment (PED). May occur which appears as dark elevated mount.\n\n- Haemorrhagic detachment of neurosensory retina which assumes diffuse outline and a lighter red colour around and adjacent to the PED, may also occur.\n\n- Disciform sub-retinal scarring in the macular region may result from gradual organization of blood with further fibrovascular ingrowth.\n\nDiagnosis\n\nClinical diagnosis is made from the typical signs described above, which are best elucidated on examination of the macula by slit-lamp biomicroscopy with a +90D/+78D non-contact lens or Mainster contact lens.\n\nFundus fluorescein angiography (FFA) in ARMD\n\nDrusen, during the early phase of FFA show punctuate hyperfluorescence, corresponding to window defects due to overlying RPE atrophy. In the late phase, the hyperfluorescence may decrease in smaller drusen and increase in larger drusen.\n\nGeographic atrophy, in early phase of FFA is seen as a well-demarcated window defect with a mild increase of hyperfluorescence in late phase. On ICGA, there may be moderate loss of choriocapillaris with preservation of medium and large choroidal vessels.\n\nChoroidal neovascularization (CNV) in relation to foveal avascular zone is best detected by fundus fluorescein angiography and on indocyanine green angiography (gold standard investigation) CNV may be classical or occult:\n\n- Classical CNV is seen as lacy hyperfluorescence with progressive leakage (Fig. 12.25C). It may be subfoveal, juxtafoveal or extrafoveal in location.\n\n- Occult CNV is seen as stippled hyperfluorescence (type I) or as late leakage of undetermined source (type II). Investigation of choice is ICGA.\n\nOn autofluorescence imaging, areas of geographic atrophy shows hyperfluorescence.\n\n![FIGURE 12.25](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p285_fig12-25.jpg)\n\n**Fig. 12.25 Age-related macular degeneration: A, Non-exudative; B, Exudative; C, FFA showing leakage and lacy pattern in CNV; D, OCT picture of CNV**\n\nLabels in the figure: A; B; C; D.\n\n- Focal areas of hyper and/or hypopigmentation of retinal pigment epithelium may be seen.\n\n- Geographic atrophy typically refers to the well-demarcated area >175 μm in diameter of progressive atrophy of RPE and photoreceptor cells.\n\n"
 }
 ]

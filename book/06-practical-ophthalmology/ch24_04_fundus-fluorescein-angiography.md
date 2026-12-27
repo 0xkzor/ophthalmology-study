@@ -4,33 +4,17 @@
 
 ## FUNDUS FLUORESCEIN ANGIOGRAPHY
 
-Fundus fluorescein angiography (FFA) is a valuable tool in
+Fundus fluorescein angiography (FFA) is a valuable tool in the diagnosis and management of a large number of fundus
 
-3. Short-term fluctuation (SF). It is a measure of the variability the diagnosis and management of a large number of fundus between two different evaluations of the same 10 points in disorders.
+Basically, FFA gives information by allowing the examiner to study the changes, produced by various fundus disorders, in the flow of fluorescein dye along the vasculature of the retina and choroid.
 
-the field. A high SF means either decreased reliability or an early finding indicative of glaucoma. It is not available with
+Indications. It is indicated in many disorders of ocular fundus, viz., (1) Diabetic retinopathy (2) Vascular occlusions; (3) Eales' disease. (4) Central serous retinopathy, (5) Cystoid macular oedema. (6) Choroidal neovascular membrane (CNVM). Contraindications include renal impairment and known allergy to fluorescein.
 
-Basically, FFA gives information by allowing the examiner to study the changes, produced by various fundus disorders, SITA strategy in order to shorten the test time in the flow of fluorescein dye along the vasculature of the
+Technique. The technique of FFA comprises rapidly injecting 5 mL of 10% solution of sterile sodium fluorescein dye in the antecubital vein and taking serial photographs (with fundus camera) of the fundus of the patient who is seated with pupils fully dilated. The fundus camera has a mechanism to use blue light (420-490 nm wavelength) for exciting the fluorescein present in blood vessels and to use yellow-green filter for receiving the fluorescent light (510-530 nm wavelength) back for photography.
 
-4. Corrected pattern standard deviation (CPSD). It is the retina and choroid.
+The first photograph is taken after 5 seconds, then every second for next 20 seconds and every 3-5 seconds for next one minute. The last pictures are taken after 10 minutes.
 
-PSD corrected for SF. It indicates the variability between Indications. It is indicated in many disorders of ocular fundus, adjacent points that may be due to disease rather than viz., (1) Diabetic retinopathy (2) Vascular occlusions; (3) Eales' due to intra-test variability. Thus, the CPSD is useful in disease. (4) Central serous retinopathy, (5) Cystoid macular identifying a local scotoma oedema. (6) Choroidal neovascular membrane (CNVM).
-
-VII. Glaucoma hemifield test (GHT) compares the five clusters Contraindications include renal impairment and known allergy of points in the upper field (above the horizontal midline)
-
-to fluorescein.
-
-with the five mirror images in the lower field. These clusters Technique. The technique of FFA comprises rapidly injecting of points have been developed based on the anatomical 5 mL of 10% solution of sterile sodium fluorescein dye in the distribution of the nerve fibres and are specific to the detection antecubital vein and taking serial photographs (with fundus of glaucoma. Depending upon the differences between the camera) of the fundus of the patient who is seated with pupils fully dilated. The fundus camera has a mechanism to use blue upper and lower clusters of points the following five messages may be displayed:
-
-light (420-490 nm wavelength) for exciting the fluorescein
-
-- Outside normal limits. The GHT outside normal limits present in blood vessels and to use yellow-green filter for receiving the fluorescent light (510-530 nm wavelength) back denotes that either the values between upper and lower clusters differ to an extent found in less than 1% of the for photography.
-
-population or any one pair of clusters is depressed to the extent that would be expected in less than 0.5% of the
-
-The first photograph is taken after 5 seconds, then every second for next 20 seconds and every 3-5 seconds for next one minute. The last pictures are taken after 10 minutes. population.
-
-Complications. FFA is a comparatively safe procedure. Border line. The GHT is considered border line when the difference between any one of the upper and lower mirror Minor side effects include: discoloration of skin and [p. 518] urine, mild nausea and rarely vomiting. Anaphylaxis or cardiorespiratory problems are extremely rare. However, a syringe filled with dexamethasone and antihistaminic drug along with other measures should be kept ready to deal with such catastrophy.
+Complications. FFA is a comparatively safe procedure. Minor side effects include: discoloration of skin and [p. 518] urine, mild nausea and rarely vomiting. Anaphylaxis or cardiorespiratory problems are extremely rare. However, a syringe filled with dexamethasone and antihistaminic drug along with other measures should be kept ready to deal with such catastrophy.
 
 Phases of angiogram. Normal angiogram consists of following overlapping phases:
 
@@ -224,6 +208,14 @@ VER is of two types depending upon the techniques used:
 
 [p. 521]
 
+**Fig. 24.30 Technique of recording visually evoked response (A)**
+
+Labels in the figure: AMPLIFIER; 15; 10; 10; ); (µ; V; 5; Amplitude; A T; 1; 50 100 150 200; 0; 250; Time (msec); Flash VEP; 10 μV-; P2 P3; P1; N1; N2; -10-; N3; B; 200 300; 0; 100; Pattern reversal VEP; 10 μν; P100; 0-; N 135; N75; -10-; C; 100; 200; 300; 0.
+
+and normal records of flash VEP (B) and pattern-reversal VEP (C)
+
+and
+
 Clinical uses include:
 
 - To assess the integrity of macula and visual pathway in infants, mentally retarded and aphasic patients.
@@ -236,4 +228,8 @@ Clinical uses include:
 
 Normal versus abnormal record of VER
 
-Flash VEP consists of series of negative and positive peaks
+Flash VEP consists of series of negative and positive peaks designated in numerical sequence as N,,P,,N,,P,N, and P3 (Fig. 24.30B). The significant component includes N2 and P₂ recorded at 90 and 120 m sec, respectively.
+
+Pattern-reversal VEP consists mainly of a positive wave (P100) and two negative waves (N75 and N135) (Fig. 24.30C). The commonest wave used for clinical cases is P, since it is a very 100' robust measure with minimal interocular and intra-subject measurement variation.
+
+In the lesions affecting the conduction of the nerve impulse by visual pathway (e.g. retrobulbar neuritis) the amplitude is reduced and there is delay in the transmission time. The timing of the response is more reliable than the amplitude. Increased latency is also common in macular dysfunction; therefore, a delayed VEP should not be considered pathognomic of optic nerve disease.

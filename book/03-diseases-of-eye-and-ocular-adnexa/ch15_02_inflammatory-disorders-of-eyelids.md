@@ -104,9 +104,7 @@ discomfort, irritation, occasional watering and a history of falling of eyelashe
 
 Signs include:
 
-- Accumulation of white dandruff-like scales is seen on the lid margin, among the lashes (Fig. 15.9). On removing these morning.
-
-scales underlying surface is found to be hyperaemic and greasy (no ulcers).
+- Accumulation of white dandruff-like scales is seen on the lid margin, among the lashes (Fig. 15.9). On removing these scales underlying surface is found to be hyperaemic and greasy (no ulcers).
 
 - The lashes fall out easily but are usually replaced quickly without distortion.
 
@@ -118,9 +116,7 @@ Complications are similar to bacterial blepharitis with comparatively lesser fre
 
 Treatment includes:
 
-- General measures include improvement of health and.
-
-balanced diet.
+- General measures include improvement of health and balanced diet.
 
 - Associated seborrhoea of the scalp should be adequately treated.
 
@@ -128,13 +124,11 @@ balanced diet.
 
 - Antibiotics, as described above in bacterial blepharitis, may be required in patients with mixed seborrhoeic and bacterial blepharitis.
 
-### Posterior blepharitis (meibomitis)
+Posterior blepharitis (meibomitis)
 
 Meibomitis, i.e. inflammation of Meibomian glands occurs in chronic and acute forms.
 
-1. Chronic meibomitis or mebomion gland dysfunction
-
-(MGD)
+1. Chronic meibomitis or mebomion gland dysfunction (MGD)
 
 Chronic meibomitis is a commonly occurring meibomian gland dysfunction (MGD), seen more commonly in middle-aged persons, especially those with acne rosacea and/or seborrhoeic dermatitis. Bacterial lipases are being blamed to play main role in the pathogenesis of chronic meibomitis.
 
@@ -142,9 +136,11 @@ Chronic meibomitis is a commonly occurring meibomian gland dysfunction (MGD), se
 
 **Fig. 15.10 Chronic meibomitis**
 
-Labels in the figure: seen..
+Labels in the figure: morning.; .; seen..
 
-Clinical features Symptoms include chronic irritation, burning, itching, grittiness, mild lacrimation with remissions and exacerbations intermittently. Symptoms are characteristically worse in the
+### Clinical features
+
+Symptoms include chronic irritation, burning, itching, grittiness, mild lacrimation with remissions and exacerbations intermittently. Symptoms are characteristically worse in the
 
 Signs include (Fig. 15.10):
 
@@ -162,9 +158,9 @@ Investigation include:
 
 Meibography is an imaging technique used for direct visualization of meibomian glands in vivo. It helps in early detection of morphological changes such as gland atrophy and drop out, and aids in timely diagnosis of MGD. Lipiview is an example of a meibography device, based on interferometry.
 
-2. Acute meibomitis Acute meibomitis occurs due to staphylococcal infection. It is characterized by painful swelling around the involved gland.
+2. Acute meibomitis
 
-Pressure on it results in expression of pus bead followed by serosanguinous discharge.
+Acute meibomitis occurs due to staphylococcal infection. It is characterized by painful swelling around the involved gland. Pressure on it results in expression of pus bead followed by serosanguinous discharge.
 
 Treatment of meibomitis
 

@@ -346,7 +346,7 @@ Trabeculectomy (filtration surgery) is needed when the above treatment fails to 
 
 - Prophylactic laser iridotomy in fellow eye must also be performed.
 
-### Absolute Primary Angle-closure Glaucoma
+Absolute Primary Angle-closure Glaucoma
 
 Primary angle closure glaucoma, if untreated, gradually passes into the final phase of absolute glaucoma.
 
@@ -368,13 +368,9 @@ Clinical features
 
 - Optic disc shows glaucomatous optic atrophy.
 
-- Intraocular pressure is high; eyeball becomes stony hard.
+- Intraocular pressure is high; eyeball becomes stony hard. Management of absolute glaucoma
 
-Management of absolute glaucoma
-
-1. Retrobulbar alcohol injection: It may be given to relieve pain.
-
-First, 1 mL of 2% xylocaine is injected followed after about 5-10 minutes by 1 mL of 80% alcohol. It destroys the ciliary ganglion.
+1. Retrobulbar alcohol injection: It may be given to relieve pain. First, 1 mL of 2% xylocaine is injected followed after about 5-10 minutes by 1 mL of 80% alcohol. It destroys the ciliary ganglion.
 
 below:
 

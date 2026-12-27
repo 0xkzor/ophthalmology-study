@@ -106,9 +106,7 @@ convex and lies in contact with the bone. The inferior surface is concave and li
 
 2. Palpebral part
 
-Palpebral part is small and consists of only one or two lobules.
-
-It is situated upon the course of the ducts of orbital part from which it is separated by LPS muscle. Posteriorly, it is continuous with the orbital part.
+Palpebral part is small and consists of only one or two lobules. It is situated upon the course of the ducts of orbital part from which it is separated by LPS muscle. Posteriorly, it is continuous with the orbital part.
 
 ### Ducts of lacrimal gland
 
@@ -120,7 +118,7 @@ Accessory lacrimal glands
 
 2. Glands of Wolfring. These are present near the upper border, of the superior tarsal plate and along the lower border of inferior tarsus (See Fig. 15.4).
 
-### Structure, blood supply and nerve supply
+Structure, blood supply and nerve supply
 
 Structure. All lacrimal glands are serous acini, similar in structure to the salivary glands. Microscopically these consist of glandular tissue (acini and ducts), connective tissue and puncta.
 
@@ -138,15 +136,11 @@ Nerve supply includes:
 
 1. Lacrimal puncta
 
-These are two small, rounded or oval openings on upper and lower lids, about 6 and 6.5 mm, respectively, temporal to the inner canthus. Each punctum is situated upon a slight elevation called lacrimal papilla which becomes prominent in old age. Normally, the puncta dip into the lacus lacrimalis
-
-(collection of tear fluid in the inner canthus).
+These are two small, rounded or oval openings on upper and lower lids, about 6 and 6.5 mm, respectively, temporal to the inner canthus. Each punctum is situated upon a slight elevation called lacrimal papilla which becomes prominent in old age. Normally, the puncta dip into the lacus lacrimalis (collection of tear fluid in the inner canthus).
 
 2. Lacrimal canaliculi
 
-As shown in Fig. 16.1, the superior and inferior canaliculi join the puncta to the lacrimal sac. Each canaliculus has two parts:
-
-vertical (1-2 mm) and horizontal (6-8 mm) which lie at right angle to each other. The horizontal part converges towards inner canthus to open in the sac. The two canaliculi may open separately or may join to form common canaliculus which opens immediately into the outer wall of lacrimal sac. A fold of mucosa at this point forms the valve of Rosenmuller which prevents reflux of tears.
+As shown in Fig. 16.1, the superior and inferior canaliculi join the puncta to the lacrimal sac. Each canaliculus has two parts: vertical (1-2 mm) and horizontal (6-8 mm) which lie at right angle to each other. The horizontal part converges towards inner canthus to open in the sac. The two canaliculi may open separately or may join to form common canaliculus which opens immediately into the outer wall of lacrimal sac. A fold of mucosa at this point forms the valve of Rosenmuller which prevents reflux of tears.
 
 3. Lacrimal sac
 
@@ -162,15 +156,21 @@ Direction of the NLD is downwards, backwards and laterally. Externally, its loca
 
 Numerous membranous valves are present in the NLD, the most important is the valve of Hasner, which is present at the lower end of the duct and prevents reflux from the nose.
 
-Structure of tear film Wolff was the first to describe the detailed structure of the fluid covering the cornea and called it precorneal film. He described this film to consist of three layers, which from posterior to anterior are mucus layer, aqueous layer and lipid or oily layer (Fig. 16.2).
+## TEAR FILM
+
+### Structure of tear film
+
+Wolff was the first to describe the detailed structure of the fluid covering the cornea and called it precorneal film. He described this film to consist of three layers, which from posterior to anterior are mucus layer, aqueous layer and lipid or oily layer (Fig. 16.2).
 
 1. Mucin layer. It is the innermost and about 0.2 μm thick stratum of the tear film. It consists of mucin (high molecular weight glycoprotein) secreted by conjunctival goblet cells and glands of Manz. It converts the hydrophobic corneal surface into hydrophilic one.
 
 2. Aqueous layer. The bulk of tear film (7.0 μm) is formed by this intermediate layer which consists of tears secreted by the main
 
+![FIGURE 16.2](../../images/03-diseases-of-eye-and-ocular-adnexa/ch16_p383_fig16-2.jpg)
+
 **Fig. 16.2 Structure of the tear film**
 
-Labels in the figure: TEAR FILM; Lipid layer; 0.1 μm; Aqueous layer; 7.0 μm; Mucin layer; 0.2 μm; Membrane glycoprotein; with microvilli.
+Labels in the figure: Lipid layer; 0.1 μm; Aqueous layer; 7.0 μm; Mucin layer; 0.2 μm; Membrane glycoprotein; with microvilli.
 
 [p. 384]
 
@@ -380,9 +380,7 @@ Step 1: For level 1 (Mild) DED
 
 2. Supplementation with tear substitutes. Artificial tears remains the mainstay in the treatment of dry eye. These are available as drops, ointments and slow-release inserts.
 
-- Carboxy methylcellulose (CMC) 0.5%, for retention
-
-,
+- Carboxy methylcellulose (CMC) 0.5%, for retention,
 
 - Hydroxypropyl methylcellulose (HPMC), (0.5% and 1.0%) for wettability.
 
@@ -450,7 +448,7 @@ iii. Eyelid hygiene
 
 [p. 387]
 
-Step III: For level 3 (severe) DED
+### Step III: For level 3 (severe) DED
 
 Additional measures over Step II:
 

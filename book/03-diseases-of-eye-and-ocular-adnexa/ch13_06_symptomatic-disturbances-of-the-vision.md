@@ -1,4 +1,4 @@
-<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 5 of 7. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- Comprehensive Ophthalmology (AK Khurana), 10th ed. Chapter 13: Neuro-ophthalmology. Part 6 of 8. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
 [p. 321]
 
@@ -134,6 +134,8 @@ Hardy-Rand-Rittler plates (HRR) (more sensitive than Ishihara since it can detec
 
 [p. 323]
 
+![FIGURE 13.17](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p323_fig13-17.jpg)
+
 **Fig. 13.17 Ishihara's pseudoisochromatic chart**
 
 2. Edridge-Green lantern test. In this test the subject has to name the various colours shown to him by a lantern and the judgement is made by the mistake he makes.
@@ -156,15 +158,15 @@ It implies complete loss of sight in one or both eyes, in the absence of ophthal
 
 1. Amaurosis fugax
 
-It refers to a sudden, temporary and painless monocular visual loss occurring due to a transient failure of retinal circulation.
-
-Common causes of amaurosis fugax are: carotid transient ischaemic attacks (TIA), embolization of retinal circulation, papilloedema, giant cell arteritis, Raynaud's disease, migraine, as a prodromal symptom of central retinal artery or carotid artery occlusion, hypertensive retinopathy, and venous stasis retinopathy.
+It refers to a sudden, temporary and painless monocular visual loss occurring due to a transient failure of retinal circulation. Common causes of amaurosis fugax are: carotid transient ischaemic attacks (TIA), embolization of retinal circulation, papilloedema, giant cell arteritis, Raynaud's disease, migraine, as a prodromal symptom of central retinal artery or carotid artery occlusion, hypertensive retinopathy, and venous stasis retinopathy.
 
 Clinical characteristics. An attack of amaurosis fugax is typically described by the patients as a curtain that descends from above or ascends from below to occupy the upper or lower halves of their visual fields.
 
 The attack lasts for two to five minutes and resolves in the reverse pattern of progression, leaving no residual deficit. Due to brief duration of the attack, it is rarely possible to observe the fundus. When observed shortly after an attack, the fundus may either be normal or reveal signs of retinal ischaemia such as retinal oedema and small superficial haemorrhages. In some cases, retinal emboli in the form of white plugs (fibrin-platelet aggregates) may be seen.
 
-2. Uraemic amaurosis It is a sudden, bilateral, complete loss of sight occurring probably due to the effect of certain toxic materials upon the cells of the visual centre in patients suffering from acute nephritis, eclampsia of pregnancy and renal failure. The visual loss is associated with dilated pupils which generally react to light. The fundi are usually normal except for the coincidental findings of hypertensive retinopathy, when associated. Usually, the vision recovers in 12-48 hours.
+2. Uraemic amaurosis
+
+It is a sudden, bilateral, complete loss of sight occurring probably due to the effect of certain toxic materials upon the cells of the visual centre in patients suffering from acute nephritis, eclampsia of pregnancy and renal failure. The visual loss is associated with dilated pupils which generally react to light. The fundi are usually normal except for the coincidental findings of hypertensive retinopathy, when associated. Usually, the vision recovers in 12-48 hours.
 
 ## AMBLYOPIA
 
@@ -172,7 +174,9 @@ It implies a partial loss of sight in one or both eyes, in the absence of ophtha
 
 ## NEUROLOGICAL VISUAL IMPAIRMENT
 
-Terminology The term neurological visual impairment (NVI) refers to the visual loss caused by damage to the parts of brain concerned with the processing of vision. NVI includes three subsets:
+### Terminology
+
+The term neurological visual impairment (NVI) refers to the visual loss caused by damage to the parts of brain concerned with the processing of vision. NVI includes three subsets:
 
 1. Cerebral visual impairment (CVI). It refers to partial loss of vision due to brain damage occurring before, during or shortly after birth. The condition may improve to some extent but can continue into adulthood. Though the term cortical visual impairment is used as synonymous, but the term cerebral visual impairment should be preferred, as in addition to cortical involvement, subcortical involvement is also seen in some cases.
 

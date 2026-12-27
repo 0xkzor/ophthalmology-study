@@ -188,7 +188,7 @@ Signs and symptoms. The characteristic lesions are diffuse, bilateral, corneal c
 
 Onset and course. Fleck corneal dystrophy (FCD) also known as Francois-Neetens speckled corneal dystrophy occurs congenitally and is a non-progressive condition. It is an inborn error of keratin sulfate metabolism.
 
-Gene locus is 2q35 and the gene involved is phosphatidy-linositol-3-phosphate/phosphatidylinositol 5-Kinase type
+Gene locus is 2q35 and the gene involved is phosphatidylinositol-3-phosphate/phosphatidylinositol 5-Kinase type
 
 ## III-PIP5K3.
 

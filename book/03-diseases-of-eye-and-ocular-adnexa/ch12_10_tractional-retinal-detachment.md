@@ -50,9 +50,7 @@ Photopsia and floaters are not complained. Tractional retinal detachment (Fig. 1
 
 - Highest elevation of the retina occurs at sites of vitreoretinal traction.
 
-Retinal mobility is severely reduced and shifting fluid is absent.
-
-Focal traction from cellular membranes can sometimes produce a retinal tear and lead to a combined traction-rhegmatogenous retinal detachment.
+Retinal mobility is severely reduced and shifting fluid is absent. Focal traction from cellular membranes can sometimes produce a retinal tear and lead to a combined traction-rhegmatogenous retinal detachment.
 
 Differentiating features of TRD from RRD and ERD are summarized in Table 12.4.
 
@@ -64,13 +62,39 @@ Prognosis in such cases is usually not so good.
 
 ## EXUDATIVE OR SOLID RETINAL DETACHMENT
 
+Exudative (serous) retinal detachment occurs due to the retina being pushed away by a neoplasm or accumulation of fluid beneath the retina following inflammatory or vascular lesions.
+
+### Etiology
+
+Common causes of exudative retinal detachment can be grouped as under:
+
+1. Systemic diseases. These include: toxaemia of pregnancy, renal hypertension, blood dyscrasias and polyarteritis nodosa.
+
+2. Ocular diseases. These include:
+
+i. Congenital abnormalities such as nanophthalmos, optic pit, choroidal coloboma and familial exudative vitreoretinopathy (FEVR);
+
+ii. Inflammations such as Harada's disease, sympathetic ophthalmia, posterior scleritis, and orbital cellulitis;
+
+iii. Vascular diseases such as central serous retinopathy, exudative retinopathy of Coats, and angiomatosis retinae;
+
+iv. Neoplasms, e.g. malignant melanoma of choroid retinoblastoma (exophytic type), haemangioma, and metastatic tumours of choroid;
+
+v. Sudden hypotony due to perforation of globe and intraocular operations may sometimes be complicated by exudative retinal detachment.
+
+vi. Uveal effusion syndrome is characterised by bilateral detachment of the peripheral choroid, ciliary body and retina.
+
+vii. Choroidal neovascularization may also cause exudative retinal detachment.
+
+### Clinical features
+
+Exudative retinal detachment can be differentiated from a simple primary detachment (rhegmatogenous detachment) by: Absence of photopsia, holes/tears, folds and undulations.
+
+- Configuration of exudative retinal detachment is smooth and convex (Fig. 12.35). At the summit of a tumour it is usually rounded and fixed and may show pigmentary disturbances.
+
 ![FIGURE 12.35](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p293_fig12-35.jpg)
 
-**Fig. 12.35 Exudative retinal detachment in a patient with malignant**
-
-Labels in the figure: Exudative (serous) retinal detachment occurs due to the; retina being pushed away by a neoplasm or accumulation of; fluid beneath the retina following inflammatory or vascular; lesions.; Etiology; Common causes of exudative retinal detachment can be; grouped as under:; 1. Systemic diseases. These include: toxaemia of pregnancy,; renal hypertension, blood dyscrasias and polyarteritis nodosa.; 2. Ocular diseases. These include:; i. Congenital abnormalities such as nanophthalmos,; optic pit, choroidal coloboma and familial exudative; vitreoretinopathy (FEVR);; ii. Inflammations such as Harada's disease, sympathetic; ophthalmia, posterior scleritis, and orbital cellulitis;; iii. Vascular diseases such as central serous retinopathy,; exudative retinopathy of Coats, and angiomatosis retinae;; iv. Neoplasms, e.g. malignant melanoma of choroid; retinoblastoma (exophytic type), haemangioma, and; metastatic tumours of choroid;; v. Sudden hypotony due to perforation of globe and; intraocular operations may sometimes be complicated by; exudative retinal detachment.; vi. Uveal effusion syndrome is characterised by bilateral; detachment of the peripheral choroid, ciliary body and; retina.; vii. Choroidal neovascularization may also cause exudative; retinal detachment.; Clinical features; Exudative retinal detachment can be differentiated from a; simple primary detachment (rhegmatogenous detachment) by:; Absence of photopsia, holes/tears, folds and undulations.; •Configuration of exudative retinal detachment is smooth and; convex (Fig. 12.35). At the summit of a tumour it is usually; rounded and fixed and may show pigmentary disturbances..
-
-melanoma of choroid
+**Fig. 12.35 Exudative retinal detachment in a patient with malignant melanoma of choroid**
 
 - Pattern of retinal vessels may be disturbed occasionally, due to presence of neovascularization on the tumour summit.
 
@@ -90,7 +114,9 @@ Investigations
 
 4. CT scan and/or MRI is useful, especially in cases of intraocular tumours.
 
-Treatment Treatment of the cause is required in most of the cases, as the exudative retinal detachment due to transudate, exudate and haemorrhage may undergo spontaneous regression following absorption of the fluid. Thus, the treatment should be for the causative disease.
+### Treatment
+
+Treatment of the cause is required in most of the cases, as the exudative retinal detachment due to transudate, exudate and haemorrhage may undergo spontaneous regression following absorption of the fluid. Thus, the treatment should be for the causative disease.
 
 - Enucleation is usually required in the presence of intraocular tumours.
 
@@ -102,9 +128,7 @@ Classification
 
 A. Primary tumours
 
-1. Neuroretinal tumors
-
-Retinoblastoma
+1. Neuroretinal tumors Retinoblastoma
 
 - Astrocytoma
 
@@ -212,11 +236,31 @@ Flurettes, i.e. bunches of differentiated tumour cells resembling photoreceptors
 
 - Pseudorossettes refers to the arrangement of tumour cells around the blood vessels. They are sign of poor differentiation.
 
-Other histologic features are presence of areas of necrosis and head
+Other histologic features are presence of areas of necrosis and calcification.
+
+### Clinical features
+
+Common presenting features of retinoblastoma can be described as below:
+
+I. Quiescent presenting features include:
+
+1. Asymptomatics (03%). Initially all patients are asymptomatic and so early diagnosis is missed.
+
+2. Leucocoria or yellowish-white pupillary reflex (also called as amaurotic cat's eye appearance) is the commonest presenting feature (60%) (Fig. 12.37).
+
+3. Squint, usually convergent, is the second commonest mode of presentation (20%).
+
+4. Nystagmus is a rare feature, noticed in bilateral cases.
+
+5. Defective vision. Very rarely, when the tumour arises late (3-5 years of age), the child may complain of defective vision. Ophthalmoscopic features of intraocular retinoblastoma. In the early stages, before the appearance of leucocoria, fundus examination after full mydriasis performed in children presenting with strabismus, poor vision, or other quiescent features, or on screening in predisposed children, may reveal the growth. Ophthalmoscopic signs in three types of retinoblastoma are as follows:
+
+i. Endophytic retinoblastoma (Fig. 12.38A): It grows inwards from the retina into the vitreous cavity. On ophthalmoscopic examination, the tumour looks like a well-circumscribed polypoidal mass of white or pearly pink colour (Fig. 12.38B). Fine blood vessels and sometimes a haemorrhage may be present on its surface. In the presence of calcification, it gives the typical 'cottage cheese' appearance. There may be multiple growths projecting into the vitreous, which may seed into the head
+
+![FIGURE 12.37](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p295_fig12-37.jpg)
 
 **Fig. 12.37 Leucocoria right eye in a patient with retinoblastoma**
 
-Labels in the figure: calcification.; Clinical features; Common presenting features of retinoblastoma can be; described as below:; I. Quiescent presenting features include:; 1. Asymptomatics (03%). Initially all patients are asymptomatic; and so early diagnosis is missed.; 2. Leucocoria or yellowish-white pupillary reflex (also called as; amaurotic cat's eye appearance) is the commonest presenting; feature (60%) (Fig. 12.37).; 3. Squint, usually convergent, is the second commonest mode; of presentation (20%).; 4. Nystagmus is a rare feature, noticed in bilateral cases.; 5. Defective vision. Very rarely, when the tumour arises late; (3-5 years of age), the child may complain of defective vision.; Ophthalmoscopic features of intraocular retinoblastoma. In the; early stages, before the appearance of leucocoria, fundus; examination after full mydriasis performed in children; presenting with strabismus, poor vision, or other quiescent; features, or on screening in predisposed children, may; reveal the growth. Ophthalmoscopic signs in three types of; retinoblastoma are as follows:; i. Endophytic retinoblastoma (Fig. 12.38A): It grows inwards; from the retina into the vitreous cavity. On ophthalmoscopic; examination, the tumour looks like a well-circumscribed; polypoidal mass of white or pearly pink colour (Fig. 12.38B).; Fine blood vessels and sometimes a haemorrhage may be; present on its surface. In the presence of calcification, it gives; the typical 'cottage cheese' appearance. There may be multiple; growths projecting into the vitreous, which may seed into the; gel..
+Labels in the figure: gel..
 
 ii. Exophytic retinoblastoma (Fig. 12.38D). It grows outwards and separates the retina from the choroid. On fundus examination it gives appearance of exudative retinal detachment (Fig. 12.38E, also See page 293).
 
@@ -232,11 +276,11 @@ II. Painfull red eye presentation. When not treated timely the tumour may enlarg
 
 - Orbital inflammation, mimicking preseptal or Orbital cellulitis like presentation may occur with necrotic tumours. It does not imply extraocular extension and the exact mechanism is not known.
 
-III. Massive proptosis and fungating mass presentation Due to progressive enlargement of tumour, the globe bursts through the sclera, usually near the limbus or near the optic disc. It is followed by rapid fungation and involvement of extraocular tissues resulting in marked proptosis (Fig. 12.39). Spread/metastasis of retinoblastoma
+III. Massive proptosis and fungating mass presentation
 
-1. Local spread occurs into orbital tissues as described above.
+Due to progressive enlargement of tumour, the globe bursts through the sclera, usually near the limbus or near the optic disc. It is followed by rapid fungation and involvement of extraocular tissues resulting in marked proptosis (Fig. 12.39). Spread/metastasis of retinoblastoma
 
-It is characterised by the involvement of distant structures as follows:
+1. Local spread occurs into orbital tissues as described above. It is characterised by the involvement of distant structures as follows:
 
 2. Direct extension by continuity to the optic nerve and brain is common.
 
@@ -244,13 +288,17 @@ It is characterised by the involvement of distant structures as follows:
 
 4. Haematogenous spread may occur to distant structures such as to bone, liver, brain and other organs.
 
-Classification of retinoblastoma Currently the Philadelphia version of International Classification of Retinoblastoma (ICRB), and International Retinoblastoma Staging System (IRSS) are most commonly used schemes for management of retinoblastoma.
+Classification of retinoblastoma
+
+Currently the Philadelphia version of International Classification of Retinoblastoma (ICRB), and International Retinoblastoma Staging System (IRSS) are most commonly used schemes for management of retinoblastoma.
 
 International classification of retinoblastoma (ICRB)
 
-Group A (Very low risk)
+### Group A (Very low risk)
 
-Tumour ≤3 mm (in basal diameter or height/thickness) Group B (Low risk)
+Tumour ≤3 mm (in basal diameter or height/thickness)
+
+### Group B (Low risk)
 
 Tumour >3 mm (in basal diameter or height/thickness) OR
 
@@ -262,11 +310,13 @@ Tumour >3 mm (in basal diameter or height/thickness) OR
 
 ![FIGURE 12.38](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p296_fig12-38.jpg)
 
-**Fig. 12.38 Diagrammatic depiction (A&D): Fundus photographs (B&E): CT scan/MRI scan (C&F) of endophytic and exophytic retinoblastoma, respectively**
+**Fig. 12.38 Diagrammatic depiction (A&D): Fundus photographs (B&E): CT scan/MRI scan (C&F) of endophytic and exophytic**
 
 Labels in the figure: A; B; D; E.
 
 **Fig. 12.39 Fungating retinoblastoma involving the orbit**
+
+retinoblastoma, respectively
 
 - Presence of limited subretinal fluid not extending beyond 3 mm from the tumor margin
 

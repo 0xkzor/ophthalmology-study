@@ -275,7 +275,22 @@ Therapeutic applications of excimer lasers:
 
 :
 
-- Photorefractive keratectomy (PRK), disorder.
+- Photorefractive keratectomy (PRK),
+
+**Table 20.2: International safety classification of lasers**
+
+![picture of TABLE 20.2](../../images/04-ocular-therapeutics/ch20_p459_table20-2.jpg)
+
+| Class | Output (Mw) | Safety |
+|---|---|---|
+| 1 | <= 0.0004 blue or green | Eye safe |
+| | <=0.024 red | Eye safe |
+| 2 | <1 visible wavelength | Eye safe, brightness causes blink and aversion |
+| 3a | 1–5 visible wavelength | Eye safe brightness causes blink and aversion |
+| 3b | 5–500 | Significant eye damage, e.g., retinal photocoagulation |
+| 4 | >=500 | Serious irreversible damage |
+
+disorder.
 
 - Laser assisted in situ keratomileusis (LASIK) for correction of refractive errors, and
 
@@ -301,9 +316,7 @@ Photodynamic therapy (PDT), in which photosensitising agent vertiforin is inject
 
 - Corneal collagen linking with riboflavin (C3R or).
 
-In this photosensitizing agent riboflavin is instilled topically on the cornea before exposure to ultraviolet (UVA) light.
-
-### Diagnostic uses
+In this photosensitizing agent riboflavin is instilled topically on the cornea before exposure to ultraviolet (UVA) light. Diagnostic uses
 
 Diagnostic uses of lasers in ophthalmology are many. A few are mentioned here:
 
@@ -317,9 +330,7 @@ i. Scanning laser ophthalmology (SLO). In it only a single spot of laser light i
 
 - High speed fundus/ICG angiography
 
-ii. Confocal scanning laser ophthalmoscopy (CSLO), e.g:
-
-Heidelberg retinal tomography (HRT), uses helium- neon diode laser of wavelength 670 nm.
+ii. Confocal scanning laser ophthalmoscopy (CSLO), e.g: Heidelberg retinal tomography (HRT), uses helium- neon diode laser of wavelength 670 nm.
 
 iii. Spectralis HRA plus OCT,
 
@@ -332,16 +343,3 @@ v. Scanning laser polarimetry (SLP)
 3. Laser interperometry. It is a technique of estimating visual acuity in the presence of opaque ocular media. It utilizes low power helium-neon gas laser.
 
 4. Wavefront aberrometry. It is a laser based technology for measuring complex optical aberrations of the eye.
-
-**Table 20.2: International safety classification of lasers**
-
-![picture of TABLE 20.2](../../images/04-ocular-therapeutics/ch20_p459_table20-2.jpg)
-
-| Class | Output (Mw) | Safety |
-|---|---|---|
-| 1 | <= 0.0004 blue or green | Eye safe |
-| | <=0.024 red | Eye safe |
-| 2 | <1 visible wavelength | Eye safe, brightness causes blink and aversion |
-| 3a | 1–5 visible wavelength | Eye safe brightness causes blink and aversion |
-| 3b | 5–500 | Significant eye damage, e.g., retinal photocoagulation |
-| 4 | >=500 | Serious irreversible damage |

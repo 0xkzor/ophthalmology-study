@@ -264,13 +264,9 @@ Glaucoma associated with congenital microcornea
 
 - Glaucoma associated with congenital nanophthalmos.
 
-2. Glaucoma associated with iridocorneal trabeculodysgenesis
+2. Glaucoma associated with iridocorneal trabeculodysgenesis These include:
 
-These include:
-
-i. Posterior embryotoxon characterized by a prominent
-
-Schwalbe's ring.
+i. Posterior embryotoxon characterized by a prominent Schwalbe's ring.
 
 ii. Axenfeld-Rieger syndrome refers to the spectrum of following anomalies:
 
@@ -280,9 +276,7 @@ ii. Axenfeld-Rieger syndrome refers to the spectrum of following anomalies:
 
 - Rieger syndrome refers to Rieger anomaly associated with dental anomalies (hypodontia or microdontia), facial anomalies (maxillary hypoplasia, broad nasal bridge, telecanthus and hypertelorism) and other anomalies (hypospadias, redundant paraumbilical skin, and renal anomalies).
 
-iii. Peter's anomaly is characterized by central corneal opacity with or without iridocorneal or lenticulo-corneal adhesions.
-
-It may have other ocular and some systemic associations as well.
+iii. Peter's anomaly is characterized by central corneal opacity with or without iridocorneal or lenticulo-corneal adhesions. It may have other ocular and some systemic associations as well.
 
 iv. Combined Reiger's syndrome and Peters anomaly is characterized by features of the both described above.
 
@@ -292,13 +286,9 @@ II. Secondary Developmental Glaucoma associated with non-acquired systemic anoma
 
 2. Glaucoma associated with ectopia lentis syndromes, which include Marfan's syndrome, Weill-Marchesani syndrome and homocystinuria.
 
-3. Glaucoma associated with phakomatosis is seen in Sturge-
+3. Glaucoma associated with phakomatosis is seen in Sturge- Weber syndrome (50% cases) and Von Recklinghausen's neurofibromatosis (25% cases).
 
-Weber syndrome (50% cases) and Von Recklinghausen's neurofibromatosis (25% cases).
-
-4. Glaucoma associated with metabolic syndromes such as: Lowe's syndrome (oculocerebrorenal syndrome), Hurler's syndrome
-
-(mucopolysaccharidosis) and Zellweger syndrome (hepato-
+4. Glaucoma associated with metabolic syndromes such as: Lowe's syndrome (oculocerebrorenal syndrome), Hurler's syndrome (mucopolysaccharidosis) and Zellweger syndrome (hepato-
 
 cerebral renal syndrome).
 
@@ -312,15 +302,15 @@ Steroid induced
 
 - Tumors (benign/malignant, ocular/orbital)
 
-- Retinopathy of prematurity 6.
+- Retinopathy of prematurity
 
-### IV. Glaucoma Following Childhood Cataract Surgery
+6.
 
-Secondary glaucoma is a frequent serious complication after cataract surgery in early infancy. The incidence may increase up to 50% if cataract surgery is performed before the 9th month of life. This secondary glaucoma is difficult to treat and often needs long-tube drainage device surgery for long-term IOP control.
+IV. Glaucoma Following Childhood Cataract Surgery Secondary glaucoma is a frequent serious complication after cataract surgery in early infancy. The incidence may increase up to 50% if cataract surgery is performed before the 9th month of life. This secondary glaucoma is difficult to treat and often needs long-tube drainage device surgery for long-term IOP control.
 
 8.
 
-### Treatment of secondary childhood glaucoma
+Treatment of secondary childhood glaucoma
 
 The management of these cases is particularly challenging and includes:
 

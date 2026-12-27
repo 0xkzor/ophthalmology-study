@@ -24,17 +24,21 @@ Congenital coloboma (absence of tissue) of iris (Fig. 8.6), ciliary body and cho
 
 [p. 147]
 
+![FIGURE 8.5](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p147_fig8-5.jpg)
+
 **Fig. 8.5 Persistent pupillary membrane**
 
 uvea.
 
+![FIGURE 8.6](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p147_fig8-6.jpg)
+
 **Fig. 8.6 Typical coloboma of the iris**
+
+![FIGURE 8.7](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p147_fig8-7.jpg)
 
 **Fig. 8.7 Coloboma of the choroid**
 
-Typical coloboma is seen in the inferonasal quadrant and occurs due to defective closure of the embryonic fissure.
-
-Typical coloboma may be complete or incomplete.
+Typical coloboma is seen in the inferonasal quadrant and occurs due to defective closure of the embryonic fissure. Typical coloboma may be complete or incomplete.
 
 - Complete coloboma extends from pupil to the optic nerve, with a sector-shaped gap occupying about one-eighth of the circumference of the retina, choroid, ciliary body, iris and causes a corresponding indentation of the lens where the zonular fibres are missing.
 
@@ -286,9 +290,7 @@ Pathological features of the nongranulomatous reaction consists of marked dilata
 
 3. Pathology of granulomatous uveitis
 
-Granulomatous uveitis is a chronic inflammation of proliferative nature which typically occurs in response to anything which acts as an irritant foreign body, whether it be inorganic or organic material introduced from outside, a haemorrhage or necrotic tissue within the eye, or one of the certain specific organisms of non-pyogenic and relatively non-virulent character. The common organisms which excite this type of inflammation are those responsible for tuberculosis, leprosy, syphilis, brucellosis, leptospirosis, as well as most viral, mycotic, protozoal and helminthic infections. A typical granulomatous inflammation is also seen in sarcoidosis, sympathetic ophthalmitis and Vogt-Koyanagi-Harada's disease. Pathological features in granulomatous uveitis include:
-
-$
+Granulomatous uveitis is a chronic inflammation of proliferative nature which typically occurs in response to anything which acts as an irritant foreign body, whether it be inorganic or organic material introduced from outside, a haemorrhage or necrotic tissue within the eye, or one of the certain specific organisms of non-pyogenic and relatively non-virulent character. The common organisms which excite this type of inflammation are those responsible for tuberculosis, leprosy, syphilis, brucellosis, leptospirosis, as well as most viral, mycotic, protozoal and helminthic infections. A typical granulomatous inflammation is also seen in sarcoidosis, sympathetic ophthalmitis and Vogt-Koyanagi-Harada's disease. Pathological features in granulomatous uveitis include: $
 
 - Infiltration with lymphocytes, plasma cells and mobilization and proliferation of large mononuclear cells which eventually become epithelioid and giant cells and aggregate into nodules. Iris nodules are usually formed near pupillary border (Koeppe's nodules) and sometimes near collarette (Busacca nodules).
 

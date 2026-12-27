@@ -160,17 +160,11 @@ B, Snail track degeneration; C, Acquired retinoschisis; D, White-with-pressure; 
 
 - 'White-without-pressure' lesions are located in the peripheral retina and may be associated with lattice degeneration.
 
-5. Focal pigment clumps. These are small, localised areas of irregular pigmentation, usually seen in the equatorial region
+5. Focal pigment clumps. These are small, localised areas of irregular pigmentation, usually seen in the equatorial region (Fig. 12.27E). These may be associated with posterior vitreous detachment and/or retinal tear.
 
-(Fig. 12.27E). These may be associated with posterior vitreous detachment and/or retinal tear.
+6. Peripheral chorioretinal atrophy (paving stone degeneration). It is characterised by diffuse areas of retinal thinning and depigmentation of underlying choroid (Fig. 12.27F). It occurs in about one-third of adult eyes and is thought to occur due to choroidal vascular insufficiency. The lesions appear as isolated or grouped, small discrete yellow-white areas with pigmented borders and prominent underlying choroidal vessels.
 
-6. Peripheral chorioretinal atrophy (paving stone degeneration).
-
-It is characterised by diffuse areas of retinal thinning and depigmentation of underlying choroid (Fig. 12.27F). It occurs in about one-third of adult eyes and is thought to occur due to choroidal vascular insufficiency. The lesions appear as isolated or grouped, small discrete yellow-white areas with pigmented borders and prominent underlying choroidal vessels.
-
-7. Microcystoid retinal degeneration. It is a common degeneration
-
-(Fig. 12.27G) seen as bubbles or vacuoles in the peripheral retina of old people that may be confused with retinal holes. It may predispose to retinal detachment in some very old people.
+7. Microcystoid retinal degeneration. It is a common degeneration (Fig. 12.27G) seen as bubbles or vacuoles in the peripheral retina of old people that may be confused with retinal holes. It may predispose to retinal detachment in some very old people.
 
 ## RETINAL DETACHMENT
 
@@ -196,9 +190,7 @@ The predisposing factors and the proposed pathogenesis is as follows:
 
 A. Predisposing factors include:
 
-1. Age. The condition is most common in 40-60 years.
-
-However, age is no bar.
+1. Age. The condition is most common in 40-60 years. However, age is no bar.
 
 2. Sex. More common in males (M:F-3:2).
 
@@ -220,7 +212,9 @@ Focal pigment clumps.
 
 7. Senile posterior vitreous detachment (PVD). It is associated with retinal detachment in many cases.
 
-B. Pathogenesis Pathogenesis of rhegmatogenous retinal detachment (RRD) summarized in Fig. 12.28 involves following steps:
+### B. Pathogenesis
+
+Pathogenesis of rhegmatogenous retinal detachment (RRD) summarized in Fig. 12.28 involves following steps:
 
 - Dynamic vitreoretinal traction is induced by rapid eye movements especially in the presence of PVD, vitreous syneresis, aphakia and myopia.
 
@@ -230,7 +224,11 @@ B. Pathogenesis Pathogenesis of rhegmatogenous retinal detachment (RRD) summariz
 
 - Final shape and position of RD is determined by location of retinal break (Lincoff's rule) and the anatomical limits of optic disc and ora serrata.
 
-Clinical features Symptoms Prodromal (premonitary) symptoms include:
+Clinical features
+
+### Symptoms
+
+Prodromal (premonitary) symptoms include:
 
 - Dark spots (floaters) in front of the eye (due to rapid vitreous degeneration). Floaters may be perceived as cobwebs. Weiss ring (due to PVD at disc margin) or sudden shower of black spots indicating mild vitreous haemorrhage.
 
@@ -240,13 +238,11 @@ Symptoms of detached retina are as follows:
 
 1. Localised relative loss in the field of vision (of detached retina)
 
-is noticed by the patient in early stage which progresses to a
-
 ![FIGURE 12.28](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p289_fig12-28.jpg)
 
 **Fig. 12.28 Flowchart depicting pathogenesis of rhegmatogenous retinal detachment**
 
-Labels in the figure: Senile acute; posterior vitreous; Aphakia; detachment; (Endodonesis); (acute PVD); Dynamic vitreoretinal traction; Predisposing; Trauma; retinal; Retinal break; degenerations; The degenerated fluid vitreous seeps through the retinal break; and collects as subretinal fluid (SRF) between the sensory; retina and pigmentary epithelium.; Rhegmatogenous retinal detachment.
+Labels in the figure: is noticed by the patient in early stage which progresses to a; Senile acute; posterior vitreous; Aphakia; detachment; (Endodonesis); (acute PVD); Dynamic vitreoretinal traction; Predisposing; Trauma; retinal; Retinal break; degenerations; The degenerated fluid vitreous seeps through the retinal break; and collects as subretinal fluid (SRF) between the sensory; retina and pigmentary epithelium.; Rhegmatogenous retinal detachment.
 
 [p. 290]
 

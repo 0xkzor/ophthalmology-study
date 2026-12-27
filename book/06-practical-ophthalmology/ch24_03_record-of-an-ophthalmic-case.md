@@ -86,15 +86,9 @@ Labels in the figure: A Too small; B Too large; C End point.
 
 ### Tonography
 
-Tonography is a non-invasive technique for determining the facility of aqueous outflow (C-value). The C-value is expressed as aqueous outflow in microlitres per minute per millimetre of mercury. It is estimated by placing Schiotz tonometer on the eye for 4 minutes. For a graphic record the electronic
+Tonography is a non-invasive technique for determining the facility of aqueous outflow (C-value). The C-value is expressed as aqueous outflow in microlitres per minute per millimetre of mercury. It is estimated by placing Schiotz tonometer on the eye for 4 minutes. For a graphic record the electronic Schiotz tonometer is used. C-value is calculated from special tonographic tables taking into consideration the initial IOP (P) and the change in scale reading over the 4 minutes.
 
-Schiotz tonometer is used. C-value is calculated from special tonographic tables taking into consideration the initial IOP
-
-(P) and the change in scale reading over the 4 minutes.
-
-Clinically, C-value does not play much role in the management of a glaucoma patient. Although, in general,
-
-C-values more than 0.20 are considered normal, between 0.2 and 0.11 border line, and those below 0.11 abnormal.
+Clinically, C-value does not play much role in the management of a glaucoma patient. Although, in general, C-values more than 0.20 are considered normal, between 0.2 and 0.11 border line, and those below 0.11 abnormal.
 
 ## TECHNIQUES OF FUNDUS EXAMINATION
 
@@ -112,27 +106,59 @@ Contact lens biomicroscopy
 
 ## PERIMETRY
 
-Visual field is a three-dimensional area of a subject's surroundings that can be seen at any one time around an object of fixation. Traquair described it as an "island of vision surrounded by a sea of darkness". The extent of normal visual field with a 5 mm white colour object is superiorly 50°, nasally
-
-60°, inferiorly 70° and temporally 90° (Fig. 24.16). The field for blue and yellow is roughly 10° less and that for red and green colour is about 20° less than that for white. Perimetry with a red colour object is particularly useful in the diagnosis of bitemporal hemianopia due to chiasmal compression and in the central scotoma of retrobulbar neuritis.
+Visual field is a three-dimensional area of a subject's surroundings that can be seen at any one time around an object of fixation. Traquair described it as an "island of vision surrounded by a sea of darkness". The extent of normal visual field with a 5 mm white colour object is superiorly 50°, nasally 60°, inferiorly 70° and temporally 90° (Fig. 24.16). The field for blue and yellow is roughly 10° less and that for red and green colour is about 20° less than that for white. Perimetry with a red colour object is particularly useful in the diagnosis of bitemporal hemianopia due to chiasmal compression and in the central scotoma of retrobulbar neuritis.
 
 The visual field can be divided into central and peripheral field (Fig. 24.19):
 
-Central, field includes an area from the fixation point to a circle
+Central, field includes an area from the fixation point to a circle 30° away. The central zone contains physiologic blind spot on
 
-30° away. The central zone contains physiologic blind spot on the temporal side.
-
-Brow
-
-Fovea 50 Peripheral field of vision refers to the rest of the area beyond 30° to outer extent of the field of vision.
-
-Isopter. Visual field, i.e. the three dimensional hill of vision can be divided into many isopters depending upon the perception sensitivity. Thus each isopter can be defined as a threshold line forming points of equal sensitivity on a visual field chart. Scotoma refers to an area of loss of vision totally (absolute scotoma) or partially (relative scotoma) in the visual field. Methods of estimating the visual fields Perimetry. It is the procedure for estimating extent of the visual
+![FIGURE 24.19](../../images/06-practical-ophthalmology/ch24_p513_fig24-19.jpg)
 
 **Fig. 24.19 Extent of normal visual field**
 
-Labels in the figure: fields. It can be classified as below:; Kinetic versus static perimetry; Kinetic perimetry. In this, the stimulus of known luminance is; moved from a peripheral non-seeing point towards the centre; till it is perceived to establish the isopters. Various methods of; kinetic perimetry are: confrontation method, Lister's perimetry,; tangent screen scotometry and Goldmann's perimetry.; Static perimetry. This involves presenting a stimulus at a; predetermined position for a preset duration with varying; luminance in the field of vision. Various methods of static; perimetry adopted are Goldmann perimetry, Friedmann; perimetry, automated perimetry.; Peripheral versus central field charting; Peripheral field charting; . Confrontation method; .Perimetry: Lister's, Goldmann's and automated; Central field charting; ⚫Campimetry or scotometry; Goldmann's perimetry; • Automated field analysis.; Manual versus automated perimetry; • Manual perimetry; • Automated perimetry.; A. Manual Perimetry; Most of the kinetic methods of field testing are done manually; as described below:; 1. Confrontation method. This is a rough but rapid and; extremely simple method of estimating the peripheral visual; field. Assuming the examiner's fields to be within the normal; range, they are compared with patient's visual fields. It is an; important "Skill Exercise" to be learnt.; 40 Procedure. The patient is seated facing the examiner at a; 30; 20; 10; Nose 829282; 88; Blind spot; 01; in visual; oz; field; σε; Op; ds; 09; Cheek.
+Labels in the figure: the temporal side.; Brow; Fovea; 50; 40; 30; 20; 10; Nose 829282; 88; Blind spot; 01; in visual; oz; field; σε; Op; ds; 09; Cheek.
 
-distance of 1 metre. While testing the left eye, the patient covers his right eye and looks into the examiner's right eye. The examiner occludes his left eye and moves his hands in from the periphery keeping it midway between the patient and himself. The patient and the examiner ought to see the hand simultaneously, for the patient's field to be considered normal. The hand is moved similarly from above, below and from right and left.
+Peripheral field of vision refers to the rest of the area beyond 30° to outer extent of the field of vision.
+
+Isopter. Visual field, i.e. the three dimensional hill of vision can be divided into many isopters depending upon the perception sensitivity. Thus each isopter can be defined as a threshold line forming points of equal sensitivity on a visual field chart. Scotoma refers to an area of loss of vision totally (absolute scotoma) or partially (relative scotoma) in the visual field. Methods of estimating the visual fields
+
+Perimetry. It is the procedure for estimating extent of the visual fields. It can be classified as below:
+
+### Kinetic versus static perimetry
+
+Kinetic perimetry. In this, the stimulus of known luminance is moved from a peripheral non-seeing point towards the centre till it is perceived to establish the isopters. Various methods of kinetic perimetry are: confrontation method, Lister's perimetry, tangent screen scotometry and Goldmann's perimetry.
+
+Static perimetry. This involves presenting a stimulus at a predetermined position for a preset duration with varying luminance in the field of vision. Various methods of static perimetry adopted are Goldmann perimetry, Friedmann perimetry, automated perimetry.
+
+Peripheral versus central field charting
+
+Peripheral field charting
+
+- Confrontation method
+
+- Perimetry: Lister's, Goldmann's and automated
+
+Central field charting
+
+- Campimetry or scotometry
+
+Goldmann's perimetry
+
+- Automated field analysis.
+
+Manual versus automated perimetry
+
+- Manual perimetry
+
+- Automated perimetry.
+
+### A. Manual Perimetry
+
+Most of the kinetic methods of field testing are done manually as described below:
+
+1. Confrontation method. This is a rough but rapid and extremely simple method of estimating the peripheral visual field. Assuming the examiner's fields to be within the normal range, they are compared with patient's visual fields. It is an important "Skill Exercise" to be learnt.
+
+Procedure. The patient is seated facing the examiner at a distance of 1 metre. While testing the left eye, the patient covers his right eye and looks into the examiner's right eye. The examiner occludes his left eye and moves his hands in from the periphery keeping it midway between the patient and himself. The patient and the examiner ought to see the hand simultaneously, for the patient's field to be considered normal. The hand is moved similarly from above, below and from right and left.
 
 Significance. Confrontation test is a basic bedside clinical screening tool; especially useful for neurological patients.
 
@@ -206,35 +232,37 @@ Automated perimeter variables and
 
 - Testing strategies and programmes.
 
-The following description is mainly based on Humphrey's (
+The following description is mainly based on Humphrey's
+
+(
 
 Field Analyzer (HFA).
 
 Automated perimeter variables
 
-1. Background illumination. HFA uses 31.5 apostilb (asb)
+1. Background illumination. HFA uses 31.5 apostilb (asb) background illumination. Apostilb (asb) is a unit of brightness per unit area (and is defined as 35' candela/m²).
 
-background illumination. Apostilb (asb) is a unit of brightness per unit area (and is defined as 35' candela/m²).
-
-2. Stimulus intensity. HFA uses projected stimuli which can be varied in intensity over a range of more than 5% log units (51 decibels) between 0.08 and 10,000 asb. In decibel notation (db), the value refers to retinal sensitivity rather than to stimulus intensity. Therefore, 0 db corresponds to
-
-10,000 asb and 51 db to 0.08 asb (Fig. 24.24). In contrast to kinetic perimetry, the higher numbers indicate a logarithmic reduction in test object brightness, and hence greater sensitivity of vision (Fig. 24.24).
+2. Stimulus intensity. HFA uses projected stimuli which can be varied in intensity over a range of more than 5% log units (51 decibels) between 0.08 and 10,000 asb. In decibel notation (db), the value refers to retinal sensitivity rather than to stimulus intensity. Therefore, 0 db corresponds to 10,000 asb and 51 db to 0.08 asb (Fig. 24.24). In contrast to kinetic perimetry, the higher numbers indicate a logarithmic reduction in test object brightness, and hence greater sensitivity of vision (Fig. 24.24).
 
 3. Stimulus size. HFA usually offers five sizes of stimuli corresponding to the Goldmann perimeter stimuli I through
 
-V. Unless otherwise instructed, the standard target size for automated perimetry is equivalent to Goldmann size III
-
-(4 mm²) white target.
+V. Unless otherwise instructed, the standard target size for automated perimetry is equivalent to Goldmann size III (4 mm²) white target.
 
 4. Stimulus duration. Stimulus duration should be shorter than the latency time for voluntary eye movements (about 0.25 sec.). HFA uses a stimulus duration of 0.2 sec. while octopus has 0.1 sec.
+
+Decibels Apostilbs Goldmann III
 
 ![FIGURE 24.24](../../images/06-practical-ophthalmology/ch24_p515_fig24-24.jpg)
 
 **Fig. 24.24 Stimulus intensity scales compared**
 
-Labels in the figure: Decibels; Apostilbs Goldmann III; Brightest; 10,000; 1000 4e; 3e; 100 2e; 1e; 1a; 10; 1; 0.1; Dimmest.
+Labels in the figure: Brightest; 10,000; 1000 4e; 3e; 100 2e; 1e; 1a; 10; 1; 0.1; Dimmest.
 
-Testing strategies and programmes The visual threshold is the physiologic ability to detect a stimulus under defined testing conditions. The normal threshold is defined as the mean threshold in normal people in a given age group at a given location in the visual field. It is against these values that the machine compares the patient's sensitivity. Thresholds are reported in decibels in a range of 0-50. Fifty decibels (db) is the dimmest target the perimeter can project. 0 db is the brightest illumination the perimeter can project. The lower the decibel value the lower the sensitivity; the higher the decibel value, the higher is the sensitivity. Two basic testing strategies are used in automated static perimetry:
+Testing strategies and programmes
+
+The visual threshold is the physiologic ability to detect a stimulus under defined testing conditions. The normal threshold is defined as the mean threshold in normal people in a given age group at a given location in the visual field. It is against these values that the machine compares the patient's sensitivity. Thresholds are reported in decibels in a range of 0-50. Fifty decibels (db) is the dimmest target the perimeter can project. 0 db is the brightest illumination the perimeter can project. The lower the decibel value the lower the sensitivity; the higher the decibel value, the higher is the sensitivity.
+
+Two basic testing strategies are used in automated static perimetry:
 
 A. Suprathreshold testing. It uses targets that are well above the brightness that the patient should be able to see screening procedure suprathreshold detect simply to is It o a).
 
@@ -346,44 +374,48 @@ IV. Total deviation plots provide the deviation of patient's threshold values fr
 
 [p. 517]
 
-Note. In general, the total deviation plot is an indicator of the general depression and is not capable of revealing the hidden clusters is what might be expected in less than 3% of population.
+Note. In general, the total deviation plot is an indicator of the general depression and is not capable of revealing the hidden scotomas that may be present in the overall depressed field.
 
-- General reduction in sensitivity. The GHT is considered to scotomas that may be present in the overall depressed field.
+V. Pattern deviation plots. The two pattern deviation plots (numeric pattern deviation plot and probability pattern deviation plot) shown in part V of the printout are similar to the total deviation plots except that here Statpac software has corrected the results for the changes caused by cataract, small pupil, refractive error, etc.
 
-V. Pattern deviation plots. The two pattern deviation plots
+VI. Global indices are depicted in part VI of the printout. Global indices refer to some calculations made by Statpac to provide overall guidelines to help the practitioner assess the field results as a whole rather than on point-to-point basis as shown in the total deviation and pattern deviation plots.
 
-(numeric pattern deviation plot and probability pattern deviation plot) shown in part V of the printout are similar to have general reduction in sensitivity if the best part of visual field is depressed to an extent expected in less than 0.5% of the population.
-
-- Abnormally high sensitivity is labelled when the best part of the total deviation plots except that here Statpac software has corrected the results for the changes caused by cataract, small pupil, refractive error, etc.
-
-the visual field is such as would be found in less than 0.5% of the population.
-
-- Within normal limits. GHT is considered within normal
-
-VI. Global indices are depicted in part VI of the printout. Global indices refer to some calculations made by Statpac to provide overall guidelines to help the practitioner assess the field limits when none of the above criteria is met.
-
-VIII. Actual threshold values shown in part VIII of the printout results as a whole rather than on point-to-point basis as shown (See Fig. 24.22) may be inspected for any pattern or scotoma in the total deviation and pattern deviation plots.
-
-when clinical features are suspicious and even if all the seven Below mentioned four global indices are provided with other parts of the printout are normal.
-
-the full threshold program which summarize the status of the
-
-- Scotoma by definition is the depressed part of the field visual field at a glance. Principally, the global indices are used as compared to the surrounding and not as compared to normals.
+Below mentioned four global indices are provided with the full threshold program which summarize the status of the visual field at a glance. Principally, the global indices are used normals.
 
 to monitor progression of glaucomatous damage rather than for initial diagnosis.
 
-Note. When the actual test threshold values are below 15 dB,
+1. Mean deviation (MD). This is the mean difference (in decibel value) between the normative data for that age compared with that of collected data. It is more an indicator of the general depression of the field. Worse than normal value is indicated by a negative value.
 
-1. Mean deviation (MD). This is the mean difference (in the sensitivity of the test is lost.
+2. Pattern standard deviation (PSD). It is a measure of variability within the field, i.e. it measures the difference between a given point and adjacent points. It actually points out towards localized field loss and is most useful in identifying early defects. 'P' values are assigned to if PSD exceeds that found in 90% of the normals. It loses its advantage in marked depression.
 
-decibel value) between the normative data for that age Anderson's criteria for abnormality in hemifield area compared with that of collected data. It is more an indicator
+3. Short-term fluctuation (SF). It is a measure of the variability between two different evaluations of the same 10 points in disorders.
 
-- Localized defect should be a cluster of at least 3 or more of the general depression of the field. Worse than normal value is indicated by a negative value.
+the field. A high SF means either decreased reliability or an early finding indicative of glaucoma. It is not available with SITA strategy in order to shorten the test time
 
-2. Pattern standard deviation (PSD). It is a measure of variability within the field, i.e. it measures the difference non-edge points which have sensitivities occurring in less than 5% of the population and one of which has sensitivity occurring in less than 1% of the population.
+4. Corrected pattern standard deviation (CPSD). It is the PSD corrected for SF. It indicates the variability between adjacent points that may be due to disease rather than due to intra-test variability. Thus, the CPSD is useful in identifying a local scotoma
 
-- CPSD or PSD has a value that occurs in less than 5% of the between a given point and adjacent points. It actually points out towards localized field loss and is most useful in identifying early defects. 'P' values are assigned to if PSD exceeds that found in 90% of the normals. It loses its advantage in marked depression.
+VII. Glaucoma hemifield test (GHT) compares the five clusters of points in the upper field (above the horizontal midline) with the five mirror images in the lower field. These clusters of points have been developed based on the anatomical distribution of the nerve fibres and are specific to the detection of glaucoma. Depending upon the differences between the upper and lower clusters of points the following five messages may be displayed:
 
-population.
+- Outside normal limits. The GHT outside normal limits denotes that either the values between upper and lower clusters differ to an extent found in less than 1% of the population or any one pair of clusters is depressed to the extent that would be expected in less than 0.5% of the population.
+
+Border line. The GHT is considered border line when the difference between any one of the upper and lower mirror clusters is what might be expected in less than 3% of population.
+
+- General reduction in sensitivity. The GHT is considered to have general reduction in sensitivity if the best part of visual field is depressed to an extent expected in less than 0.5% of the population.
+
+- Abnormally high sensitivity is labelled when the best part of the visual field is such as would be found in less than 0.5% of the population.
+
+- Within normal limits. GHT is considered within normal limits when none of the above criteria is met.
+
+VIII. Actual threshold values shown in part VIII of the printout (See Fig. 24.22) may be inspected for any pattern or scotoma when clinical features are suspicious and even if all the seven other parts of the printout are normal.
+
+- Scotoma by definition is the depressed part of the field as compared to the surrounding and not as compared to
+
+Note. When the actual test threshold values are below 15 dB, the sensitivity of the test is lost.
+
+Anderson's criteria for abnormality in hemifield area
+
+- Localized defect should be a cluster of at least 3 or more non-edge points which have sensitivities occurring in less than 5% of the population and one of which has sensitivity occurring in less than 1% of the population.
+
+- CPSD or PSD has a value that occurs in less than 5% of the population.
 
 Glaucoma hemifield test is abnormal.

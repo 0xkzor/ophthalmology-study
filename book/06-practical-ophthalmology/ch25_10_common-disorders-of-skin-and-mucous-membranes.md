@@ -156,9 +156,13 @@ Enumerate ocular manifestations of trisomy-18
 
 - Microphthalmos
 
-Uveal coloboma Congenital glaucoma
+Uveal coloboma
 
-- Corneal opacities Enumerate ocular abnormalities with trisomy (G trisomy or Down syndrome).
+Congenital glaucoma
+
+- Corneal opacities
+
+Enumerate ocular abnormalities with trisomy (G trisomy or Down syndrome).
 
 Upward slanting palpebral fissure (mongoloid slant)
 
@@ -166,7 +170,9 @@ Upward slanting palpebral fissure (mongoloid slant)
 
 - Epicanthus
 
-- Telecanthus Narrowed interpupillary distance
+- Telecanthus
+
+Narrowed interpupillary distance
 
 Esotropia (35% cases)
 
@@ -196,7 +202,7 @@ Enumerate ocular abnormalities associated with cri-du-chat syndrome (11p).
 
 Foveal hypoplasia
 
-Nystagmus
+### Nystagmus
 
 Enumerate ocular abnormalities associated with cri-du-chat syndrome (13q).
 
@@ -212,7 +218,9 @@ Microphthalmos
 
 - Cataract.
 
-Enumerate ocular abnormalities associated with de Granchy syndrome (18q).
+Enumerate ocular abnormalities associated with de
+
+Granchy syndrome (18q).
 
 Hypertelorism
 
@@ -416,11 +424,7 @@ World Health Organization has defined blindness as, "visual acuity of less than 
 
 What is WHO definition of visual impairment?
 
-As per 11th revision of International Classification of Diseases
-
-(ICD-11, 2019) visual impairment is labelled when the best corrected visual acuity (BCVA) is less than 6/12 (Snellen).
-
-What is the magnitude of blindness in the world vis-a-vis India?
+As per 11th revision of International Classification of Diseases (ICD-11, 2019) visual impairment is labelled when the best corrected visual acuity (BCVA) is less than 6/12 (Snellen). What is the magnitude of blindness in the world vis-a-vis India?
 
 World India
 
@@ -436,11 +440,7 @@ Prevalence of blindness:
 
 What are the causes of blindness in India?
 
-The main causes of blindness in India in population aged
-
-≥50 years estimated by National Blindness and Visual
-
-Impairment Survey (2015-19) are shown in Fig. 22.1.
+The main causes of blindness in India in population aged ≥50 years estimated by National Blindness and Visual Impairment Survey (2015-19) are shown in Fig. 22.1.
 
 What is avoidable blindness?
 
@@ -476,7 +476,9 @@ Present objectives of the NPCB include:
 
 - Setting up of mechanism for referral, coordination and feedback between organizations dedicated to prevention, treatment and rehabilitation.
 
-What are the activities of National Programme for Control of Blindness?
+What are the activities of National Programme for
+
+Control of Blindness?
 
 1. Intensification of eye health education.
 
@@ -484,7 +486,9 @@ What are the activities of National Programme for Control of Blindness?
 
 3. Establishment of permanent infrastructure at peripheral, intermediate and central level.
 
-How will you rehabilitate a blind person? A blind person needs the following types of rehabilitation:
+How will you rehabilitate a blind person?
+
+A blind person needs the following types of rehabilitation:
 
 1. Medical rehabilitation: By low vision aids (LVA), many visually handicapped can have useful vision.
 

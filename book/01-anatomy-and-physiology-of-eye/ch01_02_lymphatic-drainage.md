@@ -54,7 +54,7 @@ The optic vesicle is converted into a double-layered optic cup. It appears from 
 
 Lens placode
 
-B A
+B C A
 
 ![FIGURE 1.13](../../images/01-anatomy-and-physiology-of-eye/ch01_p009_fig1-13.jpg)
 
@@ -68,15 +68,17 @@ the developing lens has invaginated itself into the optic vesicle. In fact conve
 
 Mesenchyme is a type of undifferentiated connective tissue. It is derived from the neural crest cells. Neural crest is a
 
-Optic cup Surface ectoderm
+Surface ectoderm
 
 Lens
 
-### C D
+D
 
 ![FIGURE 1.14](../../images/01-anatomy-and-physiology-of-eye/ch01_p009_fig1-14.jpg)
 
 **Fig. 1.14 Formation of lens vesicle and optic cup**
+
+Labels in the figure: Optic cup.
 
 [p. 10]
 

@@ -264,9 +264,7 @@ The visual threshold is the physiologic ability to detect a stimulus under defin
 
 Two basic testing strategies are used in automated static perimetry:
 
-A. Suprathreshold testing. It uses targets that are well above the brightness that the patient should be able to see screening procedure suprathreshold detect simply to is It o a).
-
-s t gross defects. It should not be used to monitor glaucoma. Strategies for suprathreshold testing include:
+A. Suprathreshold testing. It uses targets that are well above the brightness that the patient should be able to see (suprathreshold). It is simply a screening procedure to detect gross defects. It should not be used to monitor glaucoma. Strategies for suprathreshold testing include:
 
 - Screening central >6 points.
 

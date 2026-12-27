@@ -468,5 +468,40 @@
 "file": "ch25_",
 "old": "their management or store this instrument?",
 "new": "their management\n\n- How to sterilize and/or store this instrument?"
+},
+{
+"file": "ch24_",
+"old": "Maximum height of light peak × 100 Arden ratio= Minimum height of dark trough",
+"new": "Arden ratio = (Maximum height of light peak ÷ Minimum height of dark trough) × 100 (printed as a fraction times 100)"
+},
+{
+"file": "ch24_",
+"old": "delay in 30 H, cone flicker",
+"new": "delay in 30 H₃ cone flicker"
+},
+{
+"file": "ch25_05",
+"old": "Normal 15 mm\n\nGood 8 mm or more:\n\nFair 5-7 mm 4 mm or less\n\n### Poor",
+"new": "Normal: 15 mm\n\nGood: 8 mm or more\n\nFair: 5-7 mm\n\nPoor: 4 mm or less"
+},
+{
+"file": "ch25_",
+"old": "with intracellular proteins a",
+"new": "with intracellular proteins and thus produce no degenerative changes."
+},
+{
+"file": "ch25_07",
+"old": ", What a\n\n",
+"new": ""
+},
+{
+"file": "ch25_07",
+"old": "r e clinical manifestations of chalcosis?",
+"new": "What are clinical manifestations of chalcosis?"
+},
+{
+"file": "ch24_03",
+"old": "patient should be able to see screening procedure suprathreshold detect simply to is It o a).\n\ns t gross defects. It should not be used to monitor glaucoma.",
+"new": "patient should be able to see (suprathreshold). It is simply a screening procedure to detect gross defects. It should not be used to monitor glaucoma."
 }
 ]

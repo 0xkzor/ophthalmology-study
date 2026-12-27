@@ -156,7 +156,7 @@ Abnormal ERG response. It is graded as follows:
 
 1. Subnormal response. b-wave response is subnormal in early cases of retinitis pigmentosa even before the appearance of ophthalmoscopic signs. A subnormal ERG indicates that a large area of retina is not functioning.
 
-Inversion of b-wave; a-wave amplitude ratio and delay in 30 H, cone flicker response is seen in central retinal vein occlusion (CRVO).
+Inversion of b-wave; a-wave amplitude ratio and delay in 30 H₃ cone flicker response is seen in central retinal vein occlusion (CRVO).
 
 2. Extinguished response is seen when there is complete failure of rods and cones function, e.g. advanced retinitis pigmentosa, complete retinal detachment, central retinal artery occlusion and advanced siderosis.
 
@@ -180,7 +180,7 @@ Electro-oculography is based on the measurement of resting potential of the eye 
 
 Technique (Fig. 24.29). Electrodes are placed over the orbital margin near the medial and lateral canthi. The patient is asked to move the eye sideways (medially and laterally) and keep there for few seconds, during which recording is done. In this procedure, the electrode near the cornea (e.g. electrode placed near lateral canthus, when the eye is rotated laterally) becomes positive. The recording is done every minute for 12 minutes. This procedure is performed first in the dark adapted stage and then repeated for light adapted stage. Normally, the resting potential of the eye decreases during dark adaptation and reaches its peak in light adaptation. Interpretation of results. Results of EOG are interpreted by finding out the Arden ratio as follows:
 
-Maximum height of light peak × 100 Arden ratio= Minimum height of dark trough
+Arden ratio = (Maximum height of light peak ÷ Minimum height of dark trough) × 100 (printed as a fraction times 100)
 
 Normal curve values are 185% or above.
 

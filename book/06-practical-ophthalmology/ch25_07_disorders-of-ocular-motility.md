@@ -446,9 +446,7 @@ What is chalcosis?
 
 Chalcosis refers to the specific changes produced by the alloy of copper in the eye.
 
-Copper ions from the alloy are dissociated electrolytically and deposited under the membranous structures of the eye. Unlike iron ions, these do not enter into chemical combination with intracellular proteins and thus produce no degenerative changes.
-
-, What a
+Copper ions from the alloy are dissociated electrolytically and deposited under the membranous structures of the eye. Unlike iron ions, these do not enter into chemical combination with intracellular proteins and thus produce no degenerative changes.nd thus produce no degenerative changes.
 
 5. Cornea: Abrasion, partial or complete corneal tear, deep corneal opacity.
 
@@ -464,7 +462,7 @@ Copper ions from the alloy are dissociated electrolytically and deposited under 
 
 11. Choroid: Rupture of the choroid, choroidal haemorrhage, choroidal detachment, traumatic choroiditis.
 
-r e clinical manifestations of chalcosis?
+What are clinical manifestations of chalcosis?
 
 1. Kayser-Fleischer ring in cornea.
 

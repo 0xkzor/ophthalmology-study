@@ -408,13 +408,13 @@ Depending upon the amount of ptosis in mm, it is graded as follows:
 
 How do you grade levator function?
 
-Depending upon the amount of lid excursion caused by levator muscle (Burke's method), its function is graded as follows: Normal 15 mm
+Depending upon the amount of lid excursion caused by levator muscle (Burke's method), its function is graded as follows: Normal: 15 mm
 
-Good 8 mm or more:
+Good: 8 mm or more
 
-Fair 5-7 mm 4 mm or less
+Fair: 5-7 mm
 
-### Poor
+Poor: 4 mm or less
 
 Which test is carried out to confirm the diagnosis in a patient with ptosis suspected of myasthenia gravis?
 

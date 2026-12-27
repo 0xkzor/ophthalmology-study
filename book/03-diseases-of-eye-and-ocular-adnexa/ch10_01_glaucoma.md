@@ -175,8 +175,6 @@ Noncolloid constituents in millimols/kg water are glucose (6.0), urea (7), ascor
 
 Oxygen is present in the aqueous humour in dissolved state.
 
-- 
-
 Note. Thus, composition of aqueous is similar to plasma except that it has:
 
 - High concentrations of bicarbonate, chloride ascorbate, pyruvate and lactate; and

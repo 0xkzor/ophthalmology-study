@@ -24,8 +24,6 @@ Acquired cataract
 
 - Common varieties of acquired cataracts Management of cataract in adults
 
-- 
-
 ### Cataract surgery
 
 ### Brief history and overview of cataract surgery
@@ -73,8 +71,6 @@ OP7.6: Administer informed consent and counsel patients for cataract surgery in 
 ## ANATOMY AND PHYSIOLOGY
 
 ## APPLIED ANATOMY
-
-- 
 
 Gross anatomy
 

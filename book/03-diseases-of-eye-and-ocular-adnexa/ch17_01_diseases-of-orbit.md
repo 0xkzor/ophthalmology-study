@@ -216,6 +216,8 @@ Periorbita refers to the periosteum lining the orbital surface of the bones of o
 
 It is a thin but tough connective tissue membrane lining the various intraorbital structures. Though, it is one continuous tissue, but for the descriptive convenience, it has been divided into:
 
+- Fascia bulbi, muscular sheaths,
+
 - Intermuscular septa,
 
 - Membranous expansions of the extraocular muscles

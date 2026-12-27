@@ -118,7 +118,11 @@ binocular loupe is much less than that of uniocular corneal loupe.
 
 Slit-lamp biomicroscope was invented in 1911 by Gullstrand. Today, biomicroscopy forms an invaluable and indispensable part of ophthalmological examination.
 
-Parts):
+### Parts
+
+Slit-lamp consists of three parts (Fig. 26.4):
+
+):
 
 1. Observation system (Microscope)
 

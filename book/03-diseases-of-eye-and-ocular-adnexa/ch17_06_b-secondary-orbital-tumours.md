@@ -166,8 +166,6 @@ ii. Inferior approach is suitable for the lesions located in the inferoanterior 
 
 Transconjunctival route.
 
-.
-
 iii. Medial approach can be performed through:
 
 - Transcutaneous route (Fig. 17.23C)

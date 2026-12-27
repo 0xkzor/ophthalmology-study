@@ -36,7 +36,7 @@ Mechanisms of Vitreous Haemorrhage
 
 - Rapture of normal retinal vessels in PVD, RD, retinal tear, trauma, Terson's syndrome.
 
-- .
+- Blood from adjacent source as in ARMD.
 
 Clinical features
 
@@ -104,7 +104,7 @@ Vitreous loss during cataract extraction.
 
 - Anterior chamber reconstruction after perforating trauma with vitreous loss.
 
-.
+- Subluxated and anteriorly dislocated lens.
 
 ### Surgical technique
 
@@ -198,4 +198,3 @@ PVD).
 
 2. Describe causes, clinical features and complications of posterior vitreous detachment (3. Enumerate causes of vitreous hemorrhage, and its management
 
-.

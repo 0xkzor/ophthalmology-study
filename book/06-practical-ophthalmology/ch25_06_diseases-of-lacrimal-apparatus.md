@@ -186,8 +186,6 @@ Name the important tear film tests performed to diagnose the dry eye.
 
 - Schirmer I test
 
-.
-
 - Rose bengal staining.
 
 What is tear film break-up time?

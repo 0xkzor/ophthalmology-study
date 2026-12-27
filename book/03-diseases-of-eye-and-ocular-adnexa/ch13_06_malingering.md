@@ -42,8 +42,6 @@ otherwise shows little concern for the symptoms and negotiates well with the sur
 
 Blepharospasm
 
-- 
-
 - Pupillary responses are essentially normal and so is the blink response.
 
 - Optokinetic nystagmus is intact.

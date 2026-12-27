@@ -70,7 +70,7 @@ Rosacea keratitis occurs as yellowish white marginal infiltrates, and small ulce
 
 2. Systemic treatment. The essential and most effective treatment of rosacea keratitis is a long course of systemic tetracycline (250 mg QID x 3 weeks, TDS × 3 weeks, BID × 3 weeks, and once a day for 3 months).
 
-## |NON-ULCERATIVE KERATITIS
+## NON-ULCERATIVE KERATITIS
 
 ## SUPERFICIAL PUNCTATE KERATITIS (SPK)
 
@@ -362,7 +362,7 @@ Interstitial keratitis characteristically forms one of the late manifestations o
 
 The clinical features of interstitial keratitis can be divided into three stages: initial progressive stage, florid stage and stage of regression.
 
-1. Initial progressive stage. The disease begins with oedema of the endothelium and deeper stroma, secondary to anterior uveitis, as evidenced by the presence of keratic precipitates (KPS). There is associated pain, lacrimation, photophobia, blepharospasm and circumcorneal injection followed by a diffuse corneal haze giving it a ground glass appearance. This stage lasts for about 2 weeks.
+1. Initial progressive stage. The disease begins with oedema of the endothelium and deeper stroma, secondary to anterior uveitis, as evidenced by the presence of keratic precipitates (KPs). There is associated pain, lacrimation, photophobia, blepharospasm and circumcorneal injection followed by a diffuse corneal haze giving it a ground glass appearance. This stage lasts for about 2 weeks.
 
 2. Florid stage. In this stage, eye remains acutely inflamed. Deep vascularization of cornea, consisting of radial bundle of brush-like vessels develops. Since, these vessels are covered by hazy cornea, they look dull reddish pink which is called 'Salmon patch appearance' (Fig. 6.17). There is often a moderate degree of superficial vascularization. These vessels arising from the terminal arches of conjunctival vessels, run a short distance over the cornea. These vessels and conjunctiva heap at the limbus in the form of epulit. This stage lasts for about 2 months.
 
@@ -382,7 +382,7 @@ The treatment should include topical treatment for keratitis and systemic treatm
 
 - Topical corticosteroid drops, e.g. dexamethasone 0.1% drops every 2-3 hours. As the condition is allergic in origin, corneal clearing occurs with steroids if started well in time and a useful vision is obtained.
 
-.
+- Atropine eye ointment 1% 2-3 times a day.
 
 - Dark goggles to be used for photophobia.
 

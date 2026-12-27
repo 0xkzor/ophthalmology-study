@@ -10,6 +10,8 @@ Emmetropia (optically normal eye) is a state of refraction when the parallel ray
 
 Ametropia (a condition of refractive error) is defined as a state of refraction when the parallel rays of light coming from infinity are focused either in front or behind the retina. It includes myopia, hypermetropia and astigmatism.
 
+Define hypermetropia (long-sightedness).
+
 ).
 
 Hypermetropia is the refractive state of the eye wherein parallel rays of light coming from infinity are focused posterior to the retina, with accommodation at rest.
@@ -268,7 +270,7 @@ Aniseikonia may be optical (due to high anisometropia), retinal (due to stretchi
 
 ## I ACCOMMODATION AND ITS ANOMALIES
 
-.
+Define accommodation.
 
 Accommodation is a mechanism by which the eyes can focus the diverging rays coming from a near object on the retina. In it, there occurs increase in the power of crystalline lens.
 

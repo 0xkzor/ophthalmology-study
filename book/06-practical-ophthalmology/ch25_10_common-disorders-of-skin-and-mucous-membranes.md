@@ -456,6 +456,8 @@ National Programme for Control of Blindness (NPCB) was formulated and launched a
 
 2. To reduce prevalence of blindness from 1.49% to 0.3% by 2000 AD.
 
+What are the present objectives of NPCB & VI?
+
 ?
 
 Present objectives of the NPCB include:

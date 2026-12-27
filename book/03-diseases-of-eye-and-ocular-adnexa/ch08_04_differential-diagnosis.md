@@ -100,7 +100,7 @@ X-rays of chest, paranasal sinuses, sacroiliac joints and lumbar spine.
 
 [p. 156]
 
-## ☐ TREATMENT OF IRIDOCYCLITIS
+## TREATMENT OF IRIDOCYCLITIS
 
 I. Nonspecific treatment
 
@@ -210,7 +210,7 @@ Etiology
 
 - Idiopathic in about 85% cases. Immunogenic predisposition is reported with a positive correlation with HLA-DR2.
 
-, sarcoidosis, Lyme disease and multiple sclerosis.
+- Known causes (15% cases) include tuberculosis, syphilis,, sarcoidosis, Lyme disease and multiple sclerosis.
 
 Clinical features
 

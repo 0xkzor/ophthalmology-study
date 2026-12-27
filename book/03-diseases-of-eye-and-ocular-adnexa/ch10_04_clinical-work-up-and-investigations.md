@@ -110,8 +110,6 @@ Oral carbonic anhydrase inhibitor Acetazolamide and methazolamide are not recomm
 
 Ripasudil (0.4%), and
 
-- 
-
 - Netarsudil (0.02%)
 
 Mechanism of action. These drugs lower the IOP mainly by:

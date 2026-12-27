@@ -56,6 +56,8 @@ II. Mechanical obstruction in lacrimal passages may lie at the level of punctum,
 
 2. Causes in the canaliculi (See page 389).
 
+3. Causes in the lacrimal sac. These include:
+
 :
 
 Congenital mucous membrane folds,
@@ -63,6 +65,8 @@ Congenital mucous membrane folds,
 Traumatic strictures,
 
 - Dacryocystitis,
+
+- Specific infections like tuberculosis and syphilis,
 
 ,
 

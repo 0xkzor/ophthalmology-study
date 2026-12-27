@@ -92,6 +92,16 @@ follows:
 
 - Visual acuity is decreased.
 
+Ocular examination reveals following signs (See Fig. 10.21):
+
+- Lids may be oedematous.
+
+- Conjunctiva is chemosed and congested (both conjunctival and ciliary vessels are congested).
+
+- Cornea becomes oedematous and insensitive.
+
+- Anterior chamber is very shallow (opposite eye normal).
+
 - Gonioscopy reveals angle closed by peripheral anterior synechiae.
 
 4. Absolute glaucoma. Signs are as follows:
@@ -104,17 +114,9 @@ Palpebral aperture is slightly narrow.
 
 In long-standing cases, few prominent and enlarged vessels are seen in the form of 'caput medusae!
 
-Ocular examination reveals following signs (See Fig. 10.21):
-
-- Lids may be oedematous.
-
-- Conjunctiva is chemosed and congested (both conjunctival and ciliary vessels are congested).
-
-- Cornea becomes oedematous and insensitive.
-
 ).
 
-.
+Aqueous flare and cells may be seen in the anterior chamber.
 
 - Pupil is semidilated, vertically oval and fixed.
 
@@ -386,8 +388,6 @@ Thickening of trabecular meshwork
 
 - Peripheral iris stroma hypoplasia.
 
-.
-
 What is buphthalmos?
 
 This term is used when eyeball enlarges (corneal diameter becomes more than 13 mm) in children developing congenital glaucoma at an early age (before the age of 3 years).
@@ -396,7 +396,11 @@ What is the treatment of primary congenital glaucoma?
 
 - Goniotomy
 
-Trabeculotomy).
+Trabeculotomy
+
+- Trabeculectomy (with antifibrosis treatment).
+
+).
 
 What are the causes of secondary congenital glaucoma?
 
@@ -526,11 +530,7 @@ In secondary glaucomas, intraocular pressure is raised due to some other primary
 
 3 Neovascular glaucoma
 
-.
-
 4
-
-.
 
 5. Pseudoexfoliative glaucoma (glaucoma capsulare)
 
@@ -619,7 +619,5 @@ Enumerate the causes of glaucoma in aphakia.
 - Undiagnosed pre-existing POAG
 
 - Steroid-induced glaucoma Epithelial in growth
-
-- 
 
 - Aphakic malignant glaucoma.

@@ -74,11 +74,7 @@ Clinical features
 
 Thinning of neuroretinal rim is more significant.
 
-- 
-
 Splinter haemorrhages at disc are more frequent.
-
-- 
 
 - Peripapillary atrophic changes are more prevalent.
 

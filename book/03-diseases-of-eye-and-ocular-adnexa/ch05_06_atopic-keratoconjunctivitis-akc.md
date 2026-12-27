@@ -2,7 +2,7 @@
 
 [p. 80]
 
-## |ATOPIC KERATOCONJUNCTIVITIS (AKC)
+## ATOPIC KERATOCONJUNCTIVITIS (AKC)
 
 It can be thought of as an adult equivalent of vernal keratoconjunctivitis and is often associated with atopic dermatitis. Most of the patients are young atopic adults, with male predominance.
 
@@ -122,7 +122,7 @@ Labels in the figure: nedocromil are known to relieve the symptoms and; enhance 
 
 4. Steroids may be required in resistant cases.
 
-## |PHLYCTENULAR KERATOCONJUNCTIVITIS
+## PHLYCTENULAR KERATOCONJUNCTIVITIS
 
 Phlyctenular keratoconjunctivitis is a characteristic nodular affection (phlycten) occurring as an allergic response of the conjunctival and corneal epithelium to some endogenous allergens to which they have become sensitized. Phlyctenular conjunctivitis is of worldwide distribution. However, its incidence is higher in developing countries.
 

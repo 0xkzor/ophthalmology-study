@@ -86,7 +86,7 @@ eye and B, Posterior view (SCN, short ciliary nerve; SPCA, short posterior cilia
 
 ## INFLAMMATIONS OF SCLERA
 
-## ☐ EPISCLERITIS
+## EPISCLERITIS
 
 Episcleritis is benign, recurrent, inflammation of the episclera, involving the overlying Tenon's capsule but not the underlying sclera. It typically affects young adults, being twice as common in women than men.
 
@@ -162,8 +162,6 @@ Treatment
 Scleritis refers to an inflammation of the sclera proper. It is a comparatively serious disease which may cause visual impairment and even loss of the eye if treated inadequately. Fortunately, its incidence is much less than that of episcleritis. It usually occurs in elderly patients (40-70 years) involving females more than the males.
 
 Etiology
-
-- 
 
 Overall about 50% cases of scleritis are associated with some systemic diseases, most common being connective tissue diseases.
 

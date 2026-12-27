@@ -88,7 +88,7 @@ Keratoplasty is an operation in which the patient's diseased cornea is replaced 
 
 2. Penetrating keratoplasty (full thickness).
 
-.
+Name the indications for keratoplasty.
 
 ### Anterior Lamellar keratoplasty
 
@@ -216,8 +216,6 @@ History of joint pains to rule out rheumatoid disease
 
 - History of chronic rhinitis and/or sinusitis
 
-- .
-
 Past history should include enquiries about:
 
 - History of similar attacks in the past.
@@ -263,6 +261,8 @@ Related Questions
 ### Define uveitis
 
 Uveitis refers to inflammation of any part or whole of the uveal tract. Uveal tract includes iris, ciliary body and choroid.
+
+How do you classify uveitis?
 
 ?
 
@@ -360,9 +360,7 @@ Keratic precipitates are proteinaceous cellular deposits occurring at the back o
 
 2. Small and medium size KPs are seen in acute and chronic non-granulomatous uveitis. These are composed of lymphocytes and may number in hundreds (usually 40-60).
 
-3. Mutton fat KPs. These typically occur in granulomatous iridocyclitis and are composed of epithelioid cells and macrophages. They are large, thick, fluffy, lardaceous KPS, having a greasy or waxy appearance. They are usually few
-
-.
+3. Mutton fat KPs. These typically occur in granulomatous iridocyclitis and are composed of epithelioid cells and macrophages. They are large, thick, fluffy, lardaceous KPs, having a greasy or waxy appearance. They are usually few
 
 (10-15) in number.
 
@@ -538,7 +536,7 @@ What are ocular lesions of sarcoidosis?
 
 5. Iridocyclitis may occur as:
 
-Acute iridocyclitis - Chronic granulomatous iridocyclitis (more common) with Koeppe's and Busacca's nodules on the iris and mutton fat KPS Uveoparotid fever (Heerfordt's syndrome).
+Acute iridocyclitis - Chronic granulomatous iridocyclitis (more common) with Koeppe's and Busacca's nodules on the iris and mutton fat KPs Uveoparotid fever (Heerfordt's syndrome).
 
 6. Vitritis with snowball opacities
 

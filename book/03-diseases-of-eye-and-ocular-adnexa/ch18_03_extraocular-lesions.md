@@ -82,7 +82,7 @@ I. Exciting (injured) eye. It shows clinical features of persistent low grade pl
 
 - Symptoms. Sensitivity to light (photophobia) and transient indistinctness of near objects (due to weakening of accommodation) are the earliest symptoms.
 
-- Signs. In this stage, the first sign may be presence of retrolental flare and cells or the presence of a few keratic precipitates (KPS) on back of cornea. Other signs includes mild ciliary congestion, slight tenderness of the globe, fine vitreous haze and disc oedema which is seen occasionally.
+- Signs. In this stage, the first sign may be presence of retrolental flare and cells or the presence of a few keratic precipitates (KPs) on back of cornea. Other signs includes mild ciliary congestion, slight tenderness of the globe, fine vitreous haze and disc oedema which is seen occasionally.
 
 2. Fully-developed stage. It is clinically characterised by typical signs and symptoms consistent with acute plastic iridocyclitis (See page 161).
 

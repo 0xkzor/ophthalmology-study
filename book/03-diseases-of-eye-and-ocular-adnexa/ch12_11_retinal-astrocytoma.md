@@ -144,6 +144,8 @@ Ocular manifestations
 
 1. Eyelid neurofibromas are described on page 379.
 
+2. Orbital lesions include optic nerve gliomas, neurilemmona,
+
 , plexiform neurofibroma and meningioma.
 
 3. Intraocular lesions include:

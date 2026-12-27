@@ -262,8 +262,6 @@ iii. X-linked Endothelial Corneal Dystrophy
 
 Onset and course. X-linked endothelial corneal dystrophy
 
-- 
-
 ![FIGURE 6.28](../../images/03-diseases-of-eye-and-ocular-adnexa/ch06_p127_fig6-28.jpg)
 
 **Fig. 6.28 Posterior polymorphous corneal dystrophy**

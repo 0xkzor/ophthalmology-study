@@ -108,11 +108,7 @@ Phlyctenular keratitis
 
 Exposure keratitis
 
-- 
-
 Neurotrophic keratopathy
-
-- 
 
 - Keratomalacia
 
@@ -194,9 +190,7 @@ Predisposing factors for development of bacterial keratitis are:
 
 - Corneal abrasion due to small foreign body, misdirected cilia, concretions and trivial trauma in contact lens wearers or otherwise.
 
-.
-
-- 
+- Epithelial drying as in xerosis and exposure keratitis.
 
 - Necrosis of epithelium as in keratomalacia.
 

@@ -16,8 +16,6 @@ Including Practical Manual
 
 As per the Competency-based Medical Education Curriculum (NMC)
 
--
-
 AK Khurana 10th Edition
 
 Available only with Genuine Book
@@ -53,8 +51,6 @@ COATER
 ## BEBATCH THE CODE
 
 Scratch, Scan JAYPEE & Validate
-
--
 
 JAYPEE
 

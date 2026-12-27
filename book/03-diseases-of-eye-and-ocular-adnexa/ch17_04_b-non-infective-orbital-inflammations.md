@@ -172,7 +172,7 @@ Clinical features (Fig. 17.11)
 
 - Fullness of eyelids due to puffy oedematous swelling (Enroth's sign);
 
-.
+- Difficulty in eversion of upper lid (Gifford's sign).
 
 - Infrequent blinking (Stellwag's sign).
 
@@ -264,7 +264,7 @@ For initial CAS, score items 1-7 considered are: 1. Spontaneous orbital pain, 2.
 
 IV. VISA Classification is an other system based on clinical activity score and thus allows to assess the severity and activity of the disease. VISA stands for four severity parameters each of which is given a grading score with a maximum score of 20 for all the parameters, as below:
 
-: 01
+- Vision (visual acuity, color vision): 01: 01
 
 - Inflammation (congestion): 10
 

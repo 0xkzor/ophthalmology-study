@@ -76,6 +76,8 @@ I. Treatment of NPDR
 
 - Pregnancy.
 
+II. Treatment of diabetic macular edema (DME)
+
 )
 
 a. Non-tractional DME
@@ -243,8 +245,6 @@ Zone I risk factors:
 Primary risk factors are:
 
 Prematurity (gestational age 34 weeks)
-
-.
 
 - Low birth weight (<2000 g)
 

@@ -42,8 +42,6 @@ Following hereditary optic neuropathies are also known: Kjer or Dominant Optic A
 
 Inheritance; AD
 
-- 
-
 - Age at presentation; 5-10 years, bilateral insidious visual loss Systemic association; sensorineural hearing loss
 
 ![FIGURE 13.12](../../images/03-diseases-of-eye-and-ocular-adnexa/ch13_p312_fig13-12.jpg)
@@ -59,8 +57,6 @@ Behr Hereditary Optic Neuropathy
 Inheritance: AR
 
 Age at presentation: 1st decade
-
-- 
 
 Systemic associations: Ataxia, nystagmus. MR
 

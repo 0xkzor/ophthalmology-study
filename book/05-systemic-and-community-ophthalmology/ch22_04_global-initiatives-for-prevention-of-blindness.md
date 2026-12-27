@@ -18,7 +18,9 @@ Major global initiatives taken for prevention of blindness are:
 
 Universal Eye Health: Global Action Plan
 
-- Global Eye Health: Vision Beyond 2020.
+- Global Eye Health: Vision Beyond 2020
+
+- Vision for Everyone: A United Nations Resolution.
 
 ## WHO: PREVENTION OF BLINDNESS PROGRAMME
 
@@ -208,7 +210,7 @@ The approach to achieving the goals of 2030 in Sight centres around these three 
 
 - Setting new targets and holding government to account for reaching them.
 
-.
+- Leveraging school and education settings.
 
 - Targeting employers.
 

@@ -244,11 +244,11 @@ Signs
 
 American Optometric Association (AOA) has defined three grades of hypermetropia as below:
 
-- Low hypermetropia, when the error is <+2D.
+- Low hypermetropia, when the error is ≤+2D.
 
 - Moderate hypermetropia, when the error is between +2 to +5D.
 
-- High hypermetropia, when the error is > +5D.
+- High hypermetropia, when the error is ≥+5D.
 
 ### Complications
 

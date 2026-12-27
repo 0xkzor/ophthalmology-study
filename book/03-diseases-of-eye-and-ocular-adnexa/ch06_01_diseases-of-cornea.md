@@ -106,8 +106,6 @@ Dimensions
 
 Refractive index of the cornea is 1.376.
 
-- 
-
 - Refractive power of the cornea is about 43 dioptres, which is roughly three-fourth of the total refractive power of the eye (60 dioptres). Cornea is steep at birth (+53 D) and becomes flatter with age (+43 D by 2 years). It is worth noting that refractive power of anterior surface of cornea is about +48 D; but due to negative power (-5.80 D) of the posterior corneal surface, the overall corneal power is less, i.e. + 43-44 D. Most of the refraction in eye occurs at anterior surface of cornea (air-tear interface). Thus, anterior surface of cornea is the most important refractive structure of eye.
 
 ### Histology
@@ -118,7 +116,7 @@ Histologically, the cornea consists of six layers. From anterior to posterior th
 
 - Bowman's membrane,
 
-- Substantia propria (corneal stroma),),
+- Substantia propria (corneal stroma), Pre-Descemet's membrane (Dua's layer),),
 
 Descemet's membrane and
 

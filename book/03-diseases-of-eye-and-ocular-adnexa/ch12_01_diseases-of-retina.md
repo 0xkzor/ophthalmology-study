@@ -40,8 +40,6 @@
 
 Retinal dystrophies Hereditary macular dystrophy
 
-- 
-
 - Vitreoretinal dystrophy
 
 ## MACULAR DISORDERS

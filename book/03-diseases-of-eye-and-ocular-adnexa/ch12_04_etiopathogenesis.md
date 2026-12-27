@@ -142,7 +142,11 @@ Moderate NPDR
 
 - Severe NPDR
 
-- Very severe NPDR)
+- Very severe NPDR
+
+II. Proliferative diabetic retinopathy (PDR)
+
+)
 
 - PDR without high-risks (early PDR)
 

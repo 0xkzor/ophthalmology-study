@@ -332,8 +332,6 @@ Clinical features of PACG given below, are similar to that of POAG except that a
 
 Optic disc shows glaucomatous cupping.
 
-.
-
 - Visual field defects similar to POAG occur (See page 226).
 
 - Gonioscopy reveals more than 270° of angle closure along with peripheral anterior synechiae (PAS).

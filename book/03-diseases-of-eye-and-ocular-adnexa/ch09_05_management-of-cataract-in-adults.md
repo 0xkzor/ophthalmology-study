@@ -90,7 +90,7 @@ include:
 
 - Cornea should be examined to note any scarring, endothelial status (guttata). In patients with suspicion of endothelial dystrophy, specular microscopy examination should be carried out for endothelial cell count and morphology. Normal cell count in elderly patients is 2000-2500 cell/mm². Special care is needed in patients with cell counts below 1500 cells/mm².
 
-- Keratic precipitates (KPS) noted at the back of cornea suggest management of subtle uveitis before the cataract surgery.
+- Keratic precipitates (KPs) noted at the back of cornea suggest management of subtle uveitis before the cataract surgery.
 
 - Cataractous lens should be evaluated for morphology and maturity of cataract and for grade of nuclear sclerosis
 
@@ -232,6 +232,8 @@ Conventional ECCE versus SICS
 
 Conventional large incision ECCE, though still being performed by a few surgeons, has been largely replaced by manual small incision cataract surgery (SICS) and phacoemulsification techniques.
 
+Demerits of conventional ECCE over SICS include:
+
 :
 
 Long incision (10 to 12 mm).
@@ -241,8 +243,6 @@ Long incision (10 to 12 mm).
 [p. 195]
 
 - Open chamber surgery with high risk of vitreous prolapse, intraoperative hard eye and expulsive choroidal haemorrhage. High incidence of postoperative astigmatism.
-
-.
 
 - Postoperative suture-related problems like irritation and suture abscess, etc.
 

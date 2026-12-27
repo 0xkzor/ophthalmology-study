@@ -63,6 +63,7 @@ Collected by program from the text ("long form (ABBR)"). Use them as extra searc
 | CDC | Contact dermatoconjunctivitis |
 | CDCR | Canaliculodacryocystorhinostomy |
 | CF | Counting Fingers |
+| CGHS | Central Government Health Scheme |
 | CGRN | Childhood Glaucoma Research Network |
 | CHVT | Computerized Home Vision Therapy |
 | CK | Conductive keratoplasty |
@@ -102,6 +103,7 @@ Collected by program from the text ("long form (ABBR)"). Use them as extra searc
 | DLCP | Diode laser cyclophotocoagulation |
 | DLE | Disseminated lupus erythematosus |
 | DLK | Deep lamellar keratoplasty |
+| DME | diabetic macular edema |
 | DOA | Dominant Optic Atrophy |
 | DPM | District Programme Manager |
 | DR | Diabetic retinopathy |
@@ -177,7 +179,6 @@ Collected by program from the text ("long form (ABBR)"). Use them as extra searc
 | JIA | Juvenile idiopathic arthritis |
 | JOAG | Juvenile Open Angle Glaucoma |
 | KP | Keratoprosthesis |
-| KPS | Keratic precipitates |
 | KPs | Keratic precipitates |
 | LCD | Liquid crystal display |
 | LDH | Lactic dehydrogenase |
@@ -252,7 +253,7 @@ Collected by program from the text ("long form (ABBR)"). Use them as extra searc
 | PCNSL | primary central nervous system lymphoma |
 | PCO | Posterior capsule opacification |
 | PCR | Polymerase chain reaction |
-| PDR | proliferative diabetic retinopathy |
+| PDR | Proliferative diabetic retinopathy |
 | PDS | pigment dispersion syndrome |
 | PED | pigment epithelial defect |
 | PFR | plain film radiology |
@@ -308,6 +309,7 @@ Collected by program from the text ("long form (ABBR)"). Use them as extra searc
 | SLO | Scanning laser ophthalmology |
 | SLP | Scanning laser polarimetry |
 | SLT | selective laser trabeculoplasty |
+| SMCD | Subepithelial mucinous corneal dystrophy |
 | SMP | Simultaneous macular perception |
 | SNP | Single nucleotide polymorphisms |
 | SNS | Spasmus nutans syndrome |

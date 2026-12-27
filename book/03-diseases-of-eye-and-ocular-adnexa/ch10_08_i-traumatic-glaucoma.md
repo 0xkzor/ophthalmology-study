@@ -152,6 +152,8 @@ A. External filtration surgery
 
 :
 
+B. Internal filtration surgeries include:
+
 Angle-based surgeries:
 
 - Goniotomy and trabeculotomy. These operations are indicated in congenital and developmental glucomas (See page 220),

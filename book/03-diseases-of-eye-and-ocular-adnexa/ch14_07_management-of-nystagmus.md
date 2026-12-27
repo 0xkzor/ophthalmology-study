@@ -34,7 +34,7 @@ Short Answer Questions
 
 2. Uniocular movements of eye.
 
-.
+- Binocular movements of eye.
 
 4. Grades of binocular single vision.
 

@@ -255,8 +255,6 @@ Symptoms of active trachoma are determined by the absence or presence of seconda
 
 Slight stickiness of the lids, and
 
-.
-
 - Scanty mucoid discharge.
 
 Note. The above symptoms are so mild that the disease is usually neglected so, the term trachoma dubium was suggested.

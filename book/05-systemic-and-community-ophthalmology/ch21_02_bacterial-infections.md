@@ -76,8 +76,6 @@ Ocular lesions include:
 
 - Neuroretinitis Retinal vasculitis Dacryocystitis
 
-- 
-
 - Dacroadenitis
 
 - Orbital periostitis.
@@ -394,8 +392,6 @@ Trisomy 21 (G Trisomy or Down's syndrome)
 
 - Cataract
 
-- 
-
 - Iris hypoplasia
 
 - Keratoconus.
@@ -566,11 +562,7 @@ Chloramphenicol
 
 - Tetracycline: Pseudotumour cerebri, Transient myopia.
 
-- 
-
 Antimalarial
-
-- 
 
 Chloroquine
 

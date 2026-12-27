@@ -302,7 +302,9 @@ Depending upon the severity of the ectropion, following three operations are com
 
 2. Horizontal shortening
 
-3. Byron-Smith's modified Kuhnt-Szymanowski operation.
+3. Byron-Smith's modified Kuhnt-Szymanowski operation
+
+4. Lateral tarsal strip.
 
 symblepharon?
 
@@ -366,7 +368,7 @@ Eyelid crease and function of orbicularis Presence of Jaw winking phenomenon Ass
 
 3. Assessment of levator function
 
-.
+4. Special investigations for acquired ptosis.
 
 ## RELATED QUESTIONS
 

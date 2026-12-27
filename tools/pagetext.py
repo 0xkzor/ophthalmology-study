@@ -1,6 +1,14 @@
 """Page reading: vFlat lines (reading order) + Windows OCR words, aligned token by token. Differences are listed for a look at the picture."""
 import json,re,collections,difflib,os
 def load(kind,n):return json.load(open(f'raw/{kind}/{n:03d}.json',encoding='utf8'))
+_LOST=None
+def _lost_for(n):
+    global _LOST
+    if _LOST is None:
+        _LOST={}
+        if os.path.exists('tools/lost_add.json'):
+            for e in json.load(open('tools/lost_add.json',encoding='utf8')):_LOST.setdefault(e['pdf'],[]).append(e)
+    return _LOST.get(n,[])
 def vlines(n):
     """vFlat words -> printed lines [{t,x0,y0,x1,y1,words:[(text,x,y,w,h)]}], in vFlat order, split pieces of one line joined."""
     j=load('vflat',n);L=[]
@@ -17,6 +25,13 @@ def vlines(n):
     out=[]
     for c in L:
         ws=c['w'];out.append(dict(t=' '.join(a[0] for a in ws),x0=min(a[1] for a in ws),y0=min(a[2] for a in ws),x1=max(a[1]+a[3] for a in ws),y1=max(a[2]+a[4] for a in ws),words=ws))
+    # whole lines the first reader dropped but the second reader has (checked on the photo): tools/lost_add.json. Appended at the END so no line number changes.
+    for e in _lost_for(n):
+        x,y,w,h=e['box'];toks=e['text'].split();tot=sum(len(t)+1 for t in toks);cx=x;ws=[]
+        if e.get('bullet'):ws.append(('•',x-34,y,24,h))
+        for t in toks:
+            tw=w*(len(t)+1)/tot;ws.append((t,cx,y,tw*0.9,h));cx+=tw
+        out.append(dict(t=' '.join(a[0] for a in ws),x0=min(a[1] for a in ws),y0=y,x1=x+w,y1=y+h,words=ws))
     return out
 def wwords(n):
     j=load('winocr',n);return [w for l in j['lines'] for w in l]

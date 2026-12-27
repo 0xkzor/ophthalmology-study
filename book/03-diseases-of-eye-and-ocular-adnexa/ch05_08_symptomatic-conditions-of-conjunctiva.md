@@ -152,11 +152,7 @@ In the palpebral region and fornices, it looks pinkish because of underlying fib
 
 Causes. Conjunctiva may show discolouration in various local and systemic diseases given below:
 
-1. Red discolouration. A bright red homogeneous dis-
-
-**Fig. 5.34).**
-
-Labels in the figure: coloration suggests subconjunctival haemorrhage (See.
+1. Red discolouration. A bright red homogeneous discolouration suggests subconjunctival haemorrhage (See Fig. 5.34).
 
 2. Yellow discolouration. It may occur due to: (i) bile pigments in jaundice, (ii) blood pigments in malaria and yellow fever, (iii) conjunctival fat in elder and Negro patients.
 

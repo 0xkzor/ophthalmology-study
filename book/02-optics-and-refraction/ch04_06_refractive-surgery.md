@@ -150,7 +150,9 @@ Refractive surgical techniques employed for myopia can be adapted to correct ast
 
 2. Limbal relaxing incisions (LRIs) are useful for correcting astigmatism of up to 2D. These are especially used during cataract surgery and should preferably be made with the help of a diamond knife.
 
-3. Corneal relaxing incisions (CRIS), similar to LRIS, can correct astigmatism up to 2D and are made with diamond knife. Now-a-days CRIS are also made with femtosecond laser during FLACS).
+3. Corneal relaxing incisions (CRIS), similar to LRIS, can correct astigmatism up to 2D and are made with diamond knife. Now-a-days CRIS are also made with femtosecond laser during femtosecond-laser assisted cataract surgery (FLACS).
+
+FLACS).
 
 4. Photo-astigmatic refractive keratotomy (PARK) is performed using excimer laser.
 

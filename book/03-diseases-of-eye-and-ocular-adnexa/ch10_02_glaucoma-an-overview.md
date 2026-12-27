@@ -152,9 +152,7 @@ Clinical features
 
 6. Lens becomes antero-posteriorly flat due to stretching of zonules and may even subluxate backward.
 
-10.6 Corneal enlargement in a child with Fig.
-
-congenital glaucoma
+**Fig. 10.6 Corneal enlargement in a child with congenital glaucoma**
 
 7. Optic disc may show variable cupping and atrophy especially after third year.
 
@@ -302,11 +300,7 @@ Weber syndrome (50% cases) and Von Recklinghausen's neurofibromatosis (25% cases
 
 (mucopolysaccharidosis) and Zellweger syndrome (hepato-
 
-.
-
 cerebral renal syndrome).
-
-- 
 
 III. Glaucoma Associated with Acquired Conditions
 

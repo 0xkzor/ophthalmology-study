@@ -220,9 +220,7 @@ These are aqueous solutions which sub-serve the following functions:
 
 3. Balanced salt solution (BSS) plus Composition: The concentration of constituents of BSS Plus, also known as GBR (glutathione, bicarbonate, Ringers) in mmol/L is NaCl (122.2), KCl (5.08), MgCl₂ (0.98), disodium phosphate (2.5), dextrose (5.11), oxidized glutathione (0.30), and sodium bicarbonate (25).
 
-pH of BSS plus is 7.4,
-
-.
+pH of BSS plus is 7.4, Osmolality (mosm) is 305.
 
 Advantages of BSS plus are as below:
 
@@ -255,8 +253,6 @@ Salient features of commercially available irrigating solutions
 1. Lactated Ringers solution),
 
 *Composition* in mMoles/liter is: NaCl (102), KCl (4), CaCl₂ (3), and sodium lactate (28).
-
-.
 
 pH of lactate Ringers solution is 7.2.
 

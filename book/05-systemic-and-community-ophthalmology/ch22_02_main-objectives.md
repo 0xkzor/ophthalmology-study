@@ -80,7 +80,7 @@ The primary purpose of the State Health Society (Blindness Division) under the N
 
 Composition
 
-.
+- Chairman: State Mission Director/Secretary.
 
 - Vice-Chairman: Director Health Services
 
@@ -354,7 +354,7 @@ Targets, include:
 
 - Establishment of paediatric ophthalmology units.
 
-.
+- Establishment of refraction services and low vision centers..
 
 3. Refractive errors and low vision
 

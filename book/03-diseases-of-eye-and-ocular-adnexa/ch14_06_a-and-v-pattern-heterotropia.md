@@ -10,8 +10,6 @@ The terms 'A' or 'V' pattern squint are labeled when the amount of deviation in 
 
 'A' and 'V' esotropia. In 'A' esotropia, the amount of deviation increases in upward gaze and decreases in downward gaze. The reverse occurs in 'V' esotropia.
 
-- 
-
 'A' and 'V' exotropia. In 'A' exotropia, the amount of deviation decreases in upward gaze and increases in downward gaze. The reverse occurs in 'V' exotropia.
 
 Etiology
@@ -267,6 +265,8 @@ Characteristic features are:
 Note. While testing visual acuity in such patients, one eye should be fogged (by adding plus lenses in front) rather than occluding to minimize induction of latent nystagmus.
 
 3. Spasmus Nutans syndrome (SNS) is the 3rd most common nystagmus seen in infancy.
+
+Characteristic features include:
 
 :
 

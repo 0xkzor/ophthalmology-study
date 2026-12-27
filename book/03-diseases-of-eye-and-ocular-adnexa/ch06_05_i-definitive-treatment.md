@@ -312,8 +312,6 @@ III. Local therapy for ocular lesions
 
 Topical steroid eye drops 4 times a day.
 
-- 
-
 - Cycloplegics such as cyclopentolate eye drops BD or atropine eye ointment OD.
 
 - Topical acyclovir 3% eye ointment should be instilled 5 times a day for about 2 weeks.

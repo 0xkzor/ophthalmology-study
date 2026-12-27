@@ -82,8 +82,6 @@ Cytosine arabinoside. Yet not available commercially.
 
 Trifluorothymidine used as 1% drops 4 times a day in HSK.
 
-- 
-
 - Acyclovir used as 3% ointment 5 times a day in HSK and herpes zoster keratitis. Oral dose for herpes zoster ophthalmicus is 800 mg, 5 times a day for 5-7 days.
 
 - Ganciclovir used for cytomegalovirus (CMV) retinitis as 5 mg/kg body weight bd for 2-3 weeks followed by maintenance dose once a day.
@@ -125,8 +123,6 @@ Beta-blockers
 Adrenergic Brimonidine
 
 - Decreases aqueous agonists Apraclonidine humour production
-
-- 
 
 Carbonic Acetazolamide
 
@@ -213,8 +209,6 @@ Enumerate the mechanisms by which corticosteroids act as anti-inflammatory drugs
 - Inhibition of lysosome release from granulocytes.
 
 - Increased stabilization of intraocular lysosomal membranes. Suppression of circulating lymphocytes.
-
-- 
 
 Name the topical preparations of corticosteroids.
 

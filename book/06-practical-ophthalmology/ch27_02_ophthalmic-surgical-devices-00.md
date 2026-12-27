@@ -146,7 +146,11 @@ In autoclaving, sterilization occurs due to the latent heat which is given out w
 
 Autoclave is a machine available in varying sizes and types and uses steam and high pressure to kill microbe and spores. Time needed for sterilization depends on the temperature and pressure achieved by the machine. Table top autoclaves are compact machines used to autoclave instruments in short time.
 
-B. Chemical sterilization:
+B. Chemical sterilization
+
+Chemical sterilization agents include:
+
+:
 
 Alkylating agents
 

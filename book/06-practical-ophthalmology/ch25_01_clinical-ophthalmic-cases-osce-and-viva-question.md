@@ -774,8 +774,6 @@ Ocular involvement in herpes zoster ophthalmicus is associated with involvement 
 
 Nasociliary nerve.
 
-- 
-
 What are the characteristic features of herpes zoster?
 
 1. Fever and malaise occur at the onset.

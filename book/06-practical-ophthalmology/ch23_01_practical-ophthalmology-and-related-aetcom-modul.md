@@ -30,8 +30,6 @@ Modules related to clinical training
 
 Ophthalmic instruments and operative ophthalmology
 
-- 
-
 - Essentiality and utility
 
 - Objectively structured practical examination (OSPE)
@@ -159,8 +157,6 @@ Questions framed for evaluation
 - Enumerate its uses
 
 Any alternate device to it
-
-- 
 
 Specific questions for each device.
 

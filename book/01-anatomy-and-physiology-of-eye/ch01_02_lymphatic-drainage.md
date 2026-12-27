@@ -36,8 +36,6 @@ Primordia from which eyeball and its related structures are derived include:
 
 - Visceral mesoderm of maxillary processes.
 
-.
-
 Before going into the development of individual structure, it will be helpful to understand the formation of optic vesicle, lens placode, optic cup and changes in the surrounding mesenchyme, which play a major role in the development of the eye and its related structures.
 
 ## FORMATION OF OPTIC VESICLE AND OPTIC
@@ -258,8 +256,6 @@ Based on the above description, the various structures derived from the embryoni
 
 Epithelium of the conjunctiva
 
-.
-
 - Lacrimal gland
 
 - Epithelium of eyelids and its derivatives viz., cilia, tarsal glands and conjunctival glands
@@ -283,8 +279,6 @@ Optic nerve (neuroglia and nervous elements only)
 - Secondary vitreous
 
 - Ciliary zonules (tertiary vitreous).
-
-- 
 
 3. Neural crest cells derived mesenchyme
 

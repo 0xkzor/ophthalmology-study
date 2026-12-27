@@ -32,6 +32,8 @@ iii. It may extend out through sclera along the vessels, presenting as an epibul
 
 These are similar to that of choroidal melanoma.
 
+Investigations required in a suspected case include:
+
 :
 
 - B-scan ultrasonography,

@@ -212,6 +212,8 @@ Describe the features of the images formed by a concave mirror for different pos
 
 See Table 26.3.
 
+What is total internal reflection?
+
 ?
 
 When a ray of light travelling from an optically denser medium to an optically rarer medium is incident at an angle greater than the critical angle of the pair of media in contact, the ray is totally reflected back into the denser medium. This phenomenon is called total internal reflection.

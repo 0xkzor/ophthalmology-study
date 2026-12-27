@@ -92,8 +92,6 @@ Treatment. Keratitis is treated with antiviral drugs and cycloplegics. Steroids 
 
 Cytomegalovirus (CMV) retinitis usually occurs in immuno-compromised patients, e.g. those suffering from AIDS, on cytotoxic chemotherapy, or long-term immunosuppression following renal transplantation. It is the most frequent (40% prevalence) ocular opportunistic infection in patients with AIDS. It occurs only when CD4+ counts <50 cells mm.³ However, since the advent of Highly Active Antiretroviral Therapy (HAART) there has occured a dramatic reduction in CMV retinitis.
 
-- 
-
 ### Clinical features
 
 Symptoms. Often asymptomatic, some patients may present with scotoma or decreased vision and/or floaters in one or both eyes.

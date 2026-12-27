@@ -271,6 +271,8 @@ Phacolysis (laser phaco surgery) in phacoemulsification technique of cataract ex
 
 2. Femtosecond laser and its uses. The femtosecond laser uses an infrared beam of light to precisely separate the tissues through photodisruption by generating pulses as short as one-quadrillionth of a second (10-15 femtosecond). It has a wavelength of 1053 nm.
 
+Therapeutic applications of excimer lasers:
+
 :
 
 - Photorefractive keratectomy (PRK), disorder.

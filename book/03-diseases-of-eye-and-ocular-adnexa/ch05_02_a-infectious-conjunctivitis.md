@@ -102,8 +102,6 @@ Mucopurulent discharge from the eyes.
 
 Sticking together of lid margins with discharge during sleep.
 
-- 
-
 Slight blurring of vision due to mucous flakes in front of
 
 - cornea.

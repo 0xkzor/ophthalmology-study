@@ -201,6 +201,8 @@ Position of the head and chin should be noted first of all. Components of head p
 
 - Head tilt, towards right or left shoulder
 
+- Chin lifted or depressed.
+
 Head posture may be abnormal in:
 
 - A patient with paralytic squint (head is turned in the direction of the action of paralysed muscle to avoid diplopia), and
@@ -216,8 +218,6 @@ Head posture may be abnormal in:
 - Facial asymmetry may be noted in patient with Bell's palsy and facial hemiatrophy.
 
 3. Examination of eyebrows
-
-- 
 
 - Level of the two eyebrows may be changed in a patient with ptosis (due to overaction of frontalis).
 
@@ -421,8 +421,6 @@ Normal conjunctiva is a thin semi-transparent structure. A fine network of vesse
 
 - depicted in Table 24.3.
 
-- 
-
 - Conjunctival chemosis (oedema) may be observed in allergic and infective inflammatory conditions.
 
 - Follicles. These are seen as greyish white raised areas (mimicking boiled sago-grains) on fornices and palpebral conjunctiva. Follicles represent areas of aggregation of lymphocytes. Follicles may be seen in following conditions:
@@ -432,6 +430,8 @@ Normal conjunctiva is a thin semi-transparent structure. A fine network of vesse
 - Acute follicular conjunctivitis
 
 - Chronic follicular conjunctivitis.
+
+- Benign (School) folliculosis.
 
 - Papillae are seen as reddish raised areas with flat tops and velvety appearance. These represent areas of vascular and epithelial hyperplasia. Papillae are seen in the following conditions:
 
@@ -610,7 +610,7 @@ Eyelid closure, due to depressed acetylcholine levels. This explains reduced cor
 
 Hormonal. Decreased sensitivity pre-ovulatory and during pregnancy.
 
-viii. Back of cornea should be examined for keratic precipitates (KPS) which are cellular deposits and a sign of anterior uveitis. KPs can be of different types such as fine, pigmented or mutton fat. Following types of KPs may be seen:
+viii. Back of cornea should be examined for keratic precipitates (KPs) which are cellular deposits and a sign of anterior uveitis. KPs can be of different types such as fine, pigmented or mutton fat. Following types of KPs may be seen:
 
 i. Mutton fat KPs. These typically occur in granulomatous iridocyclitis and are composed of epithelioid cells and macrophages. They are large, thick, fluffy, lardaceous KPs, having a greasy or waxy appearance. Mutton fat KPs are usually a few (10 to 15) in number.
 
@@ -665,8 +665,6 @@ Black colour
 Blue colour
 
 - Edema
-
-- 
 
 - Small circles for epithelial edema
 
@@ -826,11 +824,15 @@ Causes of miosis
 
 Horner's syndrome.
 
+- Head injury (Pontine haemorrhage).
+
 ).
 
 - Senile rigid miotic pupil.
 
 - Due to effect of strong light.
+
+- During sleep pupil is pinpoint.
 
 Causes of mydriasis
 

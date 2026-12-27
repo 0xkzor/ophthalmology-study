@@ -34,7 +34,11 @@ II. Peripheral degenerations
 
 5. Mooren's ulcer
 
-6. Pellucid marginal degeneration).
+6. Pellucid marginal degeneration
+
+7. Furrow degeneration (senile marginal degeneration).
+
+).
 
 ### B. Depending upon etiology
 
@@ -53,8 +57,6 @@ II. Pathological degenerations.
 - Fatty degeneration,
 
 Amyloidosis,
-
-- 
 
 - Calcific degeneration,
 
@@ -262,11 +264,9 @@ I. Epithelial and subepithelial dystrophies).
 
 1. Epithelial basement membrane dystrophy (EBMD 2. Meesmann corneal dystrophy (MECD)
 
-.
-
 3. Epithelial recurrent erosion dystrophy (ERED).
 
-).
+4. Subepithelial mucinous corneal dystrophy (SMCD).).
 
 5. Lisch epithelial corneal dystrophy (LECD).
 

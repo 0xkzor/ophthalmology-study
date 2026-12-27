@@ -278,6 +278,8 @@ It is a rare condition usually bilateral in which amorphous amyloid material is 
 
 Vitreous opacities in amyloidosis are characteristically linear with footplate attachments to the retina and the posterior lens surface. These opacities in the anterior vitreous gel produce a characteristic, glasswood appearance.
 
+Vitreous opacities are often associated with:
+
 :
 
 - Perivasculitis,

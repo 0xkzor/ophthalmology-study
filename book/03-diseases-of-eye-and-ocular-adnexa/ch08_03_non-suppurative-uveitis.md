@@ -14,11 +14,11 @@ Posterior uveitis
 
 - Panuveitis
 
+## ANTERIOR UVEITIS (IRIDOCYCLITIS)
+
 )
 
 ## DEFINITION
-
-.
 
 Anterior uveitis (AU) is inflammation of the uveal tissue from iris up to pars plicata of ciliary body, i.e. anterior uveal tissue. It may be subdivided into:
 
@@ -82,7 +82,7 @@ C. Corneal signs include corneal oedema, KPs and posterior corneal opacities.
 
 1. Corneal oedema is due to toxic endotheliitis and raised intraocular pressure when present.
 
-2. Keratic precipitates (KPS) are the pathognomonic sign of anterior uveitis. These are proteinaceous-cellular deposits occurring at the back of cornea.
+2. Keratic precipitates (KPs) are the pathognomonic sign of anterior uveitis. These are proteinaceous-cellular deposits occurring at the back of cornea.
 
 Mostly, these are arranged in a triangular fashion (Arlt triangle) occupying the centre and inferior part of cornea due to gravity and convection currents in the aqueous humour (Fig. 8.9). The composition and morphology of KPs varies with the severity, duration and type of uveitis. Following types of KPs may be seen:
 
@@ -96,11 +96,11 @@ Labels in the figure: Circumcorneal; congestion; Segmental; posterior synechia; 
 
 ![FIGURE 8.9](../../images/03-diseases-of-eye-and-ocular-adnexa/ch08_p151_fig8-9.jpg)
 
-**Fig. 8.9 Keratic precipitates (KPS): A, Diagrammatic depiction; B, Clinical photograph of a patient with granulomatous anterior uveitis showing mutton fat KPs and broad segmental synechiae**
+**Fig. 8.9 Keratic precipitates (KPs): A, Diagrammatic depiction; B, Clinical photograph of a patient with granulomatous anterior uveitis showing mutton fat KPs and broad segmental synechiae**
 
 Labels in the figure: 1992 90; do; Atoomalguk worl; B.
 
-i. Mutton fat KPs. These typically occur in granulomatous iridocyclitis and are composed of epithelioid cells and macrophages. They are large, thick, fluffy, lardaceous KPS, having a greasy or waxy appearance. Mutton fat KPs are usually a few (10 to 15) in number (Fig. 8.9B).
+i. Mutton fat KPs. These typically occur in granulomatous iridocyclitis and are composed of epithelioid cells and macrophages. They are large, thick, fluffy, lardaceous KPs, having a greasy or waxy appearance. Mutton fat KPs are usually a few (10 to 15) in number (Fig. 8.9B).
 
 ii. Small and medium KPs (granular KPs). These are pathognomic of nongranulomatous uveitis and are composed of lymphocytes. These small, discrete, dirty white KPs are arranged irregularly at the back of cornea. Small KPs may be numerous.
 
@@ -282,7 +282,7 @@ ii. Late glaucoma in iridocyclitis (post-inflammatory glaucoma) is the result of
 
 i. Stage of atrophic bulbi without shrinkage is the initial stage of loss of function of ocular tissues which occurs due to continued inflammation and loss of nutritional support. In this stage:
 
-,
+- Shape of globe is maintained,,
 
 - Vision is completely lost,
 

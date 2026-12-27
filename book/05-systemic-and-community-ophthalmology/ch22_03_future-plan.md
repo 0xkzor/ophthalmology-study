@@ -94,6 +94,8 @@ Rashtriya Swasthya Bima Yojana (RSBY)
 
 Employees State Insurance Scheme (ESIS)
 
+- Central Government Health Scheme (CGHS)
+
 )
 
 - Aam Aadmi Bima Yojana (AABY)
@@ -322,7 +324,9 @@ Leading causes of blindness globally are:
 
 - Uncorrected refractive error (3.70 million),
 
-Glaucoma (3.61 million),,
+Glaucoma (3.61 million),
+
+- Age-related macular degeneration (1.85 million),,
 
 - Diabetic retinopathy (1.07 million),
 

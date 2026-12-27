@@ -338,5 +338,60 @@
 "file": "ch25",
 "old": "Pyrimidineflucytosine.",
 "new": "Pyrimidine, e.g. flucytosine."
+},
+{
+"file": "ch04_01",
+"old": "when the error is <+2D.",
+"new": "when the error is ≤+2D."
+},
+{
+"file": "ch04_01",
+"old": "when the error is > +5D.",
+"new": "when the error is ≥+5D."
+},
+{
+"file": "ch04_05",
+"old": "and lower (for near\n\n![FIGURE 4.17]",
+"new": "and lower (for near vision).\n\n![FIGURE 4.17]"
+},
+{
+"file": "ch04_05",
+"old": "Labels in the figure: vision).; 1000; B; C D; A; E.",
+"new": "Labels in the figure: A; B; C; D; E."
+},
+{
+"file": "ch05_08",
+"old": "A bright red homogeneous dis-\n\n**Fig. 5.34).**\n\nLabels in the figure: coloration suggests subconjunctival haemorrhage (See.",
+"new": "A bright red homogeneous discolouration suggests subconjunctival haemorrhage (See Fig. 5.34)."
+},
+{
+"file": "ch10_",
+"old": "10.6 Corneal enlargement in a child with Fig.\n\ncongenital glaucoma",
+"new": "**Fig. 10.6 Corneal enlargement in a child with congenital glaucoma**"
+},
+{
+"file": "ch10_",
+"old": "**Fig. 10.13 Arrangement of nerve fibres within**",
+"new": "**Fig. 10.13 Arrangement of nerve fibres within optic nerve head**"
+},
+{
+"file": "ch10_",
+"old": "optic nerve head field defect occurring in glaucoma.",
+"new": "field defect occurring in glaucoma."
+},
+{
+"file": "ch10_",
+"old": "(Fig. 10.14F).\n\nTemporal\n\nNasal\n\nNasal Temporal\n\nA\n\n**Fig. 10.14",
+"new": "(Fig. 10.14F).\n\n**Fig. 10.14"
+},
+{
+"file": "book\\03-",
+"old": "Review Questions\n\nShort Answer Questions\n\n1. Briefly describe anatomy of aqueous outflow system.\n\n2. Write short note on acute primary angle closure.\n\n3. Describe visual field defects in primary open angle glaucoma.\n\n4. Write short note on steroid-induced glaucoma.\n\n5. Briefly describe beta blocker antiglaucoma drugs.\n\n6. Write short note on normal tension glaucoma.\n\n7. Describe medical management of primary open angle glaucoma.\n\n8. Write short note on primary angle closure suspect (PACS).\n\nLong Answer Questions\n\n![FIGURE 10.27](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p247_fig10-27.jpg)\n\n**Fig. 10.27 Site of cyclocryopexy**\n\nIf ineffective, the procedure may be repeated in the same area after 3 weeks. If still ineffective, then the remaining 180° should be treated.\n\nMechanism. IOP is lowered due to destruction of the secretory ciliary epithelium. The cells are destroyed by intracellular freezing.\n\n",
+"new": "![FIGURE 10.27](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p247_fig10-27.jpg)\n\n**Fig. 10.27 Site of cyclocryopexy**\n\nIf ineffective, the procedure may be repeated in the same area after 3 weeks. If still ineffective, then the remaining 180° should be treated.\n\nMechanism. IOP is lowered due to destruction of the secretory ciliary epithelium. The cells are destroyed by intracellular freezing.\n\nReview Questions\n\nShort Answer Questions\n\n1. Briefly describe anatomy of aqueous outflow system.\n\n2. Write short note on acute primary angle closure.\n\n3. Describe visual field defects in primary open angle glaucoma.\n\n4. Write short note on steroid-induced glaucoma.\n\n5. Briefly describe beta blocker antiglaucoma drugs.\n\n6. Write short note on normal tension glaucoma.\n\n7. Describe medical management of primary open angle glaucoma.\n\n8. Write short note on primary angle closure suspect (PACS).\n\nLong Answer Questions\n\n"
+},
+{
+"file": "ch11_",
+"old": "Terson's syndrome.\n\n- .\n",
+"new": "Terson's syndrome.\n\n- Blood from adjacent source as in ARMD.\n"
 }
 ]

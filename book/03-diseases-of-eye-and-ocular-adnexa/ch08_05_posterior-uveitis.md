@@ -86,8 +86,6 @@ patches of choroiditis are described by a name depending upon the location of th
 
 2. Juxtacaecal or juxtapapillary choroiditis. It is the name given to a patch of choroiditis involving an area adjoining the optic disc. One example is Jensen's choroiditis which typically occurs in young persons.
 
-- 
-
 3. Anterior peripheral choroiditis. It implies occurrence of
 
 - multiple small patches of choroiditis in the peripheral part of choroid (anterior to equator). Such lesions are often syphilitic in origin.
@@ -252,7 +250,11 @@ C. Masquerade Syndrome
 
 Tuberculosis is a chronic granulomatous infection caused by bovine or human tubercle bacilli. It may cause both anterior and posterior uveitis. Tubercular uveitis may occur either due to direct invasion or due to delayed hypersensitivity reaction in the uveal tissue. It accounts for 1% of uveitis in developed countries. However, in developing countries, it still continues to be a common cause of uveitis. Uveitis is most common presentation of secondary ocular tuberculosis.
 
-Clinical presentations:
+Clinical presentations
+
+1. Tubercular anterior uveitis. It may occur as:
+
+:
 
 - Acute nongranulomatous iridocyclitis or
 

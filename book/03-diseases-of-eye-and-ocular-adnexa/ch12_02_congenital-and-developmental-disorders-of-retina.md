@@ -132,7 +132,7 @@ Occlusive disorders of retinal vessels are more common in patients suffering fro
 
 [p. 260]
 
-3. Retinal arteritis with obliteration (associated with giant cell arteritis) and periarteritis (associated with polyarteritis nodosa, systemic lupus erythematosus, Wegner's granulomatosis and scleroderma) are other causes of CRAO. Usually cause CRAO -1-2%.
+3. Retinal arteritis with obliteration (associated with giant cell arteritis) and periarteritis (associated with polyarteritis nodosa, systemic lupus erythematosus, Wegner's granulomatosis and scleroderma) are other causes of CRAO. Usually cause CRAO with anterior ischemic optic neuropathy (AION)—1-2%. -1-2%.
 
 4. Angiospasm is a rare cause of retinal artery occlusion. It is commonly associated with amaurosis.
 

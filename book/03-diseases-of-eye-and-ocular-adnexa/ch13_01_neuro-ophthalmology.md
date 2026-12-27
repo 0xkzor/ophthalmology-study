@@ -267,7 +267,7 @@ pathway at different levels (Fig. 13.6) are as follows:
 
 - Visual acuity and colour vision may be preserved as temporal Salient features are:
 
-- Marked loss of vision or complete blindness on the affected) with macular fibres are not, damaged.
+- Marked loss of vision or complete blindness on the affected side associated (See 1 and A in Fig. 13.6) with) with macular fibres are not, damaged.
 
 - Homonymous hemianopia on the contralateral side may Abolition of the direct light reflex on the ipsilateral side and consensual on the contralateral side.
 
@@ -338,8 +338,6 @@ Chiasmal syndrome refers to the set of signs and symptoms associated with lesion
 13.6) typically producing:
 
 Bitemporal hemianopia (Fig. 13.6D) and
-
-- 
 
 - Bitemporal hemianopic paralysis of pupillary reflexes.
 

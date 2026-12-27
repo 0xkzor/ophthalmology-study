@@ -8,7 +8,7 @@ Thermal injuries are usually caused by fire, or hot fluids. The main brunt of su
 
 Treatment for burns of lids is on general lines. When cornea is affected, it should be treated with atropine, steroids, antibiotics and lubricants.
 
-## ☐ ELECTRICAL INJURIES
+## ELECTRICAL INJURIES
 
 The passage of strong electric current from the area of eyes may cause following lesions:
 
@@ -20,7 +20,7 @@ The passage of strong electric current from the area of eyes may cause following
 
 4. Lens may develop 'electric cataract' after 2-4 months of accident.
 
-.
+5. Retina may show multiple haemorrhages.
 
 6. Optic nerve may develop neuritis.
 

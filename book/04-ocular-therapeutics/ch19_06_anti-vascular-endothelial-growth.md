@@ -118,10 +118,6 @@ Verteporfin, and
 
 Methylene blue
 
-- .
-
-- 
-
 ### Fluorescein sodium
 
 Fluorescein sodium, a water soluble dibasic acid dye, is the most essential and commonly use in ophthalmology. It is orange red in powder form and yellow in solution.

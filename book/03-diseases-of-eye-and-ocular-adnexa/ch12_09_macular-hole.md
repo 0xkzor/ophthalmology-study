@@ -158,8 +158,6 @@ B, Snail track degeneration; C, Acquired retinoschisis; D, White-with-pressure; 
 
 . 'White-with-pressure' lesions are characterised by greyish translucent appearance of retina seen on scleral indentation (Fig. 12.27D).
 
-- 
-
 - 'White-without-pressure' lesions are located in the peripheral retina and may be associated with lattice degeneration.
 
 5. Focal pigment clumps. These are small, localised areas of irregular pigmentation, usually seen in the equatorial region

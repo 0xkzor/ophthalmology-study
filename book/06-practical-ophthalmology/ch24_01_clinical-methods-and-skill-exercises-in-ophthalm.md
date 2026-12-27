@@ -308,7 +308,11 @@ Day blindness (Hemeralopia)
 
 - Central corneal opacity
 
-- Central vitreous opacity rarely).
+- Central vitreous opacity
+
+- Congenital deficiency of cones (rarely).
+
+rarely).
 
 Diminution of vision for near only
 
@@ -463,6 +467,8 @@ II. Mechanical obstruction in lacrimal passages may lie at the level of punctum,
 - Punctal causes (See page 389).
 
 - Causes in the canaliculi (See page 389).
+
+- Causes in the lacrimal sac. These include:
 
 :
 

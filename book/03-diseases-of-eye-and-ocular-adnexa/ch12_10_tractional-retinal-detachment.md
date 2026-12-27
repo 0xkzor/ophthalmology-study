@@ -12,7 +12,9 @@ TRD is associated with the following conditions:
 
 - Proliferative diabetic retinopathy (most common)
 
-- Post-traumatic retraction of scar tissue especially following penetrating injury,,
+- Post-traumatic retraction of scar tissue especially following penetrating injury,
+
+- Post-haemorrhagic retinitis proliferans,,
 
 - Retinopathy of prematurity,
 
@@ -123,8 +125,6 @@ Retinoblastoma
 3. Retinal vascular tumours
 
 - Capillary haemangioma
-
-- 
 
 - Cavernous haemangioma
 

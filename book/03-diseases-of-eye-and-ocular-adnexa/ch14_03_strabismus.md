@@ -154,8 +154,6 @@ iii. Maddox Wing test. Maddox Wing is an instrument (Fig. 14.12) by which the am
 
 [p. 340]
 
-- 
-
 6. 5 •
 
 4 •
@@ -220,8 +218,6 @@ Near point of accommodation (NPA) should be measured after the NPC. NPA can be m
 
 - available in excess of the amount necessary to overcome the phoria and to bring the eyes into orthoposition is called the fusional reserve or relative vergence. It can be measured with the help of a synoptophore or prism bar. The normal values of fusional reserve are as follows:
 
-- 
-
 - Vertical fusional reserve: 1.5°-2.5°
 
 - Horizontal negative fusional reserve (abduction range): 3°-5°
@@ -254,7 +250,9 @@ It is not clearly defined. The causative factors differ in individual cases. As 
 
 1. Sensory obstacles. These are the factors which hinder the formation of a clear image in one eye. These include:
 
-- Refractive errors,,
+- Refractive errors,
+
+- Prolonged use of incorrect spectacles,,
 
 - Anisometropia,
 
@@ -262,9 +260,7 @@ It is not clearly defined. The causative factors differ in individual cases. As 
 
 - Lenticular opacities,
 
-- Diseases of macula (e.g. central chorioretinitis),
-
-Optic atrophy, and
+- Diseases of macula (e.g. central chorioretinitis), Optic atrophy, and
 
 - Obstruction in the pupillary area due to congenital ptosis.
 

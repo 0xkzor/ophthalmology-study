@@ -378,8 +378,6 @@ Name the components of visual pathway.
 
 - Optic nerve
 
-- 
-
 - Optic chiasma
 
 - Optic tract
@@ -439,6 +437,8 @@ Binasal hemianopia - Binasal hemianopic paralysis of pupillary reflexes
 5. Lesions of optic tract:
 
 Incongruous homonymous hemianopia Contralateral hemianopic pupillary reaction (Wernicke's reaction)
+
+Lesions of lateral geniculate body:
 
 :
 

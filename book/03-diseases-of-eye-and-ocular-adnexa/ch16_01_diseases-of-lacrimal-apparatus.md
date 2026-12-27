@@ -472,8 +472,6 @@ Additional measures over Step III:
 
 Tarsorrhaphy is useful for ocular surface recovery
 
-- 
-
 Mucous membrane or amniotic membrane transplantation for corneal complications.
 
 - Submandibular gland transplantation has been suggested for extreme dry eye.

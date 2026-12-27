@@ -218,8 +218,6 @@ Ocular features include:
 
 Anti-mongoloid slant.
 
-- 
-
 Systemic features are:
 
 - Macrostomia with high-arched palate,
@@ -257,8 +255,6 @@ Systemic features include:
 Ventricular septal defect,
 
 High arched palate, and
-
-.
 
 Syndactyly of the fingers and toes.
 

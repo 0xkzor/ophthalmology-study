@@ -368,8 +368,6 @@ Depending upon the cause it can be neurogenic. myogenic, aponeurotic or mechanic
 
 - Ophthalmoplegic migraine, and Multiple sclerosis.
 
-- 
-
 [p. 375]
 
 Horner's syndrome, occurring due to oculo-sympathetic paresis, is characterised by classic triad of:

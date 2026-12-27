@@ -178,8 +178,6 @@ Applications includes:
 
 - Sky appears blue due to scattering
 
-- 
-
 - Aqueous flare (proteins in AC), corneal haze in edema
 
 - Glare at night or in bright sunlight
@@ -238,7 +236,11 @@ Labels in the figure: (r) (i); Incident ray; Reflected ray; Normal; P; F C.
 
 **Fig. 3.5 Image formation with a plane mirror**
 
-- Laterally inverted, and test).
+- Laterally inverted, and
+
+- Virtual in nature (4 PD Prism test).
+
+test).
 
 2. Spherical mirror
 

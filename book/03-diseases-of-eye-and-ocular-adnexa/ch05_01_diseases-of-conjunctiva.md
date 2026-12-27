@@ -204,8 +204,6 @@ A. Infectious conjunctivitis
 
 Angular bacterial conjunctivitis
 
-- 
-
 Chlamydial conjunctivitis
 
 - Trachoma
@@ -234,11 +232,11 @@ B. Non-infectious conjunctivitis
 
 I. Allergic conjunctivitis
 
-1. Simple allergic conjunctivitis rhino-conjunctivitis)
+1. Simple allergic conjunctivitis
+
+- Hay fever conjunctivitis (rhino-conjunctivitis) rhino-conjunctivitis)
 
 - Seasonal allergic conjunctivitis (SAC)
-
-.
 
 - Perennial allergic conjunctivitis (PAC)
 

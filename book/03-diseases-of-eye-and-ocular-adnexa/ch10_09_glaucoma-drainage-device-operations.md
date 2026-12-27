@@ -54,6 +54,14 @@ Technique of cyclocryotherapy
 
 3. Cryoapplications. Cryo is applied with a retinal probe placed 3 mm from the limbus. A freezing at -80°C for 1 minute is done in an area of 180° of the globe (Fig. 10.27).
 
+![FIGURE 10.27](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p247_fig10-27.jpg)
+
+**Fig. 10.27 Site of cyclocryopexy**
+
+If ineffective, the procedure may be repeated in the same area after 3 weeks. If still ineffective, then the remaining 180° should be treated.
+
+Mechanism. IOP is lowered due to destruction of the secretory ciliary epithelium. The cells are destroyed by intracellular freezing.
+
 Review Questions
 
 Short Answer Questions
@@ -75,14 +83,6 @@ Short Answer Questions
 8. Write short note on primary angle closure suspect (PACS).
 
 Long Answer Questions
-
-![FIGURE 10.27](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p247_fig10-27.jpg)
-
-**Fig. 10.27 Site of cyclocryopexy**
-
-If ineffective, the procedure may be repeated in the same area after 3 weeks. If still ineffective, then the remaining 180° should be treated.
-
-Mechanism. IOP is lowered due to destruction of the secretory ciliary epithelium. The cells are destroyed by intracellular freezing.
 
 1. A 65-year-old emotionally labile female presents with sudden spontaneous painful red eye and loss of vision. Discuss clinical features and treatment of the most probable diagnosis.
 

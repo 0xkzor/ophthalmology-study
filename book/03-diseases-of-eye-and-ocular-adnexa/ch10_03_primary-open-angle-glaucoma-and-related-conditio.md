@@ -100,8 +100,6 @@ Urban Chinese 1:2 1:3
 
 Mongolian
 
-- 
-
 Europeans, Africans and Hispanics 5:1
 
 ## CLINICAL FEATURES
@@ -264,11 +262,11 @@ Labels in the figure: SAF; SRF; PMB; IRF; IAF; B; Arcuate; Superior; (Bjerrum); 
 
 ![FIGURE 10.13](../../images/03-diseases-of-eye-and-ocular-adnexa/ch10_p228_fig10-13.jpg)
 
-**Fig. 10.13 Arrangement of nerve fibres within**
+**Fig. 10.13 Arrangement of nerve fibres within optic nerve head**
 
 Labels in the figure: C; Seidel's; Bjerrum's; scotoma; (arcuate).
 
-optic nerve head field defect occurring in glaucoma. However, it is of limited diagnostic value, as it may also occur in many other conditions.
+field defect occurring in glaucoma. However, it is of limited diagnostic value, as it may also occur in many other conditions.
 
 2. Baring of blind spot. It is also considered to be an early glaucomatous change, but is very nonspecific and thus of limited diagnostic value. Baring of the blind spot means exclusion of the blind spot from the central field due to inward curve of the outer boundary of 30° central field.
 
@@ -283,14 +281,6 @@ optic nerve head field defect occurring in glaucoma. However, it is of limited d
 7. Roenne's central nasal step. It is created when the two arcuate scotomas run in different arcs and meet to form a sharp right-angled defect at the horizontal meridian (Fig. 10.14E).
 
 8. Peripheral field defects. These appear sometimes at an early stage and sometimes only late in the disease. The peripheral nasal step of Roenne's results from unequal contraction of the peripheral isopter (Fig. 10.14F).
-
-Temporal
-
-Nasal
-
-Nasal Temporal
-
-A
 
 **Fig. 10.14 Field defects in POAG**
 

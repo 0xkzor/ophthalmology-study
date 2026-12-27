@@ -224,8 +224,6 @@ Clinical features. It may present in four forms:
 
 Pigmented basal cell carcinoma.
 
-- 
-
 - Noduloulcerative basal cell carcinoma is the most common presentation. It starts as a small nodule which undergoes central ulceration with pearly rolled margins. The tumour grows by burrowing and destroying the tissues locally like a rodent and hence the name rodent ulcer (Fig. 15.52).
 
 Histological features. The most common pattern is solid basal cell carcinoma in which the dermis is invaded by irregular

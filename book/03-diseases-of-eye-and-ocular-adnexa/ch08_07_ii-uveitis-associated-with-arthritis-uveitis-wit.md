@@ -70,7 +70,9 @@ The disease is characterised by:
 
 - Heterochromia irides, which occurs due to loss of iris crypts (earliest sign),
 
-- Diffuse stromal iris atrophy, (moth-eaten appearance), may cause transillumination defects,,
+- Diffuse stromal iris atrophy, (moth-eaten appearance), may cause transillumination defects,
+
+- Fine stellate KPs at the back of cornea,,
 
 - Faint aqueous flare,
 

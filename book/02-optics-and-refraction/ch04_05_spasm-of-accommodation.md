@@ -180,8 +180,6 @@ Modes of correcting refractive errors include:
 
 Spectacles,
 
-- 
-
 - Contact lenses, and
 
 - Refractive surgery.
@@ -238,13 +236,13 @@ Polycarbonate, with a refractive index of 1.58, is another synthetic material us
 
 - Solid bifocals.
 
-3. Trifocal lenses have three portions, upper (for distant vision), middle (for intermediate range vision) and lower (for near
+3. Trifocal lenses have three portions, upper (for distant vision), middle (for intermediate range vision) and lower (for near vision).
 
 ![FIGURE 4.17](../../images/02-optics-and-refraction/ch04_p050_fig4-17.jpg)
 
 **Fig. 4.17 Bifocal lenses: A, Two-piece; B, Cemented supplementary wafer; C, Inserted wafer; D, Fused; E, Solid**
 
-Labels in the figure: vision).; 1000; B; C D; A; E.
+Labels in the figure: A; B; C; D; E.
 
 [p. 51]
 
@@ -323,8 +321,6 @@ Contact lens can be classified into different ways:
 Based on the nature of material Rigid non-gas permeable contact lens (PMMA)
 
 Rigid gas permeable contact lens (CAB)
-
-- 
 
 - Soft contact lens (HEMA)
 
@@ -418,11 +414,7 @@ Irregular corneal astigmatism which is not possible to correct with glasses can 
 
 Exposure keratitis.
 
-.
-
 Trichiasis.
-
-.
 
 4. Diagnostic indications use during (i) gonioscopy; (ii) electroretinography; (iii) examination of fundus in the presence of irregular corneal astigmatism; (iv) fundus photography; (v) Goldmann's 3 mirror examination.
 

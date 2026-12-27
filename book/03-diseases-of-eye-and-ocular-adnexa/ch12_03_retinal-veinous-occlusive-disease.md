@@ -142,6 +142,8 @@ Early cases on fundus examination (Fig. 12.10) reveal:
 
 - Marked sheathing around veins.
 
+- Collaterals are seen around the disc.
+
 - Neovascularization may be seen at the disc (NVD) or in the periphery (NVE).
 
 - Macula shows marked pigmentary changes and chronic cystoid oedema.

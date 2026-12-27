@@ -142,7 +142,7 @@ Limitations
 
 - Central retinal artery or vein occlusion
 
-## | INTRAOCULAR INJECTIONS AND IMPLANTS
+## INTRAOCULAR INJECTIONS AND IMPLANTS
 
 - Intracameral injection (into the anterior chamber)
 

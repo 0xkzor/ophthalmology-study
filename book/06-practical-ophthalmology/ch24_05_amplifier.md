@@ -126,7 +126,9 @@ Colour coding: Red: high reflectivity structures, Green- Yellow: intermediate re
 
 ### Clinical applications of OCT
 
-I. Applications of anterior segment OCT,
+I. Applications of anterior segment OCT
+
+- Imaging of the anterior chamber angle,,
 
 - Pachymetry,
 

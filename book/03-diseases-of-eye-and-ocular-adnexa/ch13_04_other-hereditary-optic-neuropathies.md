@@ -156,7 +156,7 @@ Clinical features include:
 
 - Patient may develop near total blindness.
 
-- Deafness and tinnitus may be.
+- Deafness and tinnitus may be associated.
 
 - The pupils are fixed and dilated.
 

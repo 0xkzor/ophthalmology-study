@@ -89,17 +89,15 @@ Common causes of trichiasis are:
 
 - Herpes zoster ophthalmicus
 
-B
-
 - Steven-Johnson syndrome
 
 ### Clinical features
 
 Symptoms. Patient may feel troublesome due to:
 
-Foreign body sensation
+- Foreign body sensation
 
-.⚫ Photophobia
+- Photophobia
 
 - Irritation
 
@@ -133,11 +131,9 @@ A few misdirected cilia may be treated by any of the following methods:
 
 1. Epilation (i.e., mechanical removal with epilation forceps). It is a temporary measure, as recurrence occurs within 3-4 weeks.
 
-2. Electroepilation. It is a method of destroying the lash follicle by electric current. In this technique, infiltration anaesthesia is
+2. Electroepilation. It is a method of destroying the lash follicle by electric current. In this technique, infiltration anaesthesia is given to the lid and a current of 2 mA is passed for 10 seconds through a fine needle inserted into the lash root. The loosened cilia with destroyed follicles are then removed with epilation forceps.
 
-Fig.;
-
-15.17 Trichiasis; A, Diagrammatic depiction B, Clinical photograph given to the lid and a current of 2 mA is passed for 10 seconds through a fine needle inserted into the lash root. The loosened cilia with destroyed follicles are then removed with epilation forceps.
+**Fig. 15.17 Trichiasis; A, Diagrammatic depiction; B, Clinical photograph**
 
 3. Cryoepilation. It is also an effective method of treating trichiasis. After infiltration anaesthesia, the cryoprobe (-20°C) is applied for 20-25 seconds to the external lid margin by double freeze-thaw technique. Its main disadvantage is depigmentation of the skin.
 

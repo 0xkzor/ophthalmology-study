@@ -240,7 +240,9 @@ Treatment is often difficult and inadequate. Therefore, recurrences are common. 
 
 1. Correction of underlying disease (e.g. diabetic ketoacidosis) if possible;
 
-2. Antifungal drugs, should be started immediately -liposomal, intravenous, 5-10 mg/kg body weight is the best choice. Amphotericin B-deoxycholate and Amphotericin B-lipid complex are less effective and more toxic.
+2. Antifungal drugs, should be started immediately
+
+- Amphotericin B-liposomal, intravenous, 5-10 mg/kg body weight is the best choice. Amphotericin B-deoxycholate and Amphotericin B-lipid complex are less effective and more toxic.
 
 - Posaconazole and isavuconazole may be given as alternative if Amphotericin B is not available.
 

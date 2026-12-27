@@ -124,7 +124,9 @@ Questions planned are:
 
 - Enumerate its uses
 
-- Common complications in the surgical steps where this instrument is used and their management or store this instrument?
+- Common complications in the surgical steps where this instrument is used and their management
+
+- How to sterilize and/or store this instrument?
 
 Subject matter relevant to this part of practical ophthalmology is described in Chapter 27.
 
@@ -176,7 +178,9 @@ ii. Differential diagnosis of this condition
 
 iii. Investigations required
 
-iv. Treatment v.
+iv. Treatment
+
+v. Complications, if not treated.
 
 Note. The subject matter related to this part of practical examination is same as described for clinical cases in Chapter 25.
 

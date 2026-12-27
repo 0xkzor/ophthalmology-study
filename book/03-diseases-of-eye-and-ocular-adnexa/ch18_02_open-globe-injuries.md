@@ -256,25 +256,21 @@ It is a matter of extreme importance particularly as the patient is often unawar
 
 3. Plain X-rays orbit. Anteroposterior and lateral views are still being used for the location of IOFB, as most foreign bodies are radio-opaque. However, several workers feel there is no use of plain film radiology (PFR), as CT images are required for suspected IOFB, even if PFR is negative.
 
-4. Localization of IOFB. Once IOFB is suspected clinically and later confirmed, on fundus examination and/or X-rays, its
+4. Localization of IOFB. Once IOFB is suspected clinically and later confirmed, on fundus examination and/or X-rays, its exact localization is mandatory to plan the proper removal. Following techniques may be used:
 
 ![FIGURE 18.12](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p428_fig18-12.jpg)
 
-**Fig. 18.12 Fundus photograph depicting**
-
-intravitreal foreign body exact localization is mandatory to plan the proper removal. Following techniques may be used:
+**Fig. 18.12 Fundus photograph depicting intravitreal foreign body**
 
 i. Radiographic localization. Before the advent of ultrasonography and CT scan, different specialized radiographic techniques were used to localize IOFBS; which are now obsolete. However, a simple limbal ring method which was used in past is described below:
 
 - Limbal ring method. It is simple but nowadays, sparingly employed technique. A metallic ring of the corneal diameter (Fig. 18.13) is stitched at the limbus and X-rays are taken. One exposure is taken in the anteroposterior view. In the lateral view, three exposures are made one each while the patient is looking straight, upwards and downwards, respectively. The position of the foreign body is estimated from its relationship with the metallic ring in different positions (Fig. 18.14).
 
-ii. Ultrasonographic (B-scan) localization. It is being used increasingly these days. It can tell the position of base metalic and non-metalic (non-radioopaque) foreign bodies. Further, USB also helps in noting the associated conditions such as retinal detachment, vitreous and suprachoroidal haemorrhages, and vitreous incarceration in coats of eyeball
+ii. Ultrasonographic (B-scan) localization. It is being used increasingly these days. It can tell the position of base metalic and non-metalic (non-radioopaque) foreign bodies. Further, USB also helps in noting the associated conditions such as retinal detachment, vitreous and suprachoroidal haemorrhages, and vitreous incarceration in coats of eyeball at the site of perforation.
 
 ![FIGURE 18.13](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p428_fig18-13.jpg)
 
 **Fig. 18.13 Limbal ring used for localization of an intraocular foreign body seen in anteroposterior view of X-ray**
-
-Labels in the figure: at the site of perforation..
 
 ![FIGURE 18.14](../../images/03-diseases-of-eye-and-ocular-adnexa/ch18_p428_fig18-14.jpg)
 

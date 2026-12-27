@@ -30,7 +30,7 @@ Surgical devices used in cataract surgery
 
 Labels in the figure: bos vib; in phacoemulsification..
 
-2..
+2. Intraocular lenses (IOLs) used in cataract surgery (Fig. 27.83).
 
 ![FIGURE 27.83](../../images/06-practical-ophthalmology/ch27_p607_fig27-83.jpg)
 

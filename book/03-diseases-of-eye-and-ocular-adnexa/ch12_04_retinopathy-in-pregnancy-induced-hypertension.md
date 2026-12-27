@@ -192,11 +192,13 @@ $500 um radius 1 disc diam radius (3) Retinal edema >1 disc area in size and wit
 
 H G of Retina
 
-Fig. NPDR;; E, Early PDR; F, High-risk PDR; G, Criteria of CSME; H, Focal exudative diabetic maculopathy
+![FIGURE 12.14](../../images/03-diseases-of-eye-and-ocular-adnexa/ch12_p269_fig12-14.jpg)
+
+**Fig. 12.14 Diabetic retinopathy: A, Mild NPDR; B, Moderate NPDR; C, Severe NPDR; D, Very severe NPDR; E, Early PDR; F, High-risk PDR; G, Criteria of CSME; H, Focal exudative diabetic maculopathy**
 
 - One quadrant of IRMA changes.
 
-- Hard exudates and cotton-wool spots may or may not be
+- Hard NPDR; exudates and cotton-wool spots may or may not be
 
 4. Very severe NPDR. Any two of the following (4-2-1 Rule) present.
 

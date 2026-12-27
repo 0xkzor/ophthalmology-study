@@ -378,7 +378,7 @@ American Thyroid Association (ATA) has classified Graves' ophthalmopathy irrespe
 
 Class 0 No signs and symptoms.
 
-- Signs are limited to lid retraction with or without lid lag and mild proptosis. Class 2 Soft tissue involvement with signs of class I and symptoms including lacrimation, photophobia, lid or conjunctival swelling.
+Only signs, no symptoms. Signs are limited to lid retraction with or without lid lag and mild proptosis. Class 2 Soft tissue involvement with signs of class I and symptoms including lacrimation, photophobia, lid or conjunctival swelling.
 
 Proptosis is well established.
 

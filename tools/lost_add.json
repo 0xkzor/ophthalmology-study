@@ -691,5 +691,89 @@
 ],
 "text": "Osmolality (mosm) is 305.",
 "bullet": false
+},
+{
+"pdf": 277,
+"box": [
+298,
+3136,
+1928,
+54
+],
+"text": "Fig. 12.14 Diabetic retinopathy: A, Mild NPDR; B, Moderate NPDR; C, Severe NPDR; D, Very severe NPDR;",
+"bullet": false,
+"replace": true
+},
+{
+"pdf": 277,
+"box": [
+430,
+3184,
+1667,
+47
+],
+"text": "E, Early PDR; F, High-risk PDR; G, Criteria of CSME; H, Focal exudative diabetic maculopathy",
+"bullet": false,
+"replace": true
+},
+{
+"pdf": 322,
+"box": [
+158,
+3359,
+837,
+48
+],
+"text": "Deafness and tinnitus may be associated.",
+"bullet": true,
+"replace": true
+},
+{
+"pdf": 414,
+"box": [
+174,
+1287,
+1168,
+52
+],
+"text": "Amphotericin B-liposomal, intravenous, 5-10 mg/kg body",
+"bullet": true,
+"replace": true
+},
+{
+"pdf": 611,
+"box": [
+81,
+2707,
+1209,
+47
+],
+"text": "2. Intraocular lenses (IOLs) used in cataract surgery (Fig. 27.83).",
+"bullet": false,
+"replace": true
+},
+{
+"pdf": 618,
+"box": [
+1409,
+874,
+1119,
+48
+],
+"text": "Enumerate the applications of cryo in ophthalmology.",
+"bullet": false,
+"replace": true
+},
+{
+"pdf": 559,
+"box": [
+1507,
+2640,
+990,
+48
+],
+"text": "Only signs, no symptoms. Signs are limited to lid",
+"bullet": false,
+"replace": true
 }
 ]

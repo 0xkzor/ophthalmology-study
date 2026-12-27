@@ -500,7 +500,7 @@ Which gas is used in a cryo-machine?
 
 The cryounit uses freon, nitrous oxide or carbon dioxide gas as a cooling agent.
 
-applications of cryo in ophthalmology.
+Enumerate the applications of cryo in ophthalmology.
 
 Uses of Enumerate the nm and is based upon the technology whereby focused laser pulses divide material at the molecular level without transfer of heat or impact to the surrounding tissue.
 

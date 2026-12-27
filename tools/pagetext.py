@@ -27,6 +27,9 @@ def vlines(n):
         ws=c['w'];out.append(dict(t=' '.join(a[0] for a in ws),x0=min(a[1] for a in ws),y0=min(a[2] for a in ws),x1=max(a[1]+a[3] for a in ws),y1=max(a[2]+a[4] for a in ws),words=ws))
     # whole lines the first reader dropped but the second reader has (checked on the photo): tools/lost_add.json. Appended at the END so no line number changes.
     for e in _lost_for(n):
+        if e.get('replace'):   # the first reader has part of this line (its words stay out): drop them and use the corrected whole line
+            bx,by,bw,bh=e['box']
+            out=[c for c in out if not (abs((c['y0']+c['y1'])/2-(by+bh/2))<0.6*bh and c['x1']>bx-30 and c['x0']<bx+bw+30)]
         x,y,w,h=e['box'];toks=e['text'].split();tot=sum(len(t)+1 for t in toks);cx=x;ws=[]
         if e.get('bullet'):ws.append(('•',x-34,y,24,h))
         for t in toks:

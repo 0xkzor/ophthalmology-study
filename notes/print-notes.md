@@ -7,3 +7,9 @@
 - Table 12.3 footnote: "macularhole" and "prosterior" are printed so.
 - Page 458: the BSS line prints "CaCl₃ (3)" (subscript 3); the Ringer's lactate line prints "CaCl₂ (3)". Kept as printed.
 - Table 24.2 prints the Log MAR column with minus signs as dashes.
+- Spelling printed as such (checked on the photo, left as printed): "aegypitus" (Hemophilus aegypitus, p. 68), "tabacco" (p. 313), "unims" (p. 450), "Prerequisities" (p. 482), "nasopharnyx" (p. 416), "Hiel-RBF" (p. 205), "synersis" (p. 250, figure label), "ora serrate" (p. 254), "blueviolet" (p. 19), "Egglet's line", "Hamarlopia", "deosumversion" (index), "Descemet's membrane ... 1-7" (index).
+- The scan has a stamp "Join for me @mbbsbookstreasury" on a few pages. It is not book text and was removed.
+- The pages have faint back-of-page text showing through (letters mirrored). Those words were removed where they landed in the text (chapter 8 opening, Lenticonus figure, chapter 10 and 24 and 26 and 28 openings).
+- Pages 313 and 304-306, 321 are blurred in the scan: "Inheritance", "Autosomal", "Toxic" on p. 313 were read from a blurred photo; one word there is marked [unclear].
+- Page 90 (right column) and some other right-column words are cut off by the curved page edge in the scan (for example "huma[unclear]" on p. 90). The right column of p. 90 near "Ocular Surface Squamous Neoplasia (OSSN)" has its lines mixed with the left column: open `pages/p090.jpg`.
+- The index (printed pp. 627-656) was compared page by page against the photos on 2026-12-27; the italic f (figure) and t (table) after a page number were often lost or read as 1 or / and were put back by eye.

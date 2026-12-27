@@ -138,7 +138,7 @@ Prevention and Treatment of DES
 
 [p. 50]
 
-- Using 20-20-20 rule is a simple method to prevent DES, which means after every 20 minutes ofcomputer usage, look at distance of 20 feet for 20 seconds and try to blink 20 times.
+- Using 20-20-20 rule is a simple method to prevent DES, which means after every 20 minutes of computer usage, look at distance of 20 feet for 20 seconds and try to blink 20 times.
 
 - Lubricating eye drops, to prevent and treat dry eyes has been shown to reduce symptoms, such as tiredness, dryness and difficulty focusing during sustained computer use.
 

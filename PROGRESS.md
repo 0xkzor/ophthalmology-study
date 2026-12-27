@@ -26,3 +26,9 @@ Owner asleep from 2026-12-27 ~00:30; job = whole book, no stops, private GitHub 
 - Checked by eye: ~370 doubtful places + 92 numbers + 58 tables + ~10 random pages (90, 250, 332, 456, 520, 596, 212, 633...). Not read page by page: ordinary paragraphs.
 - Known gaps: orphan line pieces out of order (~90 places, only numbers fixed by hand), CBME competency tables (PDF 8-13) are raw text, index page numbers not corrected, subscripts are plain digits, bold/italic lost.
 - To rebuild: python tools/make_fixes.py; python tools/build_book.py; python tools/make_docs.py; then git add/commit/push (images in chunks).
+
+## 2026-12-27 second round (owner: "finish all checks")
+- Index (printed 627-656) rebuilt by tools/idxbuild.py (real column gutters, indent levels, f/t markers from the second reader) and every page compared by eye with its photo: ~45 fixes in tools/post_fixes.json (run by tools/rebuild.sh after build_book).
+- Rare-word check done (about 195 words); mirrored back-of-page text and the "@mbbsbookstreasury" stamp removed; word fixes in tools/post_fixes.json.
+- Rebuild everything: bash tools/rebuild.sh   (make_fixes, build_book, post_fixes, make_docs).
+- STILL OPEN: the 50-random-page eye round; page 90 right column (lines mixed with the left); ~90 out-of-order pieces; tables read once; no model test.

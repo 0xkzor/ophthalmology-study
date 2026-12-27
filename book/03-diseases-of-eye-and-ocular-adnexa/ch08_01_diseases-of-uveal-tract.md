@@ -8,11 +8,11 @@
 
 ## CHAPTER
 
-gniwollot to malanga ybod visilla abiswal modil mond quille beinergiq to atalanos be smore Isblood ms or dil CHAPTER OUTLINE odelli si to 2
+CHAPTER OUTLINE
 
 ## APPLIED ANATOMY
 
-alasidozdů bns nogallo
+
 
 - Iris
 
@@ -48,7 +48,7 @@ Subject Competencies: The student should be able to OP6.1
 
 - Intermediate uveitis
 
-- Posterior uveitis visvide
+- Posterior uveitis
 
 - Pan uveitis
 

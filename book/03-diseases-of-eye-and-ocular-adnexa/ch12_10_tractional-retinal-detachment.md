@@ -4,7 +4,7 @@
 
 ## TRACTIONAL RETINAL DETACHMENT
 
-Tractional retinal detachment (TRD) occurs due to retina being mechanically pulled away from its bed by the contraction of fibrous tissue in the vitreous, i.e. vitreo-retinal tractional bands The traction bands first cause posterior vitreous detachmen (PVD) which is gradual and incomplete in contrast to acute PVD seen in rhegmatogenous retinal detachment.
+Tractional retinal detachment (TRD) occurs due to retina being mechanically pulled away from its bed by the contraction of fibrous tissue in the vitreous, i.e. vitreo-retinal tractional bands The traction bands first cause posterior vitreous detachment (PVD) which is gradual and incomplete in contrast to acute PVD seen in rhegmatogenous retinal detachment.
 
 ### Etiology
 
@@ -388,7 +388,7 @@ Systemic chemotherapy (IVC) is recommended for Group D tumours.
 
 5. Group E tumours, can be treated by;
 
-- Primary enucleation, which is the treatment of choice. Eyeball should be enucleated along with maximum length of the optic [p. 298] nerve (minimum stump of 10 mm) taking special care not to perforate the eyeball. Chemotherapy, prior to enucleation is required in Group Eeyes with severe buphthalmos and a risk of globe rupture during upfront enucleation.
+- Primary enucleation, which is the treatment of choice. Eyeball should be enucleated along with maximum length of the optic [p. 298] nerve (minimum stump of 10 mm) taking special care not to perforate the eyeball. Chemotherapy, prior to enucleation is required in Group E eyes with severe buphthalmos and a risk of globe rupture during upfront enucleation.
 
 - Adjuvant chemotherapy, 6 cycles must be given in patients with high risk histological features (HRF) observed after enucleation.
 
@@ -424,7 +424,7 @@ Stage I comprises of eyes enucleated without any microscopic residual as confirm
 
 Stage II patients with microscopic residual tumor (optic nerve transection involvement, full-thickness scleral invasion, extra-scleral extension) need both adjuvant chemotherapy and radiotherapy.
 
-Stage IIA & B patients, i.e., with regional spread into orta (IIIa), lymphnodes (Illb), are best managed with multimodal therapy (sequential neo adjuvant chemotherapy, surgery-enucleation/extended enucleation or orbital exenteration as appropriate, external beam radiotherapy and adjuvant chemotherapy.
+Stage IIA & B patients, i.e., with regional spread into orbit (IIIa), lymphnodes (IIIb), are best managed with multimodal therapy (sequential neo adjuvant chemotherapy, surgery-enucleation/extended enucleation or orbital exenteration as appropriate, external beam radiotherapy and adjuvant chemotherapy.
 
 Stage IVA retinoblastoma with hematogenous metastasis are treated with high-dose chemotherapy and bone marrow transplantation. There is limited success in achieving be salvage.
 

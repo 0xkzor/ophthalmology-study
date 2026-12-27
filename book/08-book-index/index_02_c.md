@@ -11,7 +11,7 @@
   - emboli 259
 - Calcofluor white stain preparation 102
 - Caldwell view 401
-- Callender's classification, modified 171.
+- Callender's classification, modified 171
 - Campimetry 514
 - Canal-based procedures 246
 - Canalicular obstruction 389
@@ -19,19 +19,20 @@
 - Canaliculi 12
   - disorders of 389
 - Canaliculitis 389
-- Canaliculodacryocystorhinostomy 389.
+- Canaliculodacryocystorhinostomy 389
 - Candida 104
   - endophthalmitis 162
 - Candidiasis 162
 - Can-opener's technique 197, 198f
-- Canthal tendon reattachment 360.
+- Canthal tendon reattachment 360
 - Canthi 356
 - Cantholysis 405
 - Canthotomy, immediate 405
 - Capillary haemangioma 299, 379, 379f, 413
 - Capsaicin, topical 110
 - Capsular tension rings 607, 607f
-- Capsule forceps method 196
+- Capsule
+  - forceps method 196
   - holding forceps 599f
 - Capsulorrhexis 207
   - anterior 202
@@ -68,7 +69,8 @@
   - acquired 183
   - adulthood 541
   - age related 434
-  - anterior polar 180
+  - anterior
+    - polar 180
     - pyramidal 180
   - atopic 80
   - axial punctate 181
@@ -80,7 +82,7 @@
   - concussion 424
   - congenital 212, 250, 542
     - capsular 180
-  - coralliform 181.
+  - coralliform 181
   - coronary 182
   - cortical 541
   - corticosteroid-induced 191
@@ -125,7 +127,8 @@
   - surgical management of 544
   - syndermatotic 192
   - tetanic 190
-  - total congenital 181, 181f
+  - total
+    - congenital 181, 181f
     - nuclear 181
   - traumatic 189, 423f
   - treatment of 192
@@ -197,7 +200,8 @@
   - first-generation 439
   - second-generation 439
 - Cephalosporium 104
-- Cerebellum, intracranial space-occupying lesions of 316
+- Cerebellum, intracranial space-occupying lesions
+    - of 316
 - Cerebral oedema, diffuse 316
 - Cerebral venous sinus thrombosis 316
 - Cerebral visual impairment 323, 324
@@ -215,11 +219,11 @@
 - Chelating agents 570
 - Chelation 120
 - Chemical burns
-  - grading of 432, 4321
-  - treatment of 433 Choroideremia 170
+  - grading of 432, 432t
+  - treatment of 433
 - Chemical injury 431, 431f
   - modes of 431
-  - types of 431 anterior peripheral 159
+  - types of 431
 - Chemosis 62, 63, 73, 87, 404
   - conjunctival 502
 - Chemotherapeutic agents 472, 570
@@ -244,13 +248,10 @@
 - Chiasmal tumours 325, 327
   - ocular features of 569
 - Childhood blindness 479
-    - Cicatrization
   - causes of 479
-- Childhood Glaucoma Research Network Cigarette paper skin 359
+- Childhood Glaucoma Research Network
     - classification 220
-    - Ciliary block glaucoma 242, 243f
 - Chisel 606, 606f
-    - Ciliary body 3, 10, 11, 98, 143, 144, 145f, 215, 423,
 - Chlamydia 67, 67t
   - characteristics of 66
   - isolation of 71
@@ -258,88 +259,58 @@
   - trachomatis 67
 - Chloral hydrate 471, 570
 - Chloramphenicol 440, 472, 565, 570
-    - Ciliary ganglion 6
 - Chlorhexidine 112
 - Chloroquine 472, 570
   - eye drops 386
 - Chlorpropamide 472
-    - Ciliary muscle 7f, 144
 - Chocolate agar plate 102
 - Cholesterol emboli 259
 - Cholesterolosis bulbi 251
 - Cholinesterase inhibitors 446
 - Chondroitin sulfate 451, 567
-    - Ciliary processes 144
-    - Ciliary staphyloma 142f
 - Chondro-keratoprosthesis 135
 - Chopper 605, 605f
-    - Ciliary system 257
 - Chorioretinal degeneration, diffuse 288f
-    - Ciliary zone 143
 - Chorioretinitis 147, 158
-    - Ciliochoroidal detachment 208
-    - Cilioretinal artery 257, 260f
   - central 158f
   - multifocal 162
-- Chorioretinopathy Cilioretinal collaterals 262
+- Chorioretinopathy
   - acute classic central serous 282
-    - Ciliovitreal block 243
-    - Cimetidine 110
   - central serous 281, 282, 470, 524f
   - inflammatory 166
-    - Ciprofloxacin 76,565
 - Choroid 3, 10, 11, 30, 40, 143, 145, 147, 424, 427f
-    - Circular fibres 144
   - coloboma of 147f
   - dystrophies of 170
-    - Circulus arteriosus
   - lesions of 458
   - malignant melanoma of 171, 171f, 293f
   - microscopic structure of 145f
-    - Circumcorneal congestion 150
   - rupture of 424
   - stroma of 146
-    - City university colour vision test 323
   - tumours of 170
 - Choroidal arterioles 264
-    - Classic migraine 329
 - Choroidal fissure 9, 10f
 - Choroidal haemangioma, diffuse 170
 - Choroidal naevus 170
-    - Classical vascular theory 328
 - Choroidal neovascularization 285, 293, 518
-    - Clear corneoscleral tunnel incision technique 201
 - Choroidal rupture following blunt trauma 424f
-    - Clear lens extraction 238
-- Choroidal vessels Climate 68
+- Choroidal vessels
   - larger 285
-    - Clinical activity score 410, 411
-    - Clinical skill exercise 494, 504
   - vasospasm of 264
-    - Clinically significant macular oedema 270
+- Choroideremia 170
 - Choroiditis 147, 154, 158, 159, 540
   - active patch of 158
-    - Clinico-etiologically retinal detachment 289
-    - Clonazepam 355
+  - anterior peripheral 159
   - central 159
-    - Closed-globe injury 420, 422, 425
   - diffuse 159
   - focal 158
-    - Clostridium welchii 426
-    - Clotrimazole 442
   - healed patch of 158
   - patch of 158
-    - Clouds, appearance of 424
-    - Cloudy cornea 221
   - traumatic 424
 - Choroidopathy, acute hypertensive 266
-    - Cloxacillin 439
 - Christmas tree cataract 190f, 508
 - Chromatic aberration 32, 32f
 - Chromosomal abnormalities 173
-    - Cocaine test 310
 - Chromosomal deletion syndromes 471
-    - Cockayne's syndrome 278, 562
 - Chromosomal disorders 179,223
 - Chronic dacryocystitis 390, 552
   - acute exacerbation of 391
@@ -349,34 +320,73 @@
 - Cicatricial entropion 71, 367, 367f, 551
   - causes of 551
 - Cicatricial pemphigoid 449
-- Cicatricial trachoma chronic 69
+- Cicatricial trachoma
+  - chronic 69
   - treatment of 71
+- Cicatrization
   - signs 83
-  - stages of 98, 98f 614
+  - stages of 98, 98f
+- Cigarette paper skin 359
+- Ciliary block glaucoma 242, 243f
+- Ciliary body 3, 10, 11, 98, 143, 144, 145f, 215, 423, 614
   - band 216f
   - functions of 145
   - shut down 238
   - stroma of 11, 144
   - tumours of 170, 173
+- Ciliary ganglion 6
   - parasympathetic root of 6
   - roots of 6
   - sympathetic root of 6
+- Ciliary muscle 7f, 144
   - contraction of 46
   - power 47
   - relaxation of 48
+- Ciliary processes 144
+- Ciliary staphyloma 142f
+- Ciliary system 257
+- Ciliary zone 143
+- Ciliochoroidal detachment 208
+- Cilioretinal artery 257, 260f
   - absence of 260f
+- Cilioretinal collaterals 262
+- Ciliovitreal block 243
+- Cimetidine 110
+- Ciprofloxacin 76,565
+- Circular fibres 144
 - Circulatory disturbances 399
+- Circulus arteriosus
   - major 146
   - minor 146
+- Circumcorneal congestion 150
   - causes of 525
+- City university colour vision test 323
 - Clamps 603
+- Classic migraine 329
   - typical syndrome of 329
 - Classical lattice corneal dystrophy 124
+- Classical vascular theory 328
+- Clear corneoscleral tunnel incision technique 201
+- Clear lens extraction 238
+- Climate 68
+- Clinical activity score 410, 411
+- Clinical skill exercise 494, 504
+- Clinically significant macular oedema 270
   - criteria of 269f
+- Clinico-etiologically retinal detachment 289
+- Clonazepam 355
+- Closed-globe injury 420, 422, 425
   - lesions of 422
+- Clostridium welchii 426
+- Clotrimazole 442
+- Clouds, appearance of 424
+- Cloudy cornea 221
   - neonatal 96
+- Cloxacillin 439
 - Coats' disease 275
 - Cobble-stone 78
+- Cocaine test 310
+- Cockayne's syndrome 278, 562
 - Cogan's syndrome 119
 - Cogan-Reese syndrome, hallmark of 243
 - Cold compresses 78
@@ -394,7 +404,7 @@
 - Colour blindness 322, 564
   - acquired 322
   - congenital 322
-- Colour sense 18.
+- Colour sense 18
 - Colour vision 19, 305
   - tests 19, 322
   - theories of 19
@@ -407,7 +417,8 @@
 - Comitant strabismus 341
   - types of 342
 - Commensal microorganisms, protective role of 97
-- Common systemic drugs, adverse ocular effects of 570
+- Common systemic drugs, adverse ocular effects
+    - of 570
 - Commotio retinae 424, 425f
 - Communication skills, assessment of 621
 - Community ophthalmology 473, 571
@@ -431,7 +442,8 @@
   - retinoscopy 589
 - Concomitant esotropia 558
 - Concomitant exotropia 558
-- Concomitant strabismus clinical features of 341
+- Concomitant strabismus
+  - clinical features of 341
   - evaluation of 344
   - treatment of 346
 - Concretions, causes of 525
@@ -457,13 +469,15 @@
   - treatment of 366
 - Congenital ptosis 358, 374, 374f, 552
   - treatment of 376
-- Congestion ciliary 113, 237f, 240f, 502, 502
+- Congestion
+  - ciliary 113, 237f, 240f, 502, 502t
   - circumcorneal 150
-  - conjunctival 63, 362, 502, 5021
+  - conjunctival 63, 362, 502, 502t
   - venous 259f, 316
-- Congruous homonymous hemianopia 307
+- Congruous homonymous
+  - hemianopia 307
   - macular defects 307
-- Conjugacy 353 adult inclusion 72
+- Conjugacy 353
 - Conjunctiva 5, 12, 12f, 60f, 76, 86f, 88, 100, 117, 167, 138, 169, 237, 358, 365, 407, 421f, 433, 460, 614,618, 620
   - affections of 496
   - amyloid degeneration of 87
@@ -492,7 +506,7 @@
   - mast cells of 97
   - microscopic structure of 60f
   - nerve supply of 61
-  - nonspecific inflammation of 87.
+  - nonspecific inflammation of 87
   - palpebral 59, 61, 358
   - parts of 59, 59f
   - sarcoidosis of 77
@@ -502,16 +516,11 @@
   - tarsal 60, 80
   - thickening of 370
   - triangular fold of 85
-    - Conjunctivodacryocystorhinostomy 391
   - tuberculosis of 77
-    - Conjunctivoplasty, medial 370, 371f
-  - tumours of 89.
-    - Connective tissue diseases 114
+  - tumours of 89
   - viral infections of 73
-    - Consensual light reflex 507
   - wounds of 426
-    - Contact lenses 37, 38, 43, 51, 51f, 74, 81, 111, 129,
-  - xerosis of 88.
+  - xerosis of 88
 - Conjunctival arteries, posterior 61
 - Conjunctival discharge 62, 63, 76
 - Conjunctival epithelial melanosis 89, 89f
@@ -520,98 +529,106 @@
   - fornix-based 196f, 245f
 - Conjunctival follicles 68
   - causes of 525
-- Conjunctival foreign body Continuous circular capsulorrhexis 197, 200
+- Conjunctival foreign body
   - granuloma 82
-    - Continuous curvilinear capsulorrhexis 201f
   - removal of 421
-    - Continuous wave laser method 457
 - Conjunctival fornix 60
-    - Contraceptive pills, oral 261
-    - Contralateral hemianopic pupillary responses 305
 - Conjunctival lesions 110, 164, 430, 468
 - Conjunctival response 77, 83
-    - Contrast sensitivity 193, 311
 - Conjunctival sac 59, 437
   - irrigation of 64
-    - Contusion 420
 - Conjunctival scarring 69
 - Conjunctival sequelae 71
-    - Conventional extracapsular cataract extraction 197
 - Conjunctival signs 68, 69, 73, 80, 385, 408, 502
 - Conjunctival swab culture 193
 - Conjunctival tissue response 62, 63
-    - Convergence 501
 - Conjunctival xerosis 71, 464, 464f
   - causes of 530
-- Conjunctivitis 62, 64, 77, 109
-  - acute 103f, 139, 155
+- Conjunctivitis 62, 64t, 77, 109
+  - acute 103f, 139t, 155
     - bacterial 63, 421
-    - Convex cylindrical lens 29, 30f
     - follicular 73f, 106, 109
-    - Convex lens 28, 28, 37, 590
     - haemorrhagic 74, 75f
     - herpetic 75
     - mucopurulent 65
   - adenoviral 73
-- allergic 61, 77, 206
-- angular 66
-- bacterial 61, 62
-- chemical neonatal 75
-- chlamydial 66
-- chronic
-  - bacterial 65
-  - intractable 391
-- cicatricial immune-mediated 61
-- destructive interstitial 88
-- epidemic haemorrhagic 75
-- follicular 106
-- gonococcal 64
-- granulomatous 61
-- hyperacute 64, 65f
-  - bacterial 64
-- infectious 61, 62
-- irritative 61, 206
-- leprotic 77
-- ligneous 84
-- mechanical 61
-- microbial allergic 81
-- mucopurulent 109
-- necrotizing phlyctenular 82
-- neonatal 75
-  - inclusion 75, 76
-- neoplastic 62
-- non-infectious 61, 77
-- phlyctenular 61, 82, 82f
-- pseudomembranous 65f
-- simple
-- allergic 61, 77
-- simple
-  - chronic 65
-  - phlyctenular 81
-- syphilitic 77
-- toxic 61,84
-- types of 61, 63
-- viral 61, 73 387, 543, 586
-- advantages of 52
-- classification of 51
-- cosmetic-coloured 130
-- diameters of 51
-- disadvantages of 38
-- types of 52, 590
-- use 52
-  - indications of 52
-- measurement of 18
-- test for 499
-- over small incision cataract surgeons, demerits of 194
-- surgical steps of 198f
-- accommodative 47
-- measurement of 340
-- near point of 340
-- retraction syndrome 354
-- basic forms of 28f
-- cardinal points of 28f
-- identification of 28
-- power of 594
+  - adult inclusion 72
+  - allergic 61, 77, 206
+  - angular 66
+  - bacterial 61, 62
+  - chemical neonatal 75
+  - chlamydial 66
+  - chronic
+    - bacterial 65
+    - intractable 391
+  - cicatricial immune-mediated 61
+  - destructive interstitial 88
+  - epidemic haemorrhagic 75
+  - follicular 106
+  - gonococcal 64
+  - granulomatous 61
+  - hyperacute 64, 65f
+    - bacterial 64
+  - infectious 61, 62
+  - irritative 61, 206
+  - leprotic 77
+  - ligneous 84
+  - mechanical 61
+  - microbial allergic 81
+  - mucopurulent 109
+  - necrotizing phlyctenular 82
+  - neonatal 75
+    - inclusion 75, 76
+  - neoplastic 62
+  - non-infectious 61, 77
+  - phlyctenular 61, 82, 82f
+  - pseudomembranous 65f
+  - simple
+  - allergic 61, 77
+  - simple
+    - chronic 65
+    - phlyctenular 81
+  - syphilitic 77
+  - toxic 61,84
+  - types of 61, 63
+  - viral 61, 73
+- Conjunctivodacryocystorhinostomy 391
+- Conjunctivoplasty, medial 370, 371f
+- Connective tissue diseases 114
+- Consensual light reflex 507
+- Contact lenses 37, 38, 43, 51, 51f, 74, 81, 111, 129, 387, 543, 586
+  - advantages of 52
+  - classification of 51
+  - cosmetic-coloured 130
+  - diameters of 51
+  - disadvantages of 38
+  - types of 52, 590
+  - use 52
+    - indications of 52
+- Continuous circular capsulorrhexis 197, 200
+- Continuous curvilinear capsulorrhexis 201f
+- Continuous wave laser method 457
+- Contraceptive pills, oral 261
+- Contralateral hemianopic pupillary responses 305
+- Contrast sensitivity 193, 311
+  - measurement of 18
+  - test for 499
+- Contusion 420
+- Conventional extracapsular cataract extraction 197
+  - over small incision cataract surgeons, demerits
+    - of 194
+  - surgical steps of 198f
+- Convergence 501
+  - accommodative 47
+  - measurement of 340
+  - near point of 340
+  - retraction syndrome 354
+- Convex cylindrical lens 29, 30f
+- Convex lens 28, 28t, 37, 590
+  - basic forms of 28f
+  - cardinal points of 28f
+  - identification of 28
+  - power of 594
 
 [p. 633]
 
@@ -676,7 +693,9 @@
 - Corneal inflammation, persistent 112
 - Corneal inlays 55
 - Corneal involvement 73, 75, 76, 83
-- Corneal lamellae peculiar arrangement of 95
+- Corneal lamellae
+  - peculiar
+    - arrangement of 95
     - regular refractive index of 95
 - Corneal lesions 107, 110, 117, 433
 - Corneal loupe 574f
@@ -696,21 +715,14 @@
   - sequelae of 101
 - Corneal preservation, methods of 133, 536
 - Corneal relaxing incisions 55
-    - Cortisone acetate 448, 566
 - Corneal scarring 37, 71, 101, 465, 465f
-    - Corynebacterium
 - Corneal scissors 602, 603f
 - Corneal scrapings 104
 - Corneal sensations 107, 125, 504
-    - Cotton ball opacities 157
   - causes of 525, 534
-- Corneal signs 69, 80, 106, 113, 150, 221, 385, 505,
-    - Coup injury 422
-    - Cover tests 344 505f
+- Corneal signs 69, 80, 106, 113, 150, 221, 385, 505, 505f
   - documentation of 505
-    - Cover-uncover test 339, 344
   - drawing of 505
-    - COVID-19 405
 - Corneal stroma 127
 - Corneal surface 465f
   - abnormal 525
@@ -732,16 +744,11 @@
   - chances of 391
   - complications of 101, 532
   - course of 98
-    - Cryoprobe 459, 460f
   - examination of 503
   - fungal 104f, 533
-    - Cryotherapy 91, 157, 292, 297, 456, 459, 613
   - immune-mediated 449
-    - Cryptococcus 104
   - management of 101
-    - Cryptophthalmos 358, 359f
   - non-healing 532, 533
-    - Crystalline 177
   - pathogenesis of 98
   - pathological stages of 532
   - pathology of 98, 98f
@@ -750,7 +757,6 @@
   - terminal course of 98
   - treatment of 103, 113
   - trophic 114f
-    - Curvature, radius of 25, 28
   - uncomplicated 102, 532
 - Corneal vascularization 132, 132f, 503
   - causes of 535
@@ -773,7 +779,7 @@
 - Cortical senile cataract 184, 184f, 185
   - maturation of 184
 - Cortical visual impairment 324
-- Corticosteroids 119, 132, 156, 166, 179, 448, 4481, 472, 566
+- Corticosteroids 119, 132, 156, 166, 179, 448, 448t, 472, 566
   - modes of action of 566
   - ocular side-effects of 570
   - oral 259
@@ -783,8 +789,15 @@
   - therapy 312
   - topical 117, 119, 165
     - preparations of 566
+- Cortisone acetate 448, 566
+- Corynebacterium
   - diphtheriae 62,97
   - xerosis 97
+- Cotton ball opacities 157
+- Coup injury 422
+- Cover tests 344
+- Cover-uncover test 339, 344
+- COVID-19 405
   - pandemic 49
 - Coxsackie A24 74
 - Cranial nerve 6, 7f, 331, 349
@@ -806,7 +819,12 @@
 - Cryo-lens extraction 196f
 - Cryo-machine 459, 614
 - Cryopexy 614
+- Cryoprobe 459, 460f
   - adherence of 460
+- Cryotherapy 91, 157, 292, 297, 456, 459, 613
+- Cryptococcus 104
+- Cryptophthalmos 358, 359f
+- Crystalline 177
   - benzyl penicillin 76
   - corneal 95
   - lens 11, 30, 46f, 178, 506, 585, 586
@@ -815,13 +833,14 @@
     - development of 11f
     - physiology of 14
     - structure of 176f
+- Curvature, radius of 25, 28
 - Cushing's disease 281
 - Custom femto-laser assisted in situ keratomileusis 53
 - CVS drugs 471, 570
 - Cyanoacrylate tissue adhesive, applications of 114
 - Cyanopsia 37
 - Cyclitic membrane 154
-- Cyclitis, anterior 150.
+- Cyclitis, anterior 150
 - Cycloablative procedures 613
 - Cyclocryopexy 460f
   - site of 247f
@@ -834,7 +853,7 @@
 - Cyclophotocoagulation 458
 - Cycloplegia, drug-induced 48
 - Cycloplegics 165, 433, 589
-  - drugs 102, 156, 447, 4471
+  - drugs 102, 156, 447, 447t
   - iridocyclitis role of 156
   - retinoscopy 589
   - use of 578
@@ -843,7 +862,7 @@
 [p. 634]
 
 - Cylinder, axis of 583
-- Cylindrical lens 29, 29, 30, 590
+- Cylindrical lens 29, 29f, 30, 590
   - axis of 29
   - identification of 29
   - types of 30

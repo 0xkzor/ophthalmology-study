@@ -1,0 +1,342 @@
+[
+{
+"file": "08-book-index",
+"old": "Cylindrical lens 29, 29, 30, 590",
+"new": "Cylindrical lens 29, 29f, 30, 590"
+},
+{
+"file": "08-book-index",
+"old": "Focal pigment clumps 288, 289",
+"new": "Focal pigment clumps 288f, 289"
+},
+{
+"file": "08-book-index",
+"old": "examination of 593, 593",
+"new": "examination of 593, 593f"
+},
+{
+"file": "08-book-index",
+"old": "technique of 222/",
+"new": "technique of 222f"
+},
+{
+"file": "08-book-index",
+"old": "repositor 604, 604/",
+"new": "repositor 604, 604f"
+},
+{
+"file": "08-book-index",
+"old": "Kelley's punch 605, 605/",
+"new": "Kelley's punch 605, 605f"
+},
+{
+"file": "08-book-index",
+"old": "intraocular lens 196/, 203, 203, 204f",
+"new": "intraocular lens 196f, 203, 203f, 204f"
+},
+{
+"file": "08-book-index",
+"old": "sub-epithelial 116/",
+"new": "sub-epithelial 116f"
+},
+{
+"file": "08-book-index",
+"old": "Keratome 601, 601/",
+"new": "Keratome 601, 601f"
+},
+{
+"file": "08-book-index",
+"old": "extension 602, 602/",
+"new": "extension 602, 602f"
+},
+{
+"file": "08-book-index",
+"old": "389f, 390, 392/",
+"new": "389f, 390, 392f"
+},
+{
+"file": "08-book-index",
+"old": "atopic 61, 80, 801",
+"new": "atopic 61, 80, 80t"
+},
+{
+"file": "08-book-index",
+"old": "vernal 61, 79f, 80, 801",
+"new": "vernal 61, 79f, 80, 80t"
+},
+{
+"file": "08-book-index",
+"old": "senile cataract 185, 185/189, 189t",
+"new": "senile cataract 185, 185f, 189, 189t"
+},
+{
+"file": "08-book-index",
+"old": "arrangement of 228/",
+"new": "arrangement of 228f"
+},
+{
+"file": "08-book-index",
+"old": "very severe 269/",
+"new": "very severe 269f"
+},
+{
+"file": "08-book-index",
+"old": "Optic radiations 304, 306, 306, 318",
+"new": "Optic radiations 304, 306, 306f, 318"
+},
+{
+"file": "08-book-index",
+"old": "Optic tract 304, 306/",
+"new": "Optic tract 304, 306f"
+},
+{
+"file": "08-book-index",
+"old": "technique of indirect 592/",
+"new": "technique of indirect 592f"
+},
+{
+"file": "08-book-index",
+"old": "Orbital veins 6/",
+"new": "Orbital veins 6f"
+},
+{
+"file": "08-book-index",
+"old": "154, 310, 311, 311, 320, 320t, 564",
+"new": "154, 310, 311, 311f, 320, 320t, 564"
+},
+{
+"file": "08-book-index",
+"old": "316-318, 319, 320, 320t, 327, 564,567",
+"new": "316-318, 319f, 320, 320t, 327, 564, 567"
+},
+{
+"file": "08-book-index",
+"old": "staging of 318/",
+"new": "staging of 318t"
+},
+{
+"file": "08-book-index",
+"old": "cataract 180, 180, 258",
+"new": "cataract 180, 180f, 258"
+},
+{
+"file": "08-book-index",
+"old": "85, 86, 861, 433, 530",
+"new": "85, 86, 86t, 433, 530"
+},
+{
+"file": "08-book-index",
+"old": "keratitis 80, 106, 106, 109/",
+"new": "keratitis 80, 106, 106f, 109f"
+},
+{
+"file": "08-book-index",
+"old": "epidermidis 62, 97\n    - .",
+"new": "epidermidis 62, 97\n  - proteins 81"
+},
+{
+"file": "08-book-index",
+"old": "Sublingual nitroglycerine 261t",
+"new": "Sublingual nitroglycerine 261"
+},
+{
+"file": "08-book-index",
+"old": "holding forceps 599, 599/",
+"new": "holding forceps 599, 599f"
+},
+{
+"file": "08-book-index",
+"old": "Topical steroids l o potency 3 8\n    - , w 6",
+"new": "Topical steroids, low potency 386"
+},
+{
+"file": "08-book-index",
+"old": "301, 301, 398, 399f",
+"new": "301, 301f, 398, 399f"
+},
+{
+"file": "08-book-index",
+"old": "sutureless 245, 245/, 605/",
+"new": "sutureless 245, 245f, 605f"
+},
+{
+"file": "08-book-index",
+"old": "first order neurons of 16/",
+"new": "first order neurons of 16f"
+},
+{
+"file": "08-book-index",
+"old": "component of 303, 303, 563",
+"new": "component of 303, 303f, 563"
+},
+{
+"file": "08-book-index",
+"old": "lesions of 305, 306/",
+"new": "lesions of 305, 306f"
+},
+{
+"file": "08-book-index",
+"old": "Wright's knife 602, 602/",
+"new": "Wright's knife 602, 602f"
+},
+{
+"file": "08-book-index",
+"old": "Xerophthalmic fundus 465, 465/",
+"new": "Xerophthalmic fundus 465, 465f"
+},
+{
+"file": "ch04_05",
+"old": "ofcomputer usage",
+"new": "of computer usage"
+},
+{
+"file": "ch10_07",
+"old": "phacoanaphylac uveitis",
+"new": "phacoanaphylactic uveitis"
+},
+{
+"file": "ch10_09",
+"old": "anterior chambe and",
+"new": "anterior chamber and"
+},
+{
+"file": "ch12_09",
+"old": "Argon lase photocoagulation",
+"new": "Argon laser photocoagulation"
+},
+{
+"file": "ch12_09",
+"old": "spot size burs surrounding",
+"new": "spot size burns surrounding"
+},
+{
+"file": "ch12_10",
+"old": "vitreous detachmen (PVD)",
+"new": "vitreous detachment (PVD)"
+},
+{
+"file": "ch12_10",
+"old": "Group Eeyes",
+"new": "Group E eyes"
+},
+{
+"file": "ch12_10",
+"old": "spread into orta (IIIa), lymphnodes (Illb)",
+"new": "spread into orbit (IIIa), lymphnodes (IIIb)"
+},
+{
+"file": "ch17_05",
+"old": "upper nasa! aspect",
+"new": "upper nasal aspect"
+},
+{
+"file": "ch13",
+"old": "Deritance: AR",
+"new": "Inheritance: AR"
+},
+{
+"file": "ch13",
+"old": "1. Aanosomal recessive",
+"new": "1. Autosomal recessive"
+},
+{
+"file": "ch13",
+"old": "deafness or anania",
+"new": "deafness or [unclear: blurred word]"
+},
+{
+"file": "ch13",
+"old": "Taxic agents",
+"new": "Toxic agents"
+},
+{
+"file": "ch05_08",
+"old": "conjunctival huma infections",
+"new": "conjunctival huma[unclear: last letter cut off at page edge] infections"
+},
+{
+"file": "ch07_01",
+"old": "OP5.1 new vess",
+"new": "OP5.1"
+},
+{
+"file": "ch18_01",
+"old": "- lonizing radiational",
+"new": "- Ionizing radiational"
+},
+{
+"file": "ch08_01",
+"old": "gniwollot to malanga ybod visilla abiswal modil mond quille beinergiq to atalanos be smore Isblood ms or dil CHAPTER OUTLINE odelli si to 2",
+"new": "CHAPTER OUTLINE"
+},
+{
+"file": "ch08_01",
+"old": "alasidozdů bns nogallo",
+"new": ""
+},
+{
+"file": "ch08_01",
+"old": "- Posterior uveitis visvide",
+"new": "- Posterior uveitis"
+},
+{
+"file": "ch09_09",
+"old": "raw sy dood to consump alod naby voqelinom to zzolarining subs A dece",
+"new": ""
+},
+{
+"file": "ch09_09",
+"old": "Labels in the figure: •; nous solooibidw.r; nomms to jo; earthmob ra; wollo; 20 asinis vicem; an blo; Analline; B.",
+"new": "Labels in the figure: B."
+},
+{
+"file": "ch10_01",
+"old": "nley imolosig3 Applied anatomy silio chainA",
+"new": "Applied anatomy"
+},
+{
+"file": "ch10_01",
+"old": "Labels in the figure: svitio sm; ",
+"new": "Labels in the figure: "
+},
+{
+"file": "ch24_02",
+"old": "Tuol ad A",
+"new": ""
+},
+{
+"file": "ch24_02",
+"old": "i boirled as blorydi lo 29a",
+"new": ""
+},
+{
+"file": "ch26_01",
+"old": "nal svitostdo Subjective refraction",
+"new": "Subjective refraction"
+},
+{
+"file": "ch26_01",
+"old": "elgris Slit-lamp",
+"new": "Slit-lamp"
+},
+{
+"file": "ch28_01",
+"old": "buna bue ogol solito",
+"new": ""
+},
+{
+"file": "ch24_02",
+"old": "Athorough examination",
+"new": "A thorough examination"
+},
+{
+"file": "ch14_04",
+"old": "grades ofbinocular",
+"new": "grades of binocular"
+},
+{
+"file": "ch25",
+"old": "Pyrimidineflucytosine.",
+"new": "Pyrimidine, e.g. flucytosine."
+}
+]

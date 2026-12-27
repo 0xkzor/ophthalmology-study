@@ -96,7 +96,7 @@ Commonly planned questions for surgical video-clip
 
 Ocular surgery may be performed under topical, local or general anaesthesia. Local anaesthesia is more frequently
 
-Join for me @mbbsbookstreasury [p. 596] employed as it entails little risk and is less dependent upon patient's general health. It is easy to perform, has got rapid onset of action and provides a low intraocular pressure with dilated pupil. Above all, in developing countries like India, with a large number of cataract cases, it is much more economical.
+ [p. 596] employed as it entails little risk and is less dependent upon patient's general health. It is easy to perform, has got rapid onset of action and provides a low intraocular pressure with dilated pupil. Above all, in developing countries like India, with a large number of cataract cases, it is much more economical.
 
 ## REGIONAL (LOCAL) ANAESTHESIA
 
@@ -725,8 +725,6 @@ XIII. Additional instruments for lacrimal sac and orbital surgery
 1. Punctum dilator (Nettleship's) (Fig. 27.69). It has a cylindrical corrugated metal handle with a conical pointed tip. Use: To dilate the punctum and canaliculus during syringing, probing, dacryocystography, DCT and DCR procedures.
 
 **Fig. 27.69 Punctum dilator (Nettleship's)**
-
-Join for me @mbbsbookstreasury
 
 [p. 606]
 

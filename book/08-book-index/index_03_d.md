@@ -45,56 +45,34 @@
   - causes of 525
 - Deep vascularization 132
   - causes of 132
-    - Diazepam 471, 570
 - Degeneration 170, 319
-    - Dichlorphenamide 446
   - age-related 288
-    - Dichromatic colour vision 322
   - corneal 119
-    - Diclofenac sodium 206, 566
 - Dehydrational crisis 184
-    - Diffuse anterior idiopathic orbital inflammatory
 - Delayed dark adaptation 17, 224
 - Demecarium bromide 447
-    - Diffuse sclerosis 327
-- Demodex blepharitis 362.
+- Demodex blepharitis 362
 - Demyelinating diseases 327
-    - Difluprednate 566
 - Dennie morgan line 78
-    - Digital eye strain 49
 - Dense immobile hypopyon 152
 - Dermatitis
   - atopic 184, 470
-    - Digital screen, overuse of 49
   - herpetiformis 470
-    - Digital tonometry 492
 - Dermatochalasis 378, 378f
 - Dermatoconjunctivitis, contact 61,82
-    - Digitalis 471, 570
 - Dermoids 90, 96, 412, 412f
-    - Diktyoma 173
   - deep 412
-    - Dilated fundus examination 193
   - limbal 90f
-    - Dilator pupillae 11
 - Descemet's detachment 207
-- Descemet's membrane 94, 100, 1-7, 122, 126, 422,
-    - Dimorphic fungi 104 546
-    - Diode laser 613
+- Descemet's membrane 94, 100, 1-7, 122, 126, 422, 546
 - Descemet's tears 95
-    - Diodohydroxy quinoline 570
 - Descemetocele 99f, 101, 532
-    - Dioptre anisometropia 588
 - Desmarre's retractor 600, 600f
-    - Diphtheria 468
 - Desquamative gingivitis 83
 - Developmental cataract 542
-    - Diphtheroid 97
   - management of 182
-    - Dipivefrine 444
 - Developmental glaucoma 220, 244
   - gonioscopic findings of 547
-    - Diplopia 85, 314, 317, 326, 337, 338, 348, 348f, 372,
   - incidence of 547
   - pathogenesis of 547
 - Deviation
@@ -103,52 +81,33 @@
 - Devic's disease 327
 - Dexamethasone 448, 566
   - subconjunctival injection of 197
-    - Direct cover test 344, 344f
 - Dextrocycloversion 333, 501
-    - Direct light reflex 507
-    - Direct ophthalmoscopy 591, 591f, 593, 5931, 594
 - Dextrodepression 333, 334, 501
 - Dextroelevation 333, 334, 501
 - Dextroversion 333, 334, 501
 - Diabetes mellitus 184, 362, 469
   - metabolic control of 271
-    - Direct phaco chop technique 200
   - ocular lesions of 568
-    - Direct pupillary reflex 260
   - types of 267
-    - Dirty white exudates 508
-- Diabetic cataract 189.
-    - Disc
+- Diabetic cataract 189
   - characteristics of 541
   - true 189,508
-- Diabetic eye disease, advanced 270.
+- Diabetic eye disease, advanced 270
 - Diabetic macular edema 270
   - non-tractional 271
-    - Disciform keratitis 106f, 107, 109, 109f, 534
-  - optical coherence tomography-based Disconjugate movements 333, 501,354
-    - Discrete whitish raised dots, presence of 78
+  - optical coherence tomography-based
     - classification of 270
   - treatment of 271
-    - Distance vision impairment 474
 - Diabetic maculopathy 270,271
-    - Distant direct ophthalmoscopy 290, 508, 590, 591f
   - clinico-angiographic classification of 270
   - focal exudative 269f, 270
-    - Distant metastasis, stages of 172
 - Diabetic nephropathy 267
-    - Distichiasis 358, 365, 366f, 500, 550
 - Diabetic retinopathy 267, 269f, 271, 272f, 470, 480, 561
-    - District Blindness Control Society 571
   - advanced 292f
-    - District Health Society 477
   - advanced proliferative 272
-    - Diurnal variation test 229
   - early proliferative 269f
-    - Divergence 501
   - involutional stage of 271
-    - Divide and Conquer technique 200
   - laser treatment of 613
-    - Donor
   - management of 271
   - mild non-proliferative 269f
   - moderate non-proliferative 269f
@@ -158,38 +117,80 @@
   - treatment of 271
 - Diagnostic nasal endoscopy 406
 - Dialysis, anterior 290f
-    - Dorzolamide 84,230, 446
 - Diathermy 364
-    - Double arcuate scotoma 228
-  - disease 408
-- ocular features of 569
-- prevention of 49
-- treatment of 49
-- technique of 509f
-- muscle 8, 144
-- ocular manifestations of 568
-- hydrochloride 230 454
-- causes of 523
-- cerebral 326
-- chart 350, 350f
-- treatment of 338
-- uniocular 186, 211, 338, 496
-- over indirect ophthalmoscopy, advantages of 594
-- technique of 592f
-- changes, pathophysiology of 226
-- oedema 266
-  - causes of 316
-- pallor 266
-- applications of 594
-- uses of 594
-- congenital 365
-- cornea
-  - button, excision of 133, 134f
-  - grading of 134t
-  - tissue, grade of 134
-- eyes, removal of 536
-- tissue 133
-  - evaluation of 133
+- Diazepam 471, 570
+- Dichlorphenamide 446
+- Dichromatic colour vision 322
+- Diclofenac sodium 206, 566
+- Diffuse anterior idiopathic orbital inflammatory
+    - disease 408
+- Diffuse sclerosis 327
+  - ocular features of 569
+- Difluprednate 566
+- Digital eye strain 49
+  - prevention of 49
+  - treatment of 49
+- Digital screen, overuse of 49
+- Digital tonometry 492
+  - technique of 509f
+- Digitalis 471, 570
+- Diktyoma 173
+- Dilated fundus examination 193
+- Dilator pupillae 11
+  - muscle 8, 144
+- Dimorphic fungi 104
+- Diode laser 613
+- Diodohydroxy quinoline 570
+- Dioptre anisometropia 588
+- Diphtheria 468
+  - ocular manifestations of 568
+- Diphtheroid 97
+- Dipivefrine 444
+  - hydrochloride 230
+- Diplopia 85, 314, 317, 326, 337, 338, 348, 348f, 372, 454
+  - causes of 523
+  - cerebral 326
+  - chart 350, 350f
+  - treatment of 338
+  - uniocular 186, 211, 338, 496
+- Direct cover test 344, 344f
+- Direct light reflex 507
+- Direct ophthalmoscopy 591, 591f, 593, 593t, 594
+  - over indirect ophthalmoscopy, advantages of 594
+  - technique of 592f
+- Direct phaco chop technique 200
+- Direct pupillary reflex 260
+- Dirty white exudates 508
+- Disc
+  - changes, pathophysiology of 226
+  - oedema 266
+    - causes of 316
+  - pallor 266
+- Disciform keratitis 106f, 107, 109, 109f, 534
+- Disconjugate movements 333, 501,354
+- Discrete whitish raised dots, presence of 78
+- Distance vision impairment 474
+- Distant direct ophthalmoscopy 290, 508, 590, 591f
+  - applications of 594
+  - uses of 594
+- Distant metastasis, stages of 172
+- Distichiasis 358, 365, 366f, 500, 550
+  - congenital 365
+- District Blindness Control Society 571
+- District Health Society 477
+- Diurnal variation test 229
+- Divergence 501
+- Divide and Conquer technique 200
+- Donor
+  - cornea
+    - button, excision of 133, 134f
+    - grading of 134t
+    - tissue, grade of 134
+  - eyes, removal of 536
+  - tissue 133
+    - evaluation of 133
+- Dorzolamide 84,230, 446
+- Double arcuate scotoma 228
 
 [p. 635]
 
@@ -216,7 +217,7 @@
 - Dry heat sterilization methods 608
 - Dry retinoscopy 589
 - Dryness, feeling of 66
-- Dua's classification 4321
+- Dua's classification 432t
 - Dua's layer 94
 - Duane's retraction syndrome 352
 - Duction movements 334
@@ -238,7 +239,8 @@
 ## E
 
 - Eales' disease 160, 259, 259f, 561
-- Early treatment diabetic retinopathy study classification 268
+- Early treatment diabetic retinopathy study
+    - classification 268
 - Eccentric capsulorrhexis 207
 - Echothiophate iodide 447
 - Eclipse sign 235
@@ -257,7 +259,7 @@
   - punctal 80
   - pupillae 153
   - severe 370
-  - types of 551 manifests, diffuse 107
+  - types of 551
 - Eczema 128, 360, 370
 - Edinger-Westphal nucleus 6, 7f
 - Edridge-green lantern test 323
@@ -269,7 +271,6 @@
 - Egyptian ophthalmia 67
 - Ehlers-Danlos syndrome 128, 211
 - Electrical injuries 433
-    - Enucleation 173, 174, 239, 300
 - Electroepilation 365, 366
 - Electrolysis 550
 - Electromagnetic radiation, spectrum of 23f
@@ -277,143 +278,146 @@
   - technique of 520f
 - Electrophysiological tests 19, 280
 - Electroretinogram, normal 519f
-    - Enzyme-linked immunosorbent assay 71
 - Electroretinography 19, 280, 519, 519f
-    - Epiblepharon 358
   - clinical applications of 520
-    - Epicanthus 358
 - Elementary optics 23
-    - Epidermal surface, sloughing of 84
 - Elschnig's operation 371
-    - Epidermoid 412
 - Elschnig's pearls 209f, 612
-    - Epidermolysis bullosa 470
 - Elschnig's spots 266
-    - Epi-laser assisted in-situ keratomileusis 54
 - Emboli 259
-    - Epilation 365, 550
 - Embryonic nuclear cataract 180
 - Embryonic nucleus 11, 176, 180
-    - Epilepsy 324
 - Embryotoxon, posterior 96, 223
-    - Epinephrine 443
 - Emmetropes 47
 - Emmetropia 34, 38, 183, 586
-    - Epiphora 360, 363,389, 497
 - Emphysema 417
 - Employees State Insurance Scheme 482
 - Emsley-Fincham stenopaeic-slit test 237f
-    - Episcleral plaque brachytherapy 297
 - Encephalitis 109,326, 568
 - Encephalofacial angiomatosis 300
-    - Episcleral tissue 137
-    - Episcleral veins 219
 - Endocanalicular laser dacryocystorhinostomy 394
 - Endocarditis, subacute bacterial 258
-    - Episcleritis 82, 109, 138, 138, 139, 139t, 449, 537
 - Endocrinal exophthalmos 400
 - Endocular toxins 149
 - Endolaser 292
   - photocoagulation 292
   - probes 457
 - Endonasal dacryocystorhinostomy 393, 394
-    - Episodic eyelid inflammation, phase of 359
   - advantages of 304
-    - Epithelial basement membrane dystrophy 122, 122f
   - disadvantages of 304
-    - Epithelial cells 60f
-- Endophthalmitis 101, 166, 210, 2101, 496, 539, 540
+- Endophthalmitis 101, 166, 210, 210t, 496, 539, 540
   - acute bacterial 167
   - bacterial 167, 208
   - delayed 167
-    - Epithelial damage 97, 129
     - chronic postoperative 209
-    - Epithelial defects, persistent 80, 110
   - fungal 167, 209
-    - Epithelial drying 97
   - infective 167
-    - Epithelial dystrophies 122, 135
   - metastatic 167
-    - Epithelial implantation cyst 89
   - non-infective 167
-    - Epithelial ingrowth 209
   - phacoanaphylactic 167
-    - Epithelial lesions 111
-  - postoperative Epithelial macro erosions 79
+  - postoperative
     - acute 167f
-    - Epithelial recurrent erosion dystrophy 123
     - sterile 167
-    - Epithelial rejection 133
-  - purulent 539.
-    - Epithelial ridges 111
+  - purulent 539
   - severe postoperative 168f
-    - Epithelial xerosis 88
 - Endothelial cell theory 242
-    - Epithelioid cell melanomas 171
-    - Epitheliopathy, acute multifocal placoid pigment 166
 - Endothelial corneal dystrophies 122, 126
 - Endothelial damage 129
-    - Epithelium 11, 60, 94
 - Endothelial decompensation, stages of 126
 - Endothelial dystrophy, congenital hereditary 127
 - Endothelial keratoplasty 130
   - indications of 133
 - Endothelial meshwork 216
-- Endothelial plaque 104.
+- Endothelial plaque 104
 - Endothelial pumps 95
 - Endothelial rejection 133
-    - Erosive vitreoretinopathy 279
-    - Erythema multiforme 164
   - diffuse 133
 - Endothelitis 105, 109
-    - Erythromycin 71, 72
+  - manifests, diffuse 107
 - Endothelium 94, 95, 216
-    - Erythropsia 37
-    - Escherichia coli 65
 - Endotoxins 149
-    - Eserine 84
 - Enhanced S-cone syndrome 279
 - Enophthalmos 402, 417f, 500, 555
-    - Esophoria 338, 346f
-    - Esotropia 37
   - paralytic 402
 - Enterobacteriae 100
 - Entropion 359, 366, 500, 550
   - clamp 603, 603f
   - clinical features of 366
-- mechanical 370
-- types of 366, 550
-- additional instruments for 606
-- indications of 613
-- operation 613
-  - surgical steps of 301f
-- scissors 603, 603f
-- spoon 606
-- forceps 599, 599f
-- hydrochloride 230
-- causes of 387, 497
-- persistent 374
-- pressure 219
-- diffuse 138
-- focal 138
-- infectious 138
-- nodular 138, 139
-- simple 138
-- desquamation of 97
-- layer of 60f
-- nuclei 176
-- anterior 176
-- conjunctival 78
-- corneal 95, 97, 96, 127
-- downgrowth of 89
-- layer of 11
-- limbal 94
-- necrosis of 97
-- ointment 76
-- accommodative 342, 342f, 343, 558
-- consecutive 343
-- infantile 342, 342f
-- late-onset 343
+  - mechanical 370
+  - types of 366, 550
+- Enucleation 173, 174, 239, 300
+  - additional instruments for 606
+  - indications of 613
+  - operation 613
+    - surgical steps of 301f
+  - scissors 603, 603f
+  - spoon 606
+- Enzyme-linked immunosorbent assay 71
+- Epiblepharon 358
+- Epicanthus 358
+- Epidermal surface, sloughing of 84
+- Epidermoid 412
+- Epidermolysis bullosa 470
+- Epi-laser assisted in-situ keratomileusis 54
+- Epilation 365, 550
+  - forceps 599, 599f
+- Epilepsy 324
+- Epinephrine 443
+  - hydrochloride 230
+- Epiphora 360, 363,389, 497
+  - causes of 387, 497
+  - persistent 374
+- Episcleral plaque brachytherapy 297
+- Episcleral tissue 137
+- Episcleral veins 219
+  - pressure 219
+- Episcleritis 82, 109, 138, 138f, 139, 139t, 449, 537
+  - diffuse 138
+  - focal 138
+  - infectious 138
+  - nodular 138, 139
+  - simple 138
+- Episodic eyelid inflammation, phase of 359
+- Epithelial basement membrane dystrophy 122, 122f
+- Epithelial cells 60f
+  - desquamation of 97
+  - layer of 60f
+  - nuclei 176
+- Epithelial damage 97, 129
+- Epithelial defects, persistent 80, 110
+- Epithelial drying 97
+- Epithelial dystrophies 122, 135
+- Epithelial implantation cyst 89
+- Epithelial ingrowth 209
+- Epithelial lesions 111
+- Epithelial macro erosions 79
+- Epithelial recurrent erosion dystrophy 123
+- Epithelial rejection 133
+- Epithelial ridges 111
+- Epithelial xerosis 88
+- Epithelioid cell melanomas 171
+- Epitheliopathy, acute multifocal placoid pigment 166
+- Epithelium 11, 60, 94
+  - anterior 176
+  - conjunctival 78
+  - corneal 95, 97, 96, 127
+  - downgrowth of 89
+  - layer of 11
+  - limbal 94
+  - necrosis of 97
+- Erosive vitreoretinopathy 279
+- Erythema multiforme 164
+- Erythromycin 71, 72
+  - ointment 76
+- Erythropsia 37
+- Escherichia coli 65
+- Eserine 84
+- Esophoria 338, 346f
+- Esotropia 37
+  - accommodative 342, 342f, 343, 558
+  - consecutive 343
+  - infantile 342, 342f
+  - late-onset 343
 
 [p. 636]
 
@@ -425,7 +429,8 @@
 - Ethyl alcohol 314
   - toxic optic neuropathy 313
 - Ethylene oxide gas 609
-- European Group on Graves Orbitopathy classification of severity of ophthalmopathy 410
+- European Group on Graves Orbitopathy
+    - classification of severity of ophthalmopathy 410
 - Euryblepharon 359
 - Evaporative dry eye 385
 - Everbusch's operation 377
@@ -478,6 +483,7 @@
 - Extraocular muscles 5, 12, 330, 330f, 331, 555, 556
   - actions of 332f, 332t
   - insertion lines of 331f
+  - nerve supply of 556
   - palsy, pathological sequelae of 349
   - separation of 169, 300, 301f
   - surgery 411
@@ -485,87 +491,88 @@
 - Extraretinal neovascularization 274f
 - Exudates 154, 423
 - Eye 13, 30, 105, 352, 524
+  - ache 224
   - advanced tumour 298
   - anatomy of 1,3
   - appendages of 5
   - axes of 31, 31f
-- bank 481, 483
-  - functions of 483
-  - in-charge 483
-  - personnel 483
-  - technician 483
-- camp 480
-  - organization of 482
-- care
-  - effective policy implementation of 478
-  - infrastructure development 481
-  - institutions 480
-  - primary 478
-  - secondary 478
-  - tertiary 478
-- care services
-  - digitalization of 482
-  - extension of 478
-  - systematization of 478, 572
-- collection centres 483
-- crystalline lens of 585
-- development of 3, 9, 13
-- dioptric system of 32f
-- diseases 57
-  - pre-existing 470
-  - treatment of 482
-- disorders, detection of 479
-- donation 483
-- drops 50, 74, 433, 437, 450
-- emmetropic 34f, 46f, 584
-- exercises 49
-- far point of 46, 588
-- functioning of 30f
-- habitual rubbing of 362
-- half shutting of 39
-- health education 422
-  - intensification of 478
-- hypermetropic 35f, 46f, 47, 233
-- infections 480
-- injuries 480
-- media of 24, 586
-- medications, instillation of 492
-- movements
-  - abnormalities, classification of 353
-  - vestibular 335
-- muscle exercise 50
-- near point of 46, 588
-- ointment 360, 437
-- operations 610
-- opportunistic infections of 467
-- optics of 30, 585
-- patching of 197, 244, 363
-- physiology of 1, 14
-- posterior segment of 541
-- redness of 100, 104, 497, 523
-- refractive status of 34, 586
-- rubbing 127, 221
-- sensitivity of 24f
-- speculum 597, 598f
-- strain 65
-- synergistic muscles of 334t
-- total power of 37
-- visual angles of 31
+  - bank 481, 483
+    - functions of 483
+    - in-charge 483
+    - personnel 483
+    - technician 483
+  - camp 480
+    - organization of 482
+  - care
+    - effective policy implementation of 478
+    - infrastructure development 481
+    - institutions 480
+    - primary 478
+    - secondary 478
+    - tertiary 478
+  - care services
+    - digitalization of 482
+    - extension of 478
+    - systematization of 478, 572
+  - collection centres 483
+  - crystalline lens of 585
+  - development of 3, 9, 13
+  - dioptric system of 32f
+  - diseases 57
+    - pre-existing 470
+    - treatment of 482
+  - disorders, detection of 479
+  - donation 483
+  - drops 50, 74, 433, 437, 450
+  - emmetropic 34f, 46f, 584
+  - exercises 49
+  - far point of 46, 588
+  - functioning of 30f
+  - habitual rubbing of 362
+  - half shutting of 39
+  - health education 422
+    - intensification of 478
+  - hypermetropic 35f, 46f, 47, 233
+  - infections 480
+  - injuries 480
+  - media of 24, 586
+  - medications, instillation of 492
+  - movements
+    - abnormalities, classification of 353
+    - vestibular 335
+  - muscle exercise 50
+  - near point of 46, 588
+  - ointment 360, 437
+  - operations 610
+  - opportunistic infections of 467
+  - optics of 30, 585
+  - patching of 197, 244, 363
+  - physiology of 1, 14
+  - posterior segment of 541
+  - redness of 100, 104, 497, 523
+  - refractive status of 34, 586
+  - rubbing 127, 221
+  - sensitivity of 24f
+  - speculum 597, 598f
+  - strain 65
+  - synergistic muscles of 334t
+  - total power of 37
+  - visual angles of 31
 - Eye Bank Association of India 479
 - Eyeball 3, 5f, 8, 212, 422f, 564, 617,619
-- absent 500 nerve supply of 556
-- angles
-  - alfa of 586
-  - gamma of 586
-  - kappa of 586
-- arterial supply of 5
-- blood supply of 5f
-- chambers of 4
-- coats of 3 ache 224
-- congenital small 500
-- convergence of 46
-- development of 9
-- dimensions of 3
+  - absent 500
+  - angles
+    - alfa of 586
+    - gamma of 586
+    - kappa of 586
+  - arterial supply of 5
+  - blood supply of 5f
+  - chambers of 4
+  - coats of 3
+  - congenital small 500
+  - convergence of 46
+  - development of 9
+  - dimensions of 3
   - displacement of 338, 395f
   - enucleation of 239
   - equators of 4f
@@ -591,7 +598,8 @@
   - madarosis of 524
   - signs 80
 - Eyedrops 565
-- Eyelash abnormalities 500
+- Eyelash
+  - abnormalities 500
   - deformities 364
   - greying of 525
 - Eyelids 5, 11, 30, 63, 65, 73, 80, 613, 617, 619
@@ -616,7 +624,7 @@
   - oedema 359
     - types of 359
   - palpebral muscle of 8
-  - parts of 356.
+  - parts of 356
   - periocular bacterial flora of 167
   - protective functions of 97
   - sequelae 71

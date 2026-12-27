@@ -704,7 +704,7 @@ I. Polyene antifungals, e.g.
 
 II. Imidazole antifungal drugs, e.g. ketoconazole, fluconazole miconazole, clotrimazole and econazole.
 
-Pyrimidineflucytosine.
+Pyrimidine, e.g. flucytosine.
 
 IV. Silver compounds, e.g. silver sulphadiazine eye drops. Enumerate the ocular lesions of herpes simplex. Ocular involvement by herpes simplex virus (HSV) occurs in two forms:
 

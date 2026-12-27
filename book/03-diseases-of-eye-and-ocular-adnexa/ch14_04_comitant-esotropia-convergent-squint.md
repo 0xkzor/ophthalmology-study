@@ -310,7 +310,7 @@ iv. Sensory function tests with synoptophore. Synoptophore (major amblyoscope) c
 
 Synoptophore tests for sensory functions include:
 
-- Estimation of grades ofbinocular vision (See page 335).
+- Estimation of grades of binocular vision (See page 335).
 
 - Detection of normal/abnormal retinal correspondence (ARC). It is done by determining the subjective and objective angles of the squint. In normal retinal correspondence, these two angles are equal. In ARC, objective angle is greater than the subjective angle and the difference between these is called the angle of anomaly. When the angle of anomaly is equal to the objective angle, the ARC is harmonious. In unharmonious ARC angle of anomaly is smaller than the objective angle.
 

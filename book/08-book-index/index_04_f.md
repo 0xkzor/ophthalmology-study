@@ -7,7 +7,7 @@
 - Facial asymmetry 500
 - Facial block 596
   - anaesthesia, techniques of 610
-- Facial denervation 374.
+- Facial denervation 374
 - Facial eczema 81
 - Facial nerve 6, 596f
   - trunk block 596
@@ -86,102 +86,70 @@
   - staining multiple spots 116
 - Fluorexone 453
 - Fluorometholone 386, 448,566
-- Fluoroquinolones 440, 440
+- Fluoroquinolones 440, 440t
   - eye drops 102
 - Fluorouracil 449
 - Flurbiprofen 566
 - Foamy mucopurulent discharge 66
 - Focal intraretinal periarteriolar transudates 265
 - Focal neurological deficit 317
-- Focal pigment clumps 288, 289
+- Focal pigment clumps 288f, 289
 - Focal retinal pigment epitheliopathy, acute 266
 - Foetal nuclear fibres, Y-shaped sutures of 176f
 - Foetal nucleus 176, 180
 - Fogging technique 582, 583
-    - Fungi, causative 104
 - Follicles 62, 71, 502
   - distribution of 71
-    - Furrow degeneration 119, 121
   - pathological structure of 69
-    - Fusarium 104
-    - Fusion 336, 336f
 - Follicular conjunctivitis, nonspecific acute 74
 - Fomites 68
 - Forced duction test 350
-    - Fusional reserve, measurement of 341, 590
 - Forceps 598
   - removal 429
 - Forehead, examination of 500
-    - Gabapentin 110,355
 - Foreign body 390, 421, 506
-    - Galactosaemia 183, 469
   - reactions of 427
   - removal of non-magnetic 430f
   - sensation 63, 72, 85
-    - Ganciclovir 107, 440, 441, 565
     - causes of 524
-    - Ganglion cells 16, 19, 302
   - spud 601, 601f
 - Formaldehyde 609, 610
-    - Gas cylinder 459
   - gas 609
-    - Gass classification 286, 288, 288t
   - generation of 610
-    - Gasserian ganglion
   - neutralisation of 610
 - Formalin chamber 609
 - Forniceal conjunctiva, congestion of 68
 - Foscarnet 440, 442, 565
 - Fossa tumours, posterior 316
-    - Gastric lavage 314
 - Foster's staging system 83
-    - Gastrointestinal symptom complex 446
 - Foster-Fuchs' spot 41
-    - Gaze 333f
 - Foster-Kennedy syndrome 317,564
 - Four Purkinje figures 33f
 - Fovea centralis 255
-    - Gelatinous drop-like corneal dystrophy 123
   - structure of 257,257f
-    - Gelatinous membrane around limbus 79f
 - Foveal avascular zone 255
-    - General operation theatre, basic requirements of
 - Foveal schisis 280
 - Foveola 255
-    - Geniculate body 16f, 306f
 - Fracture floor 417f
 - Fragile capillaries, spontaneous rupture of 88
-    - Gentamicin 439,565
 - Fragile vessels, abnormal 259
-    - Geographic atrophy 285
 - Framycetin 440, 565
-    - Geographic choroiditis 159
 - Francois, central cloudy dystrophy of 126
-    - Geometrical optics 23, 24, 585
 - Free-filtering operations 244
-    - Ghost cell glaucoma 243
 - Freer's periosteum elevator 606, 606f
-    - Giant cell arteritis 314
 - Freshly-detached retina 290
 - Frill evisceration, surgical steps of 169
-    - Giant papillae 78
-- Frisen's staging, modified 318t Giant papillary conjunctivitis 61,81,81f
+- Frisen's staging, modified 318t
 - Frontal nerve 6
-    - Giemsa stain 74, 102
   - involvement 108
 - Frontalis sling operation 377, 377f
-    - GIT drugs 570
 - Fuchs endothelial corneal dystrophy 122, 126, 126f
-    - Glands, conjunctival 12,59f
-- Fuchs uveitis Glare 186, 496
+- Fuchs uveitis
   - features of 539
-    - Glass
   - syndrome 165
 - Fumigation 610
   - method of 610
-    - Glatiramer acetate 312
 - Fundoscopy 400
-    - Glaucoma 52, 191, 215, 219, 222, 223, 229, 232,
 - Fundus 39, 256
   - angiography 170
   - autofluorescence 262, 263, 280
@@ -197,54 +165,88 @@
   - indocyanine green angiography 172
   - salt and pepper appearance of 527
   - signs 317
-  - slit-lamp biomicroscopic examination of 593, 593
+  - slit-lamp biomicroscopic examination of 593, 593f
 - Fungal corneal ulcer 104f, 533
   - characteristic features of 533
   - typical 104
 - Fungal endophthalmitis 167, 209
   - pathognomic feature of 540
 - Fungal ulcer, non-filamentous 104
-- maldevelopment nystagmus syndrome 353
+- Fungi, causative 104
+- Furrow degeneration 119, 121
+- Fusarium 104
+- Fusion 336, 336f
+  - maldevelopment nystagmus syndrome 353
+- Fusional reserve, measurement of 341, 590
 
 ## G
 
-- classical 189
-- ocular manifestation of 568
-- axons of 319
-- layer 256
-- acute infection of 113
-- destruction 113
-- electrocoagulation of 113
-- cardinal positions of 334
-- primary position of 334, 557 597
-- lateral 16,304
-- ocular presentations of 314
-- films 104
-- lenses 50
-- prescription of 192 240-243, 458, 460, 480, 509, 544-546, 565, 612,613
-- absolute 239
-- acute
-  - congestive 155, 1551, 237f
-  - narrow-angle 546
-  - secondary 237
-- blindness 474
-- capsulare 241
-- causes of 548
-- childhood 480
-- classification of 219,576
-- congenital 220, 221f, 244, 389
-- damage, severity of 2311
-- developmental 220, 244
-- diagnosis of 229f
-- drainage device 222, 246
-  - operations 246
-  - pars plana placement of 264
-- early 154
-- evaluation techniques for 229
-- field defects, diagnosis of 229
-- filtration
-  - operations for 612
-  - surgery 449
+- Gabapentin 110,355
+- Galactosaemia 183, 469
+  - classical 189
+  - ocular manifestation of 568
+- Ganciclovir 107, 440, 441, 565
+- Ganglion cells 16, 19, 302
+  - axons of 319
+  - layer 256
+- Gas cylinder 459
+- Gass classification 286, 288, 288t
+- Gasserian ganglion
+  - acute infection of 113
+  - destruction 113
+  - electrocoagulation of 113
+- Gastric lavage 314
+- Gastrointestinal symptom complex 446
+- Gaze 333f
+  - cardinal positions of 334
+  - primary position of 334, 557
+- Gelatinous drop-like corneal dystrophy 123
+- Gelatinous membrane around limbus 79f
+- General operation theatre, basic requirements of 597
+- Geniculate body 16f, 306f
+  - lateral 16,304
+- Gentamicin 439,565
+- Geographic atrophy 285
+- Geographic choroiditis 159
+- Geometrical optics 23, 24, 585
+- Ghost cell glaucoma 243
+- Giant cell arteritis 314
+  - ocular presentations of 314
+- Giant papillae 78
+- Giant papillary conjunctivitis 61,81,81f
+- Giemsa stain 74, 102
+  - films 104
+- GIT drugs 570
+- Glands, conjunctival 12,59f
+- Glare 186, 496
+- Glass
+  - lenses 50
+  - prescription of 192
+- Glatiramer acetate 312
+- Glaucoma 52, 191, 215, 219, 222, 223, 229, 232, 240-243, 458, 460, 480, 509, 544-546, 565, 612,613
+  - absolute 239
+  - acute
+    - congestive 155, 155t, 237f
+    - narrow-angle 546
+    - secondary 237
+  - blindness 474
+  - capsulare 241
+  - causes of 548
+  - childhood 480
+  - classification of 219,576
+  - congenital 220, 221f, 244, 389
+  - damage, severity of 231t
+  - developmental 220, 244
+  - diagnosis of 229f
+  - drainage device 222, 246
+    - operations 246
+    - pars plana placement of 264
+  - early 154
+  - evaluation techniques for 229
+  - field defects, diagnosis of 229
+  - filtration
+    - operations for 612
+    - surgery 449
 
 [p. 638]
 
@@ -267,7 +269,8 @@
   - phacomorphic 237, 239, 240f, 541, 545
   - pigmentary 146, 241,548
   - postinflammatory 157,548
-  - primary adult 220
+  - primary
+    - adult 220
     - childhood 220
   - pseudoexfoliation 548
   - secondary 101, 109, 154, 263, 220, 239, 244, 548
@@ -296,7 +299,8 @@
   - excessive 319
 - Global blindness and visual impairment 484
 - Global eye health: vision beyond 2020 485
-- Global vision impairment and blindness, causes of 484
+- Global vision impairment and blindness, causes
+    - of 484
 - Globe fixation forceps 599, 599f
 - Globe laceration 425
 - Globe rupture 425
@@ -324,29 +328,17 @@
   - indirect 575
   - direct 575
   - types of 575
-    - Haemorrhagic pigment epithelial detachment 285
 - Gonioscopy 216, 229, 236, 244, 575, 576
-    - Haemostasis 86, 198
   - applications of 576
-    - Haemostatic forceps 599, 599f
   - technique of 575f
-    - Hailer's layer 146
 - Goniotomy 222, 244
-    - Halberstaedter Prowazek bodies 67
   - knife 222f
-    - Haller arterial circle 257
-  - technique of 222/
+  - technique of 222f
 - Gonococcal ocular lesions 468
-    - Hallgren's syndrome 278, 562
-    - Haloperidol 471,570
 - Gonococcal ophthalmia neonatorum 76, 76f
-    - Hamarlopia 564
 - Gonococcus 62
-    - Hand-held magnet 429f
 - Gout 469
-    - Hand-Schuller-Christian disease 416
   - ocular manifestations of 568
-    - Hard contact lenses
 - Gradual painful defective vision 496
 - Gradual painless defective vision 495
 - Graft rejection 133
@@ -363,7 +355,7 @@
 - Granulomatous anterior uveitis 151f, 160
 - Granulomatous conjunctival inflammations 77
 - Granulomatous diseases 139
-- Granulomatous uveitis 150, 154, 155, 538
+- Granulomatous uveitis 150, 154, 155t, 538
   - causes of 538
   - pathology of 150
 - Graves' ophthalmic disease 224
@@ -381,7 +373,7 @@
 - Guillain-Barre syndrome 310
 - Gullstrand's schematic eye 30, 31f
 - Gummatous anterior uveitis 161
-- Gun jaw winking ptosis 377.
+- Gun jaw winking ptosis 377
 - Gunn sign 264
 - Gustatory hyperlacrimation 387
 - Gyrate atrophy, essential 170
@@ -403,16 +395,28 @@
   - intracranial 316, 326
   - intraocular 101, 243
   - ocular 273
-  - petechial 63.
+  - petechial 63
     - subconjunctival 73, 73f
   - recurrent vitreous 259
   - retina 259f
   - retinal 251, 262, 268, 272, 424
   - retrobulbar 206
   - subarachnoid 326
-  - subconjunctival 87, 88, 206, 328
-- subhyaloid 273
-- vitreous 251, 262, 270, 424, 560
+  - subconjunctival 87, 88f, 206, 328
+  - subhyaloid 273
+  - vitreous 251, 262, 270, 424, 560
+- Haemorrhagic pigment epithelial detachment 285
+- Haemostasis 86, 198
+- Haemostatic forceps 599, 599f
+- Hailer's layer 146
+- Halberstaedter Prowazek bodies 67
+- Haller arterial circle 257
+- Hallgren's syndrome 278, 562
+- Haloperidol 471,570
+- Hamarlopia 564
+- Hand-held magnet 429f
+- Hand-Schuller-Christian disease 416
+- Hard contact lenses
   - advantages of 590
   - disadvantages of 590
 - Hard exudates 265, 268, 270
@@ -426,7 +430,8 @@
 - Head
   - injury 324, 327, 569
   - light in fog-appearance 161
-  - posture abnormal 524
+  - posture
+    - abnormal 524
     - component of 500
     - examination of 500
   - tilt 43
@@ -434,10 +439,12 @@
   - causes of 328
   - cluster 328
   - evaluation of 328
-- Healed corneal ulcers 130
+- Healed corneal
+  - ulcers 130
   - wounds 130
 - Healing, stages of 81
-- Heat cataract 191
+- Heat
+  - cataract 191
   - feeling of 66
   - sterilization 608
 - Heavy metals 472, 570
@@ -520,8 +527,9 @@
 - Honey-comb appearance 283f, 523f
 - Hordeolum externum 364, 364t, 549, 549
   - upper eyelid 362f
-- Hordeolum internum 364, 3641, 549
+- Hordeolum internum 364, 364t, 549
   - upper eyelid 364f
+- Horizontal lid shortening 371f
 - Horner's muscle 384
 - Horner's syndrome 146, 310, 326, 358, 375-377, 402, 552
   - features of 563
@@ -536,7 +544,7 @@
 - Human resource development 481
 - Humour
   - abnormal 178
-  - aqueous 145, 217, 219, 219, 243f, 544, 587
+  - aqueous 145, 217, 219, 219f, 243f, 544, 587
 - Humphrey single-field printout 229
   - arbitrary division of 516f
   - evaluation of 516
@@ -550,149 +558,154 @@
   - primary 120
   - secondary 120
 - Hyaloid artery, persistent 258
-    - Hypertensive uveitis 157
 - Hyaloid membrane
   - anterior 248
-    - Hyperthyroidism 469
   - posterior 248
-    - Hypertonic agents 130
 - Hyaloid vessel 249
-    - Hypertonic saline 126.
 - Hydrocephalus 324
-    - Hypertrophy
 - Hydrocortisone 448
   - acetate 566
 - Hydrodelineation 201f
-- Hydrodissection 197, 200, 201, 202
-    - Hyphaema 208, 423f
+- Hydrodissection 197, 200, 201f, 202
   - cannula 604, 605f
 - Hydrogen peroxide 609
 - Hydroxyamphetamine test 310
-    - Hypocalcaemia 183
 - Hydroxypropylmethylcellulose 567
-    - Hypofluorescence 518
 - Hydrus microstent 246
-    - Hypoglycaemic agents, oral 472, 570
 - Hyperaemia 66, 73, 77, 87, 98, 361
-    - Hypoparathyroidism 469
   - acute transient 87
-    - Hypopyon 96, 100, 104, 152, 152f, 505
   - chronic 87
   - conjunctival 72
   - removal of cause of 87
 - Hyperfluorescence 518
 - Hyperglycaemia 183, 267
-    - Hyposecretion, primary age-related 384
-- Hyperlacrimation Hypotension, systemic 224, 232
+- Hyperlacrimation
   - causes of 387, 496
-    - Hypothesis 40
   - primary 387, 496
-    - Hypotony
 - Hyperlysinaemia 211
 - Hypermature senile cataract 185
 - Hypermetropes 47
-    - Hypovitaminosis A 88
 - Hypermetropia 34-37, 53f, 425, 584, 586
-    - Hypoxic-ischaemic brain injury 324
   - absolute 36
-    - Hypromellose 451,567
   - acquired 35
   - axial 35
   - clinical types of 35
-    - Ibuprofen 329
   - component of 586
-    - Icthyosis, congenital 179
   - congenital 35
-    - Idiopathic arthritis, juvenile 165
   - consecutive 35,38
-    - Idiopathic orbital inflammatory disease 407
   - curvatural 35
   - facultative 36
-    - Idiopathic specific uveitis syndromes 149, 160, 165
-    - Idoxuridine 84, 440, 565
   - functional 35
-    - Imidazole antifungal drugs 442, 565
   - grading of 36
-    - Immature senile cataract 185, 185f, 187, 189, 189t, high 36, 544, 587
+  - high 36, 544, 587
   - index 35
-    - Immediate medical therapy 237
-  - latent 36.
-    - Immune stromal keratitis 107
+  - latent 36
   - low 36
-    - Immunomodulators 449, 450
   - moderate 36
   - nomenclature of components of 36
-    - Immunosuppression pathological 35
+  - pathological 35
   - positional 35
-  - secondary 35 Horizontal lid shortening 371f
+  - secondary 35
   - senile 35
-    - Immunosuppressive agents 159
-    - Immunosuppressive drugs 156, 157, 166, 449
   - simple 35
-    - Implantable miniature telescope 205
   - total 36
-    - Impression 236
 - Hyperopia 35, 37
   - high 54
-    - Incineration 608
-    - Incision 363, 405, 550
   - refractive surgery for 54
-- Hyperosmotic agents 222, 231, 444, 447, 565
-    - Incisional angle surgery 222
+- Hyperosmotic
+  - agents 222, 231, 444, 447, 565
     - mechanism of action of 566
-    - Inclusion bodies, detection of 71
   - oral 237
-    - Incongruous homonymous hemianopia 305
 - Hyperphoria 338
-    - Incubation period 68, 73, 76
 - Hyperplasia 173
-    - Incycloduction 332
   - papillary 69
-    - Indentation tonometery 511
-- Hyperplastic primary vitreous, persistent 249, 251,
-    - Index myopia, age-related 35 560, 562
-    - Indirect fluorescein antibody test 162
-- Hypersensitivity Indirect laser photocoagulation 157
+- Hyperplastic primary vitreous, persistent 249, 251, 560, 562
+- Hypersensitivity
   - delayed 83
-    - Indirect ophthalmoscopy 275, 291f, 492, 592, 593,
   - reaction 138, 148
 - Hypertelorism 402, 403
   - ocular features of 403
 - Hypertension 264, 267, 315, 328
   - chronic 264
   - ocular 230, 232, 547
-    - Indocyanine green angiography 453,519
 - Hypertensive retinopathy 264, 265f, 561
-    - Indomethacin 472, 566
   - management of 266
-    - Infantile nystagmus syndrome 353
-  - Mitchell-Wong classification of 2661
+  - Mitchell-Wong classification of 266t
   - moderate 267
-    - Infections 85, 179, 427
   - pathogenesis of 264
   - stages of 266
-- syndromes 241
-- acute follicular 72
-- follicular 71
-- predominant papillary 71
-- causes of 525
-- traumatic 423
-- causes of 525
-- corneal ulcer 99, 100, 101f, 532
-- development of 100
-- haemorrhagic 152
-- sudden 293
-- traumatic 425 541
-- topical 79
-- local 103
-- systemic 83, 103
-- closure of 197
-- corneal 201, 611 593t, 594
-- optics of 592f
-- over direct ophthalmoscopy, advantages of 594
-- principle of 594
-- acute bacterial 62
-- bacterial 68, 75, 99, 468
+- Hypertensive uveitis 157
+  - syndromes 241
+- Hyperthyroidism 469
+- Hypertonic agents 130
+- Hypertonic saline 126
+- Hypertrophy
+  - acute follicular 72
+  - follicular 71
+  - predominant papillary 71
+- Hyphaema 208, 423f
+  - causes of 525
+  - traumatic 423
+- Hypocalcaemia 183
+- Hypofluorescence 518
+- Hypoglycaemic agents, oral 472, 570
+- Hypoparathyroidism 469
+- Hypopyon 96, 100, 104, 152, 152f, 505
+  - causes of 525
+  - corneal ulcer 99, 100, 101f, 532
+  - development of 100
+  - haemorrhagic 152
+- Hyposecretion, primary age-related 384
+- Hypotension, systemic 224, 232
+- Hypothesis 40
+- Hypotony
+  - sudden 293
+  - traumatic 425
+- Hypovitaminosis A 88
+- Hypoxic-ischaemic brain injury 324
+- Hypromellose 451,567
+- Ibuprofen 329
+- Icthyosis, congenital 179
+- Idiopathic arthritis, juvenile 165
+- Idiopathic orbital inflammatory disease 407
+- Idiopathic specific uveitis syndromes 149, 160, 165
+- Idoxuridine 84, 440, 565
+- Imidazole antifungal drugs 442, 565
+- Immature senile cataract 185, 185f, 187, 189, 189t, 541
+- Immediate medical therapy 237
+- Immune stromal keratitis 107
+- Immunomodulators 449, 450
+  - topical 79
+- Immunosuppression
+  - local 103
+  - systemic 83, 103
+- Immunosuppressive agents 159
+- Immunosuppressive drugs 156, 157, 166, 449
+- Implantable miniature telescope 205
+- Impression 236
+- Incineration 608
+- Incision 363, 405, 550
+  - closure of 197
+  - corneal 201, 611
+- Incisional angle surgery 222
+- Inclusion bodies, detection of 71
+- Incongruous homonymous hemianopia 305
+- Incubation period 68, 73, 76
+- Incycloduction 332
+- Indentation tonometery 511
+- Index myopia, age-related 35
+- Indirect fluorescein antibody test 162
+- Indirect laser photocoagulation 157
+- Indirect ophthalmoscopy 275, 291f, 492, 592, 593, 593t, 594
+  - optics of 592f
+  - over direct ophthalmoscopy, advantages of 594
+  - principle of 594
+- Indocyanine green angiography 453,519
+- Indomethacin 472, 566
+- Infantile nystagmus syndrome 353
+- Infections 85, 179, 427
+  - acute bacterial 62
+  - bacterial 68, 75, 99, 468
 
 [p. 640]
 
@@ -745,7 +758,8 @@
 - Infraversion 501
   - deosumversion 333
 - Injured eye, early excision of 431
-- Injuries contusional 559
+- Injuries
+  - contusional 559
   - mechanical 420
   - modes of 425
   - non-mechanical 431
@@ -760,7 +774,8 @@
 - Innfocus microshunt 246
 - Inorganic electrolytes, balanced amount of 450
 - Inorganic foreign body, reactions of 427
-- Instillation dosage of 579
+- Instillation
+  - dosage of 579
   - frequency of 102, 112
 - Insulin, non-oxygen regulated 273
 - Intact corneal epithelium 97, 531
@@ -771,54 +786,39 @@
 - Interferon 440
   - retinopathy 454
   - therapy 312
-    - Intraocular penetration 438, 565
 - Intermediate anterior curve 51
-    - Intraocular pressure 100, 107, 154, 168, 193, 223,
 - Intermittent proptosis, causes of 400, 555
 - Internal filtration surgeries 244
 - Internal hordeolum 364
 - Internal limiting membrane 144, 145, 257
 - International Committee for Classification of Corneal Dystrophies 122
-- International Electrotechnical Commission Laser Classification System 459
+- International Electrotechnical Commission Laser
+    - Classification System 459
 - International Retinoblastoma Staging System 297
 - International Safety Classification of Lasers 459t
-- International Society of Geographical and Epidemiology Ophthalmology classification Intraocular retinoblastoma 234
-- International Vitreomacular Traction Study classification system 288, 2881
-    - Intraocular tumours 191, 241
+- International Society of Geographical and Epidemiology Ophthalmology classification 234
+- International Vitreomacular Traction Study
+    - classification system 288, 288t
 - Internuncial fibres 307
 - Interphotoreceptor matrix 256
   - constituent molecules of 256
-    - Intrastromal anti-vascular endothelial growth factor
-- Interstitial keratitis 118, 118, 535
+- Interstitial keratitis 118, 118f, 535
   - causes of 118
-    - Intravitreal chemotherapy 298
   - tuberculous 119
-    - Intravitreal drug implants 438
 - Intracameral antibiotics 202
-    - Intravitreal injection 438
 - Intracameral injection 438
-    - Intrinsic lesions 305
 - Intracapsular cataract extraction 194, 195, 196f
-    - Intumescent senile cataractous lens 240f
-  - over extracapsular cataract extraction, Invasive procedures 401
-    - advantages of 611
-    - Ionising radiations 609
+  - over extracapsular cataract extraction, advantages of 611
   - technique 195
     - surgical steps of 195
-    - Iridectomy 195, 244, 612
 - Intracerebral haemorrhage, ophthalmic signs of 326
-- Intracorneal ring implantation 54
-    - Iridemia 146
+- Intracorneal ring
+  - implantation 54
   - segments 129
 - Intracranial aneurysms 326
-    - Irideremia 506
   - ocular manifestations of 568
-    - Iridocorneal endothelial syndromes 243
-    - Iridocorneal trabeculodysgenesis 223
 - Intracranial haemorrhages 316, 326
   - ocular manifestations of 568
-    - Iridocyclectomy 174
-    - Iridocyclitis 65, 109, 110, 147, 150, 153f, 154, 156,
 - Intracranial hypertension, idiopathic 316, 470
 - Intracranial infections 316, 326
   - ocular manifestations of 568
@@ -831,21 +831,14 @@
 - Intraocular fluid samples 155
 - Intraocular foreign body 426, 428f
   - locations of 426
-    - Iridodialysis 207, 423f
-    - Iridodonesis 506
   - retention of 427f
 - Intraocular implant operation 611
-    - Iridopupillary membrane 10
 - Intraocular inflammations 283
-    - Iridoschisis 169
 - Intraocular irrigating solutions 450, 451
-    - Iridotomy 612
 - Intraocular lens 35, 38, 44, 55, 607, 607f
   - average weight of 544, 587
   - dialer 604f
-    - Iridotrabeculodysgenesis 222
   - extended-depth-of-focus 203
-    - Iris 3, 11, 30, 100, 143, 207, 237, 423, 427f, 618, 620
   - foldable 206
   - holding forceps 604, 604f
   - implantation 38, 200-202, 206, 452, 479,543, 586, 611
@@ -865,78 +858,103 @@
   - subluxated 338
   - types of 202, 204f
   - unifocal 203
-  - 229f, 232, 233, 425, 508, 619, 621
-- changes 225
-- diurnal variation of 219, 225f
-- immediate lowering of 261
-- level of 229
-- lowering of 103
-- maintenance of 15, 219
-- management 238
-- normal values of 545
-- variations 470
-- bilateral 298
-- unilateral 297
-- necrosis 167
-- primary 171
-  - injection 132
-- injuries 434
-- operation 612
-  - indications of 612
-- peripheral 196f, 244, 245f, 246 538
-- acute 155, 155t, 537
-  - nongranulomatous 160
-- chronic 537
-- complications of 538
-- healed 191f
-- post-traumatic 426
-- toxic 101
-- treatment of 156, 539
-- unilateral 538
-- causes of 525
-- operation, indications of 612
-- anterior surface of 144f
-- atrophy
-  - essential 169
-  - patch of 540
-  - simple 169
-- bombe 538
-  - formation 234f
-- changes 273
-- colour 152
-- cyst 506
-- degeneration of 169
-- diseases of 52
-- examination of 506
-- forceps 599, 599f
-- heterochromia of 146
-- hole of 591
-- hooks 607, 607f
-- injury 207
-- lesions of 458
-- malignant melanoma of 146
+- Intraocular penetration 438, 565
+- Intraocular pressure 100, 107, 154, 168, 193, 223, 229f, 232, 233, 425, 508, 619, 621
+  - changes 225
+  - diurnal variation of 219, 225f
+  - immediate lowering of 261
+  - level of 229
+  - lowering of 103
+  - maintenance of 15, 219
+  - management 238
+  - normal values of 545
+  - variations 470
+- Intraocular retinoblastoma
+  - bilateral 298
+  - unilateral 297
+- Intraocular tumours 191, 241
+  - necrosis 167
+  - primary 171
+- Intrastromal anti-vascular endothelial growth factor
+    - injection 132
+- Intravitreal chemotherapy 298
+- Intravitreal drug implants 438
+- Intravitreal injection 438
+- Intrinsic lesions 305
+- Intumescent senile cataractous lens 240f
+- Invasive procedures 401
+- Ionising radiations 609
+  - injuries 434
+- Iridectomy 195, 244, 612
+  - operation 612
+    - indications of 612
+  - peripheral 196f, 244, 245f, 246
+- Iridemia 146
+- Irideremia 506
+- Iridocorneal endothelial syndromes 243
+- Iridocorneal trabeculodysgenesis 223
+- Iridocyclectomy 174
+- Iridocyclitis 65, 109, 110, 147, 150, 153f, 154, 156, 538
+  - acute 155, 155t, 537
+    - nongranulomatous 160
+  - chronic 537
+  - complications of 538
+  - healed 191f
+  - post-traumatic 426
+  - toxic 101
+  - treatment of 156, 539
+  - unilateral 538
+- Iridodialysis 207, 423f
+- Iridodonesis 506
+  - causes of 525
+- Iridopupillary membrane 10
+- Iridoschisis 169
+- Iridotomy 612
+  - operation, indications of 612
+- Iridotrabeculodysgenesis 222
+- Iris 3, 11, 30, 100, 143, 207, 237, 423, 427f, 618, 620
+  - anterior surface of 144f
+  - atrophy
+    - essential 169
+    - patch of 540
+    - simple 169
+  - bombe 538
+    - formation 234f
+  - changes 273
+  - colour 152
+  - cyst 506
+  - degeneration of 169
+  - diseases of 52
+  - examination of 506
+  - forceps 599, 599f
+  - heterochromia of 146
+  - hole of 591
+  - hooks 607, 607f
+  - injury 207
+  - lesions of 458
+  - malignant melanoma of 146
 
 [p. 641]
 
-- neovascularisation of 153, 525
-  - nodules 150, 152, 153, 173, 538
-  - normal 506
-  - prolapse 99, 101, 208, 244, 426f
-  - prolapsed knuckle of 244f
-  - reposition of 244
-  - repositor 604, 604/
-  - retractor 600, 600f
-  - root of 216f
-  - shadow 188f
-    - test for 187
-  - signs 152
-  - stroma 144
-  - supported lenses 203
-  - surface 506, 525
-  - tissue 429
-  - tumours of 170, 173
-  - typical coloboma of 147f
-  - vascular congestion of 98
+  - neovascularisation of 153, 525
+    - nodules 150, 152, 153, 173, 538
+    - normal 506
+    - prolapse 99, 101, 208, 244, 426f
+    - prolapsed knuckle of 244f
+    - reposition of 244
+    - repositor 604, 604f
+    - retractor 600, 600f
+    - root of 216f
+    - shadow 188f
+      - test for 187
+    - signs 152
+    - stroma 144
+    - supported lenses 203
+    - surface 506, 525
+    - tissue 429
+    - tumours of 170, 173
+    - typical coloboma of 147f
+    - vascular congestion of 98
 - Irisophake method 196
 - Iritis 150
   - acute 160

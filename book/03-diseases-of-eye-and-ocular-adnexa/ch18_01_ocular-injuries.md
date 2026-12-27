@@ -36,7 +36,7 @@ Ultraviolet radiations
 
 - Infrared radiations
 
-- lonizing radiational injuries puss e
+- Ionizing radiational injuries puss e
 
 OP3.8: Demonstrate correct technique of removal of foreign body from the eye in a simulated environment.: Demonstrate technique of removal of foreign body in the cornea in a simulated environment. OP4.8: Describe the evaluation and enumerate the steps involved in the stabilisation, initial management and indication for referral in a OP9.5 patient with ocular injury.
 

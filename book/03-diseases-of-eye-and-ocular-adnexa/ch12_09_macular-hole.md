@@ -422,6 +422,6 @@ Anatomical results of surgery are very good, i.e. attachments of retina is achie
 
 ### Prophylaxis
 
-Occurrence of primary retinal detachment can be prevented by timely application of laser photocoagulation or cryotherapy in the areas of retinal breaks and/or predisposing lesions like lattice degeneration. Cryotherapy increases the risk of epiretinal membrane formation and better avoided. So, Argon lase photocoagulation is preferred with 200 micron spot size burs surrounding the lesion in two rows.
+Occurrence of primary retinal detachment can be prevented by timely application of laser photocoagulation or cryotherapy in the areas of retinal breaks and/or predisposing lesions like lattice degeneration. Cryotherapy increases the risk of epiretinal membrane formation and better avoided. So, Argon laser photocoagulation is preferred with 200 micron spot size burns surrounding the lesion in two rows.
 
 Indications Prophylactic measures are particularly indicated in patients having associated high-risk factors like U-shaped tears and retinal dialysis, myopia, aphakia, retinal detachment in the fellow eye or history of retinal detachment in the family.

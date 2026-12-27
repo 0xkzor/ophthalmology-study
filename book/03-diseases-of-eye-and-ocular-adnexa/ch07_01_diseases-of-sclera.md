@@ -26,7 +26,7 @@
 
 - Blue sclera
 
-Subject Competencies: The student should be able to OP5.1 new vess
+Subject Competencies: The student should be able to OP5.1
 
 ## STAPHYLOMAS
 

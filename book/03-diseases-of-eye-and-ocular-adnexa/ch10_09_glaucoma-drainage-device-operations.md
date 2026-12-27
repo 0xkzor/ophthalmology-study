@@ -4,7 +4,7 @@
 
 ## GLAUCOMA DRAINAGE DEVICE OPERATIONS
 
-Glaucoma drainage device or the so called glaucoma valve implants are plastic devices which allow aqueous outflow by creating a communication between the anterior chambe and sub-Tenon's space. The operation using glaucoma valve implant is also known as Seton operation.
+Glaucoma drainage device or the so called glaucoma valve implants are plastic devices which allow aqueous outflow by creating a communication between the anterior chamber and sub-Tenon's space. The operation using glaucoma valve implant is also known as Seton operation.
 
 Glaucoma drainage device commonly used include Molteno (Fig. 10.26) Krupin-Denver and Ahmed glaucoma valve (AGV).
 

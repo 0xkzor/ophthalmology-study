@@ -183,7 +183,7 @@ Labels in the figure: A; B.
 
 [p. 213]
 
-raw sy dood to consump alod naby voqelinom to zzolarining subs A dece
+
 
 B Fig.;
 
@@ -219,7 +219,7 @@ Short Answer Questions
 
 **Fig. 9.46 Lenticonus posterior: A, Diagrammatic;**
 
-Labels in the figure: •; nous solooibidw.r; nomms to jo; earthmob ra; wollo; 20 asinis vicem; an blo; Analline; B.
+Labels in the figure: B.
 
 B, Slit-lamp photograph
 

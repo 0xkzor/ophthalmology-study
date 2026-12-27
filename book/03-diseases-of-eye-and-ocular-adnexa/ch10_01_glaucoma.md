@@ -12,7 +12,7 @@
 
 ## ANATOMY AND PHYSIOLOGY
 
-nley imolosig3 Applied anatomy silio chainA
+Applied anatomy
 
 - Applied physiology
 
@@ -255,7 +255,7 @@ Pushing of TM against SC Systole Closure of valves Movement of AH from SC to col
 
 **Fig. 10.4 Aqueous outflow active pump mechanism (a part of vascular circulatory loop): A, During diastole; B, During systole. For explanation see text**
 
-Labels in the figure: svitio sm; Retraction of TM; -Left; Diastole; ventricle Opening up of valves; Movement of AH in SC; A.
+Labels in the figure: Retraction of TM; -Left; Diastole; ventricle Opening up of valves; Movement of AH in SC; A.
 
 [p. 219]
 

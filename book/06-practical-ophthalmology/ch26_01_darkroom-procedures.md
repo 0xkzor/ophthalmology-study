@@ -10,7 +10,7 @@
 
 ## CHAPTER OUTLINE
 
-nal svitostdo Subjective refraction
+Subjective refraction
 
 ## INTRODUCTION
 
@@ -18,7 +18,7 @@ nal svitostdo Subjective refraction
 
 ## OBLIQUE ILLUMINATION, GONIOSCOPY AND TRANSILLUMINATION
 
-Oblique illumination Loupe and lens examination elgris Slit-lamp examination
+Oblique illumination Loupe and lens examination Slit-lamp examination
 
 - Gonioscopy Transillumination
 

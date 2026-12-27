@@ -10,7 +10,8 @@
 - Wald's visual cycle 15f
 - Wallerian degeneration 318
 - Wardenburg syndrome 506
-- Warm air 126
+- Warm
+  - air 126
   - compresses 360
   - weather conjunctivitis 78
 - Water drinking test 229
@@ -30,8 +31,8 @@
 - Wet retinoscopy 589
 - Wheeler's operation, modified 369
 - White dandruff-like scales, accumulation of 361
-- White dot syndrome 166, 166
-- White frothy secretions 361.
+- White dot syndrome 166, 166t
+- White frothy secretions 361
 - White petrolatum 450
 - White punctate corneal opacities 454
 - White pupillary reflex, differential diagnosis of 542
@@ -61,7 +62,10 @@
   - closure 200, 202, 244
   - edges of 167
   - leak 208
-- Wright's knife 602, 602/ X
+- Wright's knife 602, 602f
+
+## X
+
 - Xanthelasma 378, 378f
 - Xanthogranuloma, juvenile 149, 173
 - Xanthophyll blocking choroidal fluorescence 519
@@ -71,8 +75,7 @@
   - prevention of 474, 480, 481
   - treatment of 567
   - WHO classification of 567
-    - Join for me @mbbsbookstreasury
-- Xerophthalmic fundus 465, 465/
+- Xerophthalmic fundus 465, 465f
 - Xerosis
   - conjunctival 71, 464, 464f
   - parenchymatous 88
@@ -86,7 +89,7 @@
 - Yellow crusts 360
 - Yellow-white reflex, differential diagnosis of 562
 - Yoke muscle 333, 557
-  - pair 334, 3341
+  - pair 334, 334t
 - Young-Helmholtz theory 19, 322
 
 ## Z

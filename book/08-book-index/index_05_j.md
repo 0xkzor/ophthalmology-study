@@ -29,155 +29,159 @@
 - Kayser-Fleischer ring 190, 427
 - Kearns Sayre syndrome 348
 - Keith classification 266
-- Kelley's punch 605, 605/
-- Kelman multiflex intraocular lens 196/, 203, 203, 204f
+- Kelley's punch 605, 605f
+- Kelman multiflex intraocular lens 196f, 203, 203f, 204f
 - Kelman-McPherson forceps 604, 604f
 - Kelt needle holder 600
 - Keratic precipitates 107, 150, 151, 193, 538
 - Keratitis 97, 106, 531
-- allergic 96, 112
-    - Keratoprosthesis 71, 135, 135f, 433
-- bacterial 97
-- deep 96, 118
-- epithelial 106, 109
-    - Keratotomy, astigmatic 55, 55f
-- exposure 113, 114f, 409
-    - Keratouveitis 109
-- filamentary 116, 117, 535
-    - Kerectasia 130
-- fungal 103, 112
-    - Ketoconazole 162, 442
-- herpetic 534
+  - allergic 96, 112
+  - bacterial 97
+  - deep 96, 118
+  - epithelial 106, 109
+  - exposure 113, 114f, 409
+  - filamentary 116, 117, 535
+  - fungal 103, 112
+  - herpetic 534
   - idiopathic 97
-    - Ketorolac 566
-  - immune-mediated 96.
-    - Khodadoust line 133
+  - immune-mediated 96
   - infectious 96, 97
-    - Kinetic perimetry 513
   - interstitial 118, 118f, 535
-    - Kissing naevus 379
-    - Kjer's optic neuropathy 312, 313
   - marginal 360
   - metaherpetic 107
-    - Klebsiella pneumoniae 65
   - microbial 96, 97
-    - Koch's disease 156
-    - Koch-Weeks bacillus 62
-  - mycotic 103.
+  - mycotic 103
   - necrotizing stromal 107
-    - Koeppe's lens, modified 593, 593f
-    - Koeppe's nodules 150, 152, 153f
   - neuroparalytic 534
-    - Koeppe's oscillatory illumination 575
   - neurotrophic 112
-    - Krachmer spots 133
   - non-infectious 96, 112
-    - Krause glands 60, 383
   - non-suppurative deep 118
-    - Kreb's citric acid cycle 178
   - non-ulcerative 96, 115
-    - Krimsky corneal reflex test, modified 345
   - nummular 109, 109f
-    - Krimsky's test 590
   - phlyctenular 82
-    - Krypton laser emits 458
   - protozoal 110
-    - Kuhnt valleys 144
   - punctate 117
-    - Kuhnt-Szymanowski operation, modified 371f
-    - sub-epithelial 116/ Kveim's test 155
+    - sub-epithelial 116f
   - recurrent herpetic 534
-    - Kyrieleis arteriolitis 161
   - stromal 105, 107
     - viral 534
   - subepithelial 116f
-    - Laceration 420
   - superficial 69, 72, 96
-    - Lacquer cracks 41
   - suppurative 112
-    - Lacrimal abscess, stages of 391, 391f
     - deep 96, 118
-    - Lacrimal apparatus 5, 12, 382f, 618, 620
   - syphilitic interstitial 118
   - traumatic 97
   - trophic 105, 112
   - ulcerative 96
     - phlyctenular 82
     - vernal 79
-    - Lacrimal bone 396
   - viral 105, 112
-    - Lacrimal canaliculi 383
   - zoster 109, 110
-    - Lacrimal cannula 606, 606f
 - Keratoacanthomas 379
-    - Lacrimal deficiency 384
 - Keratoconjunctivitis 73
   - acute epidemic 73f
-    - Lacrimal excretory system 389f
-    - Lacrimal fistula, external 392f
   - adenoviral 74
-  - atopic 61, 80, 801
-    - Lacrimal gland 8, 12, 12f, 164, 382
+  - atopic 61, 80, 80t
   - epidemic 73
   - palpebral vernal 78
   - phlyctenular 81
   - superior limbic 116, 117f
   - toxic 84
-  - vernal 61, 79, 80, 801
-- Keratoconus 80, 127, 128, 128, 129, 338, 535
+  - vernal 61, 79f, 80, 80t
+- Keratoconus 80, 127, 128, 128f, 129, 338, 535
 - Keratoglobus 95, 129, 129f
 - Keratolysis, marginal 114
-    - Lacrimal mucocele 390f
 - Keratomalacia 464, 465, 536
-- Keratome 601, 601/ Lacrimal nerve 6
-  - extension 602, 602/ Lacrimal passages 383
-- Keratometer Lacrimal probes 606, 606f
+- Keratome 601, 601f
+  - extension 602, 602f
+- Keratometer
   - principle of 581
-    - Lacrimal pump mechanism 384f
   - types of 581
-    - Lacrimal puncta 383
 - Keratometry 33, 43, 128, 193, 581, 582f
 - Keratoneuritis, radial 111, 112
-    - Lacrimal sac 12, 383, 389f, 390, 392/
 - Keratopathy 535
   - exposure 373
   - filamentary 117
   - vernal 79, 79f
 - Keratoplasty 110, 119, 129, 130, 132, 134f, 481, 536
   - conductive 54
-- contralateral 132
-- indications for 536
-- operation, complications of 536
-- penetrating 71, 103, 112, 130, 132, 536
-- rotational 132
-- technique of 134f
-- therapeutic penetrating 105
-- prerequisites of 135
-- oral 112
+  - contralateral 132
+  - indications for 536
+  - operation, complications of 536
+  - penetrating 71, 103, 112, 130, 132, 536
+  - rotational 132
+  - technique of 134f
+  - therapeutic penetrating 105
+- Keratoprosthesis 71, 135, 135f, 433
+  - prerequisites of 135
+- Keratotomy, astigmatic 55, 55f
+- Keratouveitis 109
+- Kerectasia 130
+- Ketoconazole 162, 442
+  - oral 112
+- Ketorolac 566
+- Khodadoust line 133
+- Kinetic perimetry 513
+- Kissing naevus 379
+- Kjer's optic neuropathy 312, 313
+- Klebsiella pneumoniae 65
+- Koch's disease 156
+- Koch-Weeks bacillus 62
+- Koeppe's lens, modified 593, 593f
+- Koeppe's nodules 150, 152, 153f
+- Koeppe's oscillatory illumination 575
+- Krachmer spots 133
+- Krause glands 60, 383
+- Kreb's citric acid cycle 178
+- Krimsky corneal reflex test, modified 345
+- Krimsky's test 590
+- Krypton laser emits 458
+- Kuhnt valleys 144
+- Kuhnt-Szymanowski operation, modified 371f
+- Kveim's test 155
+- Kyrieleis arteriolitis 161
 
 ## L
 
-- diseases of 382
-- examination of 193, 500
-- lesions 430
-- operations 613
-- sequelae 70
-- carcinoma 395
-- duct 383
-  - obstruction 385
-- epithelial tumours of 395
-- non-epithelial tumours of 395
-- prolapse 359
-- swellings of 394
-- tumours of 395, 412
-- stages of 390
-- inspection of 500
-- additional instruments for 605
-- area, inspection of 500
-- dissection of 392
-- dissector and curette 606, 606f
-- mild grade inflammation of 390
-- removal of 394
+- Laceration 420
+- Lacquer cracks 41
+- Lacrimal abscess, stages of 391, 391f
+- Lacrimal apparatus 5, 12, 382f, 618, 620
+  - diseases of 382
+  - examination of 193, 500
+  - lesions 430
+  - operations 613
+  - sequelae 70
+- Lacrimal bone 396
+- Lacrimal canaliculi 383
+- Lacrimal cannula 606, 606f
+- Lacrimal deficiency 384
+- Lacrimal excretory system 389f
+- Lacrimal fistula, external 392f
+- Lacrimal gland 8f, 12, 12f, 164, 382
+  - carcinoma 395
+  - duct 383
+    - obstruction 385
+  - epithelial tumours of 395
+  - non-epithelial tumours of 395
+  - prolapse 359
+  - swellings of 394
+  - tumours of 395, 412
+- Lacrimal mucocele 390f
+  - stages of 390
+- Lacrimal nerve 6
+- Lacrimal passages 383
+- Lacrimal probes 606, 606f
+- Lacrimal pump mechanism 384f
+- Lacrimal puncta 383
+  - inspection of 500
+- Lacrimal sac 12, 383, 389f, 390, 392f
+  - additional instruments for 605
+  - area, inspection of 500
+  - dissection of 392
+  - dissector and curette 606, 606f
+  - mild grade inflammation of 390
+  - removal of 394
 
 [p. 642]
 
@@ -193,7 +197,7 @@
 - Lacrimatory nucleus 8f
 - Lactic dehydrogenase 297
 - Lactoferrin 97
-- Lagophthalmos 372, 373, 373, 385, 500, 551
+- Lagophthalmos 372, 373, 373f, 385, 500, 551
   - causes of 525
 - Lamellar cataract 180, 181f
   - features of 542
@@ -262,76 +266,76 @@
 - Leber's hereditary optic neuropathy 312, 313
 - Leber's miliary aneurysm 275, 276
 - Lens 28, 154, 207, 423, 427f, 460, 614, 618, 620
-- absorbs rays 24
-- accommodation, efferent pathway for 308
-- accommodative power of 176
-- anterior surface of 508, 526
-- antioxidant mechanisms of 178
-- aspiration 201
-  - surgical steps of 201
-- attachments of 175
-- based procedures 54, 55
-- biochemical composition of 177
-- capsule 11, 176
-- cardinal data of 28
-- care of 52
-- coloboma of 212, 212f, 508
-- colour of 187
-- congenital
-  - absence of 37
-  - anomalies of 212
-- curves of 51
-- delivery, methods of 195
-- designs 50
-- diseases of 175, 540
-- dislocation of 189, 212, 424, 507, 541
-- displacement of 210, 211f
-- edge of 51
-- epithelium 176
-- examination 507, 574, 576, 577
-- expressor 599, 600f
-- fibres
-  - primary 11
-  - secondary 11
-- fitting of 52
-- fragmentation 201
-- fragments, posterior loss of 208
-- functions of 177
-- luxation of 212
-- materials 50
-- matter
-  - absorption of 37
-  - aspiration of 202
-  - irrigation of 202
-- metabolic activities of 177
-- opacity classification system 188f
-- particle 506
-  - glaucoma 240
-- placode 9, 11
-- posterior dislocation of 37
-- power of 28, 51
-- preventive antioxidant mechanisms of 178
-- protein
-  - glaucoma 240
-  - role of 178
-- removal, main steps of 611
-- respiratory quotient of 178
-- shape of 508
-- spatula 603, 604f
-- spontaneous dislocation of 206
-- subluxation of 189, 424, 508, 526,541
-- substance comprises lens fibres 176
-- suspensory ligaments of 176
-- thickness of 51
-    - Light
-- transparency 178
-  - loss of 184
-- traumatic absorption of 424
-  - displacement of 211
-  - extrusion of 37
-- types of 28
-- vesicle, formation of 9, 9f, 11
-- wounds of 426
+  - absorbs rays 24
+  - accommodation, efferent pathway for 308
+  - accommodative power of 176
+  - anterior surface of 508, 526
+  - antioxidant mechanisms of 178
+  - aspiration 201
+    - surgical steps of 201
+  - attachments of 175
+  - based procedures 54, 55
+  - biochemical composition of 177
+  - capsule 11, 176
+  - cardinal data of 28
+  - care of 52
+  - coloboma of 212, 212f, 508
+  - colour of 187
+  - congenital
+    - absence of 37
+    - anomalies of 212
+  - curves of 51
+  - delivery, methods of 195
+  - designs 50
+  - diseases of 175, 540
+  - dislocation of 189, 212, 424, 507, 541
+  - displacement of 210, 211f
+  - edge of 51
+  - epithelium 176
+  - examination 507, 574, 576, 577
+  - expressor 599, 600f
+  - fibres
+    - primary 11
+    - secondary 11
+  - fitting of 52
+  - fragmentation 201
+  - fragments, posterior loss of 208
+  - functions of 177
+  - luxation of 212
+  - materials 50
+  - matter
+    - absorption of 37
+    - aspiration of 202
+    - irrigation of 202
+  - metabolic activities of 177
+  - opacity classification system 188f
+  - particle 506
+    - glaucoma 240
+  - placode 9, 11
+  - posterior dislocation of 37
+  - power of 28, 51
+  - preventive antioxidant mechanisms of 178
+  - protein
+    - glaucoma 240
+    - role of 178
+  - removal, main steps of 611
+  - respiratory quotient of 178
+  - shape of 508
+  - spatula 603, 604f
+  - spontaneous dislocation of 206
+  - subluxation of 189, 424, 508, 526,541
+  - substance comprises lens fibres 176
+  - suspensory ligaments of 176
+  - thickness of 51
+  - transparency 178
+    - loss of 184
+  - traumatic
+    - absorption of 424
+    - displacement of 211
+    - extrusion of 37
+  - types of 28
+  - vesicle, formation of 9, 9f, 11
+  - wounds of 426
 - Lensectomy 202
 - Lenticonus 212
   - anterior 213, 508
@@ -351,7 +355,7 @@
 - Letterer-Siwe disease 416
 - Leucaemic retinopathy 273
 - Leucomatous corneal opacity 130
-- Leukocoria 189, 1891, 250, 295f
+- Leukocoria 189, 189t, 250, 295f
   - causes of 526
   - differential diagnosis of 297
 - Levator aponeurosis dehiscence repair 360
@@ -398,6 +402,7 @@
   - surgery, additional instruments for 605
   - swelling of 65, 100, 404
   - tumours 552
+- Light
   - adaptation 17
   - deprivation 336
   - deviation of ray of 338
@@ -457,7 +462,8 @@
   - blepharoplasty 378
   - congenital entropion 366
   - ectropion of 391
-  - retractors disinsertion of 370
+  - retractors
+    - disinsertion of 370
     - plication of 368, 369f
     - recession of 411
   - skin, dermatitis of 370
@@ -478,29 +484,23 @@
   - medial group of 8
 - Lymphocyte 150, 430
 - Lymphoid
-  - hyperplasia atypical 415
+  - hyperplasia
+    - atypical 415
     - benign reactive 415
   - hypophysitis 305
   - malignancies 149
   - tissue, conjunctival associated 81
 - Lymphoma
-  - chronic lymphocytic 416.
-    - Marginal corneal ulcer 103f
+  - chronic lymphocytic 416
   - follicular center 416
-    - Mariotte physiological blind spot 255
   - high-grade 416
 - Lymphoproliferative disorders 412
-    - Masquerade syndrome 148, 149, 160
 - Lymphoproliferative tumours 415
-    - Mast cell 97
 - Lysozyme 97
 
 ## M
 
-
-## M
-
-- cell 16
+- M cell 16
 - Macropsia 158, 523
 - Macula 262, 280f, 425, 509
   - congenital anomalies of 257
@@ -533,7 +533,8 @@
 - Macular Research Classification Committee 284
 - Macular telangiectasia, idiopathic 275
 - Maculo-papular rashes 108
-- Maculopathy acquired 281
+- Maculopathy
+  - acquired 281
   - diffuse exudative 270
   - ischaemic 270
   - mixed 270
@@ -543,7 +544,7 @@
 - Maddox wing test 339, 340f, 341f
 - Magnetic intraocular foreign body, removal of 429f
 - Magnetic resonance imaging 311, 401
-- Magnocellular pathway 16, 17.
+- Magnocellular pathway 16, 17
 - Malignancy 158
 - Malignant epithelial tumours 395
 - Malignant melanoma 90, 91, 146, 171, 171f, 173, 293f, 381, 381f
@@ -567,10 +568,14 @@
 - Marginal catarrhal ulcer 103, 103, 533
 - Marginal chalazion 363
   - treatment of 550
+- Marginal corneal ulcer 103f
+- Mariotte physiological blind spot 255
+- Masquerade syndrome 148, 149, 160
   - non-neoplastic 149
+- Mast cell 97
   - stabilizer 78, 79, 81, 450
 - Matrix cell layer 10
-- Mature senile cataract 185, 185/189, 189t
+- Mature senile cataract 185, 185f, 189, 189t
 - Maxillary bone 396
 - Maxillary nerve 61
   - branch 61
@@ -621,7 +626,7 @@
 - Membranous occlusion 389
 - Meningeal sheaths 303, 304
 - Meningiomas 414
-  - primary intraorbital 414.
+  - primary intraorbital 414
 - Meningitis 324, 326, 568
 - Meningococcal infection 468
 - Meniscus lenses 50
@@ -767,7 +772,8 @@
   - paralysis, isolated 349
   - Riolan 357
   - strengthening procedures 352
-  - surgery amount of 347
+  - surgery
+    - amount of 347
     - types of 347
   - transposition of 352
   - weakening procedures 352

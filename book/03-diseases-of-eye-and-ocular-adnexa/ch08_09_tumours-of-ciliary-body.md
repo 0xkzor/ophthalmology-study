@@ -104,4 +104,3 @@ Treatment
 
 6. Describe the clinical features of granulomatous versus non-granulomatous uveitis.
 
-Join for me @mbbsbookstreasury

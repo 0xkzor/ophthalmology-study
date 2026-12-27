@@ -74,8 +74,6 @@ Characteristic features include constant epiphora associated with a swelling jus
 
 Labels in the figure: encysted mucocele..
 
-Join for me @mbbsbookstreasury
-
 [p. 391]
 
 3. Stage of chronic suppurative dacryocystitis. Due to pyogenic Etiology infection, the mucoid discharge becomes purulent, converting the mucocele into 'pyocoele

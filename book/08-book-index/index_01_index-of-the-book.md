@@ -4,6 +4,8 @@
 
 [p. 627]
 
+*Page numbers followed by f refer to figure and t refer to table*
+
 
 ## A
 
@@ -52,7 +54,7 @@
 - Achromatopsia 322
 - Aciclovir 163
 - Acid burns 432, 560
-- Acquired cataract 183.
+- Acquired cataract 183
   - types of 184
   - varieties of 183
 - Acquired immunodeficiency syndrome
@@ -69,87 +71,51 @@
   - treatment of 71
 - Active trachoma 71
   - incubation period of 68
-- Page numbers followed by frefer to figure and refer to table
 - Active vision therapy 337
-    - Alkylating agents 450, 609
-    - All India Ophthalmological Society 479
 - Acute anterior uveitis 151f, 152f
-    - Allergic conjunctivitis, seasonal 77
   - causes of 538
-    - Allergic disorder 82
   - symptoms of 150
-    - Allografting 132
 - Acute bacterial conjunctivitis 63, 421
   - differential diagnosis of 63
-    - Allo-keratoplasty 132
 - Acute central retinal artery occlusion 260f
-    - Alport syndrome 213
 - Acute congestive glaucoma 155, 155t, 237f
-    - Alternaria 104
   - attack of 546
-    - Alternate cover test 344
-    - Altitudinal field defects 510
   - differential diagnosis of 548
-    - Amaurosis 323,564
   - features of 240
 - Acute follicular conjunctivitis 73f, 106, 109
   - signs of 72f
-    - Amaurotic light reflex 308
-    - Amblyopia 36, 52, 323, 325, 336, 342, 343, 474, 564
 - Acute idiopathic blind-spot-enlargement syndrome 166
 - Acute iridocyclitis 155, 155t, 537
   - differential diagnosis of 538
 - Acute mucopurulent conjunctivitis
   - continuation of 65
-    - American Academy of Ophthalmology 231
   - signs of 63f
-    - American Ocular Trauma Society 420
 - Acute primary angle-closure 236, 544, 546
-    - American Thyroid Association 409
   - attack of 546
 - Acute red eye 63
-    - Ametropia 34, 586
   - causes of 237
   - differential diagnosis of 154
 - Acycloguanosine 107
 - Acyclovir 107, 110, 440, 441
-    - Ametropic refractive errors, etiological types of 586
-    - Amikacin 439
   - intravenous 110
 - Adduction 332
-    - Amino acid 178, 217
 - Adenine arabinoside 107, 441, 565
-    - Aminoglycosides 112, 439
 - Adenoid layer 60, 78
-    - Amiodarone 471, 472, 570
 - Adenoviral conjunctivitis 73
-    - Amitriptyline 110
   - clinical types of 73
-    - Amniotic membrane
 - Adenoviruses 73
 - Adenyl-cyclase 217
 - Adherent leucoma 130
-    - Amoebicides 472, 570
-    - Amoxicillin 439
 - Adhesions, acquired 373
 - Adhesive tape 370
-    - Amphetamines 471, 570
-    - Amphotericin B 105, 162, 406, 442
 - Adie's tonic pupil 309, 563
-    - Ampicillin 439
 - Adipose tissue tumours 412
 - Adnexal lesions 468
-    - Amsler grid testing 286
 - Adrenaline 84
-    - Amsler-Dubois fundus drawing chart 511f
 - Adrenergic agonists 443, 444, 565
-    - Amyl nitrate, inhalation of 261
 - Adrenergic drugs 230
-    - Amyloid degeneration 87, 120, 251
 - Aegyptius 62
-    - Amyloidosis 251
 - Afferent fibres 307
-    - Anaesthesia 194, 595, 610
 - Aflibercept 452, 453
 - After-image test 346f
 - Against-the-rule astigmatism 43, 588
@@ -164,26 +130,60 @@
 - Alcian blue 505
 - Alcohol, abuse of 65
 - Alexia 325
-- Alfa cor keratoprosthesis 135.
+- Alfa cor keratoprosthesis 135
 - Alfa-2 agonist 222
 - Alfa-adrenergic agonists 237
-    - Index
+- Alkylating agents 450, 609
+- All India Ophthalmological Society 479
+- Allergic conjunctivitis, seasonal 77
+- Allergic disorder 82
+- Allografting 132
+- Allo-keratoplasty 132
+- Alport syndrome 213
+- Alternaria 104
+- Alternate cover test 344
+- Altitudinal field defects 510
+- Amaurosis 323,564
   - fugax 323, 496, 523, 564
+- Amaurotic light reflex 308
+- Amblyopia 36, 52, 323, 325, 336, 342, 343, 474, 564
   - anisometropic 336
   - correction of 183
   - functional 323
   - treatment study 337
+- American Academy of Ophthalmology 231
+- American Ocular Trauma Society 420
+- American Thyroid Association 409
   - classification of Graves' Ophthalmopathy 555
+- Ametropia 34, 586
   - axial 586
   - curvatural 586
   - index 586
+- Ametropic refractive errors, etiological types of 586
+- Amikacin 439
+- Amino acid 178, 217
+- Aminoglycosides 112, 439
+- Amiodarone 471, 472, 570
+- Amitriptyline 110
+- Amniotic membrane
   - graft 86
   - transplantation 103, 110, 373, 387
+- Amoebicides 472, 570
+- Amoxicillin 439
+- Amphetamines 471, 570
+- Amphotericin B 105, 162, 406, 442
+- Ampicillin 439
+- Amsler grid testing 286
+- Amsler-Dubois fundus drawing chart 511f
+- Amyl nitrate, inhalation of 261
+- Amyloid degeneration 87, 120, 251
+- Amyloidosis 251
+- Anaesthesia 194, 595, 610
   - general 597
   - local 206
   - optic 326
   - peribulbar 206
-  - regional 596.
+  - regional 596
   - visual 307
 - Analgesic 110, 169
   - drugs 64, 405
@@ -283,16 +283,18 @@
 - Anti-arrhythmic drugs 472
 - Antibacterial agents 439
 - Antibiotic 72, 472
-  - corticosteroid skin lotions 110
+  - corticosteroid skin
+    - lotions 110
     - ointment 110
-  - eye drops 206, 360
+  - eye
+    - drops 206, 360
     - ointment, topical 405
   - ocular side-effects of 570
   - oral 360
   - sensitivity testing 102
   - therapy 168
     - topical 65
-  - topical concentrated 168.
+  - topical concentrated 168
 - Anticholinergic agents 471
 - Anticoagulants 193
 - Antifungal agents 442
@@ -322,10 +324,11 @@
 - Antitubercular treatment 82
 - Anti-ultraviolet coating 51
 - Anti-vascular endothelial growth factor
-  - agents 452t uses of 453
+  - agents 452t
+    - uses of 453
   - complications of 453
   - preparations of 452
-- Antiviral agents 4411
+- Antiviral agents 441t
 - Antiviral drugs 440, 534, 565
   - oral 110
   - systemic 107, 163
@@ -335,34 +338,25 @@
 - Apertures 137, 138f
 - Aphakia 33, 37, 242, 289, 508, 543, 548, 586
   - acquired 35
-    - Ascorbic acid 178
   - correction of 543f, 586
-    - Aspergillus 104
-  - intraocular lenses implantation over spectacle Aspheric lenses 50
+  - intraocular lenses implantation over spectacle
     - correction of 612
-    - Aspiration cannula 604, 604f
   - signs of 37, 544, 587
-    - Aspirin 163, 192, 329
-  - spectacle correction of 544.
-    - Association of International Glaucoma Societies
+  - spectacle correction of 544
   - surgical 37
 - Aphakic eye 543, 586
-    - Asteroid hyalosis 251, 560
   - optics of 37
-    - Asthenopia 43, 49
 - Aphakic refractive intraocular lenses 205
 - Apnea 273
 - Applanation tonometry 453, 512
-    - Asthenopic symptoms 36, 39, 48, 49, 497
   - end point of 512f
-    - Astigmatic fan test 582, 583, 583f, 588
   - technique of 512f
-    - Astigmatic refractive error 579
 - Apraclonidine 444
 - Aqueous cells 151
 - Aqueous deficiency dry eye 384
 - Aqueous flare 151, 152f, 505
-- Aqueous formation control of 217
+- Aqueous formation
+  - control of 217
   - rate of 219
 - Aqueous humour 145, 217, 219, 219f, 243f, 544, 587
   - composition of 217
@@ -375,7 +369,8 @@
 - Aqueous layer 383
 - Aqueous outflow 219
   - active pump mechanism 218, 218f
-  - pump operates 218
+  - pump
+    - operates 218
     - system, working of 218
   - system 216, 216f, 547
 - Aqueous production 447, 545
@@ -392,7 +387,7 @@
     - ablation 365
     - trabeculoplasty 458
   - role of 231
-  - uses of 613.
+  - uses of 613
 - Argyll Robertson pupil 309, 563
 - Aromatic diamidines 112
 - Arruga's capsule holding forceps 196, 599
@@ -416,18 +411,29 @@
 - Artificial tear 49, 71, 78, 113, 116, 117
   - drops 360, 362, 373
 - A-scan 521
-  - ultrasonic biometer 205 233, 234
+  - ultrasonic biometer 205
+- Ascorbic acid 178
+- Aspergillus 104
+- Aspheric lenses 50
+- Aspiration cannula 604, 604f
+- Aspirin 163, 192, 329
+- Association of International Glaucoma Societies 233, 234
+- Asteroid hyalosis 251, 560
+- Asthenopia 43, 49
   - accommodative 49
   - errors of 34
+- Asthenopic symptoms 36, 39, 48, 49, 497
+- Astigmatic fan test 582, 583, 583f, 588
+- Astigmatic refractive error 579
 
 [p. 629]
 
-- Astigmatism 34, 42, 53, 585, 587, 588
+- Astigmatism 34, 42, 53f, 585, 587, 588
   - bioblique 43, 588
   - clinical types of 588
   - compound 42, 588
   - corneal 42
-  - curvatural irregular 44.
+  - curvatural irregular 44
   - lenticular 42
   - mixed 588
   - oblique 43, 588
@@ -465,7 +471,7 @@
 - Autologous serum 433
 - Automated perimeter 513, 514, 515f
 - Automated perimetry
-  - over manual perimetry, advantages of 514.
+  - over manual perimetry, advantages of 514
   - print out field charts, interpretation of 515
 - Autonomic nerves 6
 - Autorefractometry 36, 580
@@ -497,58 +503,42 @@
 - Baggy eyes 378
 - Balanced salt solution 451
   - plus 451
-    - Bitot's spots 464, 464f, 567
 - Balloon catheter dilation 390, 391
-    - Bjerrum's scotoma 228
 - Bandage 206
-    - Bjerrum's screen 514f
   - contact lens 52, 103, 114, 126, 373
-    - Black spots
-- Band-shaped keratopathy 120, 120, 154, 472
+- Band-shaped keratopathy 120, 120f, 154, 472
 - Barbiturates 471,570
 - Bard-Parker's handle 602, 602f
-    - Black-eschar 405f
 - Barraquer's type needle holder 600f
 - Barrier laser photocoagulation 163
-    - Blaskowics' operation 376
 - Bartonella Henselae infection 77
-    - Bleeding
 - Basal cell
   - carcinoma 91, 380, 380f, 552
     - noduloulcerative 380
-    - Blending region 51
   - papilloma 378
 - Basal lamina 146
-    - Blepharitis 80, 360, 548, 549
 - Bausch and Lomb keratometer 582, 582f
 - Behcet's disease 139, 158, 164, 538, 539
   - diagnostic criteria for 164
 - Behcet's syndrome 152, 449
-- Behr hereditary optic neuropathy 313.
+- Behr hereditary optic neuropathy 313
 - Bell's palsy 113
 - Bell's phenomenon 375
 - Benzyl penicillin 439
-    - Blepharochalasis 359, 359f
 - Bergmeister's papilla 249, 258
-    - Blepharophimosis syndrome 370, 373, 374, 374f,
 - Best corrected visual acuity 476f
 - Best's disease 280, 280f
-    - Blepharoplasty 360, 411
   - hallmark of 280
-    - Blepharospasm 100, 150, 221, 325, 374, 551
 - Beta-blockers 222, 237, 329, 444, 565
   - antiglaucoma drugs 566
     - mechanism of action of 566
-    - Blind
   - topical 230
 - Beta-lactam antibiotics 439
 - Betamethasone 448, 566
 - Betaxolol 230, 445
   - eyedrops over timolol eyedrops, advantage of 566
-    - Blindness and Vision Impairment in India
 - Bevacizumab 271, 286, 452
 - B-Hex pupil expander 607, 608f
-    - Blindness 71, 474,484
 - Bick procedure 369
 - Bifocal lenses 50, 50f, 203
 - Biguanides 112
@@ -561,12 +551,13 @@
 - Binocular diplopia 338, 496
 - Binocular fixation, field of 350
 - Binocular fusional reflexes 335
-- Binocular indirect ophthalmoscope, advantages of 592
-- Binocular loupe over monocular corneal loupe advantages of 576
+- Binocular indirect ophthalmoscope, advantages
+    - of 592
+- Binocular loupe over monocular corneal loupe
+  - advantages of 576
   - disadvantages of 576
 - Binocular movement 501
   - testing of 493
-    - Blood 506
 - Binocular single vision 44, 335, 339
   - advantages of 335
   - development of 335
@@ -579,72 +570,89 @@
 - Biometry 205
 - Biomicroscopic examination 101, 133, 250, 504
 - Biopsy 155
-  - corneal 104.
+  - corneal 104
   - incisional 402
 - Bipolar cells 16
 - Birdshot chorioretinopathy 166
-    - Blue cone monochromatism 322
-    - Blue dot cataract 182
 - Birdshot retinochoroidopathy 166
 - Birmingham eye trauma terminology 420
-    - Blue sclera 141, 141f
 - Bitemporal hemianopia 305, 326,511
-    - Blue sensitive cone pigment 19
-    - Blue-yellow opponent colour cells 19
   - causes of 527
-- causes of 523
-- floating 158
-- disorders 88
-- excessive 207
-- vicarious 88
-- anterior 360
-- bacterial 360f
-  - ulcerative 360
-- parasitic 360, 362
-- posterior 360, 361
-- seborrhoeic 360, 361f
-- ulcerative 549
-- vesicular 106 377, 500, 551
-- essential 374
-- spontaneous 374
-- mannerisms 324
-- rehabilitation of 483
-- spot 18f
-  - baring of 228
-  - enlargement of 510, 527
-  - magnitude of 475
-- avoidable 571
-- causes of 475, 475f, 571
-- childhood 479
-- control of 474
-- corneal 474, 480
-- cortical 323-325
-- curable 474, 480
-- higher prevalence of 571
-- hysterical 325
-- magnitude of 478, 571
-- permanent 314
-- prevalence of 475
-- preventable 474, 480
-- prevention of 474, 477, 479, 484
-- programme, prevention of 484
-- retinal 474
-- spread of 478
-- WHO definition of 571
-- agar medium 102
-- aqueous barrier 451
-- disorders, retinopathy of 272
-- dyscrasias 88
-- extravasation 417
-- flow 87
-  - autoregulatory mechanism of 224
-- hyperviscosity of 261
-- osmotic pressure of 219
-- pressure, systemic 233
-- retinal barrier, breakdown of 268
-- sugar levels 155
-- uric acid 155
-- vessels 5, 8, 142f
+- Bitot's spots 464, 464f, 567
+- Bjerrum's scotoma 228
+- Bjerrum's screen 514f
+- Black spots
+  - causes of 523
+  - floating 158
+- Black-eschar 405f
+- Blaskowics' operation 376
+- Bleeding
+  - disorders 88
+  - excessive 207
+  - vicarious 88
+- Blending region 51
+- Blepharitis 80, 360, 548, 549
+  - anterior 360
+  - bacterial 360f
+    - ulcerative 360
+  - parasitic 360, 362
+  - posterior 360, 361
+  - seborrhoeic 360, 361f
+  - ulcerative 549
+  - vesicular 106
+- Blepharochalasis 359, 359f
+- Blepharophimosis syndrome 370, 373, 374, 374f, 377, 500, 551
+- Blepharoplasty 360, 411
+- Blepharospasm 100, 150, 221, 325, 374, 551
+  - essential 374
+  - spontaneous 374
+- Blind
+  - mannerisms 324
+  - rehabilitation of 483
+  - spot 18f
+    - baring of 228
+    - enlargement of 510, 527
+- Blindness and Vision Impairment in India
+    - magnitude of 475
+- Blindness 71, 474,484
+  - avoidable 571
+  - causes of 475, 475f, 571
+  - childhood 479
+  - control of 474
+  - corneal 474, 480
+  - cortical 323-325
+  - curable 474, 480
+  - higher prevalence of 571
+  - hysterical 325
+  - magnitude of 478, 571
+  - permanent 314
+  - prevalence of 475
+  - preventable 474, 480
+  - prevention of 474, 477, 479, 484
+  - programme, prevention of 484
+  - retinal 474
+  - spread of 478
+  - WHO definition of 571
+- Blood 506
+  - agar medium 102
+  - aqueous barrier 451
+  - disorders, retinopathy of 272
+  - dyscrasias 88
+  - extravasation 417
+  - flow 87
+    - autoregulatory mechanism of 224
+  - hyperviscosity of 261
+  - osmotic pressure of 219
+  - pressure, systemic 233
+  - retinal barrier, breakdown of 268
+  - sugar levels 155
+  - uric acid 155
+  - vessels 5, 8, 142f
+- Blue cone monochromatism 322
+- Blue dot cataract 182
+- Blue sclera 141, 141f
+- Blue sensitive cone pigment 19
+- Blue-yellow opponent colour cells 19
 
 [p. 630]
 
@@ -674,7 +682,7 @@
 - Brain 327
   - abscess 326, 568
   - dysfunction 328
-  - magnetic resonance imaging scan of 311.
+  - magnetic resonance imaging scan of 311
   - tumours 564
 - Branch retinal
   - artery occlusion 260
@@ -707,4 +715,5 @@
 - Burns, alkali 431,560
 - Busacca's nodules 152
 - Butterfly cartridge 608, 608f
-- Byron Smith's modified Kuhnt-Szymanowski operation 370
+- Byron Smith's modified Kuhnt-Szymanowski
+    - operation 370

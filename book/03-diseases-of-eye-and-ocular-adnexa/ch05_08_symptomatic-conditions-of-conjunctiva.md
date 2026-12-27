@@ -310,7 +310,7 @@ Risk factors for OSSN include:
 
 - Cigarette smoking,
 
-- AIDS and conjunctival huma infections,
+- AIDS and conjunctival huma[unclear: last letter cut off at page edge] infections,
 
 - History of squamous cell carcin
 

@@ -34,7 +34,7 @@ Concepts and Templates
 
 ## GUIDELINES FOR OPHTHALMOLOGY LOGBOOK
 
-Contents of the logbook buna bue ogol solito
+Contents of the logbook 
 
 Learning Objectives: The student should be able to
 

@@ -386,4 +386,3 @@ Long Answer Questions
 
 2. A 60-year-old debilitated sick looking male patient presents with pain and skin vesicles limited to right side of forehead and upper eyelid followed by redness, watering, and defective vision in right eye. Describe etiology, clinical features, and management of the condition.
 
-Join for me @mbbsbookstreasury

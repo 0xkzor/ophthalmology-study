@@ -56,7 +56,7 @@ Labels in the figure: •; Acquired; Congenital; Mitochondrial; Nutritional; Tox
 
 Behr Hereditary Optic Neuropathy
 
-Deritance: AR
+Inheritance: AR
 
 Age at presentation: 1st decade
 
@@ -76,7 +76,7 @@ Syndrome is characterized by association of Diabetes insipidus, Diabetes Mellitu
 
 Autosomal hereditary optic atrophy is of two types.
 
-1. Aanosomal recessive (infantile) optic atrophy. It presents as severe visual loss at birth or within two years of life. It is commonly associated with nystagmus.
+1. Autosomal recessive (infantile) optic atrophy. It presents as severe visual loss at birth or within two years of life. It is commonly associated with nystagmus.
 
 2. Autosomal dominant (juvenile) optic atrophy. It is associated with mutation of OPAI gene on chromosome 3.
 
@@ -92,7 +92,7 @@ Temporal pallor of optic disc is usually present.
 
 - Centrocaecal scotoma in visual field.
 
-Associations, include congenital or progressive deafness or anania
+Associations, include congenital or progressive deafness or [unclear: blurred word]
 
 ## TOXIC AND NUTRITIONAL OPTIC NEUROPATHIES
 
@@ -102,7 +102,7 @@ Wherein visual loss results from damage to the optic nerve fibres (papillomacula
 
 (commonly) or endogenous (rarely) toxins. The effect of toxins is usually exaggerated, if the patient has concurrent deficiency of vitamin B12 B, and folic acid and that is why the condition is commonly addressed as toxic nutritional optic neuropathy. It is frequently bilateral and has a chronic course with permanent visual deterioration.
 
-Taxic agents involved may be tobacco, ethyl alcohol, methyl alcohol, ethylene glycol, lead, arsenic, cannabis, indica, carbon disulphide, various drugs like quinine, chloroquine, ethambutol, isoniazid, streptomycin, digitalis (digoxin) amiodarone, NSAIDs, vigabatrin and disulfiram.
+Toxic agents involved may be tobacco, ethyl alcohol, methyl alcohol, ethylene glycol, lead, arsenic, cannabis, indica, carbon disulphide, various drugs like quinine, chloroquine, ethambutol, isoniazid, streptomycin, digitalis (digoxin) amiodarone, NSAIDs, vigabatrin and disulfiram.
 
 ,
 

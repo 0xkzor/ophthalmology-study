@@ -74,7 +74,7 @@ I. Developmental tumours
 
 These are common developmental tumours which arise from an embryonic displacement of the epidermis to a subcutaneous location. The cystic component is lined with keratinizing epithelium and may contain one or more dermal adnexal structures such as hair follicles and sebaceous glands Dermoids are of two types:
 
-a. Superficial dermoid. It is seen in infancy. Appears as a firm, round, localised lesion in the upper temporal or upper nasa! aspect of the orbit. These do not extend deep into the orbit and are not associated with bony defects. Displacement of globe is also not seen as these are located anterior to the orbital septum (Fig. 17.12).
+a. Superficial dermoid. It is seen in infancy. Appears as a firm, round, localised lesion in the upper temporal or upper nasal aspect of the orbit. These do not extend deep into the orbit and are not associated with bony defects. Displacement of globe is also not seen as these are located anterior to the orbital septum (Fig. 17.12).
 
 b. Deep dermoids. These present during adolescence with proptosis or a mass lesion having indistinct posterior margins (as they arise from deeper sites). They may be associated with bony defects.
 

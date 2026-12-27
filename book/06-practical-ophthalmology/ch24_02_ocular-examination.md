@@ -163,7 +163,7 @@ Visual acuity for near Near vision is tested by asking the patient to read the n
 
 1. Jaeger's chart. In this chart, prints are marked from 1 to 7 and accordingly patient's acuity is labelled as Jl to J7 depending upon the print he can read (Fig. 24.3A).
 
-Tuol ad A
+
 
 2. Roman test types. According to this chart, the near vision is recorded as N5, N8, N10, N12 and N18 (Printer's point system)
 
@@ -175,7 +175,7 @@ Test for contrast sensitivity qu
 
 Chapter 2 page 18.
 
-i boirled as blorydi lo 29a
+
 
 II. External Ocular Examination
 
@@ -956,7 +956,7 @@ Leucocoria (white reflex in pupil) in children is seen in
 
 - The tonic pupil
 
-13. Examination of the lens Athorough examination of the lens can be accomplished with congenital cataract, retinoblastoma, retrolental fibroplasia
+13. Examination of the lens A thorough examination of the lens can be accomplished with congenital cataract, retinoblastoma, retrolental fibroplasia
 
 (retinopathy of prematurity), persistent primary hyperplastic vitreous and toxocara endophthalmitis. The yellowish white, semidilated, non-reacting pupil seen in retinoblastoma and pseudogliomas is also called as amaurotic cat's eye reflex.
 

@@ -19,8 +19,12 @@ Made 2026-12-27 by program and by looking at the page pictures. This book is a P
 | Chapter openings | all 28 found and checked on the photo |
 
 | Page markers | every page has a `[p. N]` marker; every file part starts with the marker of the page it starts on |
-| Book index (PDF 630-659) | rebuilt in three columns, one entry per line (sub-entries indented). Page numbers in it were not corrected: check them in the picture |
+| Book index (PDF 630-659, printed 627-656) | REBUILT on 2026-12-27 (columns found from the real gutters, sub-entry levels from the indent) and then EVERY page compared with its photo, number by number. About 45 mistakes found and fixed (lost or wrong f / t after a page number, a lost number, lost entry, scrambled line, scan stamps). Still possible: a page number that both readers and my eye took wrong in a blurry spot; words cut off at the curved page edge (left column) |
 | Self-test | `tests/self_test.md`: 15 facts read from pictures were found in the files (a model answering questions was NOT tested) |
+
+## 1b. Added on 2026-12-27 (second round)
+- Rare-word check: every word that appears only once or twice in the book and that the second reader does not have was looked at (about 195 words). Real mistakes fixed: cut-off or glued words (detachmen, lase, burs, chambe, nasa!, ofcomputer, ofbinocular, Athorough, phacoanaphylac, Eeyes, orta, Illb, Deritance, Aanosomal, Taxic, Pyrimidineflucytosine), mirrored show-through text from the back of the page (chapter 8, 9, 10, 24, 26, 28 openings) and a scan stamp ("Join for me @mbbsbookstreasury", 5 places). Words printed oddly by the book were left as printed (notes/print-notes.md).
+- NOT done in this round: the 50-random-page line-by-line round, the 20-question test with a model, a second reading of every table.
 
 ## 2. What this does NOT prove
 - The text of ordinary paragraphs was NOT read by eye page by page. Only the places where the two readers disagreed were looked at. Mistakes that both readers share, or that the first reader made where the second reader had nothing to compare, can remain.
@@ -28,7 +32,7 @@ Made 2026-12-27 by program and by looking at the page pictures. This book is a P
 - Subscripts and superscripts are mostly plain digits (F2, 10-12).
 - Pieces of a printed line that the scanning app stored out of order may be out of order in a few places (about 90 places were found by program; the ones that touch numbers were fixed by hand). Pages 304-306 and 321 are blurred in the photo.
 - The CBME competency tables in the front matter are text in reading order only. Use `pages/pdf008.jpg` to `pages/pdf013.jpg`.
-- The index (PDF 630-659) was not corrected word by word; page numbers in it must be checked in the picture before use.
+- The index was checked page by page against the photos on 2026-12-27 (see above), but it is still a scan: verify a page number in the picture if it matters.
 
 ## 3. Advice for the student
 Use the newest Opus. Before using a dose, a number or a grade, open the page picture and read it there. The picture is the truth.

@@ -17,7 +17,7 @@ PDF pages 630–659, printed pages 627–656.
 | index_07_p.md | P | 647–649 |
 | index_08_q.md | Q; R; S | 649–653 |
 | index_09_t.md | T; U; V | 653–655 |
-| index_10_w.md | W; Z | 655–656 |
+| index_10_w.md | W; X; Z | 655–656 |
 
 ## Back cover
 PDF pages 660–660, printed pages 657–657.

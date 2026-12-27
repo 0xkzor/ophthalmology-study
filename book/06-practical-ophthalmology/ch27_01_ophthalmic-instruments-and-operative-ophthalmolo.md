@@ -10,47 +10,59 @@
 
 ## CHAPTER OUTLINE
 
-## INTRODUCTION ANAESTHESIA FOR OCULAR SURGERY
+INTRODUCTION
 
-Regional (local) anaesthesia General anaesthesia
+ANAESTHESIA FOR OCULAR SURGERY
 
-## OPHTHALMIC EQUIPMENT, INSTRUMENTS AND DEVICES
+- Regional (local) anaesthesia
 
-- Essential equipment for ophthalmic operation theatre Ophthalmic instruments
+- General anaesthesia
+
+OPHTHALMIC EQUIPMENT, INSTRUMENTS AND DEVICES
+
+- Essential equipment for ophthalmic operation theatre
+
+- Ophthalmic instruments
 
 - Ophthalmic surgical devices
 
-## OPHTHALMIC OPERATION THEATRE
+OPHTHALMIC OPERATION THEATRE
 
-- Operation theatre layout Preparation of operation theatre
+- Operation theatre layout
 
-Subject Competencies: The student should be able to
+- Preparation of operation theatre
 
-OP7.5 To participate in the team for cataract surgery
+Sterilization, disinfection and fumigation
 
-- Describe local and general anaesthesia for eye surgery
+- Sterilization and disinfection
 
-- Identify common equipment used in ophthalmic operation theatre Identify and tell uses of ophthalmic instruments Sterilization, disinfection and fumigation
+- Fumigation of operation theatre
 
-### Sterilization and disinfection
+OPHTHALMIC SURGERY TEAM AND CONSENTS
 
-### Fumigation of operation theatre
-
-## OPHTHALMIC SURGERY TEAM AND CONSENTS
-
-Ophthalmic surgery team tasks
+- Ophthalmic surgery team tasks
 
 - Consent and counselling of patients for cataract surgery
 
-## RELATED QUESTIONS
+RELATED QUESTIONS
+
+Subject Competencies: The student should be able to
+
+OP7.5 : To participate in the team for cataract surgery
+
+- Describe local and general anaesthesia for eye surgery
+
+- Identify common equipment used in ophthalmic operation theatre
+
+- Identify and tell uses of ophthalmic instruments
 
 - Describe methods of sterilisation for instruments and other material used in eye operation theatre
 
-OP7.6: Administer informed consent and counsel patients for cataract surgery in a simulated environment
+OP7.6 : Administer informed consent and counsel patients for cataract surgery in a simulated environment
 
 ## INTRODUCTION
 
-Ophthalmic instruments and operative ophthalmology form an important component of learning and evaluation of the students in examinations topics:
+Ophthalmic instruments and operative ophthalmology form an important component of learning and evaluation of the students in examinations.
 
 Methods of evaluating the students for this aspect include:
 
@@ -64,7 +76,7 @@ Commonly planned questions for an instrument
 
 - Enumerate its uses
 
-How to sterilize and/or store this instrument.
+- How to sterilize and/or store this instrument?
 
 Commonly planned questions for surgical video-clip
 
@@ -74,7 +86,9 @@ Commonly planned questions for surgical video-clip
 
 - Enumerate operative complications of the technique
 
-- Enumerate postoperative complications of this technique. To perform well in this section of practical examinations, students are supposed to be well versed with the following
+- Enumerate postoperative complications of this technique.
+
+To perform well in this section of practical examinations, students are supposed to be well versed with the following topics:
 
 - Anaesthesia for ocular surgery
 
@@ -88,7 +102,13 @@ Commonly planned questions for surgical video-clip
 
 - Surgical steps of common eye operations:
 
-- Cataract surgery - Glaucoma surgery Enucleation operation - Evisceration operation
+  - Cataract surgery
+
+  - Glaucoma surgery
+
+  - Enucleation operation
+
+  - Evisceration operation
 
 - Lasers and cryotherapy in ophthalmology.
 

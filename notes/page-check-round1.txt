@@ -1,0 +1,55 @@
+page 36: <+2D, > +5D fixed to ≤ ≥ (found by the 50-page check); all 190 '<' '>' signs in the book then checked on the photos: no other underlined ones left
+p36: 2 symbol errors (<=,>=) fixed; heading 'Grading of hypermetropia' not split from paragraph (format only)
+p50: 'vision).' wandered into the figure labels (fixed); 1 empty bullet (all 56 empty bullets removed)
+p86: 0 word errors (caption of Fig 5.33 split around its labels; 2 format slips)
+p89: 1 sentence scattered into a caption + labels (fixed); words otherwise right
+p113: 0 errors
+p115: 0 word errors (stray | in a heading: fixed for 4 headings)
+p118: KPS -> KPs (9 places in the book); otherwise 0 errors
+p134: 0 word/number errors (table 6.1 correct; caption split around labels)
+p141: 0 errors
+p146: 0 errors
+p156: 0 word/number errors (stray box sign in a heading removed)
+p191: 0 errors
+p208: 0 errors
+p221: caption of Fig 10.6 scrambled (fixed); words/numbers otherwise right
+p228: caption Fig 10.13 lost its end words (fixed), loose figure words removed; numbers right
+p234: 0 errors
+p247: two paragraphs sat after the Review Questions box instead of before it (moved back); words right
+extra: 63 whole lines that the first reader had dropped (list items, headings, questions) were recovered from the second reader and checked on the photos; lone full stops removed
+p252: 2 lost bullet lines recovered (Blood from adjacent source; Subluxated...)
+p260: duplicated '-1-2%.' (fixed), 'haemogl-obinopathies' split (fixed + 8 other line-end splits), 'Signs of CRAO are as below:' scrambled (fixed), caption of Fig 12.7 mixed with paragraph (fixed)
+p264: '1/2 disc diameter' was printed ½ and read as 2 (fixed - a dose-type number); FIPTs; one scrambled sentence (fixed)
+p266: 0 errors (table 12.1 correct)
+p276: 0 word errors (table 12.2 correct; a stray comma line)
+p285: lines of the page were mixed up with the figure letters and caption in 5 places (reordered by hand); words and numbers right
+p296: 0 errors (mostly figures)
+p305: columns were interleaved (page shifted by the camera; fixed for all pages by finding the column gap of each page: 129 pages changed, text that sat inside 'Labels in the figure' returned to the paragraphs). p305 still has a few stranded right-column lines
+known: ~60 'Labels in the figure' lines hold real paragraphs (words present, filed as labels)
+p335: 0 word/number errors (after the column fix)
+p346: 0 errors
+p360: 0 errors
+p365: caption of Fig 15.17 sat inside a sentence (fixed); a figure letter and a bullet sign stray (fixed); numbers right (2 mA, 10 s, -20C, 20-25 s)
+p377: 0 errors
+p395: right-column paragraphs sit inside 'Labels in the figure' (words present; trying to fix the rule made other pages worse, so left)
+p414: 0 errors
+p428: Fig 18.12 caption and a sentence tail ('at the site of perforation') were moved into the wrong place (fixed); words right
+p440: 0 errors (table 19.1 doses correct)
+p442: 0 errors (all doses checked)
+p447: 0 dose/number errors (list order of 'at a glance' slightly mixed)
+p484: 0 errors (all statistics numbers match)
+p492: 2 lost pieces (Complications, if not treated; How to sterilize and/or store) restored. Program found 7 more half-lost lines (Fig 12.14 caption 2 lines etc), restored
+p509: 0 word/number errors; 4 line-order glitches (words 'down.', 'red glow.', 'myopes.' sit away from their sentences)
+p518: 0 word/number errors (right-column text filed under 'Labels in the figure')
+p520: Arden ratio formula was scrambled (fixed); '30 H3' read as 'H,' (fixed); EOG numbers 185/150/125% right
+p534: 0 errors
+p544: 0 errors (all IOL powers/doses match)
+p552: levator-function grades table was mixed (Poor 4 mm or less) - fixed; numbers 2/3/4 mm ptosis grades right
+p553: words/numbers right (4% Xylocaine, 4/60 years); 5 fragments out of order (NLD)., brought., ...)
+wordcheck (new tool): only 554 words in total are missing from their own page (mostly halves of line-end hyphen splits); so words are not lost, but on busy pages sentences can sit in the wrong place
+p559: broken sentence in chalcosis answer ('proteins a' / 'What a' / 'r e clinical manifestations'): words lost in both readers' output; needs hand fix
+p519 (found while checking): one scrambled sentence in Suprathreshold testing (fixed); p559 chalcosis answer sentence + question restored
+p561: words right; 2 fragments out of order ('area', '(PDR)?')
+p575: 0 word/number errors (60 degrees, 1% methylcellulose)
+p595: chapter opening box (outline + competencies) was scrambled; fixed by hand with the photo. Question 'How to sterilize and/or store this instrument?' put back in its list
+p616: 0 errors

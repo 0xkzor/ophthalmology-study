@@ -32,3 +32,8 @@ Owner asleep from 2026-12-27 ~00:30; job = whole book, no stops, private GitHub 
 - Rare-word check done (about 195 words); mirrored back-of-page text and the "@mbbsbookstreasury" stamp removed; word fixes in tools/post_fixes.json.
 - Rebuild everything: bash tools/rebuild.sh   (make_fixes, build_book, post_fixes, make_docs).
 - STILL OPEN: the 50-random-page eye round; page 90 right column (lines mixed with the left); ~90 out-of-order pieces; tables read once; no model test.
+
+## 2026-12-27 third part: the 50-page check
+- Done: 50 random pages compared with the photos (notes/page-check-round1.txt). Mistake kinds found were fixed in the whole book. Rebuild: bash tools/rebuild.sh.
+- New tools: tools/pg.py (one page: text + two crops), idxbuild.py (index), wordcheck.py / linecheck.py (words and lines missing per page), lsheet.py / dsheet.py / llsheet.py / wsheet.py (crop sheets), post_fixes.py + post_fixes.json (hand fixes applied after build), lost_add.json (lines recovered from the second reader).
+- STILL OPEN: round 2 (30 new pages), 20-question test, second table pass, ~45 'Labels in the figure' lines with real paragraphs.
